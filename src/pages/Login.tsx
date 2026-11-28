@@ -226,7 +226,11 @@ export const Login = () => {
         </div>
 
         <footer className="mcl-pied">
-          © 2026 {platformName} · Mentions légales · Confidentialité
+          © {new Date().getFullYear()}{' '}
+          <a href="https://oricabyte.com" target="_blank" rel="noopener">
+            Oricabyte
+          </a>{' '}
+          · Mentions légales · Confidentialité
         </footer>
       </main>
 

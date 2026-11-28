@@ -182,7 +182,11 @@ export const Register = () => {
           </form>
         </div>
 
-        <footer className="mcl-pied">© 2026 {platformName} · Mentions légales · Confidentialité</footer>
+        <footer className="mcl-pied">© {new Date().getFullYear()}{' '}
+          <a href="https://oricabyte.com" target="_blank" rel="noopener">
+            Oricabyte
+          </a>{' '}
+          · Mentions légales · Confidentialité</footer>
       </main>
 
       <aside className="mcl-photo mcl-photo--tiebele">

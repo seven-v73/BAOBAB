@@ -13,6 +13,7 @@ import { useHomeMotion } from '../hooks/useHomeMotion'
 import { useNotifications } from '../hooks/useNotifications'
 import { newsletterService } from '../services/api'
 import { useSettingsStore } from '../stores/settingsStore'
+import { findCountryCodes, REGION_COLORS, regionOfCode } from '../utils/afrique'
 import './Rubriques.css'
 import './Home.css'
 
@@ -46,6 +47,20 @@ const VALUES = [
   { label: 'Contemporaine', tone: 'desert' },
   { label: 'Humaine', tone: 'terre' },
 ]
+
+// Équipe sans photo : initiales sur fond forêt, liseré à la couleur de la région d'origine.
+const initialsOf = (name: string) =>
+  name
+    .split(/\s+/)
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((part) => part[0]?.toUpperCase() ?? '')
+    .join('')
+
+const memberAccent = (nationality?: string) => {
+  const region = regionOfCode(findCountryCodes(nationality)[0])
+  return region ? REGION_COLORS[region] : 'var(--brand-sauge, #77a162)'
+}
 
 export const Home = () => {
   const scope = useRef<HTMLDivElement>(null)
@@ -270,12 +285,25 @@ export const Home = () => {
           <section className="mbh-section" aria-labelledby="mbh-team">
             <div className="mbh-split mbh-split--end">
               <h2 id="mbh-team">Les personnes derrière MonBaobab</h2>
-              <p className="mbh-aside">Une plateforme construite avec celles et ceux qui font vivre l’Afrique.</p>
+              <p className="mbh-aside">
+                Une plateforme portée par{' '}
+                <a href="https://oricabyte.com" target="_blank" rel="noopener">
+                  Oricabyte
+                </a>
+                , construite avec celles et ceux qui font vivre l’Afrique.
+              </p>
             </div>
             <ul className="mbh-team">
               {team.map((member) => (
-                <li key={member.name} data-reveal>
-                  <img src={member.image} alt="" loading="lazy" style={{ objectPosition: member.focus }} />
+                <li
+                  key={member.name}
+                  className="mbh-member"
+                  data-reveal
+                  style={{ '--member-accent': memberAccent(member.nationality) } as CSSProperties}
+                >
+                  <span className="mbh-member-initials" aria-hidden="true">
+                    {initialsOf(member.name)}
+                  </span>
                   <p className="mbr-meta">{member.nationality}</p>
                   <h3>{member.name}</h3>
                   <p>{member.role}</p>

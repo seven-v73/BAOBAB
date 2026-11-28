@@ -307,6 +307,12 @@
   line-height: 1.5;
 }
 
+.mcl-pied a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .mcl-pied {
   color: rgb(23 65 35 / 0.66) !important;
   font-size: 0.875rem;

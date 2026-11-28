@@ -625,12 +625,46 @@ a.mbh-door:hover {
   list-style: none;
 }
 
-.mbh-team img {
-  width: 100%;
-  aspect-ratio: 4 / 5;
-  margin-bottom: 16px;
-  border-radius: 20px;
-  object-fit: cover;
+/* Lien Oricabyte de l'accroche d'équipe */
+.mbh-aside a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Cartes d'équipe sans photo : monogramme forêt, liseré couleur de région (DESIGN.md §9) */
+.mbh-member {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 28px 28px;
+  overflow: hidden;
+  border: 1px solid var(--brand-trait);
+  border-radius: 16px;
+  background: var(--brand-blanc);
+}
+
+.mbh-member::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 auto;
+  height: 6px;
+  background: var(--member-accent, var(--brand-sauge, #77a162));
+}
+
+.mbh-member-initials {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  margin-bottom: 28px;
+  border-radius: 999px;
+  background: var(--brand-foret, #174123);
+  color: var(--brand-creme, #f7f6f2);
+  font-family: var(--font-titre);
+  font-size: 1.625rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
 }
 
 .mbh-team h3 {

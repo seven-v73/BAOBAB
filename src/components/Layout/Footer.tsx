@@ -3,6 +3,8 @@ import { useSettingsStore } from '../../stores/settingsStore'
 import { MARK_PATH, MARK_VIEWBOX } from '../../data/brandMark'
 import './Footer.css'
 
+const ORICABYTE_URL = 'https://oricabyte.com'
+
 // Pied de page d'après la maquette Figma (« Pied de page », 11:178).
 const COLUMNS = [
   {
@@ -64,13 +66,27 @@ export const Footer = () => {
                       <a href={`mailto:${settings.contactEmail}`}>Contact</a>
                     </li>
                   )}
+                  {column.title === 'MonBaobab' && (
+                    <li>
+                      <a href={ORICABYTE_URL} target="_blank" rel="noopener">
+                        Oricabyte <span aria-hidden="true">↗</span>
+                        <span className="sr-only"> (nouvel onglet)</span>
+                      </a>
+                    </li>
+                  )}
                 </ul>
               </div>
             ))}
           </nav>
         </div>
         <div className="mbf-bottom">
-          <p>© {new Date().getFullYear()} {platformName}. Une plateforme culturelle pour explorer, comprendre et transmettre.</p>
+          <p>
+            © {new Date().getFullYear()}{' '}
+            <a href={ORICABYTE_URL} target="_blank" rel="noopener">
+              Oricabyte
+            </a>
+            . Tous droits réservés. {platformName} est une plateforme conçue et gérée par Oricabyte.
+          </p>
           <p>Mentions légales · Confidentialité</p>
         </div>
       </div>
