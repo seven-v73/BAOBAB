@@ -616,65 +616,73 @@ a.mbh-door:hover {
 
 /* ---------- 7. Équipe ---------- */
 
-.mbh-team {
+/* ---------- 7. Derrière MonBaobab ---------- */
+
+.mbh-about {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  margin: 56px 0 0;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px 72px;
+  padding: clamp(36px, 5vw, 64px);
+  border-radius: 28px;
+  background: var(--brand-vert-pale);
+}
+
+.mbh-about-intro {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.mbh-about-intro h2 {
+  margin: 0;
+}
+
+.mbh-about-intro p:not(.mbr-meta) {
+  margin: 0;
+  max-width: 34ch;
+  color: var(--brand-foret);
+  line-height: 1.6;
+}
+
+.mbh-about-intro .mbh-btn {
+  margin-top: 8px;
+}
+
+.mbh-about-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
   padding: 0;
   list-style: none;
 }
 
-/* Lien Oricabyte de l'accroche d'équipe */
-.mbh-aside a {
-  color: inherit;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-/* Cartes d'équipe sans photo : monogramme forêt, liseré couleur de région (DESIGN.md §9) */
-.mbh-member {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  padding: 32px 28px 28px;
-  overflow: hidden;
-  border: 1px solid var(--brand-trait);
-  border-radius: 16px;
-  background: var(--brand-blanc);
-}
-
-.mbh-member::before {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto;
-  height: 6px;
-  background: var(--member-accent, var(--brand-sauge, #77a162));
-}
-
-.mbh-member-initials {
+.mbh-about-list li {
   display: grid;
-  place-items: center;
-  width: 72px;
-  height: 72px;
-  margin-bottom: 28px;
-  border-radius: 999px;
-  background: var(--brand-foret, #174123);
-  color: var(--brand-creme, #f7f6f2);
-  font-family: var(--font-titre);
-  font-size: 1.625rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
+  grid-template-columns: 56px minmax(0, 1fr);
+  gap: 16px;
+  padding: 24px 0;
+  border-top: 1px solid var(--brand-trait-champ);
 }
 
-.mbh-team h3 {
-  margin: 6px 0;
-  font-size: 1.5rem;
+.mbh-about-list li:last-child {
+  border-bottom: 1px solid var(--brand-trait-champ);
 }
 
-.mbh-team p:not(.mbr-meta) {
+.mbh-about-num {
+  color: var(--brand-sauge);
+  font: 700 1.25rem / 1.2 var(--font-titre);
+}
+
+.mbh-about-list h3 {
+  margin: 0 0 6px;
+  font-size: 1.375rem;
+}
+
+.mbh-about-list p {
   margin: 0;
-  font-size: 0.875rem;
+  color: var(--brand-foret);
+  font-size: 0.9375rem;
+  line-height: 1.55;
 }
 
 /* ---------- 8. Lettre (maquette « Appel à l'action ») ---------- */
@@ -843,8 +851,12 @@ a.mbh-door:hover {
 
   .mbh-stats,
   .mbh-stories,
-  .mbh-team {
+  .mbh-about {
     grid-template-columns: 1fr;
+  }
+
+  .mbh-about-list li {
+    grid-template-columns: 40px minmax(0, 1fr);
   }
 
   /* Récits mobile : cartes empilées (40 px), bouton « Tous les récits » en bas, pleine largeur */

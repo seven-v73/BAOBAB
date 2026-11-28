@@ -27,7 +27,7 @@ const COLUMNS = [
   {
     title: 'MonBaobab',
     links: [
-      { to: '/#mbh-team', label: 'À propos' },
+      { to: '/#mbh-about', label: 'À propos' },
       { to: '/#mbh-manifesto', label: 'Manifeste' },
     ],
   },
@@ -85,7 +85,7 @@ export const Footer = () => {
             <a href={ORICABYTE_URL} target="_blank" rel="noopener">
               Oricabyte
             </a>
-            . Tous droits réservés. {platformName} est une plateforme conçue et gérée par Oricabyte.
+            . Tous droits réservés. {platformName} est une plateforme gérée par Oricabyte.
           </p>
           <p>Mentions légales · Confidentialité</p>
         </div>

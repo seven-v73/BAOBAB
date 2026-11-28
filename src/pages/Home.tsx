@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react'
 import type { CSSProperties, FormEvent } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, ArrowUpRight } from 'lucide-react'
 import { Layout } from '../components/Layout/Layout'
 import { TopoField } from '../components/TopoField/TopoField'
 import { allAfricanCountries } from '../data/allAfricanCountries'
@@ -13,7 +13,6 @@ import { useHomeMotion } from '../hooks/useHomeMotion'
 import { useNotifications } from '../hooks/useNotifications'
 import { newsletterService } from '../services/api'
 import { useSettingsStore } from '../stores/settingsStore'
-import { findCountryCodes, REGION_COLORS, regionOfCode } from '../utils/afrique'
 import './Rubriques.css'
 import './Home.css'
 
@@ -48,19 +47,13 @@ const VALUES = [
   { label: 'Humaine', tone: 'terre' },
 ]
 
-// Équipe sans photo : initiales sur fond forêt, liseré à la couleur de la région d'origine.
-const initialsOf = (name: string) =>
-  name
-    .split(/\s+/)
-    .filter(Boolean)
-    .slice(0, 2)
-    .map((part) => part[0]?.toUpperCase() ?? '')
-    .join('')
-
-const memberAccent = (nationality?: string) => {
-  const region = regionOfCode(findCountryCodes(nationality)[0])
-  return region ? REGION_COLORS[region] : 'var(--brand-sauge, #77a162)'
-}
+// Derrière MonBaobab : la structure qui gère la plateforme et ce qu'elle garantit.
+const ORICABYTE_URL = 'https://oricabyte.com'
+const COMMITMENTS = [
+  { title: 'Des sources citées', text: 'Chaque fiche indique d’où viennent ses informations, pour que chacun puisse vérifier.' },
+  { title: 'Des contributions relues', text: 'Ce que propose la communauté est relu avant d’être publié.' },
+  { title: 'Tout le continent', text: 'Les 55 pays, leurs régions et leurs langues, sans hiérarchie entre eux.' },
+]
 
 export const Home = () => {
   const scope = useRef<HTMLDivElement>(null)
@@ -81,7 +74,6 @@ export const Home = () => {
     }
   }
 
-  const team = settings?.team ?? []
 
   return (
     <Layout fullWidth overlayHeader>
@@ -280,38 +272,36 @@ export const Home = () => {
           </p>
         </section>
 
-        {/* 7. Équipe */}
-        {team.length > 0 && (
-          <section className="mbh-section" aria-labelledby="mbh-team">
-            <div className="mbh-split mbh-split--end">
-              <h2 id="mbh-team">Les personnes derrière MonBaobab</h2>
-              <p className="mbh-aside">
-                Une plateforme portée par{' '}
-                <a href="https://oricabyte.com" target="_blank" rel="noopener">
-                  Oricabyte
-                </a>
-                , construite avec celles et ceux qui font vivre l’Afrique.
+        {/* 7. Derrière MonBaobab */}
+        <section className="mbh-section" aria-labelledby="mbh-about">
+          <div className="mbh-about" data-reveal>
+            <div className="mbh-about-intro">
+              <p className="mbr-meta">Derrière MonBaobab</p>
+              <h2 id="mbh-about">Une plateforme gérée par Oricabyte.</h2>
+              <p>
+                Oricabyte assure le développement et le suivi de MonBaobab au quotidien. Les récits, eux, viennent de
+                celles et ceux qui font vivre l’Afrique.
               </p>
+              <a className="mbh-btn mbh-btn--foret" href={ORICABYTE_URL} target="_blank" rel="noopener">
+                Découvrir Oricabyte <ArrowUpRight size={18} aria-hidden="true" />
+                <span className="sr-only"> (nouvel onglet)</span>
+              </a>
             </div>
-            <ul className="mbh-team">
-              {team.map((member) => (
-                <li
-                  key={member.name}
-                  className="mbh-member"
-                  data-reveal
-                  style={{ '--member-accent': memberAccent(member.nationality) } as CSSProperties}
-                >
-                  <span className="mbh-member-initials" aria-hidden="true">
-                    {initialsOf(member.name)}
+            <ol className="mbh-about-list">
+              {COMMITMENTS.map((item, index) => (
+                <li key={item.title}>
+                  <span className="mbh-about-num" aria-hidden="true">
+                    {String(index + 1).padStart(2, '0')}
                   </span>
-                  <p className="mbr-meta">{member.nationality}</p>
-                  <h3>{member.name}</h3>
-                  <p>{member.role}</p>
+                  <div>
+                    <h3>{item.title}</h3>
+                    <p>{item.text}</p>
+                  </div>
                 </li>
               ))}
-            </ul>
-          </section>
-        )}
+            </ol>
+          </div>
+        </section>
 
         {/* 8. Lettre */}
         <section className="mbh-letter" aria-labelledby="mbh-letter">
