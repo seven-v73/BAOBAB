@@ -426,6 +426,30 @@
   color: rgb(23 65 35 / 0.6);
 }
 
+/* ---------- Carte du pays (composant CountryMap) ---------- */
+
+.mbp-carte {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 8px var(--mbp-pad) 56px;
+  scroll-margin-top: 96px;
+}
+
+.mbp-carte-head h2 {
+  --human-title-line: 1.16;
+  margin: 0;
+  font-size: 1.75rem;
+  line-height: 1.16;
+  letter-spacing: -0.015em;
+}
+
+.mbp-carte-head p {
+  margin: 6px 0 0;
+  color: rgb(23 65 35 / 0.78);
+  font-size: 1rem;
+}
+
 /* ---------- Contenu ---------- */
 
 .mbp-body {

@@ -209,6 +209,15 @@ export const countryService = {
   initialize: (countries: any[]) => api.post('/countries/initialize', { countries }),
 }
 
+// Descriptions et photos des villes de la carte d'un pays (modèle City)
+export const cityService = {
+  getByCountry: (country: string) => api.get(`/cities/${country}`),
+  getByCountryAdmin: (country: string) => api.get(`/cities/${country}/admin`),
+  save: (country: string, cityId: string, data: { name?: string; description?: string; images?: Array<{ url: string; caption?: string; credit?: string }>; published?: boolean }) =>
+    api.put(`/cities/${country}/${cityId}`, data),
+  remove: (country: string, cityId: string) => api.delete(`/cities/${country}/${cityId}`),
+}
+
 export const reviewService = {
   create: (data: any) => api.post('/reviews', data),
   getProductReviews: (productId: string, params?: any) =>

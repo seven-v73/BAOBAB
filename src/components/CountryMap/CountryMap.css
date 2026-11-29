@@ -1,0 +1,452 @@
+/* Carte d'un pays : même langage que la carte de l'Afrique (AfricaRelief) et la page Explorer —
+   fond vert pâle arrondi, territoire forêt avec courbes de niveau, contour sauge, contrôles en pilule. */
+
+.mbcm {
+  --mbcm-pale: #eef4ea;
+  display: grid;
+  grid-template-columns: minmax(0, 1.7fr) minmax(280px, 1fr);
+  gap: 24px;
+  color: var(--brand-foret);
+  font-family: var(--font-texte);
+}
+
+/* ---------- Carte ---------- */
+
+.mbcm-map {
+  position: relative;
+  min-height: 520px;
+  overflow: hidden;
+  border-radius: 32px;
+  background: var(--mbcm-pale);
+}
+
+.mbcm-svg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.mbcm-loading {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  margin: 0;
+  color: rgb(23 65 35 / 0.6);
+  font-size: 0.875rem;
+}
+
+.mbcm-neighbour {
+  fill: rgb(23 65 35 / 0.07);
+  stroke: rgb(23 65 35 / 0.2);
+  stroke-width: 1;
+  vector-effect: non-scaling-stroke;
+}
+
+.mbcm-neighbour--link {
+  cursor: pointer;
+  transition: fill var(--duration-base, 0.2s) ease;
+}
+
+.mbcm-neighbour--link:hover {
+  fill: rgb(23 65 35 / 0.14);
+}
+
+.mbcm-land {
+  fill: var(--brand-foret);
+}
+
+.mbcm-outline {
+  fill: none;
+  stroke: var(--brand-sauge);
+  /* Moitié intérieure recouverte par le territoire : 2 px visibles */
+  stroke-width: 4;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+  pointer-events: none;
+}
+
+.mbcm-city {
+  cursor: pointer;
+}
+
+.mbcm-label {
+  fill: var(--brand-creme);
+  stroke: var(--brand-foret);
+  paint-order: stroke;
+  stroke-linejoin: round;
+  font-family: var(--font-texte);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  text-anchor: middle;
+  cursor: pointer;
+}
+
+.mbcm-label--capital {
+  font-weight: 700;
+}
+
+.mbcm-label--active {
+  fill: var(--brand-blanc);
+  font-weight: 700;
+}
+
+/* Contrôles posés sur la carte, comme sur Explorer */
+.mbcm-zoom {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 4px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-blanc);
+}
+
+.mbcm .mbcm-zoom button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  min-width: 0;
+  height: 40px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill) !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #173f23 !important;
+  cursor: pointer;
+}
+
+.mbcm .mbcm-zoom button:hover:not(:disabled) {
+  background: var(--mbcm-pale) !important;
+}
+
+.mbcm .mbcm-zoom button:disabled {
+  cursor: default;
+  opacity: 0.35;
+}
+
+.mbcm-legend {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  padding: 10px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-blanc);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.mbcm-legend span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mbcm-legend i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.mbcm-legend-capital {
+  border: 1.5px solid var(--brand-blanc);
+  background: var(--brand-ambre);
+  box-shadow: 0 0 0 1px rgb(23 65 35 / 0.2);
+}
+
+.mbcm-legend-rich {
+  border: 1.5px solid var(--brand-blanc);
+  box-shadow: 0 0 0 1px rgb(23 65 35 / 0.2);
+}
+
+.mbcm-legend-city {
+  border: 1.5px solid var(--brand-sauge);
+  background: var(--brand-creme);
+}
+
+/* ---------- Colonne : ville choisie et liste ---------- */
+
+.mbcm-side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+  max-height: 640px;
+}
+
+.mbcm-card,
+.mbcm-hint {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--brand-blanc);
+}
+
+.mbcm-hint {
+  padding: 24px;
+}
+
+.mbcm-hint p:last-child {
+  margin: 8px 0 0;
+  line-height: 1.55;
+}
+
+.mbcm-photo {
+  margin: 0;
+}
+
+.mbcm-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.mbcm-photo figcaption {
+  padding: 8px 24px 0;
+  color: rgb(23 65 35 / 0.6);
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+.mbcm-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+}
+
+.mbcm-kicker {
+  margin: 0;
+  padding-right: 40px;
+  color: var(--brand-sauge);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.mbcm-card h3 {
+  margin: 0;
+  font: 700 1.625rem / 1.15 var(--font-titre);
+  letter-spacing: -0.01em;
+}
+
+.mbcm-desc {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.mbcm-desc--empty {
+  color: rgb(23 65 35 / 0.65);
+}
+
+.mbcm-highlight {
+  align-self: flex-start;
+  margin: 0;
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--mbcm-pale);
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.mbcm-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  margin: 6px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mbcm-facts dt {
+  color: rgb(23 65 35 / 0.6);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.mbcm-facts dd {
+  margin: 2px 0 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.mbcm-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 4px;
+  color: var(--brand-foret);
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mbcm .mbcm-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: grid;
+  place-items: center;
+  width: 36px;
+  min-width: 0;
+  height: 36px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill) !important;
+  background: var(--mbcm-pale) !important;
+  box-shadow: none !important;
+  color: var(--brand-foret) !important;
+  cursor: pointer;
+}
+
+.mbcm-search {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 18px;
+  border-radius: var(--radius-pill);
+  background: var(--mbcm-pale);
+  color: #173f23;
+}
+
+.mbcm-search:focus-within {
+  outline: 2px solid var(--brand-foret);
+  outline-offset: 2px;
+}
+
+.mbcm .mbcm-search input {
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--brand-foret);
+  font: 500 0.875rem / 1.42 var(--font-texte);
+}
+
+.mbcm .mbcm-search input:focus {
+  outline: none;
+}
+
+.mbcm-list {
+  flex: 1;
+  min-height: 160px;
+  margin: 0;
+  padding: 6px;
+  overflow-y: auto;
+  border-radius: 24px;
+  background: var(--brand-blanc);
+  list-style: none;
+}
+
+.mbcm .mbcm-row {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 12px;
+  min-height: 0;
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 14px !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: var(--brand-foret) !important;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.mbcm .mbcm-row:hover,
+.mbcm .mbcm-row[aria-pressed='true'] {
+  background: var(--mbcm-pale) !important;
+}
+
+.mbcm-row strong {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+.mbcm-row span {
+  color: rgb(23 65 35 / 0.6);
+  font-size: 0.8125rem;
+}
+
+.mbcm-dot {
+  flex: none;
+  width: 9px;
+  height: 9px;
+  border: 1.5px solid var(--brand-sauge);
+  border-radius: 50%;
+}
+
+.mbcm-dot--rich {
+  border-color: var(--brand-blanc);
+  box-shadow: 0 0 0 1px rgb(23 65 35 / 0.25);
+}
+
+.mbcm-empty {
+  padding: 14px;
+  color: rgb(23 65 35 / 0.65);
+  font-size: 0.875rem;
+}
+
+/* ---------- Tablette et mobile : carte puis colonne ---------- */
+@media (max-width: 900px) {
+  .mbcm {
+    grid-template-columns: 1fr;
+  }
+
+  .mbcm-map {
+    min-height: 0;
+    aspect-ratio: var(--mbcm-ratio, 1);
+    border-radius: 24px;
+  }
+
+  .mbcm-side {
+    max-height: none;
+  }
+
+  .mbcm-list {
+    max-height: 320px;
+  }
+
+  .mbcm-legend {
+    right: 12px;
+    bottom: 12px;
+    left: 12px;
+    justify-content: center;
+    border-radius: 16px;
+  }
+
+  .mbcm-zoom {
+    top: 12px;
+    right: 12px;
+  }
+}

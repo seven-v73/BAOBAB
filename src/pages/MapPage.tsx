@@ -205,9 +205,14 @@ export const MapPage = () => {
                 <p className="mbx-facts">
                   {joinMeta(selected.capital, `${readableQuantity(selected.population)} hab.`, readableQuantity(selected.area))}
                 </p>
-                <Link to={`/country/${selected.code.toLowerCase()}`} className="mbx-open">
-                  Ouvrir la fiche <ArrowRight size={18} aria-hidden="true" />
-                </Link>
+                <div className="mbx-open-row">
+                  <Link to={`/country/${selected.code.toLowerCase()}`} className="mbx-open">
+                    Ouvrir la fiche <ArrowRight size={18} aria-hidden="true" />
+                  </Link>
+                  <Link to={`/country/${selected.code.toLowerCase()}#carte`} className="mbx-citymap">
+                    Carte du pays
+                  </Link>
+                </div>
               </div>
             </article>
           )}

@@ -24,6 +24,7 @@ import {
 } from 'lucide-react'
 import { Layout } from '../components/Layout/Layout'
 import { AfricaRelief } from '../components/AfricaRelief/AfricaRelief'
+import { CountryMap } from '../components/CountryMap/CountryMap'
 import { BookmarkButton } from '../components/BookmarkButton/BookmarkButton'
 import { ShareButton } from '../components/ShareButton/ShareButton'
 import { Breadcrumbs } from '../components/UX/Breadcrumbs'
@@ -99,6 +100,18 @@ const loadCountry = async (id: string) => {
   return fallback ? withDefaults({ ...fallback, _id: fallback.id, languages: fallback.languages || [] } as Country) : null
 }
 
+// Identifiant d'une ville sur la carte du pays : même règle que scripts/generer-cartes-pays.mjs
+const cityIdOf = (name: string) =>
+  name
+    .normalize('NFD')
+    .replace(/\p{Diacritic}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim()
+    .replace(/ /g, '-')
+
+const showOnCountryMap = () => document.getElementById('carte')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+
 const lower = (text: string) => text.charAt(0).toLowerCase() + text.slice(1)
 
 /** Section titrée de la fiche (titre en Hepta Slab, sous-titre facultatif). */
@@ -169,6 +182,8 @@ export const CountryDetail = () => {
   )
   const [galleryOpen, setGalleryOpen] = useState(false)
   const [tab, setTab] = useParamState<Tab>('onglet', 'reperes')
+  // Ville ouverte sur la carte du pays (?ville=abidjan) : un lien peut pointer vers une ville précise
+  const [ville, setVille] = useParamState<string>('ville', '')
   const closeRef = useRef<HTMLButtonElement>(null)
   const photosRef = useRef<HTMLDivElement>(null)
 
@@ -205,6 +220,13 @@ export const CountryDetail = () => {
       cancelled = true
     }
   }, [id])
+
+  // Lien direct vers la carte du pays (/country/ci#carte, depuis Explorer) : on y descend une fois la fiche affichée
+  useEffect(() => {
+    if (!country || window.location.hash !== '#carte') return
+    const timer = window.setTimeout(showOnCountryMap, 150)
+    return () => window.clearTimeout(timer)
+  }, [country])
 
   useEffect(() => {
     if (!country) return
@@ -387,9 +409,9 @@ export const CountryDetail = () => {
             </div>
             {summary && <p className="mbp-lead">{summary}</p>}
             <div className="mbp-actions">
-              <Link to={mapLink} className="mbp-btn">
-                Voir sur la carte <ArrowRight size={18} aria-hidden="true" />
-              </Link>
+              <a href="#carte" className="mbp-btn" onClick={(event) => (event.preventDefault(), showOnCountryMap())}>
+                Voir la carte du pays <ArrowRight size={18} aria-hidden="true" />
+              </a>
               <BookmarkButton itemType="country" itemId={country._id} className="mbp-btn mbp-btn--pale" />
               <ShareButton url={`/country/${id}`} title={country.nameFr} className="mbp-share" />
             </div>
@@ -407,10 +429,19 @@ export const CountryDetail = () => {
             {view.notes[0] && <p className="mbp-facts-source">{view.notes[0]}</p>}
           </div>
 
-          <Link to={mapLink} className="mbp-btn mbp-map-cta">
-            Voir sur la carte <ArrowRight size={18} aria-hidden="true" />
-          </Link>
+          <a href="#carte" className="mbp-btn mbp-map-cta" onClick={(event) => (event.preventDefault(), showOnCountryMap())}>
+            Voir la carte du pays <ArrowRight size={18} aria-hidden="true" />
+          </a>
         </header>
+
+        {/* Carte du pays : toutes ses villes, cliquables */}
+        <section className="mbp-carte" id="carte" aria-labelledby="mbp-carte-titre">
+          <header className="mbp-carte-head">
+            <h2 id="mbp-carte-titre">{country.nameFr}, ville par ville</h2>
+            <p>Choisissez une ville sur la carte ou dans la liste pour la découvrir. Les pays voisins ouvrent leur fiche.</p>
+          </header>
+          <CountryMap code={view.code} countryName={country.nameFr} selectedId={ville} onSelect={setVille} accent={pinColor} />
+        </section>
 
         <div className="mbp-tabs">
           <TypeChips label="Rubriques de la fiche" options={TABS} counts={counts} active={tab} onChange={setTab} variant="tabs" />
@@ -441,7 +472,15 @@ export const CountryDetail = () => {
                     <ol className="mbp-list">
                       {view.places.map((place, index) => (
                         <li key={place.name}>
-                          <Link to={mapLink} className="mbp-row">
+                          <a
+                            href={`?ville=${cityIdOf(place.name)}#carte`}
+                            className="mbp-row"
+                            onClick={(event) => {
+                              event.preventDefault()
+                              setVille(cityIdOf(place.name))
+                              showOnCountryMap()
+                            }}
+                          >
                             <span className="mbp-number">{String(index + 1).padStart(2, '0')}</span>
                             <span className="mbp-row-text">
                               <span className="mbp-row-title">
@@ -451,7 +490,7 @@ export const CountryDetail = () => {
                               <span className="mbp-row-desc">{place.description}</span>
                             </span>
                             <ChevronRight size={20} strokeWidth={1.6} aria-hidden="true" />
-                          </Link>
+                          </a>
                         </li>
                       ))}
                     </ol>
