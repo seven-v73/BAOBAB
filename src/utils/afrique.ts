@@ -22,7 +22,7 @@ export const REGION_COLORS: Record<Region, string> = {
   australe: '#d94a3a', // rouge terre cuite
 }
 
-const normalize = (value: string) =>
+export const normalize = (value: string) =>
   value
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')

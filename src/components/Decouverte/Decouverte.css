@@ -328,6 +328,15 @@
   line-height: 1.6;
 }
 
+.mdc-jeu-reveal .mdc-jeu-detail {
+  font-style: italic;
+  color: var(--brand-texte-doux, inherit);
+}
+
+.mdc-jeu-card h2:focus {
+  outline: none;
+}
+
 .mdc-jeu-fin h2 {
   font-size: clamp(3rem, 8vw, 4.5rem);
 }

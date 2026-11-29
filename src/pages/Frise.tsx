@@ -33,7 +33,7 @@ const EPOQUE = 150 // années de part et d'autre : « la même époque »
 const annee = (d: string) => new Date(d).getUTCFullYear()
 
 export const Frise = () => {
-  const [events, setEvents] = useState<Evenement[]>([])
+  const [events, setEvents] = useState<Evenement[] | null>(null)
   const [index, setIndex] = useState(0)
   const [playing, setPlaying] = useState(false)
 
@@ -55,18 +55,18 @@ export const Frise = () => {
 
   // Lecture automatique : une date toutes les quatre secondes
   useEffect(() => {
-    if (!playing) return
+    if (!playing || !events) return
     if (index >= events.length - 1) {
       setPlaying(false)
       return
     }
     const timer = window.setTimeout(() => setIndex((i) => i + 1), 4000)
     return () => window.clearTimeout(timer)
-  }, [playing, index, events.length])
+  }, [playing, index, events])
 
   const placed = useMemo(
     () =>
-      events.map((e) => {
+      (events ?? []).map((e) => {
         const codes = e.location?.country?.id ? [e.location.country.id.toUpperCase()] : findCountryCodes(e.location?.region, e.title)
         const c = e.location?.coordinates
         const coords: [number, number] | undefined = c?.lat != null && c?.lng != null ? [c.lat, c.lng] : CAPITAL_COORDS[codes[0]]
@@ -81,7 +81,13 @@ export const Frise = () => {
     return (
       <Layout>
         <div className="mfr">
-          <p className="mdc-jeu-wait">Chargement de la frise…</p>
+          {events === null ? (
+            <p className="mdc-jeu-wait">Chargement de la frise…</p>
+          ) : (
+            <p className="mdc-jeu-wait">
+              La frise n’a pas pu être chargée. <Link to="/reperes?type=dates">Voir les dates dans Repères</Link> ou réessayer dans un instant.
+            </p>
+          )}
         </div>
       </Layout>
     )

@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { ArrowRight, Check, RotateCcw, Share2, X } from 'lucide-react'
@@ -7,7 +7,7 @@ import { allAfricanCountries } from '../data/allAfricanCountries'
 import { getCountryDiscoveryDefault } from '../data/countryDiscoveryDefaults'
 import { proverbService } from '../services/api'
 import { useSeo } from '../seo/useSeo'
-import { findCountryCodes, REGION_COLORS, REGION_LABELS, regionOfCode } from '../utils/afrique'
+import { findCountryCodes, normalize, REGION_COLORS, REGION_LABELS, regionOfCode } from '../utils/afrique'
 import { loadCityIndex, noterVisite } from '../utils/decouverte'
 import '../components/Decouverte/Decouverte.css'
 
@@ -21,6 +21,8 @@ interface Question {
   answer: string // code ISO
   choices: string[]
   prompt: string
+  // Indice montré seulement après la réponse (la langue d'un proverbe trahirait souvent le pays)
+  detail?: string
   // Silhouette : contour du pays (unités du fichier /geo/pays/<code>.json)
   shape?: { d: string; viewBox: string }
 }
@@ -29,6 +31,13 @@ const ROUNDS = 10
 const BEST_KEY = 'mb:jeu:meilleur'
 const CODES = allAfricanCountries.map((c) => c.id.toUpperCase())
 const nameOf = (code: string) => allAfricanCountries.find((c) => c.id.toUpperCase() === code)?.nameFr ?? code
+
+// Ville qui porte le nom de son pays (Djibouti, Tunis, Alger, São Tomé…) : la question serait donnée
+const tropFacile = (ville: string, code: string) => {
+  const v = normalize(ville).replace(/[^a-z]/g, '')
+  const p = normalize(nameOf(code)).replace(/[^a-z]/g, '')
+  return v.length >= 4 && (p.includes(v) || v.includes(p))
+}
 
 const shuffle = <T,>(list: T[]) => {
   const copy = [...list]
@@ -60,18 +69,18 @@ const buildGame = async (): Promise<Question[]> => {
       .map((p) => ({ text: p.text.replace(/^[«"\s]+|[»"\s]+$/g, ''), code: findCountryCodes(p.countryName)[0], language: p.language }))
       .filter((p) => p.code && CODES.includes(p.code))
   )
-  const cityPool = shuffle(cities.filter((c) => c.t === 'capital' || c.d))
+  const cityPool = shuffle(cities.filter((c) => (c.t === 'capital' || c.d) && !tropFacile(c.n, c.c)))
   const shapePool = shuffle(CODES.filter((c) => c !== 'EH'))
 
   const modes: Mode[] = shuffle(['silhouette', 'silhouette', 'silhouette', 'silhouette', 'proverbe', 'proverbe', 'proverbe', 'ville', 'ville', 'ville'])
   const used = new Set<string>()
-  const questions: Question[] = []
+  const planned: Array<Question | { mode: 'silhouette'; answer: string }> = []
   for (const mode of modes) {
     if (mode === 'proverbe') {
       const p = proverbPool.find((x) => !used.has(x.code))
       if (p) {
         used.add(p.code)
-        questions.push({ mode, answer: p.code, choices: distractors(p.code), prompt: `« ${p.text} »${p.language ? ` (proverbe ${p.language.toLowerCase()})` : ''}` })
+        planned.push({ mode, answer: p.code, choices: distractors(p.code), prompt: `« ${p.text} »`, detail: p.language ? `Proverbe en ${p.language.toLowerCase()}` : undefined })
         continue
       }
     }
@@ -79,18 +88,27 @@ const buildGame = async (): Promise<Question[]> => {
       const c = cityPool.find((x) => !used.has(x.c))
       if (c) {
         used.add(c.c)
-        questions.push({ mode, answer: c.c, choices: distractors(c.c), prompt: c.n })
+        planned.push({ mode, answer: c.c, choices: distractors(c.c), prompt: c.n })
         continue
       }
     }
     const code = shapePool.find((x) => !used.has(x))
     if (!code) continue
     used.add(code)
-    const geo = await fetch(`/geo/pays/${code.toLowerCase()}.json`)
-      .then((r) => (r.ok ? r.json() : null))
-      .catch(() => null)
-    if (geo) questions.push({ mode: 'silhouette', answer: code, choices: distractors(code), prompt: '', shape: { d: geo.country, viewBox: geo.viewBox } })
+    planned.push({ mode: 'silhouette', answer: code })
   }
+  // Les silhouettes se chargent en même temps plutôt qu'une à une
+  const questions = (
+    await Promise.all(
+      planned.map(async (q): Promise<Question | null> => {
+        if ('choices' in q) return q
+        const geo = await fetch(`/geo/pays/${q.answer.toLowerCase()}.json`)
+          .then((r) => (r.ok ? r.json() : null))
+          .catch(() => null)
+        return geo ? { mode: 'silhouette', answer: q.answer, choices: distractors(q.answer), prompt: '', shape: { d: geo.country, viewBox: geo.viewBox } } : null
+      })
+    )
+  ).filter((q): q is Question => q !== null)
   return questions.slice(0, ROUNDS)
 }
 
@@ -107,6 +125,8 @@ export const Jeu = () => {
   const [score, setScore] = useState(0)
   const [best, setBest] = useState(() => Number(localStorage.getItem(BEST_KEY) || 0))
   const [copied, setCopied] = useState(false)
+  const partie = useRef(0)
+  const titre = useRef<HTMLHeadingElement>(null)
 
   useSeo({
     path: '/jeu',
@@ -120,7 +140,11 @@ export const Jeu = () => {
     setChosen(null)
     setScore(0)
     setCopied(false)
-    buildGame().then(setQuestions)
+    // Une partie relancée avant la fin du chargement ne doit pas être écrasée par la précédente
+    const id = ++partie.current
+    buildGame().then((list) => {
+      if (id === partie.current) setQuestions(list)
+    })
   }, [])
 
   useEffect(() => start(), [start])
@@ -145,6 +169,8 @@ export const Jeu = () => {
   const next = () => {
     setChosen(null)
     setIndex((i) => i + 1)
+    // Le focus revient sur la question (il restait sur un bouton désactivé)
+    window.requestAnimationFrame(() => titre.current?.focus())
   }
 
   const shareText = useMemo(
@@ -185,7 +211,9 @@ export const Jeu = () => {
               </span>
               <span>Score : {score}</span>
             </div>
-            <h2>{QUESTIONS[question.mode]}</h2>
+            <h2 ref={titre} tabIndex={-1}>
+              {QUESTIONS[question.mode]}
+            </h2>
             <div className="mdc-jeu-prompt">
               {question.mode === 'silhouette' && question.shape ? (
                 <svg viewBox={question.shape.viewBox} role="img" aria-label="Silhouette d’un pays africain">
@@ -214,6 +242,7 @@ export const Jeu = () => {
                 <p className="mdc-kicker">
                   {chosen === question.answer ? 'Bien vu' : `C’était : ${nameOf(question.answer)}`} · {region ? REGION_LABELS[region] : ''}
                 </p>
+                {question.detail && <p className="mdc-jeu-detail">{question.detail}</p>}
                 <p>{getCountryDiscoveryDefault(question.answer)?.oneSentenceSummary}</p>
                 <div className="mdc-actions">
                   <button type="button" className="mdc-btn" onClick={next}>

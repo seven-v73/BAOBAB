@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Card } from '../../components/Card/Card'
 import { Button } from '../../components/Button/Button'
 import { Input } from '../../components/Input/Input'
@@ -6,6 +6,7 @@ import { cityService, uploadService } from '../../services/api'
 import { useNotifications } from '../../hooks/useNotifications'
 import { useConfirmDialog } from '../../components/UX/ConfirmDialog'
 import { allAfricanCountries } from '../../data/allAfricanCountries'
+import { normalize } from '../../utils/afrique'
 import { CheckCircle, Edit, ImagePlus, Search, Trash2 } from 'lucide-react'
 import { AudioField, type AudioValue } from './AudioField'
 import './ProvenanceFields.css'
@@ -71,20 +72,24 @@ export const AdminVilles = () => {
   const [draft, setDraft] = useState<Draft | null>(null)
   const [saving, setSaving] = useState(false)
   const [uploading, setUploading] = useState(false)
+  const current = useRef(country)
 
   const load = async (code: string) => {
+    current.current = code
     setLoading(true)
     try {
       const [geo, saved] = await Promise.all([
         fetch(`/geo/pays/${code}.json`).then((r) => (r.ok ? r.json() : { cities: [] })),
         cityService.getByCountryAdmin(code).then((r) => (r.data?.data ?? []) as CityDoc[]),
       ])
+      // Pays changé entre-temps : on ignore cette réponse
+      if (current.current !== code) return
       setCities(geo.cities ?? [])
       setDocs(Object.fromEntries(saved.map((doc) => [doc.cityId, doc])))
     } catch {
-      showError('Impossible de charger les villes de ce pays')
+      if (current.current === code) showError('Impossible de charger les villes de ce pays')
     } finally {
-      setLoading(false)
+      if (current.current === code) setLoading(false)
     }
   }
 
@@ -95,8 +100,9 @@ export const AdminVilles = () => {
   }, [country])
 
   const visible = useMemo(() => {
-    const q = search.trim().toLowerCase()
-    const list = q ? cities.filter((c) => c.name.toLowerCase().includes(q) || c.region?.toLowerCase().includes(q)) : cities
+    // Sans accents ni majuscules : « segou » trouve Ségou
+    const q = normalize(search.trim())
+    const list = q ? cities.filter((c) => normalize(`${docs[c.id]?.name ?? ''} ${c.name} ${c.region ?? ''}`).includes(q)) : cities
     // Villes déjà travaillées d'abord, puis la capitale, puis l'ordre alphabétique
     return [...list].sort(
       (a, b) => Number(Boolean(docs[b.id])) - Number(Boolean(docs[a.id])) || Number(Boolean(b.capital)) - Number(Boolean(a.capital)) || a.name.localeCompare(b.name, 'fr')
