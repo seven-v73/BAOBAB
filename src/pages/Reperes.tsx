@@ -234,7 +234,8 @@ export const Reperes = () => {
                       <span className="mrp-guillemet" aria-hidden="true">
                         «
                       </span>
-                      {proverbe.citation}»
+                      {/* Guillemet fermant précédé d'une espace insécable, comme le veut le français */}
+                      {proverbe.citation.replace(/^[«"\s]+|[»"\s]+$/g, '')}{'\u00a0»'}
                     </blockquote>
                     <p className="mrp-kicker">{duJour && proverbe.id === duJour.id ? `Proverbe du jour · ${proverbe.origine}` : proverbe.origine}</p>
                   </MaybeLink>

@@ -493,3 +493,16 @@
     animation: none !important;
   }
 }
+
+/* Écrans intermédiaires (portable, tablette à l'horizontale) : la navigation se resserre pour
+   laisser respirer la recherche et « Surprends-moi » */
+@media (min-width: 901px) and (max-width: 1120px) {
+  .mbn .mbn-link {
+    padding: 10px 12px;
+  }
+
+  .mbn-actions {
+    gap: 8px;
+    margin-left: 12px;
+  }
+}
