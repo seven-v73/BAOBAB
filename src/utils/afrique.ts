@@ -109,11 +109,25 @@ const escapeRegExp = (value: string) => value.replace(/[.*+?^${}()|[\]\\]/g, '\\
 const MATCHER_RES = MATCHERS.map(([name, code]) => [new RegExp(`(^|[^a-z])${escapeRegExp(name)}(?![a-z])`), code] as const)
 
 /** Codes pays (ISO) cités dans les textes donnés, dans l'ordre d'apparition des textes. */
-export const findCountryCodes = (...texts: Array<string | null | undefined | string[]>): string[] => {
+/** Pays tel que l'API le renvoie une fois relié (populate) : { id: 'TN', nameFr: 'Tunisie' } */
+type CountryRef = { id?: string; nameFr?: string } | null | undefined
+type Searchable = string | CountryRef | Array<string | CountryRef>
+
+export const findCountryCodes = (...texts: Array<Searchable | null | undefined>): string[] => {
   const found: string[] = []
   for (const raw of texts.flat()) {
     if (!raw) continue
-    let text = normalize(raw)
+    // Pays relié : son code d'abord (fiable), sinon son nom
+    if (typeof raw === 'object') {
+      const code = String(raw.id ?? '').toUpperCase()
+      if (byCode.has(code)) {
+        if (!found.includes(code)) found.push(code)
+        continue
+      }
+      if (!raw.nameFr) continue
+    }
+    const value = typeof raw === 'object' ? String(raw?.nameFr ?? '') : String(raw)
+    let text = normalize(value)
     const hits: Array<[number, string]> = []
     for (const [pattern, code] of MATCHER_RES) {
       const match = pattern.exec(text)

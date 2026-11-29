@@ -164,8 +164,9 @@ const clip = (text = '', max = 110) => {
 }
 
 const fromEvent = (event: any): DateItem => {
-  const where = event.location?.region || event.location?.country || ''
-  const codes = findCountryCodes(where, event.title)
+  // location.country est un pays relié (objet) depuis le script relierPays : il passe en premier
+  const where = String(event.location?.region || event.location?.country?.nameFr || '')
+  const codes = findCountryCodes(event.location?.country, where, event.title)
   return {
     ...placeOf(codes, /afrique/i.test(where) ? 'Tout le continent' : 'Afrique et monde'),
     id: `event-${event._id}`,
