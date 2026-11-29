@@ -304,6 +304,18 @@ export const Header = ({ overlay = false }: HeaderProps) => {
         >
           {links('mbn-menu-link')}
         </nav>
+        <nav className="mbn-menu-discover" aria-label="Découvrir">
+          {[
+            ['/parcours', 'Parcours'],
+            ['/frise', 'Frise'],
+            ['/jeu', 'Jouer'],
+            ['/carnet', 'Mon carnet'],
+          ].map(([to, label]) => (
+            <Link key={to} to={to} onClick={() => setMenuPhase((phase) => (phase === 'closed' ? phase : 'closing'))}>
+              {label}
+            </Link>
+          ))}
+        </nav>
         <Link to={isAuthenticated ? '/dashboard' : '/map'} className="mbn-menu-cta">
           {isAuthenticated ? 'Mon espace' : 'Explorer l’atlas'} <ArrowRight size={18} aria-hidden="true" />
         </Link>

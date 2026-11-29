@@ -1216,3 +1216,37 @@
     border-radius: 16px;
   }
 }
+
+/* Parcours narratifs qui passent par le pays */
+.mbp-parcours {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 24px;
+  border-radius: 24px;
+  background: var(--brand-blanc);
+}
+
+.mbp-parcours-link {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px 0 0;
+  border-top: 1px solid var(--brand-trait);
+  color: var(--brand-foret);
+  text-decoration: none;
+}
+
+.mbp-parcours-link strong {
+  font: 700 1.125rem / 1.25 var(--font-titre);
+}
+
+.mbp-parcours-link span {
+  color: rgb(23 65 35 / 0.7);
+  font-size: 0.875rem;
+}
+
+.mbp-parcours-link:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

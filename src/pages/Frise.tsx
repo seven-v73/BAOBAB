@@ -81,7 +81,7 @@ export const Frise = () => {
     return (
       <Layout>
         <div className="mfr">
-          <p className="mbd-jeu-wait">Chargement de la frise…</p>
+          <p className="mdc-jeu-wait">Chargement de la frise…</p>
         </div>
       </Layout>
     )
@@ -93,9 +93,9 @@ export const Frise = () => {
 
   return (
     <Layout fullWidth>
-      <div className="mfr" style={{ '--mbd-region': color } as CSSProperties}>
+      <div className="mfr" style={{ '--mdc-region': color } as CSSProperties}>
         <header className="mfr-head">
-          <p className="mbd-kicker">Frise</p>
+          <p className="mdc-kicker">Frise</p>
           <h1>5 000 ans en un geste</h1>
           <p>Glissez d’une date à l’autre, ou lancez la lecture : l’histoire du continent s’allume sur la carte, époque par époque.</p>
         </header>
@@ -132,20 +132,20 @@ export const Frise = () => {
               {formatHistoricalDate(current.date)}
             </p>
             <article className="mfr-card">
-              <p className="mbd-kicker">{current.region ? REGION_LABELS[current.region] : 'Afrique'}</p>
+              <p className="mdc-kicker">{current.region ? REGION_LABELS[current.region] : 'Afrique'}</p>
               <h2>{current.title}</h2>
               {current.shortDescription && <p>{current.shortDescription}</p>}
-              <Link to={lienContenu('timeline', current)} className="mbd-link">
+              <Link to={lienContenu('timeline', current)} className="mdc-link">
                 Lire cette date <ArrowRight size={16} aria-hidden="true" />
               </Link>
             </article>
             {meme.length > 0 && (
               <div className="mfr-meme">
-                <p className="mbd-kicker">À la même époque</p>
+                <p className="mdc-kicker">À la même époque</p>
                 <ul>
                   {meme.map((e) => (
                     <li key={e._id}>
-                      <button type="button" onClick={() => setIndex(placed.indexOf(e))} style={{ '--mbd-region': e.region ? REGION_COLORS[e.region] : 'var(--brand-sauge)' } as CSSProperties}>
+                      <button type="button" onClick={() => setIndex(placed.indexOf(e))} style={{ '--mdc-region': e.region ? REGION_COLORS[e.region] : 'var(--brand-sauge)' } as CSSProperties}>
                         <i aria-hidden="true" />
                         <span>{formatHistoricalDate(e.date)}</span> {e.title}
                       </button>

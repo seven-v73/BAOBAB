@@ -289,10 +289,16 @@
     padding-left: 56px;
   }
 
+  /* Menu ouvert : la carte verte n'affiche que le menu et sa fermeture */
+  .mbn[data-menu-open] .mbn-surprise {
+    visibility: hidden;
+  }
+
+  /* Loupe à gauche de « Surprends-moi » et du menu (deux boutons de 46 px + écarts) */
   .mbn-search {
     position: absolute;
     top: 50%;
-    right: calc(var(--mbn-pad) + 56px);
+    right: calc(var(--mbn-pad) + 112px);
     z-index: 2;
     translate: 0 -50%;
   }
@@ -420,6 +426,24 @@
 
   .mbn .mbn-menu-link[aria-current='page'] svg {
     margin-left: auto;
+  }
+
+  /* Découvrir : parcours, frise, jeu, carnet, en pastilles sous le menu */
+  .mbn-menu-discover {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+  }
+
+  .mbn .mbn-menu-discover a {
+    padding: 9px 16px;
+    border-radius: var(--radius-pill);
+    background: rgb(255 255 255 / 0.1);
+    color: var(--brand-blanc) !important;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: none;
   }
 
   .mbn .mbn-menu-cta {

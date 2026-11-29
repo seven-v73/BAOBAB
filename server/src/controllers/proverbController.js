@@ -43,7 +43,8 @@ export const getAllProverbs = catchAsync(async (req, res) => {
   }
 
   if (countryName) {
-    query.countryName = safeRegExp(String(countryName), { fold: true })
+    // Nom exact (accents et casse près) : « Niger » ne doit pas ramener les proverbes du Nigeria
+    query.countryName = safeRegExp(String(countryName), { fold: true, exact: true })
   }
 
   if (category) {

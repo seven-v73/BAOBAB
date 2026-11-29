@@ -72,16 +72,16 @@ export const Carnet = () => {
 
   return (
     <Layout>
-      <div className="mbd-carnet">
-        <header className="mbd-jeu-head">
-          <p className="mbd-kicker">Mon carnet</p>
+      <div className="mdc-carnet">
+        <header className="mdc-jeu-head">
+          <p className="mdc-kicker">Mon carnet</p>
           <h1>Mes découvertes</h1>
           <p>Les pays, villes et récits que vous avez parcourus. Le carnet est gardé dans ce navigateur, sans compte.</p>
         </header>
 
-        <div className="mbd-carnet-grid">
-          <div className="mbd-carnet-map">
-            <AfricaRelief id="mbd-carnet-carte">
+        <div className="mdc-carnet-grid">
+          <div className="mdc-carnet-map">
+            <AfricaRelief id="mdc-carnet-carte">
               {COUNTRIES.map((c) => {
                 const coords = CAPITAL_COORDS[c.code]
                 if (!coords) return null
@@ -101,8 +101,8 @@ export const Carnet = () => {
             </AfricaRelief>
           </div>
 
-          <div className="mbd-carnet-side">
-            <dl className="mbd-carnet-stats">
+          <div className="mdc-carnet-side">
+            <dl className="mdc-carnet-stats">
               <div>
                 <dt>Pays</dt>
                 <dd>
@@ -120,11 +120,11 @@ export const Carnet = () => {
               </div>
             </dl>
 
-            <ul className="mbd-carnet-regions">
+            <ul className="mdc-carnet-regions">
               {perRegion.map((r) => (
-                <li key={r.region} style={{ '--mbd-region': REGION_COLORS[r.region] } as CSSProperties}>
+                <li key={r.region} style={{ '--mdc-region': REGION_COLORS[r.region] } as CSSProperties}>
                   <span>{REGION_LABELS[r.region]}</span>
-                  <span className="mbd-bar" aria-hidden="true">
+                  <span className="mdc-bar" aria-hidden="true">
                     <i style={{ width: `${(r.seen / r.total) * 100}%` }} />
                   </span>
                   <span>
@@ -134,20 +134,20 @@ export const Carnet = () => {
               ))}
             </ul>
 
-            <div className="mbd-actions">
-              <button type="button" className="mbd-btn" onClick={async () => navigate(await surprise())}>
+            <div className="mdc-actions">
+              <button type="button" className="mdc-btn" onClick={async () => navigate(await surprise())}>
                 <Shuffle size={18} aria-hidden="true" /> Surprends-moi
               </button>
-              <Link to="/jeu" className="mbd-link">
+              <Link to="/jeu" className="mdc-link">
                 Jouer à « Devine le pays »
               </Link>
             </div>
           </div>
         </div>
 
-        <section className="mbd-carnet-section">
+        <section className="mdc-carnet-section">
           <h2>Badges</h2>
-          <ul className="mbd-badges">
+          <ul className="mdc-badges">
             {badges.map((b) => (
               <li key={b.id} data-ok={b.ok || undefined}>
                 <Award size={22} aria-hidden="true" />
@@ -159,12 +159,12 @@ export const Carnet = () => {
         </section>
 
         {next.length > 0 && (
-          <section className="mbd-carnet-section">
+          <section className="mdc-carnet-section">
             <h2>Et maintenant, ailleurs ?</h2>
-            <ul className="mbd-chips">
+            <ul className="mdc-chips">
               {next.map((c) => (
                 <li key={c.code}>
-                  <Link to={`/country/${c.code.toLowerCase()}`} style={{ '--mbd-region': c.region ? REGION_COLORS[c.region] : 'var(--brand-sauge)' } as CSSProperties}>
+                  <Link to={`/country/${c.code.toLowerCase()}`} style={{ '--mdc-region': c.region ? REGION_COLORS[c.region] : 'var(--brand-sauge)' } as CSSProperties}>
                     <i aria-hidden="true" />
                     {c.name} <ArrowRight size={14} aria-hidden="true" />
                   </Link>
@@ -175,9 +175,9 @@ export const Carnet = () => {
         )}
 
         {villes.length > 0 && (
-          <section className="mbd-carnet-section">
+          <section className="mdc-carnet-section">
             <h2>Villes ouvertes</h2>
-            <ul className="mbd-chips">
+            <ul className="mdc-chips">
               {villes.slice(0, 24).map((v) => (
                 <li key={`${v.c}-${v.id}`}>
                   <Link to={cityPath(v)}>{v.n}</Link>
@@ -188,7 +188,7 @@ export const Carnet = () => {
         )}
 
         {counts.pays + counts.villes + counts.contenus > 0 && (
-          <p className="mbd-carnet-reset">
+          <p className="mdc-carnet-reset">
             <button
               type="button"
               onClick={() => {

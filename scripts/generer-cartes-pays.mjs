@@ -10,18 +10,21 @@
 //   https://cdn.jsdelivr.net/npm/world-atlas@2/countries-10m.json
 //   https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places.geojson
 //
-// Usage : node scripts/generer-cartes-pays.mjs <countries-10m.json> <ne_10m_populated_places.geojson>
+//   https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_admin_1_states_provinces.geojson
+//     (facultatif : noms français des régions administratives)
+//
+// Usage : node scripts/generer-cartes-pays.mjs <countries-10m.json> <ne_10m_populated_places.geojson> [<admin_1.geojson>]
 // Les images et descriptions ajoutées plus tard par ville vivent en base (modèle City), pas ici :
 // ce script peut donc être relancé sans rien écraser de ce que l'équipe aura saisi.
 
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
-import { geoMercator, geoPath, geoDistance, geoArea, geoCentroid } from 'd3-geo'
+import { geoMercator, geoPath, geoDistance, geoArea, geoCentroid, geoContains } from 'd3-geo'
 import { feature, merge } from 'topojson-client'
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const [countriesFile, placesFile] = process.argv.slice(2)
+const [countriesFile, placesFile, admin1File] = process.argv.slice(2)
 if (!countriesFile || !placesFile) {
   console.error('Usage : node scripts/generer-cartes-pays.mjs <countries-10m.json> <ne_10m_populated_places.geojson>')
   process.exit(1)
@@ -75,6 +78,45 @@ const world = geometries
 world.push({ code: 'SO', name: 'Somalia', geo: rewind({ type: 'Feature', properties: {}, geometry: merge(topology, somalia) }) })
 
 const places = JSON.parse(fs.readFileSync(placesFile, 'utf8')).features
+
+// Régions administratives en français (« Timbuktu » → « Tombouctou »). La région d'une ville se
+// trouve d'abord par sa position (point dans le contour de la région), puis, à défaut, par son nom
+// (certains noms de la source sont mal encodés : « BZchar », « Mekncs »).
+const shortRegion = (nameFr) => {
+  let court = String(nameFr)
+    // « Gouvernorat du Caire », « Wilaya de Blida », « Région Doukkala Abda »
+    .replace(/^(wilaya|province|r[ée]gion|gouvernorat|pr[ée]fecture|d[ée]partement|district|comt[ée])\s+(?=(de|du|des|d['’])\s?|[A-ZÀ-Ý])/i, '')
+    .trim()
+  // L'article contracté redevient article : « du Caire » → « Le Caire », « des Lacs » → « Les Lacs »
+  court = court
+    .replace(/^du\s+/i, 'Le ')
+    .replace(/^des\s+/i, 'Les ')
+    .replace(/^de la\s+/i, 'La ')
+    .replace(/^de l['’]/i, '')
+    .replace(/^d['’]/i, '')
+    .replace(/^de\s+/i, '')
+  return court.charAt(0).toUpperCase() + court.slice(1)
+}
+const normName = (t) => String(t || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim()
+const regionsByIso = new Map()
+const regionFr = new Map()
+if (admin1File) {
+  for (const f of JSON.parse(fs.readFileSync(admin1File, 'utf8')).features) {
+    const p = f.properties
+    if (!p.iso_a2 || !p.name_fr || !f.geometry) continue
+    const fr = shortRegion(p.name_fr)
+    if (!regionsByIso.has(p.iso_a2)) regionsByIso.set(p.iso_a2, [])
+    regionsByIso.get(p.iso_a2).push({ fr, geo: rewind(f) })
+    for (const n of [p.name, p.name_en, p.woe_name, p.gn_name, p.gns_name, ...String(p.name_alt || '').split('|')]) {
+      if (n) regionFr.set(`${p.iso_a2}:${normName(n)}`, fr)
+    }
+  }
+}
+const regionOf = (iso, lon, lat, name) => {
+  const hit = (regionsByIso.get(iso) || []).find((r) => geoContains(r.geo, [lon, lat]))
+  if (hit) return hit.fr
+  return regionFr.get(`${iso}:${normName(name)}`) || name || undefined
+}
 
 // Lieux rédigés à la main (src/data/countryMapPlaces.ts) : lus sans compiler le TypeScript
 const curatedSource = fs.readFileSync(path.join(ROOT, 'src/data/countryMapPlaces.ts'), 'utf8')
@@ -257,7 +299,7 @@ for (const code of Object.keys(ISO_NUM)) {
         population: Math.max(p.POP_MAX || 0, 0),
         capital: p.ADM0CAP === 1 || p.FEATURECLA === 'Admin-0 capital',
         regionCapital: p.FEATURECLA === 'Admin-1 capital',
-        region: p.ADM1NAME || undefined,
+        region: regionOf(p.ISO_A2, p.LONGITUDE, p.LATITUDE, p.ADM1NAME),
         wikidata: p.WIKIDATAID || undefined,
       }
     })

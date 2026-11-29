@@ -31,7 +31,7 @@ import { Breadcrumbs } from '../components/UX/Breadcrumbs'
 import { TypeChips } from '../components/UX/TypeChips'
 import { FichesPubliees } from '../components/Fiches/FichesPubliees'
 import { useParamState } from '../hooks/useParamState'
-import { countryService, proverbService, sourceService } from '../services/api'
+import { countryService, parcoursService, proverbService, sourceService } from '../services/api'
 import { useSeo } from '../seo/useSeo'
 import { getCountryById as getStaticCountry } from '../data/allAfricanCountries'
 import {
@@ -233,6 +233,21 @@ export const CountryDetail = () => {
       cancelled = true
     }
   }, [id])
+
+  // Parcours narratifs publiés qui passent par ce pays
+  const [parcours, setParcours] = useState<Array<{ _id: string; slug: string; titre: string; etapes: Array<{ pays?: string; lieu: string }> }>>([])
+  useEffect(() => {
+    if (!country) return
+    let cancelled = false
+    const code = country.id.toUpperCase()
+    parcoursService
+      .getAll()
+      .then((r) => !cancelled && setParcours((r.data?.data ?? []).filter((p: { etapes: Array<{ pays?: string }> }) => p.etapes.some((e) => e.pays === code))))
+      .catch(() => undefined)
+    return () => {
+      cancelled = true
+    }
+  }, [country])
 
   // Carnet de découvertes : pays visité
   useEffect(() => {
@@ -690,6 +705,17 @@ export const CountryDetail = () => {
                 </span>
               </Link>
             )}
+            {parcours.length > 0 && (
+              <div className="mbp-parcours">
+                <p className="mbp-kicker">Parcours qui passent ici</p>
+                {parcours.map((p) => (
+                  <Link key={p._id} to={`/parcours/${p.slug}`} className="mbp-parcours-link">
+                    <strong>{p.titre}</strong>
+                    <span>{p.etapes.map((e) => e.lieu).join(' → ')}</span>
+                  </Link>
+                ))}
+              </div>
+            )}
             {proverbs[0] && (
               <div className="mbp-proverb">
                 <p className="mbp-kicker">Proverbe</p>
@@ -714,7 +740,7 @@ export const CountryDetail = () => {
               </div>
             )}
             <div className="mbp-contribute">
-              <h2>Vous connaissez {country.nameFr} ?</h2>
+              <h2>Vous connaissez ce pays ?</h2>
               <p>Proposez un récit, un proverbe ou une source. Chaque contribution est vérifiée avant publication.</p>
               <Link to="/contribute" className="mbp-btn mbp-btn--ambre">
                 Contribuer <ArrowRight size={18} aria-hidden="true" />

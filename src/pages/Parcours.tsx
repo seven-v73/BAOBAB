@@ -140,20 +140,20 @@ export const ParcoursListe = () => {
   return (
     <Layout>
       <div className="mpa-liste">
-        <header className="mbd-jeu-head">
-          <p className="mbd-kicker">Parcours</p>
+        <header className="mdc-jeu-head">
+          <p className="mdc-kicker">Parcours</p>
           <h1>L’Afrique de lieu en lieu</h1>
           <p>Des récits qui voyagent sur la carte. Suivez une histoire de ville en ville, d’une époque à l’autre.</p>
         </header>
-        {parcours === null && <p className="mbd-jeu-wait">Chargement…</p>}
+        {parcours === null && <p className="mdc-jeu-wait">Chargement…</p>}
         {parcours?.length === 0 && (
           <div className="mpa-vide">
             <p>Les premiers parcours sont en cours de relecture par l’équipe. En attendant :</p>
-            <div className="mbd-actions">
-              <Link to="/frise" className="mbd-btn">
+            <div className="mdc-actions">
+              <Link to="/frise" className="mdc-btn">
                 Remonter le temps sur la frise <ArrowRight size={18} aria-hidden="true" />
               </Link>
-              <Link to="/jeu" className="mbd-link">
+              <Link to="/jeu" className="mdc-link">
                 Jouer à « Devine le pays »
               </Link>
             </div>
@@ -167,7 +167,7 @@ export const ParcoursListe = () => {
                   <RouteMap etapes={p.etapes} active={p.etapes.length - 1} id={`mpa-${p._id}`} zoom={false} />
                 </span>
                 <span className="mpa-card-body">
-                  <span className="mbd-kicker">
+                  <span className="mdc-kicker">
                     {p.etapes.length} étapes · {p.duree ?? 10} min
                   </span>
                   <strong>{p.titre}</strong>
@@ -243,7 +243,7 @@ export const ParcoursDetail = () => {
   if (status === 'chargement') {
     return (
       <Layout>
-        <p className="mbd-jeu-wait mpa-etat">Chargement du parcours…</p>
+        <p className="mdc-jeu-wait mpa-etat">Chargement du parcours…</p>
       </Layout>
     )
   }
@@ -252,7 +252,7 @@ export const ParcoursDetail = () => {
       <Layout>
         <div className="mpa-etat">
           <h1>Ce parcours n’existe pas, ou pas encore.</h1>
-          <Link to="/parcours" className="mbd-link">
+          <Link to="/parcours" className="mdc-link">
             Voir les parcours
           </Link>
         </div>
@@ -269,10 +269,10 @@ export const ParcoursDetail = () => {
           </p>
         )}
         <header className="mpa-head">
-          <Link to="/parcours" className="mbd-link">
+          <Link to="/parcours" className="mdc-link">
             Tous les parcours
           </Link>
-          <p className="mbd-kicker">Parcours</p>
+          <p className="mdc-kicker">Parcours</p>
           <h1>{parcours.titre}</h1>
           {parcours.sousTitre && <p className="mpa-sous-titre">{parcours.sousTitre}</p>}
           <p className="mpa-meta">
@@ -299,9 +299,9 @@ export const ParcoursDetail = () => {
                   data-index={i}
                   data-active={i === active || undefined}
                   className="mpa-step"
-                  style={{ '--mbd-region': colorOf(etape) } as CSSProperties}
+                  style={{ '--mdc-region': colorOf(etape) } as CSSProperties}
                 >
-                  <p className="mbd-kicker">
+                  <p className="mdc-kicker">
                     <span className="mpa-num">{i + 1}</span> {[etape.periode, etape.lieu].filter(Boolean).join(' · ')}
                   </p>
                   <h2>{etape.titre}</h2>

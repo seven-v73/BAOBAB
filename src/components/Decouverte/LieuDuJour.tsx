@@ -57,39 +57,39 @@ export const LieuDuJour = () => {
   const color = region ? REGION_COLORS[region] : 'var(--brand-sauge)'
 
   return (
-    <section className="mbd-jour" aria-labelledby="mbd-jour-titre" style={{ '--mbd-region': color } as CSSProperties}>
-      <div className="mbd-jour-media">
+    <section className="mdc-jour" aria-labelledby="mdc-jour-titre" style={{ '--mdc-region': color } as CSSProperties}>
+      <div className="mdc-jour-media">
         {extra.image?.url ? (
           <figure>
             <img src={extra.image.url} alt={extra.image.caption || city.n} loading="lazy" />
             {extra.image.credit && <figcaption>{extra.image.credit}</figcaption>}
           </figure>
         ) : (
-          <AfricaRelief id="mbd-jour-carte" className="mbd-jour-carte">
+          <AfricaRelief id="mdc-jour-carte" className="mdc-jour-carte">
             <circle cx={point.x} cy={point.y} r="34" fill={color} opacity="0.3" />
             <circle cx={point.x} cy={point.y} r="12" fill={color} stroke="var(--brand-blanc)" strokeWidth="6" />
           </AfricaRelief>
         )}
       </div>
-      <div className="mbd-jour-text">
-        <p className="mbd-kicker">Un jour, un lieu · {today.format(new Date())}</p>
-        <h2 id="mbd-jour-titre">{city.n}</h2>
-        <p className="mbd-place">
+      <div className="mdc-jour-text">
+        <p className="mdc-kicker">Un jour, un lieu · {today.format(new Date())}</p>
+        <h2 id="mdc-jour-titre">{city.n}</h2>
+        <p className="mdc-place">
           <i aria-hidden="true" />
           {[countryNameOf(city.c), region && REGION_LABELS[region]].filter(Boolean).join(' · ')}
         </p>
-        <p className="mbd-desc">{extra.description || city.d}</p>
+        <p className="mdc-desc">{extra.description || city.d}</p>
         {proverb && (
-          <Link to={lienContenu('proverbs', proverb)} className="mbd-proverbe">
-            <span className="mbd-kicker">Un proverbe d’ici{proverb.language ? ` · ${proverb.language}` : ''}</span>
+          <Link to={lienContenu('proverbs', proverb)} className="mdc-proverbe">
+            <span className="mdc-kicker">Un proverbe d’ici{proverb.language ? ` · ${proverb.language}` : ''}</span>
             <q>{proverb.text.replace(/^[«"\s]+|[»"\s]+$/g, '')}</q>
           </Link>
         )}
-        <div className="mbd-actions">
-          <Link to={cityPath(city)} className="mbd-btn">
+        <div className="mdc-actions">
+          <Link to={cityPath(city)} className="mdc-btn">
             Découvrir {city.n} <ArrowRight size={18} aria-hidden="true" />
           </Link>
-          <a href={decouverteService.imageVille(city.c, city.id)} className="mbd-link" target="_blank" rel="noopener" download={`${city.id}-monbaobab.png`}>
+          <a href={decouverteService.imageVille(city.c, city.id)} className="mdc-link" target="_blank" rel="noopener" download={`${city.id}-monbaobab.png`}>
             <Share2 size={16} aria-hidden="true" /> Image à partager
           </a>
         </div>
@@ -100,28 +100,28 @@ export const LieuDuJour = () => {
 
 /** Trois façons de voyager : parcours, frise, jeu (accueil) */
 export const FaconsDeVoyager = () => (
-  <section className="mbd-facons" aria-labelledby="mbd-facons-titre">
-    <h2 id="mbd-facons-titre">Trois façons de voyager</h2>
+  <section className="mdc-facons" aria-labelledby="mdc-facons-titre">
+    <h2 id="mdc-facons-titre">Trois façons de voyager</h2>
     <ul>
       <li>
-        <Link to="/parcours" className="mbd-facon mbd-facon--parcours">
-          <span className="mbd-kicker">Parcours</span>
+        <Link to="/parcours" className="mdc-facon mdc-facon--parcours">
+          <span className="mdc-kicker">Parcours</span>
           <strong>Suivre une histoire de ville en ville</strong>
           <span>La carte avance avec le récit, étape par étape.</span>
           <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </li>
       <li>
-        <Link to="/frise" className="mbd-facon mbd-facon--frise">
-          <span className="mbd-kicker">Frise</span>
+        <Link to="/frise" className="mdc-facon mdc-facon--frise">
+          <span className="mdc-kicker">Frise</span>
           <strong>5 000 ans en un geste</strong>
           <span>De Kerma aux indépendances, le continent s’allume époque par époque.</span>
           <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </li>
       <li>
-        <Link to="/jeu" className="mbd-facon mbd-facon--jeu">
-          <span className="mbd-kicker">Jouer</span>
+        <Link to="/jeu" className="mdc-facon mdc-facon--jeu">
+          <span className="mdc-kicker">Jouer</span>
           <strong>Devine le pays</strong>
           <span>Une silhouette, un proverbe, une ville : saurez-vous les situer ?</span>
           <ArrowRight size={18} aria-hidden="true" />

@@ -164,38 +164,38 @@ export const Jeu = () => {
   }
 
   const region = question ? regionOfCode(question.answer) : null
-  const style = { '--mbd-region': region ? REGION_COLORS[region] : 'var(--brand-sauge)' } as CSSProperties
+  const style = { '--mdc-region': region ? REGION_COLORS[region] : 'var(--brand-sauge)' } as CSSProperties
 
   return (
     <Layout>
-      <div className="mbd-jeu">
-        <header className="mbd-jeu-head">
-          <p className="mbd-kicker">Jouer</p>
+      <div className="mdc-jeu">
+        <header className="mdc-jeu-head">
+          <p className="mdc-kicker">Jouer</p>
           <h1>Devine le pays</h1>
           <p>Dix questions : des silhouettes, des proverbes, des villes. Après chaque réponse, le pays se présente en une phrase.</p>
         </header>
 
-        {!questions && <p className="mbd-jeu-wait">Préparation de la partie…</p>}
+        {!questions && <p className="mdc-jeu-wait">Préparation de la partie…</p>}
 
         {question && (
-          <section className="mbd-jeu-card" style={style} aria-live="polite">
-            <div className="mbd-jeu-progress">
+          <section className="mdc-jeu-card" style={style} aria-live="polite">
+            <div className="mdc-jeu-progress">
               <span>
                 Question {index + 1} / {questions!.length}
               </span>
               <span>Score : {score}</span>
             </div>
             <h2>{QUESTIONS[question.mode]}</h2>
-            <div className="mbd-jeu-prompt">
+            <div className="mdc-jeu-prompt">
               {question.mode === 'silhouette' && question.shape ? (
                 <svg viewBox={question.shape.viewBox} role="img" aria-label="Silhouette d’un pays africain">
-                  <path d={question.shape.d} className="mbd-jeu-shape" />
+                  <path d={question.shape.d} className="mdc-jeu-shape" />
                 </svg>
               ) : (
-                <p className={question.mode === 'ville' ? 'mbd-jeu-ville' : 'mbd-jeu-proverbe'}>{question.prompt}</p>
+                <p className={question.mode === 'ville' ? 'mdc-jeu-ville' : 'mdc-jeu-proverbe'}>{question.prompt}</p>
               )}
             </div>
-            <ul className="mbd-jeu-choices">
+            <ul className="mdc-jeu-choices">
               {question.choices.map((code) => {
                 const state = !chosen ? '' : code === question.answer ? 'juste' : code === chosen ? 'faux' : 'neutre'
                 return (
@@ -210,16 +210,16 @@ export const Jeu = () => {
               })}
             </ul>
             {chosen && (
-              <div className="mbd-jeu-reveal">
-                <p className="mbd-kicker">
+              <div className="mdc-jeu-reveal">
+                <p className="mdc-kicker">
                   {chosen === question.answer ? 'Bien vu' : `C’était : ${nameOf(question.answer)}`} · {region ? REGION_LABELS[region] : ''}
                 </p>
                 <p>{getCountryDiscoveryDefault(question.answer)?.oneSentenceSummary}</p>
-                <div className="mbd-actions">
-                  <button type="button" className="mbd-btn" onClick={next}>
+                <div className="mdc-actions">
+                  <button type="button" className="mdc-btn" onClick={next}>
                     {index + 1 < questions!.length ? 'Question suivante' : 'Voir mon score'} <ArrowRight size={18} aria-hidden="true" />
                   </button>
-                  <Link to={`/country/${question.answer.toLowerCase()}`} className="mbd-link">
+                  <Link to={`/country/${question.answer.toLowerCase()}`} className="mdc-link">
                     Découvrir {nameOf(question.answer)}
                   </Link>
                 </div>
@@ -229,8 +229,8 @@ export const Jeu = () => {
         )}
 
         {finished && (
-          <section className="mbd-jeu-card mbd-jeu-fin">
-            <p className="mbd-kicker">Partie terminée</p>
+          <section className="mdc-jeu-card mdc-jeu-fin">
+            <p className="mdc-kicker">Partie terminée</p>
             <h2>
               {score} / {questions!.length}
             </h2>
@@ -238,14 +238,14 @@ export const Jeu = () => {
               {score >= 8 ? 'Un vrai voyageur du continent.' : score >= 5 ? 'Une belle exploration : encore quelques pays à découvrir.' : 'Chaque partie fait découvrir de nouveaux pays.'}{' '}
               Meilleur score : {Math.max(best, score)}.
             </p>
-            <div className="mbd-actions">
-              <button type="button" className="mbd-btn" onClick={start}>
+            <div className="mdc-actions">
+              <button type="button" className="mdc-btn" onClick={start}>
                 <RotateCcw size={18} aria-hidden="true" /> Rejouer
               </button>
-              <button type="button" className="mbd-btn mbd-btn--pale" onClick={share}>
+              <button type="button" className="mdc-btn mdc-btn--pale" onClick={share}>
                 <Share2 size={18} aria-hidden="true" /> {copied ? 'Lien copié' : 'Défier quelqu’un'}
               </button>
-              <Link to="/carnet" className="mbd-link">
+              <Link to="/carnet" className="mdc-link">
                 Voir mon carnet de découvertes
               </Link>
             </div>

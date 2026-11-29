@@ -235,7 +235,7 @@ const portraitsIllustres = () => {
 /* ------------------------------------------------------------- collecte des pages */
 
 const collectPages = async (models) => {
-  const { Blog, Country, HistoricalFigure, Story, Collection, TimelineEvent, Proverb, Fiche } = models
+  const { Blog, Country, HistoricalFigure, Story, Collection, TimelineEvent, Proverb, Fiche, Parcours } = models
 
   const [blogs, countries, figures, stories, collections, events, proverbs, fiches] = await Promise.all([
     Blog.find({ published: true }).sort({ createdAt: -1 }).lean(),
@@ -295,6 +295,54 @@ const collectPages = async (models) => {
         logo: `${SITE}/Logo/Fichier%204@2x.png`,
       },
     ],
+  })
+
+  /* Découverte : parcours narratifs, frise, jeu */
+  const parcours = Parcours ? await Parcours.find({ statut: 'publie' }).sort({ ordre: 1, createdAt: -1 }).lean() : []
+  pages.push({
+    path: '/parcours',
+    title: 'Parcours : l’Afrique de lieu en lieu',
+    description: 'Des récits qui voyagent sur la carte : suivez une histoire de ville en ville, d’une époque à l’autre.',
+    breadcrumbs: [home, { name: 'Parcours', path: '/parcours' }],
+    priority: '0.7',
+    lastmod: maxDate(parcours),
+    body: parcours.length
+      ? list(parcours, (p) => `${link(`/parcours/${p.slug}`, p.titre)}${p.sousTitre ? ` : ${esc(p.sousTitre)}` : ''}`)
+      : '<p>Les premiers parcours sont en cours de relecture.</p>',
+  })
+  for (const p of parcours) {
+    const path_ = `/parcours/${p.slug}`
+    pages.push({
+      path: path_,
+      title: p.titre,
+      heading: p.titre,
+      description: p.sousTitre || p.intro,
+      image: p.couverture?.url || undefined,
+      type: 'article',
+      lastmod: p.revisedAt || p.createdAt,
+      breadcrumbs: [home, { name: 'Parcours', path: '/parcours' }, { name: p.titre, path: path_ }],
+      priority: '0.7',
+      body: `${p.intro ? `<p>${esc(p.intro)}</p>` : ''}
+${(p.etapes || []).map((e, i) => `<h2>${i + 1}. ${esc(e.titre)}</h2><p><em>${esc([e.periode, e.lieu].filter(Boolean).join(' · '))}</em></p><p>${esc(e.texte)}</p>`).join('\n')}`,
+      jsonLd: { '@type': 'Article', headline: p.titre, description: clip(p.sousTitre || p.intro, 300), url: absolute(path_) },
+    })
+  }
+  pages.push({
+    path: '/frise',
+    title: 'La frise de l’Afrique : 5 000 ans en un geste',
+    description: 'De Kerma aux indépendances, les grandes dates du continent s’allument sur la carte, époque par époque.',
+    breadcrumbs: [home, { name: 'Frise', path: '/frise' }],
+    priority: '0.6',
+    lastmod: maxDate(events),
+    body: list(events, (e) => `${year(e.date) ?? ''} : ${link(`/timeline/${slugOf(e)}`, e.title)}`),
+  })
+  pages.push({
+    path: '/jeu',
+    title: 'Devine le pays : le jeu de MonBaobab',
+    description: 'Silhouettes, proverbes et villes : dix questions pour (re)découvrir les 55 pays d’Afrique.',
+    breadcrumbs: [home, { name: 'Devine le pays', path: '/jeu' }],
+    priority: '0.5',
+    body: '<p>Dix questions : reconnaître un pays à sa silhouette, situer un proverbe, retrouver le pays d’une ville. Après chaque réponse, le pays se présente en une phrase.</p>',
   })
 
   /* Pays */
@@ -753,6 +801,7 @@ export const buildSeo = async ({ models } = {}) => {
       TimelineEvent: await load('TimelineEvent'),
       Proverb: await load('Proverb'),
       Fiche: await load('Fiche'),
+      Parcours: await load('Parcours'),
     }
   }
 

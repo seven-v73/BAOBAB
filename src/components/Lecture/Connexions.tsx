@@ -13,8 +13,6 @@ const AXES: Array<{ key: Axe; label: string; icon: LucideIcon }> = [
   { key: 'expressions', label: 'Expressions', icon: MessageCircle },
 ]
 
-const listeDePays = (names: string[]) => (names.length <= 1 ? names[0] ?? '' : `${names.slice(0, -1).join(', ')} et ${names[names.length - 1]}`)
-
 export const Connexions = ({ codes, exclure }: { codes: string[]; exclure?: string }) => {
   const pays = codes.slice(0, 3).filter((code) => countryNameOf(code))
   const { connexions, total } = useConnexions(pays, { exclure, limite: 4 })
@@ -72,7 +70,7 @@ export const Connexions = ({ codes, exclure }: { codes: string[]; exclure?: stri
       </div>
       {total === 0 && (
         <p className="mrd-cx-empty">
-          D’autres récits, dates et personnalités sur {listeDePays(names)} sont en préparation.{' '}
+          D’autres récits, dates et personnalités sont en préparation pour {names.length > 1 ? 'ces pays' : 'ce pays'}.{' '}
           <Link to="/contribute">
             Proposer un contenu <ArrowRight size={14} aria-hidden="true" />
           </Link>

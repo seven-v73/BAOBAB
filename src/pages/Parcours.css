@@ -20,7 +20,7 @@
   padding: 48px var(--mpa-pad) 32px;
 }
 
-.mpa-head .mbd-link {
+.mpa-head .mdc-link {
   align-self: flex-start;
   margin-bottom: 8px;
 }
@@ -123,11 +123,11 @@
 }
 
 .mpa-step[data-active] {
-  border-left-color: var(--mbd-region);
+  border-left-color: var(--mdc-region);
   opacity: 1;
 }
 
-.mpa-step .mbd-kicker {
+.mpa-step .mdc-kicker {
   display: inline-flex;
   align-items: center;
   gap: 10px;
@@ -139,7 +139,7 @@
   width: 26px;
   height: 26px;
   border-radius: 50%;
-  background: var(--mbd-region);
+  background: var(--mdc-region);
   color: var(--brand-foret);
   font-size: 0.75rem;
   letter-spacing: 0;
@@ -151,7 +151,7 @@
   letter-spacing: -0.015em;
 }
 
-.mpa-step p:not(.mbd-kicker) {
+.mpa-step p:not(.mdc-kicker) {
   margin: 0;
   font-size: 1.0625rem;
   line-height: 1.7;

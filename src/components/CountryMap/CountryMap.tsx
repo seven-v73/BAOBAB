@@ -337,7 +337,7 @@ export const CountryMap = ({ code, countryName, selectedId, onSelect, accent = '
               <button type="button" className="mbcm-close" aria-label="Fermer la fiche de la ville" onClick={() => onSelect('')}>
                 <X size={18} aria-hidden="true" />
               </button>
-              <p className="mbcm-kicker">{[CITY_TYPES[selected.type] ?? 'Ville', selected.region].filter(Boolean).join(' · ')}</p>
+              <p className="mbcm-kicker">{[CITY_TYPES[selected.type] ?? 'Ville', selected.region && normalize(selected.region) !== normalize(selected.name) ? selected.region : ''].filter(Boolean).join(' · ')}</p>
               <h3>{selected.name}</h3>
               {selected.description ? (
                 <p className="mbcm-desc">{selected.description}</p>
@@ -389,7 +389,7 @@ export const CountryMap = ({ code, countryName, selectedId, onSelect, accent = '
                   to={`/contribute?type=story&pays=${code.toLowerCase()}&lieu=${encodeURIComponent(selected.name)}`}
                   className="mbcm-more"
                 >
-                  {selected.description ? `Votre ${selected.name} : racontez-la` : `Vous connaissez ${selected.name} ? Racontez-la`}{' '}
+                  {selected.description ? `Racontez votre ${selected.name}` : `Vous connaissez ${selected.name} ? Racontez-la`}{' '}
                   <ArrowRight size={16} aria-hidden="true" />
                 </Link>
                 <a href={decouverteService.imageVille(code, selected.id)} className="mbcm-more" target="_blank" rel="noopener" download={`${selected.id}-monbaobab.png`}>

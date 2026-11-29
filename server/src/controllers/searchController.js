@@ -60,19 +60,20 @@ export const searchAll = catchAsync(async (req, res) => {
     contributions: [],
   }
 
-  // Recherche dans les pays
+  // Recherche dans les pays : en début de mot (« mali » trouve le Mali, pas la Somalie)
   if (!EN_PAUSE.has('countries') && (!type || type === 'countries')) {
+    const debutDeMot = new RegExp(`(?<![\\p{L}])(?:${searchRegex.source})`, 'i')
     results.countries = await Country.find({
       isActive: { $ne: false },
       $or: [
-        { nameFr: searchRegex },
-        { name: searchRegex },
-        { capital: searchRegex },
-        { region: searchRegex },
-        { subregion: searchRegex },
-        { languages: { $in: [searchRegex] } },
-        { culture: searchRegex },
-        { description: searchRegex },
+        { nameFr: debutDeMot },
+        { name: debutDeMot },
+        { capital: debutDeMot },
+        { region: debutDeMot },
+        { subregion: debutDeMot },
+        { languages: { $in: [debutDeMot] } },
+        { culture: debutDeMot },
+        { description: debutDeMot },
       ],
     })
       .limit(Number(limit))

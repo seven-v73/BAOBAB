@@ -184,6 +184,9 @@ export const Dashboard = () => {
             <Link to="/blog/ecrire" className="mbr-button mbr-button--ghost">
               Écrire un article
             </Link>
+            <Link to="/carnet" className="mbr-button mbr-button--ghost">
+              Mon carnet de découvertes
+            </Link>
           </div>
         </header>
 
