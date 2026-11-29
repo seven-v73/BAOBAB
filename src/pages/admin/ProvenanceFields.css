@@ -1,0 +1,130 @@
+/* Fiabilité dans les formulaires d'administration (ProvenanceFields.tsx) */
+.mba-prov {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 8px 0 16px;
+  padding: 18px;
+  border: 1px solid var(--brand-trait);
+  border-radius: 16px;
+}
+
+.mba-prov legend {
+  padding: 0 6px;
+  color: var(--brand-foret);
+  font: 700 1rem / 1.2 var(--font-titre);
+}
+
+.mba-prov-hint {
+  margin: 6px 0 0;
+  color: var(--brand-texte-doux);
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+.mba-prov-sources {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mba-prov-sources li {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr) 80px 130px minmax(0, 1.6fr) 36px;
+  gap: 6px;
+  align-items: center;
+}
+
+.mba-prov-sources input,
+.mba-prov-sources select {
+  min-width: 0;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid var(--brand-trait-champ);
+  border-radius: 10px;
+  background: var(--brand-blanc);
+  color: var(--brand-foret);
+  font: 500 0.875rem / 1 var(--font-texte);
+}
+
+.mba-prov .mba-prov-remove,
+.mba-prov .mba-prov-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 0;
+  border: 0;
+  background: transparent;
+  color: var(--brand-foret);
+  font: 600 0.875rem / 1 var(--font-texte);
+  cursor: pointer;
+}
+
+.mba-prov .mba-prov-remove {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+}
+
+.mba-prov .mba-prov-remove:hover {
+  background: var(--brand-vert-pale);
+}
+
+.mba-prov .mba-prov-add {
+  align-self: flex-start;
+  margin-top: 8px;
+  padding: 8px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-vert-pale);
+}
+
+@media (max-width: 900px) {
+  .mba-prov-sources li {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Proverbes : filtres en pilules et ligne de variante */
+.mba-pv-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 16px;
+}
+
+.mba-contenu .mba-pv-filters button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 0;
+  padding: 9px 16px;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--brand-vert-pale);
+  color: var(--brand-foret);
+  font: 600 0.875rem / 1 var(--font-texte);
+  cursor: pointer;
+}
+
+.mba-contenu .mba-pv-filters button[aria-pressed='true'] {
+  background: var(--brand-foret);
+  color: var(--brand-blanc);
+}
+
+.mba-pv-filters span {
+  opacity: 0.7;
+}
+
+.mba-prov-sources li.mba-pv-variant {
+  grid-template-columns: 110px minmax(0, 2fr) minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr) 36px;
+}
+
+@media (max-width: 900px) {
+  .mba-prov-sources li.mba-pv-variant {
+    grid-template-columns: 1fr 1fr;
+  }
+}

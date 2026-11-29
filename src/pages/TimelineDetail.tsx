@@ -1,4 +1,3 @@
-import { sourceTypeLabel } from '../utils/sources'
 import { useAdresseLisible } from '../hooks/useAdresseLisible'
 import { lienContenu } from '../utils/liens'
 import { useEffect, useState } from 'react'
@@ -9,6 +8,7 @@ import { progressService, timelineService } from '../services/api'
 import { useAuthStore } from '../stores/authStore'
 import { useSeo } from '../seo/useSeo'
 import { joinMeta } from '../utils'
+import { natureOf } from '../utils/provenance'
 import { findCountryCodes, formatHistoricalDate, placeOf } from '../utils/afrique'
 
 // Fiche d'une date de la chronologie (Repères) dans le gabarit de lecture de la refonte.
@@ -30,6 +30,9 @@ interface TimelineEvent {
   relatedEvents?: Array<{ _id: string; title: string; date: string; shortDescription?: string }>
   relatedFigures?: Array<{ _id: string; name: string; shortBiography?: string }>
   verified?: boolean
+  nature?: string
+  revisedAt?: string | null
+  createdAt?: string
 }
 
 const back = { to: '/reperes?type=dates', label: 'Retour aux repères' }
@@ -97,9 +100,9 @@ export const TimelineDetail = () => {
       toc={[
         { id: 'recit', label: 'Ce qui s’est passé' },
         ...(related.length ? [{ id: 'liens', label: 'Pour aller plus loin' }] : []),
-        ...(sources.length ? [{ id: 'sources', label: 'Sources' }] : []),
       ]}
       tocLabel="Dans cette fiche"
+      provenance={{ nature: natureOf(event.nature, 'fait'), sources, revisedAt: event.revisedAt, createdAt: event.createdAt, reviewed: event.verified }}
       aside={
         <LectureCard kicker="Repère">
           <dl className="mrl-facts">
@@ -150,30 +153,6 @@ export const TimelineDetail = () => {
         </section>
       )}
 
-      {sources.length > 0 && (
-        <section id="sources" className="mrd-sources">
-          <ul>
-            {sources.map((source, index) => (
-              <li key={index}>
-                <span className="mrd-num">{index + 1}</span>
-                <span className="mrd-source-text">
-                  <p className="mrd-kicker">{joinMeta(sourceTypeLabel(source.type), source.year && String(source.year))}</p>
-                  <p>
-                    {source.url ? (
-                      <a href={source.url} target="_blank" rel="noopener noreferrer nofollow">
-                        {source.title}
-                      </a>
-                    ) : (
-                      source.title
-                    )}
-                    {source.author && `, ${source.author}`}
-                  </p>
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
     </Lecture>
   )
 }

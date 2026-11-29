@@ -4,6 +4,8 @@ import { Button } from '../../components/Button/Button'
 import { Input } from '../../components/Input/Input'
 import { timelineService } from '../../services/api'
 import { useNotifications } from '../../hooks/useNotifications'
+import { ProvenanceFields } from './ProvenanceFields'
+import { cleanSources, type Nature, type SourceRef } from '../../utils/provenance'
 import { useConfirmDialog } from '../../components/UX/ConfirmDialog'
 import { Plus, Edit, Trash2, Search, Calendar, MapPin, CheckCircle } from 'lucide-react'
 import './AdminTimeline.css'
@@ -22,6 +24,8 @@ interface TimelineEvent {
   }
   category: string[]
   verified: boolean
+  nature?: Nature | ''
+  sources?: SourceRef[]
 }
 
 export const AdminTimeline = () => {
@@ -33,6 +37,8 @@ export const AdminTimeline = () => {
   const [showForm, setShowForm] = useState(false)
   const [editingEvent, setEditingEvent] = useState<TimelineEvent | null>(null)
   const [formData, setFormData] = useState({
+    nature: '' as Nature | '',
+    sources: [] as SourceRef[],
     title: '',
     description: '',
     date: '',
@@ -60,10 +66,10 @@ export const AdminTimeline = () => {
     e.preventDefault()
     try {
       if (editingEvent) {
-        await timelineService.update(editingEvent._id, formData)
+        await timelineService.update(editingEvent._id, { ...formData, sources: cleanSources(formData.sources) })
         success('Événement mis à jour avec succès')
       } else {
-        await timelineService.create(formData)
+        await timelineService.create({ ...formData, sources: cleanSources(formData.sources) })
         success('Événement créé avec succès')
       }
       setShowForm(false)
@@ -96,6 +102,8 @@ export const AdminTimeline = () => {
   const handleEdit = (event: TimelineEvent) => {
     setEditingEvent(event)
     setFormData({
+      nature: event.nature ?? '',
+      sources: event.sources ?? [],
       title: event.title,
       description: event.description,
       date: event.date.split('T')[0],
@@ -107,6 +115,8 @@ export const AdminTimeline = () => {
 
   const resetForm = () => {
     setFormData({
+      nature: '',
+      sources: [],
       title: '',
       description: '',
       date: '',
@@ -186,6 +196,13 @@ export const AdminTimeline = () => {
                 </select>
               </div>
             </div>
+            <ProvenanceFields
+              nature={formData.nature}
+              onNature={(nature) => setFormData({ ...formData, nature })}
+              defaultNature="fait"
+              sources={formData.sources}
+              onSources={(sources) => setFormData({ ...formData, sources })}
+            />
             <div className="form-actions">
               <Button type="submit">{editingEvent ? 'Mettre à jour' : 'Créer'}</Button>
               <Button

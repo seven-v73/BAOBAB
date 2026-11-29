@@ -92,8 +92,8 @@ export const getStoryById = catchAsync(async (req, res) => {
   }
 
   // Incrémenter les vues
+  await Story.updateOne({ _id: story._id }, { $inc: { views: 1 } }, { timestamps: false })
   story.views += 1
-  await story.save()
 
   logger.info('Histoire récupérée', { storyId: story._id, title: story.title })
 
@@ -114,7 +114,7 @@ export const createStory = catchAsync(async (req, res) => {
 export const updateStory = catchAsync(async (req, res) => {
   const story = await Story.findByIdAndUpdate(
     req.params.id,
-    req.body,
+    { ...req.body, revisedAt: new Date() },
     { new: true, runValidators: true }
   )
 
@@ -149,7 +149,7 @@ export const completeStory = catchAsync(async (req, res) => {
   const story = await Story.findByIdAndUpdate(
     req.params.id,
     { $inc: { completions: 1 } },
-    { new: true }
+    { new: true, timestamps: false }
   )
 
   if (!story) {

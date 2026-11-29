@@ -162,7 +162,7 @@ export const getCollectionById = catchAsync(async (req, res) => {
   }
 
   // Incrémenter les vues (utiliser updateOne pour éviter de modifier le document déjà chargé)
-  await Collection.updateOne({ _id: collection._id }, { $inc: { views: 1 } })
+  await Collection.updateOne({ _id: collection._id }, { $inc: { views: 1 } }, { timestamps: false })
 
   logger.info('Collection récupérée', { collectionId: collection._id, title: collection.title })
 
@@ -186,7 +186,7 @@ export const createCollection = catchAsync(async (req, res) => {
 export const updateCollection = catchAsync(async (req, res) => {
   const collection = await Collection.findByIdAndUpdate(
     req.params.id,
-    req.body,
+    { ...req.body, revisedAt: new Date() },
     { new: true, runValidators: true }
   )
 
@@ -221,7 +221,7 @@ export const completeCollection = catchAsync(async (req, res) => {
   const collection = await Collection.findByIdAndUpdate(
     req.params.id,
     { $inc: { completions: 1 } },
-    { new: true }
+    { new: true, timestamps: false }
   )
 
   if (!collection) {

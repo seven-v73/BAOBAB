@@ -383,3 +383,190 @@
   flex-direction: column;
   gap: 16px;
 }
+
+/* ---------- Fiabilité : nature de l'information, mise à jour, sources (Provenance.tsx) ---------- */
+
+/* Ligne d'en-tête, sous le chapeau */
+.mrd-prov-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+  margin: 0;
+  color: rgb(23 65 35 / 0.72);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.mrd-prov-line a {
+  color: var(--brand-foret);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mrd-nature {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  background: #eef4ea;
+  color: var(--brand-foret);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* Une couleur secondaire par nature, en fond seulement (ambre jamais en texte) */
+.mrd-nature--fait {
+  background: #eef4ea;
+}
+
+.mrd-nature--tradition {
+  background: rgb(226 181 47 / 0.28);
+}
+
+.mrd-nature--interpretation {
+  background: rgb(20 120 166 / 0.14);
+}
+
+.mrd-nature--temoignage {
+  background: rgb(232 117 37 / 0.16);
+}
+
+/* Bloc de fin de contenu */
+.mrd-provenance {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 32px;
+  border-top: 1px solid var(--brand-trait);
+  scroll-margin-top: 96px;
+}
+
+.mrd-provenance h2 {
+  margin: 0;
+  color: var(--brand-foret);
+  font: 700 1.75rem / 1.16 var(--font-titre);
+  letter-spacing: -0.015em;
+}
+
+.mrd-prov-card {
+  display: flex;
+  gap: 18px;
+  padding: 22px;
+  border-radius: 24px;
+  background: var(--brand-blanc);
+  color: var(--brand-foret);
+}
+
+.mrd-prov-picto {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--brand-foret);
+}
+
+.mrd-prov-card h3 {
+  margin: 4px 0 6px;
+  font: 700 1.25rem / 1.2 var(--font-titre);
+}
+
+.mrd-prov-card p {
+  margin: 0;
+  color: var(--brand-foret);
+  font-size: 0.9375rem;
+  line-height: 1.55;
+}
+
+.mrd-prov-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 14px 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mrd-prov-facts dt {
+  color: rgb(23 65 35 / 0.6);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.mrd-prov-facts dd {
+  margin: 2px 0 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.mrd-prov-empty {
+  margin: 0;
+  color: rgb(23 65 35 / 0.7);
+  font-size: 0.9375rem;
+}
+
+.mrd-source-note {
+  color: rgb(23 65 35 / 0.7);
+  font-size: 0.875rem !important;
+}
+
+.mrd .mrd-prov-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  align-self: flex-start;
+  color: var(--brand-foret);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.mrd-provenance .mrd-sources .mrd-kicker {
+  font-size: 0.75rem;
+}
+
+@media (max-width: 600px) {
+  .mrd-prov-card {
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+
+/* Variantes d'un proverbe (autres langues, autres communautés) */
+.mrd-text .mrl-variants {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mrl-variants li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px 22px;
+  border-radius: 20px;
+  background: var(--brand-blanc);
+}
+
+.mrd-text .mrl-variant-text {
+  margin: 0;
+  color: var(--brand-foret);
+  font: 700 1.25rem / 1.35 var(--font-titre);
+}
+
+.mrd-text .mrl-variant-translation {
+  margin: 0;
+  color: rgb(23 65 35 / 0.75);
+  font-size: 1rem;
+}

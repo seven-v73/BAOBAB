@@ -1,4 +1,3 @@
-import { sourceTypeLabel } from '../utils/sources'
 import { useAdresseLisible } from '../hooks/useAdresseLisible'
 import { lienContenu } from '../utils/liens'
 import { useEffect, useState } from 'react'
@@ -7,6 +6,7 @@ import { ArrowRight } from 'lucide-react'
 import { Lecture, LectureCard, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
 import { figureService } from '../services/api'
 import { useSeo } from '../seo/useSeo'
+import { natureOf } from '../utils/provenance'
 import { joinMeta } from '../utils'
 import { findCountryCodes, formatHistoricalDate, formatLifespan, placeOf } from '../utils/afrique'
 import { PERSONNALITES } from '../data/reperesContent'
@@ -37,6 +37,9 @@ interface Figure {
   relatedCountries?: Array<{ nameFr?: string } | string>
   sources?: Array<{ type?: string; title?: string; url?: string; author?: string; year?: number }>
   verified?: boolean
+  nature?: string
+  revisedAt?: string | null
+  createdAt?: string
 }
 
 const ROLE_LABELS: Record<string, string> = {
@@ -115,7 +118,6 @@ export const HistoricalFigureDetail = () => {
     ...(quotes.length ? [{ id: 'paroles', label: 'Paroles' }] : []),
     ...(figure.legacy || figure.culturalImpact ? [{ id: 'heritage', label: 'Héritage' }] : []),
     ...(figure.relatedEvents?.length ? [{ id: 'dates', label: 'Dates liées' }] : []),
-    ...(sources.length ? [{ id: 'sources', label: 'Sources' }] : []),
   ]
 
   return (
@@ -131,6 +133,7 @@ export const HistoricalFigureDetail = () => {
       place={place.codes.length ? place : undefined}
       toc={toc}
       tocLabel="Dans cette fiche"
+      provenance={{ nature: natureOf(figure.nature, 'fait'), sources, revisedAt: figure.revisedAt, createdAt: figure.createdAt, reviewed: figure.verified }}
       aside={
         <LectureCard kicker="Repères">
           <dl className="mrl-facts">
@@ -213,30 +216,6 @@ export const HistoricalFigureDetail = () => {
         </section>
       )}
 
-      {sources.length > 0 && (
-        <section id="sources" className="mrd-sources">
-          <ul>
-            {sources.map((source, index) => (
-              <li key={index}>
-                <span className="mrd-num">{index + 1}</span>
-                <span className="mrd-source-text">
-                  <p className="mrd-kicker">{joinMeta(sourceTypeLabel(source.type), source.year && String(source.year))}</p>
-                  <p>
-                    {source.url ? (
-                      <a href={source.url} target="_blank" rel="noopener noreferrer nofollow">
-                        {source.title}
-                      </a>
-                    ) : (
-                      source.title
-                    )}
-                    {source.author && `, ${source.author}`}
-                  </p>
-                </span>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
     </Lecture>
   )
 }

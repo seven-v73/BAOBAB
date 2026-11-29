@@ -10,6 +10,7 @@ import { useSeo } from '../seo/useSeo'
 import { joinMeta } from '../utils'
 import { findCountryCodes, placeOf } from '../utils/afrique'
 import { lienContenu } from '../utils/liens'
+import { natureOf, type SourceRef } from '../utils/provenance'
 
 // Histoire (épopée, biographie, documentaire) dans le gabarit de lecture de la refonte :
 // tous les chapitres à la suite, sommaire des chapitres dans la colonne.
@@ -34,6 +35,10 @@ interface Story {
   category?: string
   tags?: string[]
   author?: string
+  nature?: string
+  sources?: SourceRef[]
+  revisedAt?: string | null
+  createdAt?: string
 }
 
 const paragraphs = (text = '') => text.split(/\n\s*\n|\n/).map((p) => p.trim()).filter(Boolean)
@@ -109,6 +114,13 @@ export const StoryDetail = () => {
       toc={chapters.map((chapter, index) => ({ id: `chapitre-${index + 1}`, label: chapter.title || `Chapitre ${index + 1}` }))}
       tocLabel="Chapitres"
       currentRecitId={`story-${story._id}`}
+      provenance={{
+        nature: natureOf(story.nature, 'interpretation'),
+        sources: story.sources,
+        revisedAt: story.revisedAt,
+        createdAt: story.createdAt,
+        reviewed: true,
+      }}
     >
       {story.subtitle && story.description && (
         <section>

@@ -50,7 +50,7 @@ export const getCountryById = catchAsync(async (req, res) => {
     Country.findByIdAndUpdate(
       country._id,
       { $inc: { views: 1 } },
-      { new: false }
+      { new: false, timestamps: false }
     ).catch(err => {
       logger.error('Erreur lors de l\'incrémentation des vues', { error: err, countryId: country._id })
     })
@@ -77,7 +77,7 @@ export const updateCountry = catchAsync(async (req, res) => {
   
   const country = await Country.findOneAndUpdate(
     { $or: [{ _id: req.params.id }, { id: req.params.id.toUpperCase() }] },
-    req.body,
+    { ...req.body, revisedAt: new Date() },
     { new: true, runValidators: true }
   ).select('-__v')
 

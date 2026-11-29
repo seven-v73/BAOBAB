@@ -1,4 +1,5 @@
 import mongoose from 'mongoose'
+import { natureField, sourceRefSchema, revisedAtField } from './provenance.js'
 import { slugPlugin } from '../utils/slug.js'
 
 const proverbSchema = new mongoose.Schema({
@@ -85,6 +86,29 @@ const proverbSchema = new mongoose.Schema({
   updatedBy: {
     type: mongoose.Schema.Types.ObjectId,
     ref: 'User',
+  },
+  // Nature de l'information (voir provenance.js) ; vide = valeur par défaut du type
+  nature: natureField,
+  revisedAt: revisedAtField,
+  // Sources citées
+  sources: { type: [sourceRefSchema], default: [] },
+  // Communauté d'origine (peuple, groupe) qui porte ce proverbe
+  community: { type: String, default: '', trim: true, maxlength: 120 },
+  // Le même proverbe dans d'autres langues ou d'autres communautés
+  variants: {
+    type: [
+      new mongoose.Schema(
+        {
+          language: { type: String, required: true, trim: true, maxlength: 80 },
+          text: { type: String, required: true, trim: true, maxlength: 600 },
+          translation: { type: String, default: '', trim: true, maxlength: 600 },
+          community: { type: String, default: '', trim: true, maxlength: 120 },
+          country: { type: String, default: '', trim: true, maxlength: 80 },
+        },
+        { _id: false }
+      ),
+    ],
+    default: [],
   },
 }, {
   timestamps: true,

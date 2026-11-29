@@ -45,6 +45,7 @@ import { CAPITAL_COORDS, ENRICHED_TERRITORIES, projectOnAfrica } from '../data/a
 import { FEATURED_STORIES } from '../data/featuredStories'
 import { joinMeta, listFrom, readableQuantity } from '../utils'
 import './CountryDetail.css'
+import { datingOf } from '../utils/provenance'
 
 // Fiche pays d'après la maquette Figma « Fiche pays / Desktop 1440 », « Mobile 390 » et ses quatre onglets.
 
@@ -59,6 +60,9 @@ type Country = CountryDiscoveryDefault & {
   currency: string
   description: string
   images?: Array<{ url: string; caption?: string }>
+  sourceQuality?: string
+  revisedAt?: string | null
+  createdAt?: string
 }
 
 type Tab = 'reperes' | 'culture' | 'memoire' | 'sources'
@@ -111,6 +115,14 @@ const cityIdOf = (name: string) =>
     .replace(/ /g, '-')
 
 const showOnCountryMap = () => document.getElementById('carte')?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+
+// Niveau de fiabilité de la fiche (champ sourceQuality)
+const SOURCE_QUALITY: Record<string, string> = {
+  draft: 'Brouillon à vérifier',
+  community: 'Contributions relues',
+  verified: 'Vérifiée sur sources',
+  official: 'Sources officielles',
+}
 
 const lower = (text: string) => text.charAt(0).toLowerCase() + text.slice(1)
 
@@ -284,6 +296,8 @@ export const CountryDetail = () => {
       [country.languages.length > 1 ? 'Langues officielles' : 'Langue officielle', country.languages.join(', ')],
       ['Monnaie', country.currency],
       ['Indicatif', country.callingCode],
+      ['Fiabilité', SOURCE_QUALITY[country.sourceQuality ?? '']],
+      ['Révision', datingOf(country)?.short.replace(/^./, (c) => c.toUpperCase())],
     ].filter(([, value]) => value) as Array<[string, string]>
     return {
       code,

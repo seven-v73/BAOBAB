@@ -4,6 +4,8 @@ import { Button } from '../../components/Button/Button'
 import { Input } from '../../components/Input/Input'
 import { collectionService } from '../../services/api'
 import { useNotifications } from '../../hooks/useNotifications'
+import { ProvenanceFields } from './ProvenanceFields'
+import { cleanSources, type Nature, type SourceRef } from '../../utils/provenance'
 import { useConfirmDialog } from '../../components/UX/ConfirmDialog'
 import { Plus, Edit, Trash2, Search, FolderOpen, Clock, Star } from 'lucide-react'
 import './AdminCollections.css'
@@ -17,6 +19,8 @@ interface Collection {
   estimatedTime: number
   views: number
   isFeatured: boolean
+  nature?: Nature | ''
+  sources?: SourceRef[]
 }
 
 export const AdminCollections = () => {
@@ -28,6 +32,8 @@ export const AdminCollections = () => {
   const [showForm, setShowForm] = useState(false)
   const [editingCollection, setEditingCollection] = useState<Collection | null>(null)
   const [formData, setFormData] = useState({
+    nature: '' as Nature | '',
+    sources: [] as SourceRef[],
     title: '',
     description: '',
     theme: [] as string[],
@@ -55,10 +61,10 @@ export const AdminCollections = () => {
     e.preventDefault()
     try {
       if (editingCollection) {
-        await collectionService.update(editingCollection._id, formData)
+        await collectionService.update(editingCollection._id, { ...formData, sources: cleanSources(formData.sources) })
         success('Collection mise à jour avec succès')
       } else {
-        await collectionService.create(formData)
+        await collectionService.create({ ...formData, sources: cleanSources(formData.sources) })
         success('Collection créée avec succès')
       }
       setShowForm(false)
@@ -91,6 +97,8 @@ export const AdminCollections = () => {
   const handleEdit = (collection: Collection) => {
     setEditingCollection(collection)
     setFormData({
+      nature: collection.nature ?? '',
+      sources: collection.sources ?? [],
       title: collection.title,
       description: collection.description,
       theme: collection.theme || [],
@@ -102,6 +110,8 @@ export const AdminCollections = () => {
 
   const resetForm = () => {
     setFormData({
+      nature: '',
+      sources: [],
       title: '',
       description: '',
       theme: [],
@@ -178,6 +188,13 @@ export const AdminCollections = () => {
                 />
               </div>
             </div>
+            <ProvenanceFields
+              nature={formData.nature}
+              onNature={(nature) => setFormData({ ...formData, nature })}
+              defaultNature="interpretation"
+              sources={formData.sources}
+              onSources={(sources) => setFormData({ ...formData, sources })}
+            />
             <div className="form-actions">
               <Button type="submit">{editingCollection ? 'Mettre à jour' : 'Créer'}</Button>
               <Button

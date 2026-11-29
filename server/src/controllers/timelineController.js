@@ -105,8 +105,8 @@ export const getTimelineEventById = catchAsync(async (req, res) => {
   }
 
   // Incrémenter les vues
+  await TimelineEvent.updateOne({ _id: event._id }, { $inc: { views: 1 } }, { timestamps: false })
   event.views += 1
-  await event.save()
 
   logger.info('Événement de timeline récupéré', { eventId: event._id, title: event.title })
 
@@ -127,7 +127,7 @@ export const createTimelineEvent = catchAsync(async (req, res) => {
 export const updateTimelineEvent = catchAsync(async (req, res) => {
   const event = await TimelineEvent.findByIdAndUpdate(
     req.params.id,
-    req.body,
+    { ...req.body, revisedAt: new Date() },
     { new: true, runValidators: true }
   )
 

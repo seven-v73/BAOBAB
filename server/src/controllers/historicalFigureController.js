@@ -99,8 +99,8 @@ export const getHistoricalFigureById = catchAsync(async (req, res) => {
   }
 
   // Incrémenter les vues
+  await HistoricalFigure.updateOne({ _id: figure._id }, { $inc: { views: 1 } }, { timestamps: false })
   figure.views += 1
-  await figure.save()
 
   logger.info('Figure historique récupérée', { figureId: figure._id, name: figure.name })
 
@@ -121,7 +121,7 @@ export const createHistoricalFigure = catchAsync(async (req, res) => {
 export const updateHistoricalFigure = catchAsync(async (req, res) => {
   const figure = await HistoricalFigure.findByIdAndUpdate(
     req.params.id,
-    req.body,
+    { ...req.body, revisedAt: new Date() },
     { new: true, runValidators: true }
   )
 

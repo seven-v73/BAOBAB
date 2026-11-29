@@ -111,6 +111,8 @@ const countrySchema = new mongoose.Schema({
     type: String,
     default: '',
   },
+  // Dernière révision par l'équipe (voir provenance.js)
+  revisedAt: { type: Date, default: null },
   lastUpdated: {
     type: String,
     default: '2026',

@@ -12,6 +12,8 @@ import { countryNameOf, REGION_COLORS, REGION_LABELS, type Place } from '../../u
 import '../../pages/Rubriques.css'
 import '../../pages/RecitDetail.css'
 import './Lecture.css'
+import { Provenance, ProvenanceLine } from './Provenance'
+import type { ProvenanceInfo } from '../../utils/provenance'
 
 // Gabarit de lecture unique du site, celui de la maquette Figma « Récit / Desktop 1440 » :
 // article, histoire, dossier, date et personnalité s'affichent tous ainsi.
@@ -39,6 +41,8 @@ export interface LectureProps {
   aside?: ReactNode
   /** Identifiant du contenu dans les listes de Récits, pour ne pas le suggérer à lui-même */
   currentRecitId?: string
+  /** Fiabilité : nature de l'information, mise à jour, sources (bloc « Sources et mise à jour ») */
+  provenance?: ProvenanceInfo
   children: ReactNode
 }
 
@@ -101,9 +105,11 @@ export const Lecture = ({
   notice,
   aside,
   currentRecitId,
+  provenance,
   children,
 }: LectureProps) => {
   const { items } = useRecits()
+  if (provenance && !toc.some((item) => item.id === 'sources')) toc = [...toc, { id: 'sources', label: 'Sources et mise à jour' }]
   const [activeId, setActiveId] = useState(toc[0]?.id ?? '')
 
   // L'entrée active du sommaire suit la section visible à l'écran
@@ -155,6 +161,7 @@ export const Lecture = ({
           <p className="mrd-kicker">{kicker}</p>
           <h1>{title}</h1>
           {lead && <p className="mrd-lead">{lead}</p>}
+          {provenance && <ProvenanceLine info={provenance} />}
           <div className="mrd-sign">
             <div className="mrd-author">
               <span className="mrd-author-mark" aria-hidden="true">
@@ -185,7 +192,10 @@ export const Lecture = ({
         )}
 
         <div className={`mrd-body${image?.src ? '' : ' mrd-body--sans-image'}`}>
-          <article className="mrd-text">{children}</article>
+          <article className="mrd-text">
+            {children}
+            {provenance && <Provenance info={provenance} />}
+          </article>
 
           <aside className="mrd-aside">
             {toc.length > 1 && (

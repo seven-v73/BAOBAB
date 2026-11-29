@@ -1,4 +1,5 @@
 import mongoose from 'mongoose'
+import { natureField, revisedAtField } from './provenance.js'
 import { slugPlugin } from '../utils/slug.js'
 
 const historicalFigureSchema = new mongoose.Schema({
@@ -146,6 +147,9 @@ const historicalFigureSchema = new mongoose.Schema({
     type: Boolean,
     default: true,
   },
+  // Nature de l'information (voir provenance.js) ; vide = valeur par défaut du type
+  nature: natureField,
+  revisedAt: revisedAtField,
 }, {
   timestamps: true,
 })

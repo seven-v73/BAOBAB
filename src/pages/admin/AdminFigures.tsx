@@ -4,6 +4,8 @@ import { Button } from '../../components/Button/Button'
 import { Input } from '../../components/Input/Input'
 import { figureService } from '../../services/api'
 import { useNotifications } from '../../hooks/useNotifications'
+import { ProvenanceFields } from './ProvenanceFields'
+import { type Nature } from '../../utils/provenance'
 import { useConfirmDialog } from '../../components/UX/ConfirmDialog'
 import { Plus, Edit, Trash2, Search, User, Calendar, MapPin, CheckCircle } from 'lucide-react'
 import './AdminFigures.css'
@@ -17,11 +19,13 @@ interface HistoricalFigure {
   deathDate?: string
   role: string[]
   verified: boolean
+  biography?: string
   birthPlace: {
     country?: {
       nameFr: string
     }
   }
+  nature?: Nature | ''
 }
 
 export const AdminFigures = () => {
@@ -33,6 +37,7 @@ export const AdminFigures = () => {
   const [showForm, setShowForm] = useState(false)
   const [editingFigure, setEditingFigure] = useState<HistoricalFigure | null>(null)
   const [formData, setFormData] = useState({
+    nature: '' as Nature | '',
     name: '',
     nameNative: '',
     birthDate: '',
@@ -97,18 +102,21 @@ export const AdminFigures = () => {
   const handleEdit = (figure: HistoricalFigure) => {
     setEditingFigure(figure)
     setFormData({
+      nature: figure.nature ?? '',
       name: figure.name,
       nameNative: figure.nameNative || '',
       birthDate: figure.birthDate ? figure.birthDate.split('T')[0] : '',
       deathDate: figure.deathDate ? figure.deathDate.split('T')[0] : '',
       role: figure.role || [],
-      biography: '',
+      // La biographie est obligatoire : la vider forçait à la ressaisir entièrement
+      biography: figure.biography ?? '',
     })
     setShowForm(true)
   }
 
   const resetForm = () => {
     setFormData({
+      nature: '',
       name: '',
       nameNative: '',
       birthDate: '',
@@ -189,6 +197,11 @@ export const AdminFigures = () => {
                 className="form-textarea"
               />
             </div>
+            <ProvenanceFields
+              nature={formData.nature}
+              onNature={(nature) => setFormData({ ...formData, nature })}
+              defaultNature="fait"
+            />
             <div className="form-actions">
               <Button type="submit">{editingFigure ? 'Mettre à jour' : 'Créer'}</Button>
               <Button

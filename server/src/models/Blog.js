@@ -1,4 +1,5 @@
 import mongoose from 'mongoose'
+import { natureField, revisedAtField } from './provenance.js'
 import { slugPlugin } from '../utils/slug.js'
 
 const blogSchema = new mongoose.Schema({
@@ -125,6 +126,9 @@ const blogSchema = new mongoose.Schema({
     type: Number,
     default: 0,
   },
+  // Nature de l'information (voir provenance.js) ; vide = valeur par défaut du type
+  nature: natureField,
+  revisedAt: revisedAtField,
 }, {
   timestamps: true,
 })

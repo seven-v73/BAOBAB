@@ -29,6 +29,7 @@ interface Fiche {
   periode?: string
   sources: Source[]
   verification?: { etat?: string; le?: string }
+  createdAt?: string
   contenu?: Record<string, unknown>
 }
 
@@ -110,8 +111,23 @@ export const FicheDetail = () => {
       shareUrl={`/fiche/${fiche.ficheId}`}
       image={image?.url ? { src: image.url, caption: joinMeta(image.auteur, image.licence) } : undefined}
       place={place}
-      toc={[{ id: 'presentation', label: 'Présentation' }, { id: 'sources', label: 'Sources' }]}
+      toc={[{ id: 'presentation', label: 'Présentation' }]}
       tocLabel="Dans cette fiche"
+      provenance={{
+        nature: 'fait',
+        sources: fiche.sources.map((source) => ({
+          title: source.titre,
+          url: source.url,
+          author: source.auteur,
+          publisher: source.institution,
+          year: source.annee,
+          type: source.type,
+          note: source.licence ? `Licence : ${source.licence}` : undefined,
+        })),
+        revisedAt: fiche.verification?.le,
+        createdAt: fiche.createdAt,
+        reviewed: true,
+      }}
       aside={
         details.length > 0 ? (
           <LectureCard kicker="Repères">
@@ -131,25 +147,6 @@ export const FicheDetail = () => {
         {paragraphes.map((p, index) => (
           <p key={index}>{p}</p>
         ))}
-      </section>
-
-      <section id="sources" className="mrd-sources">
-        <ul>
-          {fiche.sources.map((source, index) => (
-            <li key={source.id || index}>
-              <span className="mrd-num">{index + 1}</span>
-              <span className="mrd-source-text">
-                <p className="mrd-kicker">{joinMeta(source.institution || source.type, source.annee && String(source.annee))}</p>
-                <p>
-                  <a href={source.url} target="_blank" rel="noopener noreferrer nofollow">
-                    {source.titre}
-                  </a>
-                  {source.licence ? ` · ${source.licence}` : ''}
-                </p>
-              </span>
-            </li>
-          ))}
-        </ul>
       </section>
     </Lecture>
   )

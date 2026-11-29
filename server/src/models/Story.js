@@ -1,4 +1,5 @@
 import mongoose from 'mongoose'
+import { natureField, sourceRefSchema, revisedAtField } from './provenance.js'
 import { slugPlugin } from '../utils/slug.js'
 
 const storySchema = new mongoose.Schema({
@@ -120,6 +121,11 @@ const storySchema = new mongoose.Schema({
     default: false,
     index: true,
   },
+  // Nature de l'information (voir provenance.js) ; vide = valeur par défaut du type
+  nature: natureField,
+  revisedAt: revisedAtField,
+  // Sources citées
+  sources: { type: [sourceRefSchema], default: [] },
 }, {
   timestamps: true,
 })

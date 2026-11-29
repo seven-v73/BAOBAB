@@ -10,6 +10,7 @@ import { useNotifications } from '../hooks/useNotifications'
 import { useSeo } from '../seo/useSeo'
 import { joinMeta } from '../utils'
 import { findCountryCodes, formatHistoricalDate, placeOf } from '../utils/afrique'
+import { natureOf, type SourceRef } from '../utils/provenance'
 
 // Dossier : une suite d'étapes (dates, personnalités, histoires, articles, pays) dans le
 // gabarit de lecture de la refonte.
@@ -33,6 +34,10 @@ interface Collection {
   estimatedTime?: number
   items: CollectionItem[]
   curator?: { name?: string }
+  nature?: string
+  sources?: SourceRef[]
+  revisedAt?: string | null
+  createdAt?: string
 }
 
 const TYPE_LABELS: Record<string, string> = {
@@ -139,6 +144,13 @@ export const CollectionDetail = () => {
       ]}
       tocLabel="Dans ce dossier"
       currentRecitId={`collection-${collection._id}`}
+      provenance={{
+        nature: natureOf(collection.nature, 'interpretation'),
+        sources: collection.sources,
+        revisedAt: collection.revisedAt,
+        createdAt: collection.createdAt,
+        reviewed: true,
+      }}
       aside={
         collection.theme && collection.theme.length > 0 ? (
           <LectureCard kicker="Thèmes">

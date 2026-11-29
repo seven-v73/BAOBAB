@@ -101,7 +101,7 @@ export const getProverbById = catchAsync(async (req, res) => {
   }
 
   // Vues : incrément atomique, sans réécrire le document
-  await Proverb.updateOne({ _id: proverb._id }, { $inc: { views: 1 } })
+  await Proverb.updateOne({ _id: proverb._id }, { $inc: { views: 1 } }, { timestamps: false })
 
   // Autres proverbes du même pays, pour continuer la lecture
   const related = await Proverb.find({ _id: { $ne: proverb._id }, countryName: proverb.countryName })
@@ -119,7 +119,11 @@ export const getProverbById = catchAsync(async (req, res) => {
 
 // Créer un nouveau proverbe
 export const createProverb = catchAsync(async (req, res) => {
-  const { country, ...restData } = req.body
+  const { country, ...body } = req.body
+  // Un membre propose le contenu ; relecture, mise en avant et compteurs restent à l'équipe
+  const MEMBER_FIELDS = ['text', 'translation', 'explanation', 'language', 'category', 'tags', 'source', 'author', 'community', 'variants', 'sources']
+  const restData =
+    req.user?.role === 'admin' ? body : Object.fromEntries(Object.entries(body).filter(([key]) => MEMBER_FIELDS.includes(key)))
 
   // Vérifier que le pays existe et récupérer son nom
   const countryDoc = await Country.findById(country)
@@ -158,6 +162,7 @@ export const updateProverb = catchAsync(async (req, res) => {
 
   Object.assign(proverb, req.body, {
     updatedBy: req.user?.id,
+    revisedAt: new Date(),
   })
 
   await proverb.save()
@@ -257,7 +262,7 @@ export const likeProverb = catchAsync(async (req, res) => {
   const updated = await Proverb.findOneAndUpdate(
     { _id: id, likedBy: { $ne: req.user._id } },
     { $addToSet: { likedBy: req.user._id }, $inc: { likes: 1 } },
-    { new: true, projection: { likes: 1 } },
+    { new: true, projection: { likes: 1 }, timestamps: false },
   )
 
   if (updated) {

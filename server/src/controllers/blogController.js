@@ -85,7 +85,7 @@ export const getBlogById = catchAsync(async (req, res) => {
 
   if (blog.published) {
     // Incrément atomique, sans réécrire le document
-    await Blog.updateOne({ _id: blog._id }, { $inc: { views: 1 } })
+    await Blog.updateOne({ _id: blog._id }, { $inc: { views: 1 } }, { timestamps: false })
     blog.views += 1
   }
 
@@ -175,6 +175,7 @@ export const updateBlog = catchAsync(async (req, res) => {
     if (error) return res.status(400).json({ error })
   }
 
+  blog.revisedAt = new Date()
   const updatedBlog = await blog.save()
   if (blog.published) demanderRegenerationSeo()
   logger.info('Article de blog mis à jour', { blogId: updatedBlog._id, status: updatedBlog.status })

@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { FileText, Flag, PenLine, PlayCircle } from 'lucide-react'
 import { Lecture, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
-import { ArticleBody, ReferenceList, parseArticle, readingMinutes, type ArticleReference } from '../components/Article/ArticleBody'
+import { ArticleBody, parseArticle, readingMinutes, type ArticleReference } from '../components/Article/ArticleBody'
 import { PDFViewer } from '../components/MediaViewer/PDFViewer'
 import { VideoViewer } from '../components/MediaViewer/VideoViewer'
 import { blogService } from '../services/api'
@@ -13,6 +13,7 @@ import { useSeo } from '../seo/useSeo'
 import { joinMeta } from '../utils'
 import { findCountryCodes, placeOf } from '../utils/afrique'
 import { lienContenu } from '../utils/liens'
+import { natureOf } from '../utils/provenance'
 
 // Article ou témoignage du carnet, dans le gabarit de lecture de la refonte (maquette « Récit »).
 
@@ -56,6 +57,8 @@ export interface BlogPost {
   references?: ArticleReference[]
   createdAt: string
   updatedAt?: string
+  revisedAt?: string | null
+  nature?: string
 }
 
 const formatDate = (value?: string) => (value ? new Date(value).toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '')
@@ -174,7 +177,6 @@ export const BlogPostPage = () => {
   const toc = [
     ...headings.map((heading) => ({ id: heading.id, label: heading.text })),
     ...(hasMedia ? [{ id: 'documents', label: 'Documents' }] : []),
-    ...(references.length ? [{ id: 'references', label: 'Sources' }] : []),
   ]
 
   return (
@@ -192,6 +194,13 @@ export const BlogPostPage = () => {
         toc={toc}
         tocLabel={isTestimony ? 'Dans ce témoignage' : 'Dans cet article'}
         currentRecitId={`blog-${post._id}`}
+        provenance={{
+          nature: natureOf(post.nature, isTestimony ? 'temoignage' : 'interpretation'),
+          sources: references,
+          revisedAt: post.revisedAt,
+          createdAt: post.createdAt,
+          reviewed: post.status === undefined || post.status === 'published',
+        }}
         notice={
           post.status && post.status !== 'published' ? (
             <div className="mrl-notice" role="status">
@@ -242,13 +251,6 @@ export const BlogPostPage = () => {
                 </li>
               ))}
             </ul>
-          </section>
-        )}
-
-        {references.length > 0 && (
-          <section id="references">
-            <h2>Sources</h2>
-            <ReferenceList references={references} />
           </section>
         )}
 

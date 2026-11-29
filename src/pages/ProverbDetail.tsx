@@ -8,6 +8,7 @@ import { useAdresseLisible } from '../hooks/useAdresseLisible'
 import { lienContenu } from '../utils/liens'
 import { joinMeta } from '../utils'
 import { findCountryCodes, placeOf } from '../utils/afrique'
+import { natureOf, type SourceRef } from '../utils/provenance'
 
 // Page d'un proverbe (Repères), dans le gabarit de lecture de la refonte.
 
@@ -24,6 +25,12 @@ interface Proverbe {
   source?: string
   author?: string
   isVerified?: boolean
+  nature?: string
+  community?: string
+  sources?: SourceRef[]
+  variants?: Array<{ language: string; text: string; translation?: string; community?: string; country?: string }>
+  revisedAt?: string | null
+  createdAt?: string
 }
 
 interface ProverbeLie {
@@ -93,6 +100,7 @@ export const ProverbDetail = () => {
   const place = placeOf(findCountryCodes(proverbe.countryName))
   const texte = sansGuillemets(proverbe.text)
   const origine = proverbe.source && !/à contextualiser/i.test(proverbe.source) ? proverbe.source : ''
+  const variantes = (proverbe.variants || []).filter((v) => v.text)
 
   return (
     <Lecture
@@ -105,9 +113,19 @@ export const ProverbDetail = () => {
       place={place.codes.length ? place : undefined}
       toc={[
         ...(proverbe.explanation ? [{ id: 'sens', label: 'Ce qu’il veut dire' }] : []),
+        ...(variantes.length ? [{ id: 'variantes', label: 'Ailleurs, autrement' }] : []),
         ...(lies.length ? [{ id: 'autres', label: proverbe.countryName ? `Autres proverbes, ${proverbe.countryName}` : 'Autres proverbes' }] : []),
       ]}
       tocLabel="Dans cette page"
+      provenance={{
+        nature: natureOf(proverbe.nature, 'tradition'),
+        // Le champ « source » historique (texte libre) devient une source à part entière
+        sources: [...(proverbe.sources || []), ...(origine ? [{ title: origine, author: proverbe.author }] : [])],
+        community: proverbe.community,
+        revisedAt: proverbe.revisedAt,
+        createdAt: proverbe.createdAt,
+        reviewed: proverbe.isVerified,
+      }}
       aside={
         <LectureCard kicker="Proverbe">
           <dl className="mrl-facts">
@@ -115,6 +133,12 @@ export const ProverbDetail = () => {
               <>
                 <dt>Langue</dt>
                 <dd>{proverbe.language}</dd>
+              </>
+            )}
+            {proverbe.community && (
+              <>
+                <dt>Communauté</dt>
+                <dd>{proverbe.community}</dd>
               </>
             )}
             {proverbe.countryName && (
@@ -146,6 +170,24 @@ export const ProverbDetail = () => {
         <section id="sens">
           <h2>Ce qu’il veut dire</h2>
           <p>{proverbe.explanation}</p>
+        </section>
+      )}
+
+      {variantes.length > 0 && (
+        <section id="variantes">
+          <h2>Ailleurs, autrement</h2>
+          <p>La même idée, dans d’autres langues ou d’autres communautés.</p>
+          <ul className="mrl-variants">
+            {variantes.map((variante, index) => (
+              <li key={`${variante.language}-${index}`}>
+                <p className="mrd-kicker">{joinMeta(variante.language, variante.community, variante.country)}</p>
+                <p className="mrl-variant-text">
+                  « {sansGuillemets(variante.text)} »
+                </p>
+                {variante.translation && <p className="mrl-variant-translation">{variante.translation}</p>}
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 

@@ -320,6 +320,15 @@ L'identité est **plate**. Pas d'ombres portées marquées, pas de glassmorphism
 - Années anciennes : « 2500 av. J.-C. » (`formatYear`). Une date au 1ᵉʳ janvier signale une année seule : pas de jour inventé.
 - Contenu sans image : fond teinté de la couleur de sa région avec les courbes de niveau en filigrane ; personnalité sans portrait : ses initiales sur fond teinté, sans motif sous le texte.
 
+**Fiabilité documentaire** (tout contenu affiché dans le gabarit de lecture, `src/components/Lecture/Provenance.tsx`) :
+- Sous le chapeau, une ligne : pastille de **nature de l'information**, date, lien vers les sources.
+- En fin de contenu, le bloc **« Sources et mise à jour »** : nature et son explication, communauté d'origine s'il y a lieu, date, état de relecture, sources numérotées, lien « Proposer une source ou signaler une erreur ».
+- Quatre natures, une teinte de fond chacune (jamais en texte) : **Fait documenté** (vert pâle), **Tradition orale** (ambre léger), **Récit et interprétation** (abysse léger), **Témoignage** (orange désert léger). Valeur par défaut selon le type : fait pour une date, une personnalité ou une fiche ; tradition pour un proverbe ; interprétation pour un récit ou un dossier ; témoignage pour un témoignage.
+- Date honnête : « Revu le … » quand l'équipe a révisé le contenu (`revisedAt`), sinon « En ligne depuis le … ». Jamais `updatedAt`, que les compteurs faisaient bouger.
+- Proverbes : **variantes** (« Ailleurs, autrement ») avec langue, communauté et pays de chaque version.
+
+**Carte d'un pays** (fiche pays, `src/components/CountryMap`) : même langage que la carte de l'Afrique (territoire forêt, courbes de niveau à 14 %, contour sauge), voisins en filigrane, capitale ambre, villes présentées à la couleur du pays, autres villes en point crème cerclé de sauge.
+
 **Tags / filtres** : `--radius-pill`, fond vert pâle, texte forêt ; actif : fond forêt, texte crème.
 **Carte interactive (atlas)** : pays en sauge clair, survol/sélection forêt, frontières crème ; les accents secondaires servent à catégoriser (régions, thèmes), un par catégorie.
 
