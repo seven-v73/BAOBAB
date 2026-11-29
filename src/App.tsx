@@ -4,7 +4,6 @@ import { Home } from './pages/Home'
 // En pause (voir clean.md) : boutique, panier, paiement, commandes, cercles, fil social et quiz.
 // Les pages restent dans src/pages, mais elles ne sont plus routées.
 import { useAuthStore } from './stores/authStore'
-import { useThemeStore } from './stores/themeStore'
 import { useSettingsStore } from './stores/settingsStore'
 import { useNotifications } from './hooks/useNotifications'
 import { NotificationContainer } from './components/Notification/NotificationContainer'
@@ -71,7 +70,6 @@ function App() {
   const { notifications, removeNotification, warning } = useNotifications()
   const initAuth = useAuthStore((state) => state.init)
   const sessionExpired = useAuthStore((state) => state.sessionExpired)
-  const { theme } = useThemeStore()
   const location = useLocation()
   const previousPathRef = useRef(location.pathname)
   const fetchSettings = useSettingsStore((state) => state.fetchSettings)
@@ -79,10 +77,10 @@ function App() {
   // Seul le chemin rejoue la transition : un filtre ou un onglet (?type=, ?onglet=) ne remonte pas la page.
   const routeKey = location.pathname
 
-  // Appliquer le thème au document
+  // Un seul thème, clair (DESIGN.md) : voir main.tsx
   useEffect(() => {
-    document.documentElement.setAttribute('data-theme', theme)
-  }, [theme])
+    document.documentElement.setAttribute('data-theme', 'light')
+  }, [])
 
   // Charger les paramètres de la plateforme au démarrage
   useEffect(() => {

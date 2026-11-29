@@ -128,3 +128,19 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+/* Villes : vignette, légende, crédit */
+.mba-prov-sources li.mba-ville-photo {
+  grid-template-columns: 72px minmax(0, 1.5fr) minmax(0, 1.5fr) 36px;
+}
+
+.mba-ville-photo img {
+  width: 72px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.mba-prov label.mba-prov-add {
+  cursor: pointer;
+}

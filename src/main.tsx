@@ -5,26 +5,9 @@ import { ErrorBoundary } from './components/ErrorBoundary'
 import './index.css'
 import App from './App.tsx'
 
-// Initialiser le thème avant le rendu pour éviter le flash
-const initTheme = () => {
-  const stored = localStorage.getItem('theme-storage')
-  if (stored) {
-    try {
-      const parsed = JSON.parse(stored)
-      // Avant la v1 du store, le thème stocké vient de l'ancien défaut sombre : on l'ignore
-      if (parsed.version >= 1 && parsed.state?.theme) {
-        document.documentElement.setAttribute('data-theme', parsed.state.theme)
-        return
-      }
-    } catch (e) {
-      // Ignore
-    }
-  }
-  // Thème par défaut
-  document.documentElement.setAttribute('data-theme', 'light')
-}
-
-initTheme()
+// La charte n'a qu'un thème, clair (DESIGN.md) : un ancien choix « sombre » resté dans le
+// navigateur donnait des pages à moitié sombres. On l'ignore.
+document.documentElement.setAttribute('data-theme', 'light')
 
 // Gestionnaire global pour les promesses non gérées
 window.addEventListener('unhandledrejection', (event) => {
