@@ -450,3 +450,51 @@
     right: 12px;
   }
 }
+
+/* Contenus liés à la ville choisie */
+.mbcm-related {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+  padding-top: 14px;
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mbcm-related ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mbcm-related li + li {
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mbcm-related a {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 9px 0;
+  color: var(--brand-foret);
+  text-decoration: none;
+}
+
+.mbcm-related a span {
+  color: var(--brand-sauge);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mbcm-related a strong {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.mbcm-related a:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

@@ -117,6 +117,7 @@ export const ProverbDetail = () => {
         ...(lies.length ? [{ id: 'autres', label: proverbe.countryName ? `Autres proverbes, ${proverbe.countryName}` : 'Autres proverbes' }] : []),
       ]}
       tocLabel="Dans cette page"
+      connexionKey={`proverb:${proverbe._id}`}
       provenance={{
         nature: natureOf(proverbe.nature, 'tradition'),
         // Le champ « source » historique (texte libre) devient une source à part entière

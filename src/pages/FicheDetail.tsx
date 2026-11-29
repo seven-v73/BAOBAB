@@ -113,6 +113,7 @@ export const FicheDetail = () => {
       place={place}
       toc={[{ id: 'presentation', label: 'Présentation' }]}
       tocLabel="Dans cette fiche"
+      connexionKey={`fiche:${fiche.ficheId}`}
       provenance={{
         nature: 'fait',
         sources: fiche.sources.map((source) => ({

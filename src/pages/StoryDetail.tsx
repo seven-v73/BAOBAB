@@ -114,6 +114,7 @@ export const StoryDetail = () => {
       toc={chapters.map((chapter, index) => ({ id: `chapitre-${index + 1}`, label: chapter.title || `Chapitre ${index + 1}` }))}
       tocLabel="Chapitres"
       currentRecitId={`story-${story._id}`}
+      connexionKey={`story:${story._id}`}
       provenance={{
         nature: natureOf(story.nature, 'interpretation'),
         sources: story.sources,

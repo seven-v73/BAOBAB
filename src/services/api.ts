@@ -209,6 +209,11 @@ export const countryService = {
   initialize: (countries: any[]) => api.post('/countries/initialize', { countries }),
 }
 
+// Connaissance connectée : contenus liés à un territoire (pays, ville), rangés par axe
+export const connexionService = {
+  get: (params: { pays: string; lieu?: string; exclure?: string; limite?: number }) => api.get('/connexions', { params }),
+}
+
 // Descriptions et photos des villes de la carte d'un pays (modèle City)
 export const cityService = {
   getByCountry: (country: string) => api.get(`/cities/${country}`),

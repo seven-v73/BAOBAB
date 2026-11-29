@@ -4,6 +4,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import gsap from 'gsap'
 import { ArrowRight, Minus, Plus, Search, X } from 'lucide-react'
 import { cityService } from '../../services/api'
+import { useConnexions } from '../../hooks/useConnexions'
 import { getCountryById } from '../../data/allAfricanCountries'
 import './CountryMap.css'
 
@@ -126,6 +127,9 @@ export const CountryMap = ({ code, countryName, selectedId, onSelect, accent = '
   const view = useMemo(() => (geo ? parseViewBox(geo.viewBox) : null), [geo])
   const cities = useMemo(() => (geo?.cities ?? []).map((city) => ({ ...city, ...extras[city.id] })), [geo, extras])
   const selected = cities.find((city) => city.id === selectedId)
+  // Contenus qui nomment la ville choisie (dates, personnalités, récits, proverbes…)
+  const { connexions: autourDeLaVille } = useConnexions(selected ? [code.toUpperCase()] : [], { lieu: selected?.name, limite: 3 })
+  const liesALaVille = [...autourDeLaVille.histoire, ...autourDeLaVille.expressions, ...autourDeLaVille.civilisations].slice(0, 5)
 
   // Échelle réelle (px par unité du viewBox), pour garder des repères et étiquettes de taille fixe à l'écran
   useLayoutEffect(() => {
@@ -348,6 +352,21 @@ export const CountryMap = ({ code, countryName, selectedId, onSelect, accent = '
                   </dd>
                 </div>
               </dl>
+              {liesALaVille.length > 0 && (
+                <div className="mbcm-related">
+                  <p className="mbcm-kicker">Liés à {selected.name}</p>
+                  <ul>
+                    {liesALaVille.map((item) => (
+                      <li key={item.key}>
+                        <Link to={item.to}>
+                          <span>{item.kind}</span>
+                          <strong>{item.title}</strong>
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
               {!selected.description && (
                 <Link to="/contribute" className="mbcm-more">
                   Vous connaissez {selected.name} ? Proposer un récit <ArrowRight size={16} aria-hidden="true" />

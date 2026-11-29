@@ -570,3 +570,94 @@
   color: rgb(23 65 35 / 0.75);
   font-size: 1rem;
 }
+
+/* ---------- « Pour aller plus loin » : connaissance connectée (Connexions.tsx) ---------- */
+.mrd-cx {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 72px var(--mrd-pad) 0;
+  color: var(--brand-foret);
+}
+
+.mrd-cx header h2 {
+  --human-title-line: 1.16;
+  margin: 6px 0 8px;
+  font: 700 1.75rem / 1.16 var(--font-titre);
+  letter-spacing: -0.015em;
+}
+
+.mrd-cx header p:last-child {
+  margin: 0;
+  color: rgb(23 65 35 / 0.78);
+}
+
+.mrd-cx-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.mrd-cx-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  border-radius: 24px;
+  background: var(--brand-blanc);
+}
+
+.mrd-cx-axe {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 4px;
+  color: var(--brand-foret);
+  font: 700 1.125rem / 1.2 var(--font-titre);
+}
+
+.mrd-cx-col ul {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mrd-cx-col li + li {
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mrd .mrd-cx-link {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 0;
+  color: var(--brand-foret);
+  text-decoration: none;
+}
+
+.mrd-cx-link strong {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.mrd-cx-link .mrd-kicker {
+  font-size: 0.6875rem;
+}
+
+.mrd .mrd-cx-link:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mrd-cx-empty {
+  margin: 0;
+  color: rgb(23 65 35 / 0.75);
+}
+
+.mrd-cx-empty a {
+  color: var(--brand-foret);
+  font-weight: 600;
+}

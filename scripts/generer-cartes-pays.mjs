@@ -183,6 +183,8 @@ const focusOf = (geo, capital) => {
 const outDir = path.join(ROOT, 'public/geo/pays')
 fs.mkdirSync(outDir, { recursive: true })
 const summary = []
+// Index léger de toutes les villes, pour la recherche du site (public/geo/villes.json)
+const cityIndex = []
 
 for (const code of Object.keys(ISO_NUM)) {
   const country = world.find((c) => c.code === code)
@@ -310,9 +312,12 @@ for (const code of Object.keys(ISO_NUM)) {
     neighbours,
     cities: projected,
   }
+  for (const c of projected) cityIndex.push({ c: code, id: c.id, n: c.name, t: c.type, ...(c.region ? { r: c.region } : {}) })
   const file = path.join(outDir, `${code.toLowerCase()}.json`)
   fs.writeFileSync(file, JSON.stringify(data))
   summary.push(`${code} ${String(projected.length).padStart(3)} villes  ${(fs.statSync(file).size / 1024).toFixed(0).padStart(4)} Ko`)
 }
 
+fs.writeFileSync(path.join(ROOT, 'public/geo/villes.json'), JSON.stringify(cityIndex))
 console.log(summary.join('\n'))
+console.log(`Index de recherche : ${cityIndex.length} villes`)

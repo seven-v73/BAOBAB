@@ -133,6 +133,7 @@ export const HistoricalFigureDetail = () => {
       place={place.codes.length ? place : undefined}
       toc={toc}
       tocLabel="Dans cette fiche"
+      connexionKey={`figure:${figure._id}`}
       provenance={{ nature: natureOf(figure.nature, 'fait'), sources, revisedAt: figure.revisedAt, createdAt: figure.createdAt, reviewed: figure.verified }}
       aside={
         <LectureCard kicker="Repères">

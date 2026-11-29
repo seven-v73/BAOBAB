@@ -99,9 +99,10 @@ export const TimelineDetail = () => {
       place={place.codes.length ? place : undefined}
       toc={[
         { id: 'recit', label: 'Ce qui s’est passé' },
-        ...(related.length ? [{ id: 'liens', label: 'Pour aller plus loin' }] : []),
+        ...(related.length ? [{ id: 'liens', label: 'Dates liées' }] : []),
       ]}
       tocLabel="Dans cette fiche"
+      connexionKey={`event:${event._id}`}
       provenance={{ nature: natureOf(event.nature, 'fait'), sources, revisedAt: event.revisedAt, createdAt: event.createdAt, reviewed: event.verified }}
       aside={
         <LectureCard kicker="Repère">
@@ -135,7 +136,7 @@ export const TimelineDetail = () => {
 
       {related.length > 0 && (
         <section id="liens">
-          <h2>Pour aller plus loin</h2>
+          <h2>Dates liées</h2>
           <ul className="mrl-steps">
             {related.map((item) => (
               <li key={item.to}>

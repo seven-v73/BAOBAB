@@ -13,6 +13,7 @@ import '../../pages/Rubriques.css'
 import '../../pages/RecitDetail.css'
 import './Lecture.css'
 import { Provenance, ProvenanceLine } from './Provenance'
+import { Connexions } from './Connexions'
 import type { ProvenanceInfo } from '../../utils/provenance'
 
 // Gabarit de lecture unique du site, celui de la maquette Figma « Récit / Desktop 1440 » :
@@ -43,6 +44,8 @@ export interface LectureProps {
   currentRecitId?: string
   /** Fiabilité : nature de l'information, mise à jour, sources (bloc « Sources et mise à jour ») */
   provenance?: ProvenanceInfo
+  /** Ce contenu (« figure:<id> »), exclu du bloc « Pour aller plus loin » */
+  connexionKey?: string
   children: ReactNode
 }
 
@@ -106,6 +109,7 @@ export const Lecture = ({
   aside,
   currentRecitId,
   provenance,
+  connexionKey,
   children,
 }: LectureProps) => {
   const { items } = useRecits()
@@ -222,6 +226,8 @@ export const Lecture = ({
             )}
           </aside>
         </div>
+
+        {place && place.codes.length > 0 && <Connexions codes={place.codes} exclure={connexionKey} />}
 
         {next.length > 0 && (
           <section className="mrd-next">

@@ -194,7 +194,8 @@ export const BlogPostPage = () => {
         toc={toc}
         tocLabel={isTestimony ? 'Dans ce témoignage' : 'Dans cet article'}
         currentRecitId={`blog-${post._id}`}
-        provenance={{
+        connexionKey={`blog:${post._id}`}
+      provenance={{
           nature: natureOf(post.nature, isTestimony ? 'temoignage' : 'interpretation'),
           sources: references,
           revisedAt: post.revisedAt,
