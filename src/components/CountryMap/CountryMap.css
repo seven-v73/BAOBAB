@@ -498,3 +498,34 @@
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+
+/* Ambiance sonore, actions de la ville */
+.mbcm-audio {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-top: 12px;
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mbcm-audio .mbcm-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mbcm-audio audio {
+  width: 100%;
+}
+
+.mbcm-credit {
+  margin: 0;
+  color: rgb(23 65 35 / 0.6);
+  font-size: 0.75rem;
+}
+
+.mbcm-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 18px;
+}

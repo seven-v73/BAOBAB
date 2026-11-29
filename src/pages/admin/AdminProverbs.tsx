@@ -7,6 +7,7 @@ import { useNotifications } from '../../hooks/useNotifications'
 import { useConfirmDialog } from '../../components/UX/ConfirmDialog'
 import { CheckCircle, Edit, Plus, Search, Trash2 } from 'lucide-react'
 import { ProvenanceFields } from './ProvenanceFields'
+import { AudioField, type AudioValue } from './AudioField'
 import { cleanSources, type Nature, type SourceRef } from '../../utils/provenance'
 import './ProvenanceFields.css'
 
@@ -35,6 +36,7 @@ interface Proverb {
   nature?: Nature | ''
   sources?: SourceRef[]
   variants?: Variant[]
+  audio?: AudioValue
 }
 
 type Filter = 'tous' | 'a-relire' | 'sans-source' | 'sans-communaute'
@@ -107,6 +109,10 @@ export const AdminProverbs = () => {
   const save = async (event: React.FormEvent) => {
     event.preventDefault()
     if (!editing) return
+    if (editing.audio?.url && !editing.audio.credit?.trim()) {
+      showError('Indiquez le crédit de l’enregistrement (qui parle, avec son accord).')
+      return
+    }
     setSaving(true)
     try {
       await proverbService.update(editing._id, {
@@ -119,6 +125,7 @@ export const AdminProverbs = () => {
         isVerified: Boolean(editing.isVerified),
         nature: editing.nature ?? '',
         sources: cleanSources(editing.sources ?? []),
+        audio: editing.audio?.url ? editing.audio : { url: '', credit: '', language: '' },
         variants: (editing.variants ?? [])
           .map((v) => ({
             language: v.language.trim(),
@@ -249,6 +256,14 @@ export const AdminProverbs = () => {
                 <Plus size={16} aria-hidden="true" /> Ajouter une variante
               </button>
             </fieldset>
+
+            <AudioField
+              label="Le proverbe dit dans sa langue"
+              hint="Un enregistrement court, avec l’accord de la personne qui parle. Il s’affiche sur la page du proverbe."
+              value={editing.audio ?? {}}
+              onChange={(audio) => set({ audio })}
+              withLanguage
+            />
 
             <ProvenanceFields
               nature={editing.nature ?? ''}

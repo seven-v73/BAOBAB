@@ -443,3 +443,29 @@
     text-align: center;
   }
 }
+
+/* « Surprends-moi » : bouton rond à côté de la recherche, léger tour au survol */
+.mbn .mbn-surprise svg {
+  transition: transform var(--duration-base, 0.25s) var(--ease-out, ease);
+}
+
+.mbn .mbn-surprise:hover svg {
+  transform: rotate(-12deg) scale(1.08);
+}
+
+.mbn .mbn-surprise[aria-busy='true'] svg {
+  animation: mbn-surprise 0.6s linear infinite;
+}
+
+@keyframes mbn-surprise {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .mbn .mbn-surprise svg {
+    transition: none;
+    animation: none !important;
+  }
+}

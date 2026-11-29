@@ -20,6 +20,11 @@ const citySchema = new mongoose.Schema(
     name: { type: String, default: '', trim: true },
     description: { type: String, default: '', trim: true, maxlength: 4000 },
     images: { type: [imageSchema], default: [] },
+    // Ambiance sonore (marché, port, musique…), droits vérifiés
+    audio: {
+      url: { type: String, default: '', trim: true, maxlength: 600 },
+      credit: { type: String, default: '', trim: true, maxlength: 200 },
+    },
     published: { type: Boolean, default: false },
     updatedBy: { type: mongoose.Schema.Types.ObjectId, ref: 'User' },
   },

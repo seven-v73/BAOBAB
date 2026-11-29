@@ -81,6 +81,15 @@ const videoFilter = (req, file, cb) => {
   }
 }
 
+// Filtre audio : proverbes dits dans leur langue, ambiances sonores des villes
+const audioFilter = (req, file, cb) => {
+  const extname = /^\.(mp3|m4a|aac|ogg|oga|opus|wav|webm)$/.test(path.extname(file.originalname).toLowerCase())
+  const mimetype = /^audio\/(mpeg|mp3|mp4|x-m4a|aac|ogg|opus|wav|x-wav|webm)$/.test(file.mimetype)
+  if (mimetype && extname) return cb(null, true)
+  logger.warn('Audio rejeté', { filename: file.originalname, mimetype: file.mimetype })
+  cb(new Error('Seuls les fichiers audio sont autorisés (mp3, m4a, ogg, opus, wav, webm)'))
+}
+
 // Filtre pour les documents (DOCX, XLSX, PPTX, etc.)
 const documentFilter = (req, file, cb) => {
   logger.debug('Filtre document', { filename: file.originalname, mimetype: file.mimetype })
@@ -167,3 +176,11 @@ export const uploadToCloudinary = async (file) => {
     return { url: `/uploads/${file.filename}` }
   }
 }
+
+export const uploadAudio = multer({
+  storage,
+  limits: {
+    fileSize: 15 * 1024 * 1024, // 15 Mo : quelques minutes de son suffisent
+  },
+  fileFilter: audioFilter,
+})

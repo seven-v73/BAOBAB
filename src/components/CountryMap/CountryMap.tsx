@@ -2,9 +2,10 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import type { CSSProperties } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import gsap from 'gsap'
-import { ArrowRight, Minus, Plus, Search, X } from 'lucide-react'
-import { cityService } from '../../services/api'
+import { ArrowRight, Minus, Plus, Search, Share2, Volume2, X } from 'lucide-react'
+import { cityService, decouverteService } from '../../services/api'
 import { useConnexions } from '../../hooks/useConnexions'
+import { noterVisite } from '../../utils/decouverte'
 import { getCountryById } from '../../data/allAfricanCountries'
 import './CountryMap.css'
 
@@ -27,6 +28,7 @@ export interface MapCity {
   description?: string
   highlight?: string
   images?: Array<{ url: string; caption?: string; credit?: string }>
+  audio?: { url?: string; credit?: string }
 }
 
 interface CountryGeo {
@@ -104,7 +106,7 @@ export const CountryMap = ({ code, countryName, selectedId, onSelect, accent = '
       .getByCountry(lower)
       .then((response) => {
         if (cancelled) return
-        const list: Array<{ cityId: string; name?: string; description?: string; images?: MapCity['images'] }> = response.data?.data ?? []
+        const list: Array<{ cityId: string; name?: string; description?: string; images?: MapCity['images']; audio?: MapCity['audio'] }> = response.data?.data ?? []
         setExtras(
           Object.fromEntries(
             list.map((city) => [
@@ -113,6 +115,7 @@ export const CountryMap = ({ code, countryName, selectedId, onSelect, accent = '
                 ...(city.name ? { name: city.name } : {}),
                 ...(city.description ? { description: city.description } : {}),
                 ...(city.images?.length ? { images: city.images } : {}),
+                ...(city.audio?.url ? { audio: city.audio } : {}),
               },
             ])
           )
@@ -157,6 +160,11 @@ export const CountryMap = ({ code, countryName, selectedId, onSelect, accent = '
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     gsap.to(svgRef.current, { attr: { viewBox: `${x} ${y} ${w} ${h}` }, duration: reduce ? 0 : 0.6, ease: 'power3.out' })
   }, [zoom, selected, view])
+
+  // Carnet de découvertes : ville ouverte
+  useEffect(() => {
+    if (selected) noterVisite({ pays: [code.toUpperCase()], ville: `${code.toUpperCase()}/${selected.id}` })
+  }, [selected, code])
 
   // Ville choisie ailleurs (liste « Lieux à situer ») : on la fait défiler dans la liste
   useEffect(() => {
@@ -367,11 +375,27 @@ export const CountryMap = ({ code, countryName, selectedId, onSelect, accent = '
                   </ul>
                 </div>
               )}
-              {!selected.description && (
-                <Link to="/contribute" className="mbcm-more">
-                  Vous connaissez {selected.name} ? Proposer un récit <ArrowRight size={16} aria-hidden="true" />
-                </Link>
+              {selected.audio?.url && (
+                <div className="mbcm-audio">
+                  <p className="mbcm-kicker">
+                    <Volume2 size={14} aria-hidden="true" /> L’ambiance de {selected.name}
+                  </p>
+                  <audio controls preload="none" src={selected.audio.url} />
+                  {selected.audio.credit && <p className="mbcm-credit">{selected.audio.credit}</p>}
+                </div>
               )}
+              <div className="mbcm-card-actions">
+                <Link
+                  to={`/contribute?type=story&pays=${code.toLowerCase()}&lieu=${encodeURIComponent(selected.name)}`}
+                  className="mbcm-more"
+                >
+                  {selected.description ? `Votre ${selected.name} : racontez-la` : `Vous connaissez ${selected.name} ? Racontez-la`}{' '}
+                  <ArrowRight size={16} aria-hidden="true" />
+                </Link>
+                <a href={decouverteService.imageVille(code, selected.id)} className="mbcm-more" target="_blank" rel="noopener" download={`${selected.id}-monbaobab.png`}>
+                  <Share2 size={15} aria-hidden="true" /> Image à partager
+                </a>
+              </div>
             </div>
           </article>
         ) : (

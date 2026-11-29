@@ -1,0 +1,303 @@
+/* Parcours narratifs : carte qui suit la lecture (DESIGN.md : forêt, crème, une couleur par région) */
+
+.mpa {
+  --mpa-pad: clamp(20px, 6vw, 96px);
+  background: var(--brand-creme);
+  color: var(--brand-foret);
+}
+
+.mpa-brouillon {
+  margin: 0;
+  padding: 12px var(--mpa-pad);
+  background: rgb(226 181 47 / 0.3);
+  font-weight: 600;
+}
+
+.mpa-head {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 48px var(--mpa-pad) 32px;
+}
+
+.mpa-head .mbd-link {
+  align-self: flex-start;
+  margin-bottom: 8px;
+}
+
+.mpa-head h1 {
+  margin: 0;
+  max-width: 18ch;
+  font: 700 clamp(2.5rem, 6vw, 4.25rem) / 1.02 var(--font-titre);
+  letter-spacing: -0.025em;
+}
+
+.mpa-sous-titre {
+  margin: 0;
+  max-width: 60ch;
+  font-size: 1.1875rem;
+  line-height: 1.55;
+}
+
+.mpa-meta {
+  display: flex;
+  gap: 20px;
+  margin: 4px 0 0;
+  color: rgb(23 65 35 / 0.75);
+  font-weight: 600;
+}
+
+.mpa-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.mpa-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 64px);
+  padding: 0 var(--mpa-pad) 96px;
+}
+
+/* La carte reste à l'écran pendant la lecture */
+.mpa-stage {
+  position: sticky;
+  top: 96px;
+  align-self: start;
+  height: calc(100vh - 128px);
+  max-height: 760px;
+  padding: 20px;
+  border-radius: 32px;
+  background: #eef4ea;
+}
+
+.mpa-map {
+  width: 100%;
+  height: 100%;
+}
+
+.mpa-route {
+  fill: none;
+  stroke: var(--brand-ambre);
+  stroke-width: 2.4;
+  stroke-dasharray: 6 6;
+  stroke-linecap: round;
+  vector-effect: non-scaling-stroke;
+}
+
+.mpa-label {
+  fill: var(--brand-creme);
+  stroke: var(--brand-foret);
+  stroke-width: 3px;
+  paint-order: stroke;
+  font: 700 13px var(--font-texte);
+  text-anchor: middle;
+}
+
+.mpa-intro {
+  margin: 0 0 32px;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.mpa-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mpa-step {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px;
+  border-left: 4px solid var(--brand-trait-fort);
+  border-radius: 0 24px 24px 0;
+  background: var(--brand-blanc);
+  opacity: 0.62;
+  transition: opacity var(--duration-base, 0.25s) var(--ease-out, ease), border-color var(--duration-base, 0.25s);
+}
+
+.mpa-step[data-active] {
+  border-left-color: var(--mbd-region);
+  opacity: 1;
+}
+
+.mpa-step .mbd-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mpa-num {
+  display: inline-grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--mbd-region);
+  color: var(--brand-foret);
+  font-size: 0.75rem;
+  letter-spacing: 0;
+}
+
+.mpa-step h2 {
+  margin: 0;
+  font: 700 1.75rem / 1.15 var(--font-titre);
+  letter-spacing: -0.015em;
+}
+
+.mpa-step p:not(.mbd-kicker) {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.mpa-step figure {
+  margin: 0;
+}
+
+.mpa-step img {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.mpa-step figcaption {
+  margin-top: 6px;
+  color: rgb(23 65 35 / 0.65);
+  font-size: 0.75rem;
+}
+
+.mpa-liens {
+  display: flex;
+  flex-direction: column;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mpa-liens li + li {
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mpa-liens a {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 0;
+  color: var(--brand-foret);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mpa-liens a span {
+  color: var(--brand-sauge);
+  font-size: 0.6875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mpa-liens a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.mpa-sources {
+  margin-top: 40px;
+}
+
+.mpa-etat {
+  padding: 64px 0;
+}
+
+/* Liste */
+.mpa-liste {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding: 48px 0 96px;
+  color: var(--brand-foret);
+}
+
+.mpa-vide {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 28px;
+  border-radius: 24px;
+  background: var(--brand-blanc);
+}
+
+.mpa-vide p {
+  margin: 0;
+}
+
+.mpa-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mpa-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--brand-blanc);
+  color: var(--brand-foret);
+  text-decoration: none;
+  transition: transform var(--duration-base, 0.25s) var(--ease-out, ease);
+}
+
+.mpa-card:hover {
+  transform: translateY(-2px);
+}
+
+.mpa-card-map {
+  display: block;
+  height: 220px;
+  padding: 14px;
+  background: #eef4ea;
+}
+
+.mpa-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 22px;
+}
+
+.mpa-card-body strong {
+  font: 700 1.5rem / 1.15 var(--font-titre);
+}
+
+.mpa-card-route {
+  color: rgb(23 65 35 / 0.7);
+  font-size: 0.875rem;
+}
+
+@media (max-width: 900px) {
+  .mpa-body {
+    grid-template-columns: 1fr;
+  }
+
+  /* Mobile : la carte reste en haut, en bandeau */
+  .mpa-stage {
+    z-index: 2;
+    top: 72px;
+    height: 34vh;
+    padding: 8px;
+    border-radius: 20px;
+  }
+
+  .mpa-step {
+    padding: 22px;
+  }
+}

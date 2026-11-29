@@ -48,6 +48,8 @@ import analyticsRoutes from './routes/analytics.js'
 import notificationRoutes from './routes/notifications.js'
 import cityRoutes from './routes/cities.js'
 import connexionRoutes from './routes/connexions.js'
+import decouverteRoutes from './routes/decouverte.js'
+import parcoursRoutes from './routes/parcours.js'
 import monitoringRoutes from './routes/monitoring.js'
 import { nosqlInjectionProtection, validateMongoIds } from './middleware/nosqlInjection.js'
 
@@ -170,6 +172,8 @@ app.use('/api/orders', orderRoutes)
 app.use('/api/countries', countryRoutes)
 app.use('/api/cities', cityRoutes)
 app.use('/api/connexions', connexionRoutes)
+app.use('/api/decouverte', decouverteRoutes)
+app.use('/api/parcours', parcoursRoutes)
 app.use('/api/reviews', reviewRoutes)
 app.use('/api/comments', commentRoutes)
 app.use('/api/community', communityRoutes)

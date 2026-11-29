@@ -1,11 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
 import { Link, useLocation, useNavigate } from 'react-router-dom'
-import { ArrowRight, Menu, Search, Settings, X } from 'lucide-react'
+import { ArrowRight, Menu, Search, Settings, Shuffle, X } from 'lucide-react'
 import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
 import { useAuthStore } from '../../stores/authStore'
 import { useSettingsStore } from '../../stores/settingsStore'
+import { surprise } from '../../utils/decouverte'
 import './Header.css'
 
 gsap.registerPlugin(useGSAP)
@@ -177,6 +178,18 @@ export const Header = ({ overlay = false }: HeaderProps) => {
     if (isSearchOpen) searchInput.current?.focus()
   }, [isSearchOpen])
 
+  // « Surprends-moi » : une découverte au hasard, d'une autre région que la dernière visitée
+  const [surprising, setSurprising] = useState(false)
+  const surprendre = async () => {
+    if (surprising) return
+    setSurprising(true)
+    try {
+      navigate(await surprise())
+    } finally {
+      setSurprising(false)
+    }
+  }
+
   const closeSearch = () => {
     setIsSearchOpen(false)
     setQuery('')
@@ -248,6 +261,16 @@ export const Header = ({ overlay = false }: HeaderProps) => {
               tabIndex={isSearchOpen ? 0 : -1}
             />
           </form>
+          <button
+            type="button"
+            className="mbn-round mbn-surprise"
+            onClick={surprendre}
+            aria-busy={surprising || undefined}
+            aria-label="Surprends-moi : une découverte au hasard"
+            title="Surprends-moi"
+          >
+            <Shuffle size={19} strokeWidth={1.8} aria-hidden="true" />
+          </button>
           {user?.role === 'admin' && (
             <Link to="/admin" className="mbn-round mbn-desktop" aria-label="Administration">
               <Settings size={20} strokeWidth={1.8} aria-hidden="true" />

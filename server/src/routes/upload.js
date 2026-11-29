@@ -1,6 +1,6 @@
 import express from 'express'
-import { upload, uploadPDF, uploadVideo, uploadDocument, uploadToCloudinary } from '../middleware/upload.js'
-import { authenticate } from '../middleware/auth.js'
+import { upload, uploadPDF, uploadVideo, uploadAudio, uploadDocument, uploadToCloudinary } from '../middleware/upload.js'
+import { authenticate, authorize } from '../middleware/auth.js'
 import { catchAsync } from '../utils/errorHandler.js'
 import { AppError } from '../utils/errorHandler.js'
 import logger from '../utils/logger.js'
@@ -105,6 +105,16 @@ router.post('/video', authenticate, uploadLimiter, uploadVideo.single('video'), 
     filename: req.file.filename,
     size: req.file.size,
   })
+}))
+
+// Audio (proverbes dits, ambiances de villes) : réservé à l'équipe, qui en vérifie les droits
+router.post('/audio', authenticate, authorize('admin'), uploadLimiter, uploadAudio.single('audio'), catchAsync(async (req, res, next) => {
+  if (!req.file) {
+    return next(new AppError('Aucun fichier uploadé', 400))
+  }
+  const audioUrl = publicUploadUrl(req, req.file.filename)
+  logger.info('Audio uploadé', { filename: req.file.filename, size: req.file.size, userId: req.user._id })
+  res.json({ url: audioUrl, filename: req.file.filename, size: req.file.size })
 }))
 
 // Route pour upload de documents

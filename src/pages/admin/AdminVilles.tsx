@@ -7,6 +7,7 @@ import { useNotifications } from '../../hooks/useNotifications'
 import { useConfirmDialog } from '../../components/UX/ConfirmDialog'
 import { allAfricanCountries } from '../../data/allAfricanCountries'
 import { CheckCircle, Edit, ImagePlus, Search, Trash2 } from 'lucide-react'
+import { AudioField, type AudioValue } from './AudioField'
 import './ProvenanceFields.css'
 
 // Fiches de villes de la carte des pays : description et photos, publiées une à une.
@@ -33,6 +34,7 @@ interface CityDoc {
   name?: string
   description?: string
   images?: CityImage[]
+  audio?: AudioValue
   published?: boolean
 }
 
@@ -42,6 +44,7 @@ interface Draft {
   name: string
   description: string
   images: CityImage[]
+  audio: AudioValue
   published: boolean
 }
 
@@ -111,6 +114,7 @@ export const AdminVilles = () => {
       // Point de départ : le texte déjà rédigé pour la carte, à reprendre
       description: doc?.description ?? city.description ?? '',
       images: doc?.images ?? [],
+      audio: doc?.audio?.url ? doc.audio : {},
       published: Boolean(doc?.published),
     })
     window.scrollTo({ top: 0, behavior: 'smooth' })
@@ -136,6 +140,10 @@ export const AdminVilles = () => {
   const save = async (event: React.FormEvent) => {
     event.preventDefault()
     if (!draft) return
+    if (draft.published && draft.audio.url && !draft.audio.credit?.trim()) {
+      showError('Indiquez le crédit de l’ambiance sonore avant de publier.')
+      return
+    }
     if (draft.published && draft.images.some((image) => !image.credit?.trim())) {
       showError('Chaque photo publiée doit avoir son crédit (auteur, licence).')
       return
@@ -146,6 +154,7 @@ export const AdminVilles = () => {
         name: draft.name.trim() && draft.name.trim() !== draft.geoName ? draft.name.trim() : '',
         description: draft.description.trim(),
         images: draft.images.filter((image) => image.url),
+        audio: draft.audio.url ? { url: draft.audio.url, credit: draft.audio.credit ?? '' } : { url: '', credit: '' },
         published: draft.published,
       })
       success(draft.published ? 'Ville publiée sur la carte' : 'Brouillon enregistré')
@@ -257,6 +266,13 @@ export const AdminVilles = () => {
                 />
               </label>
             </fieldset>
+
+            <AudioField
+              label="Ambiance sonore"
+              hint="Un son de la ville (marché, port, musique de rue…), enregistré par vous ou avec l’accord de son auteur."
+              value={draft.audio}
+              onChange={(audio) => set({ audio })}
+            />
 
             <label className="form-checkbox">
               <input type="checkbox" checked={draft.published} onChange={(e) => set({ published: e.target.checked })} />

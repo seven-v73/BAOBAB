@@ -146,7 +146,7 @@ export const MapPage = () => {
               const active = country.code === selected?.code
               return (
                 <g key={country.code} className="mbx-capital" onClick={() => select(country)}>
-                  <title>{`${country.nameFr} · ${country.capital}`}</title>
+                  <title>{`${country.nameFr} · ${country.capital}\n${getCountryDiscoveryDefault(country.code).oneSentenceSummary || country.enriched?.tagline || country.description}`}</title>
                   {active && <circle cx={x} cy={y} r={21 / scale} fill={country.enriched?.color ?? 'var(--brand-sauge)'} opacity="0.28" />}
                   {country.enriched || active ? (
                     <circle

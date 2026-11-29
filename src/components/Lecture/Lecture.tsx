@@ -14,6 +14,7 @@ import '../../pages/RecitDetail.css'
 import './Lecture.css'
 import { Provenance, ProvenanceLine } from './Provenance'
 import { Connexions } from './Connexions'
+import { noterVisite } from '../../utils/decouverte'
 import type { ProvenanceInfo } from '../../utils/provenance'
 
 // Gabarit de lecture unique du site, celui de la maquette Figma « Récit / Desktop 1440 » :
@@ -113,6 +114,11 @@ export const Lecture = ({
   children,
 }: LectureProps) => {
   const { items } = useRecits()
+  // Carnet de découvertes : pays et contenu lus
+  const placeKey = place?.codes.join(',') ?? ''
+  useEffect(() => {
+    noterVisite({ pays: placeKey ? placeKey.split(',') : [], contenu: connexionKey })
+  }, [placeKey, connexionKey])
   if (provenance && !toc.some((item) => item.id === 'sources')) toc = [...toc, { id: 'sources', label: 'Sources et mise à jour' }]
   const [activeId, setActiveId] = useState(toc[0]?.id ?? '')
 

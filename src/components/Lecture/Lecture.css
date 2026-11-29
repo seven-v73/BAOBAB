@@ -517,7 +517,7 @@
   font-size: 0.875rem !important;
 }
 
-.mrd .mrd-prov-action {
+.mrd-provenance .mrd-prov-action {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -660,4 +660,45 @@
 .mrd-cx-empty a {
   color: var(--brand-foret);
   font-weight: 600;
+}
+
+/* Proverbe dit dans sa langue, image à partager */
+.mrl-audio {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 18px 22px;
+  border-radius: 20px;
+  background: var(--brand-blanc);
+}
+
+.mrl-audio .mrd-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mrl-audio audio {
+  width: 100%;
+}
+
+.mrd-text .mrl-audio-credit {
+  margin: 0;
+  color: rgb(23 65 35 / 0.65);
+  font-size: 0.8125rem;
+}
+
+.mrd-text .mrl-share-image {
+  margin: 0;
+}
+
+.mrl-share-image a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--brand-foret);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
 }

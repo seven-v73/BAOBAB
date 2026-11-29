@@ -18,6 +18,7 @@ import {
   Layers,
   MessageSquareQuote,
   MapPin,
+  Route,
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { useAuthStore } from '../stores/authStore'
@@ -32,6 +33,7 @@ import { AdminSettings } from './admin/AdminSettings'
 import { AdminTimeline } from './admin/AdminTimeline'
 import { AdminProverbs } from './admin/AdminProverbs'
 import { AdminVilles } from './admin/AdminVilles'
+import { AdminParcours } from './admin/AdminParcours'
 import { AdminFigures } from './admin/AdminFigures'
 import { AdminCollections } from './admin/AdminCollections'
 import { AdminSources } from './admin/AdminSources'
@@ -44,7 +46,7 @@ import './AdminDashboard.css'
 // Espace d'administration au langage de la refonte : colonne vert forêt aux courbes de niveau,
 // menu groupé par domaine, pastilles « à traiter », barre de titre qui dit à quoi sert chaque section.
 
-type AdminSection = 'overview' | 'fiches' | 'countries' | 'blog' | 'users' | 'settings' | 'timeline' | 'figures' | 'proverbs' | 'villes' | 'collections' | 'sources' | 'contributions'
+type AdminSection = 'overview' | 'fiches' | 'countries' | 'blog' | 'users' | 'settings' | 'timeline' | 'figures' | 'proverbs' | 'villes' | 'parcours' | 'collections' | 'sources' | 'contributions'
 
 interface Item {
   id: AdminSection
@@ -64,6 +66,7 @@ const GROUPES: Array<{ titre?: string; items: Item[] }> = [
       { id: 'countries', label: 'Pays', icon: Globe2, aide: 'Fiches des 55 pays et territoires : repères, culture, mémoire.' },
       { id: 'timeline', label: 'Chronologie', icon: CalendarDays, aide: 'Dates de la rubrique Repères, de l’Antiquité à aujourd’hui.' },
       { id: 'figures', label: 'Personnalités', icon: UserRound, aide: 'Celles et ceux qui ont marqué l’histoire du continent.' },
+      { id: 'parcours', label: 'Parcours', icon: Route, aide: 'Récits qui voyagent de lieu en lieu sur la carte.' },
       { id: 'villes', label: 'Villes', icon: MapPin, aide: 'Description et photos des villes de la carte de chaque pays.' },
       { id: 'proverbs', label: 'Proverbes', icon: MessageSquareQuote, aide: 'Relecture, communautés d’origine, variantes et sources.' },
       { id: 'collections', label: 'Dossiers', icon: Layers, aide: 'Parcours thématiques qui relient dates, personnes et récits.' },
@@ -153,6 +156,8 @@ export const AdminDashboard = () => {
         return <AdminProverbs />
       case 'villes':
         return <AdminVilles />
+      case 'parcours':
+        return <AdminParcours />
       case 'collections':
         return <AdminCollections />
       case 'sources':

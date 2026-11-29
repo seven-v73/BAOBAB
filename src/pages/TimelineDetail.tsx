@@ -61,6 +61,37 @@ export const TimelineDetail = () => {
     }
   }, [id])
 
+  // « Pendant ce temps, ailleurs en Afrique » : dates du même siècle, dans d'autres régions
+  const [contemporains, setContemporains] = useState<Array<TimelineEvent & { ecart: number; regionLabel: string }>>([])
+  useEffect(() => {
+    if (!event) return
+    let cancelled = false
+    const annee = (d: string) => new Date(d).getUTCFullYear()
+    const ici = placeOf(findCountryCodes(event.location?.region, event.title)).region
+    timelineService
+      .getAll({ limit: 200 })
+      .then((response) => {
+        if (cancelled) return
+        const all: TimelineEvent[] = response.data?.events ?? []
+        const reference = annee(event.date)
+        setContemporains(
+          all
+            .filter((e) => e._id !== event._id && Math.abs(annee(e.date) - reference) <= 100)
+            .map((e) => {
+              const place = placeOf(findCountryCodes(e.location?.region, e.title))
+              return { ...e, ecart: Math.abs(annee(e.date) - reference), regionLabel: place.regionLabel, region: place.region }
+            })
+            .filter((e) => e.region && e.region !== ici)
+            .sort((a, b) => a.ecart - b.ecart)
+            .slice(0, 3)
+        )
+      })
+      .catch(() => undefined)
+    return () => {
+      cancelled = true
+    }
+  }, [event])
+
   // Lecture comptée dans la progression du membre
   useEffect(() => {
     if (event && isAuthenticated && id) {
@@ -100,6 +131,7 @@ export const TimelineDetail = () => {
       toc={[
         { id: 'recit', label: 'Ce qui s’est passé' },
         ...(related.length ? [{ id: 'liens', label: 'Dates liées' }] : []),
+        ...(contemporains.length ? [{ id: 'ailleurs', label: 'Pendant ce temps, ailleurs' }] : []),
       ]}
       tocLabel="Dans cette fiche"
       connexionKey={`event:${event._id}`}
@@ -154,6 +186,26 @@ export const TimelineDetail = () => {
         </section>
       )}
 
+      {contemporains.length > 0 && (
+        <section id="ailleurs">
+          <h2>Pendant ce temps, ailleurs en Afrique</h2>
+          <p>Le même siècle, d’autres régions : l’histoire du continent se lit aussi en parallèle.</p>
+          <ul className="mrl-steps">
+            {contemporains.map((item) => (
+              <li key={item._id}>
+                <Link to={lienContenu('timeline', item)} className="mrl-step">
+                  <span className="mrl-step-text">
+                    <span className="mrd-kicker">{joinMeta(formatHistoricalDate(item.date), item.regionLabel)}</span>
+                    <strong>{item.title}</strong>
+                    {item.shortDescription && <span>{item.shortDescription}</span>}
+                  </span>
+                  <ArrowRight size={18} strokeWidth={1.6} aria-hidden="true" />
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
     </Lecture>
   )
 }

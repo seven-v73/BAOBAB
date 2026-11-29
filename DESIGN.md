@@ -329,6 +329,14 @@ L'identité est **plate**. Pas d'ombres portées marquées, pas de glassmorphism
 
 **Carte d'un pays** (fiche pays, `src/components/CountryMap`) : même langage que la carte de l'Afrique (territoire forêt, courbes de niveau à 14 %, contour sauge), voisins en filigrane, capitale ambre, villes présentées à la couleur du pays, autres villes en point crème cerclé de sauge.
 
+**Découverte** (`src/components/Decouverte`, pages Jeu, Carnet, Parcours, Frise) :
+- « Surprends-moi » : bouton rond de l'en-tête (icône lecture aléatoire), mène à un contenu d'une autre région que la dernière visitée.
+- « Un jour, un lieu » (accueil) : carte blanche arrondie, liseré à la couleur de la région, ville placée sur le relief de l'Afrique (ou photo de l'équipe), proverbe du même pays en encart vert pâle.
+- « Trois façons de voyager » : trois cartes pleines (forêt, abysse, ambre avec texte forêt).
+- Parcours : la carte reste à l'écran et suit la lecture, tracé ambre pointillé, étape active à la couleur de sa région ; étapes en cartes blanches à filet gauche.
+- Frise : année en grand en forêt soulignée de la couleur de la région (jamais une couleur d'accent en texte).
+- Images de partage (1200 × 630) : fond forêt, courbes de niveau sauge, texte crème, symbole et monbaobab.com en pied.
+
 **Tags / filtres** : `--radius-pill`, fond vert pâle, texte forêt ; actif : fond forêt, texte crème.
 **Carte interactive (atlas)** : pays en sauge clair, survol/sélection forêt, frontières crème ; les accents secondaires servent à catégoriser (régions, thèmes), un par catégorie.
 

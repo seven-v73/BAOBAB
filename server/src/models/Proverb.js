@@ -92,6 +92,12 @@ const proverbSchema = new mongoose.Schema({
   revisedAt: revisedAtField,
   // Sources citées
   sources: { type: [sourceRefSchema], default: [] },
+  // Le proverbe dit dans sa langue (enregistrement d'un contributeur, droits vérifiés)
+  audio: {
+    url: { type: String, default: '', trim: true, maxlength: 600 },
+    credit: { type: String, default: '', trim: true, maxlength: 200 },
+    language: { type: String, default: '', trim: true, maxlength: 80 },
+  },
   // Communauté d'origine (peuple, groupe) qui porte ce proverbe
   community: { type: String, default: '', trim: true, maxlength: 120 },
   // Le même proverbe dans d'autres langues ou d'autres communautés

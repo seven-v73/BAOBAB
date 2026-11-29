@@ -6,6 +6,7 @@ import { Layout } from '../components/Layout/Layout'
 import { TopoField } from '../components/TopoField/TopoField'
 import { allAfricanCountries } from '../data/allAfricanCountries'
 import { AfricaRelief } from '../components/AfricaRelief/AfricaRelief'
+import { FaconsDeVoyager, LieuDuJour } from '../components/Decouverte/LieuDuJour'
 import { CAPITAL_COORDS, ENRICHED_TERRITORIES, projectOnAfrica } from '../data/africaGeo'
 import { EYE_PATH, MARK_PATH, MARK_VIEWBOX } from '../data/brandMark'
 import { FEATURED_STORIES as STORIES } from '../data/featuredStories'
@@ -230,6 +231,14 @@ export const Home = () => {
             </Link>
           </div>
         </section>
+
+        {/* 4 bis. Un jour, un lieu : une ville par jour, la même pour tout le monde */}
+        <div className="mbh-section">
+          <LieuDuJour />
+        </div>
+        <div className="mbh-section">
+          <FaconsDeVoyager />
+        </div>
 
         {/* 5. Récits */}
         <section className="mbh-section mbh-stories-section" aria-labelledby="mbh-stories">

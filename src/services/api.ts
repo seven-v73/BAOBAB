@@ -214,11 +214,29 @@ export const connexionService = {
   get: (params: { pays: string; lieu?: string; exclure?: string; limite?: number }) => api.get('/connexions', { params }),
 }
 
+// Découverte : contenus au hasard (« Surprends-moi »), images de partage
+export const decouverteService = {
+  hasard: () => api.get('/decouverte/hasard'),
+  imageProverbe: (id: string) => `/api/decouverte/partage/proverbe/${id}.png`,
+  imageVille: (pays: string, ville: string) => `/api/decouverte/partage/ville/${pays.toLowerCase()}/${ville}.png`,
+}
+
+// Parcours narratifs (lecture publique, édition par l'équipe)
+export const parcoursService = {
+  getAll: () => api.get('/parcours'),
+  get: (slug: string) => api.get(`/parcours/${slug}`),
+  getAllAdmin: () => api.get('/parcours/admin/tous'),
+  getAdmin: (id: string) => api.get(`/parcours/admin/${id}`),
+  create: (data: any) => api.post('/parcours', data),
+  update: (id: string, data: any) => api.put(`/parcours/${id}`, data),
+  remove: (id: string) => api.delete(`/parcours/${id}`),
+}
+
 // Descriptions et photos des villes de la carte d'un pays (modèle City)
 export const cityService = {
   getByCountry: (country: string) => api.get(`/cities/${country}`),
   getByCountryAdmin: (country: string) => api.get(`/cities/${country}/admin`),
-  save: (country: string, cityId: string, data: { name?: string; description?: string; images?: Array<{ url: string; caption?: string; credit?: string }>; published?: boolean }) =>
+  save: (country: string, cityId: string, data: { name?: string; description?: string; images?: Array<{ url: string; caption?: string; credit?: string }>; audio?: { url: string; credit?: string }; published?: boolean }) =>
     api.put(`/cities/${country}/${cityId}`, data),
   remove: (country: string, cityId: string) => api.delete(`/cities/${country}/${cityId}`),
 }
@@ -231,6 +249,12 @@ export const reviewService = {
 }
 
 export const uploadService = {
+  // Proverbes dits, ambiances de villes : réservé à l'équipe
+  uploadAudio: async (file: File) => {
+    const formData = new FormData()
+    formData.append('audio', file)
+    return api.post('/upload/audio', formData)
+  },
   uploadImage: async (file: File) => {
     const formData = new FormData()
     formData.append('image', file)

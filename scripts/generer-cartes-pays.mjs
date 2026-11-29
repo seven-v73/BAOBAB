@@ -312,7 +312,7 @@ for (const code of Object.keys(ISO_NUM)) {
     neighbours,
     cities: projected,
   }
-  for (const c of projected) cityIndex.push({ c: code, id: c.id, n: c.name, t: c.type, ...(c.region ? { r: c.region } : {}) })
+  for (const c of projected) cityIndex.push({ c: code, id: c.id, n: c.name, t: c.type, la: c.lat, lo: c.lon, ...(c.region ? { r: c.region } : {}), ...(c.description ? { d: c.description } : {}) })
   const file = path.join(outDir, `${code.toLowerCase()}.json`)
   fs.writeFileSync(file, JSON.stringify(data))
   summary.push(`${code} ${String(projected.length).padStart(3)} villes  ${(fs.statSync(file).size / 1024).toFixed(0).padStart(4)} Ko`)

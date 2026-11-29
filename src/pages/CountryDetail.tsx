@@ -46,6 +46,7 @@ import { FEATURED_STORIES } from '../data/featuredStories'
 import { joinMeta, listFrom, readableQuantity } from '../utils'
 import './CountryDetail.css'
 import { datingOf } from '../utils/provenance'
+import { noterVisite } from '../utils/decouverte'
 
 // Fiche pays d'après la maquette Figma « Fiche pays / Desktop 1440 », « Mobile 390 » et ses quatre onglets.
 
@@ -232,6 +233,11 @@ export const CountryDetail = () => {
       cancelled = true
     }
   }, [id])
+
+  // Carnet de découvertes : pays visité
+  useEffect(() => {
+    if (country) noterVisite({ pays: [country.id.toUpperCase()] })
+  }, [country])
 
   // Lien direct vers la carte du pays (/country/ci#carte, depuis Explorer) : on y descend une fois la fiche affichée
   useEffect(() => {

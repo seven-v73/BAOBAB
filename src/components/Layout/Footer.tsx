@@ -17,6 +17,15 @@ const COLUMNS = [
     ],
   },
   {
+    title: 'Découvrir',
+    links: [
+      { to: '/parcours', label: 'Parcours' },
+      { to: '/frise', label: 'Frise' },
+      { to: '/jeu', label: 'Devine le pays' },
+      { to: '/carnet', label: 'Mon carnet' },
+    ],
+  },
+  {
     title: 'Territoires',
     links: [
       { to: '/country/bf', label: 'Burkina Faso' },

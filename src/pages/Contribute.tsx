@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { ComponentType, FormEvent } from 'react'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link, useNavigate, useSearchParams } from 'react-router-dom'
 import { BookOpen, Landmark, MapPin, MessageSquareQuote, Mic, PencilLine, ArrowRight } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
 import { Layout } from '../components/Layout/Layout'
@@ -68,7 +68,16 @@ export const Contribute = () => {
   const [countries, setCountries] = useState<Array<{ id: string; nameFr: string }>>([])
   const [submitting, setSubmitting] = useState(false)
   const [etape, setEtape] = useState('mcf-type')
-  const [form, setForm] = useState({ type: 'proverb', content: '', country: '', language: '' })
+  // Arrivée depuis la carte d'une ville (« Votre ville raconte ») : type, pays et lieu pré-remplis
+  const [params] = useSearchParams()
+  const lieu = (params.get('lieu') || '').slice(0, 80)
+  const typeDemande = params.get('type') === 'story' ? 'family-memory' : params.get('type') || ''
+  const [form, setForm] = useState({
+    type: TYPES.some((t) => t.value === typeDemande) ? typeDemande : 'proverb',
+    content: lieu ? `${lieu} : ` : '',
+    country: '',
+    language: '',
+  })
   const [traduction, setTraduction] = useState('')
   const [origine, setOrigine] = useState('famille')
   const [precisement, setPrecisement] = useState('')
@@ -78,9 +87,15 @@ export const Contribute = () => {
       .getAll()
       .then((response) => {
         const items = response.data.countries || response.data || []
-        setCountries(Array.isArray(items) ? items : [])
+        const list = Array.isArray(items) ? items : []
+        setCountries(list)
+        const code = (params.get('pays') || '').toUpperCase()
+        const pays = list.find((country: { id?: string }) => String(country.id).toUpperCase() === code)
+        if (pays) setForm((current) => (current.country ? current : { ...current, country: pays.nameFr }))
       })
       .catch(() => setCountries([]))
+    // Lecture unique des paramètres d'arrivée
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
 
   // L'étape active suit la section visible à l'écran
@@ -131,6 +146,7 @@ export const Contribute = () => {
         country: countryId,
         language: form.language,
         sourceUrl: origine === 'lien' && precisement.trim() ? precisement.trim() : '',
+        location: lieu,
         visibility: 'public',
       })
       success('Contribution envoyée pour vérification')

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
-import { ArrowRight } from 'lucide-react'
+import { ArrowRight, Share2, Volume2 } from 'lucide-react'
 import { Lecture, LectureCard, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
 import { proverbService } from '../services/api'
 import { useSeo } from '../seo/useSeo'
@@ -9,6 +9,7 @@ import { lienContenu } from '../utils/liens'
 import { joinMeta } from '../utils'
 import { findCountryCodes, placeOf } from '../utils/afrique'
 import { natureOf, type SourceRef } from '../utils/provenance'
+import { decouverteService } from '../services/api'
 
 // Page d'un proverbe (Repères), dans le gabarit de lecture de la refonte.
 
@@ -31,6 +32,7 @@ interface Proverbe {
   variants?: Array<{ language: string; text: string; translation?: string; community?: string; country?: string }>
   revisedAt?: string | null
   createdAt?: string
+  audio?: { url?: string; credit?: string; language?: string }
 }
 
 interface ProverbeLie {
@@ -167,6 +169,24 @@ export const ProverbDetail = () => {
         </LectureCard>
       }
     >
+      {proverbe.audio?.url && (
+        <section className="mrl-audio" aria-label="Écouter le proverbe">
+          <p className="mrd-kicker">
+            <Volume2 size={16} aria-hidden="true" /> Écouter{proverbe.audio.language || proverbe.language ? ` en ${(proverbe.audio.language || proverbe.language)!.toLowerCase()}` : ''}
+          </p>
+          <audio controls preload="none" src={proverbe.audio.url}>
+            Votre navigateur ne lit pas l’audio.
+          </audio>
+          {proverbe.audio.credit && <p className="mrl-audio-credit">{proverbe.audio.credit}</p>}
+        </section>
+      )}
+
+      <p className="mrl-share-image">
+        <a href={decouverteService.imageProverbe(proverbe._id)} target="_blank" rel="noopener" download={`proverbe-${proverbe.slug || proverbe._id}.png`}>
+          <Share2 size={16} aria-hidden="true" /> Image à partager (WhatsApp, Instagram…)
+        </a>
+      </p>
+
       {proverbe.explanation && (
         <section id="sens">
           <h2>Ce qu’il veut dire</h2>

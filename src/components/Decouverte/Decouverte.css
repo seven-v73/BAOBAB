@@ -1,0 +1,610 @@
+/* Découverte : « Un jour, un lieu », jeu, carnet, frise, parcours (langage de la charte, DESIGN.md) */
+
+.mbd-kicker {
+  margin: 0;
+  color: var(--brand-sauge);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+}
+
+.mbd-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 0 26px;
+  border: 0;
+  border-radius: var(--radius-pill) !important;
+  background: var(--brand-foret) !important;
+  color: var(--brand-blanc) !important;
+  font: 600 1rem / 1 var(--font-texte);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform var(--duration-base, 0.25s) var(--ease-out, ease);
+}
+
+.mbd-btn:hover {
+  transform: translateY(-2px);
+}
+
+.mbd-btn--pale {
+  background: var(--brand-vert-pale) !important;
+  color: var(--brand-foret) !important;
+}
+
+.mbd-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--brand-foret);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.mbd-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 22px;
+}
+
+/* ---------- Un jour, un lieu ---------- */
+
+.mbd-jour {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  overflow: hidden;
+  border-radius: 28px;
+  background: var(--brand-blanc);
+  color: var(--brand-foret);
+}
+
+.mbd-jour-media {
+  position: relative;
+  min-height: 380px;
+  background: #eef4ea;
+}
+
+.mbd-jour-media::before {
+  content: '';
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 1;
+  width: 6px;
+  background: var(--mbd-region);
+}
+
+.mbd-jour-carte {
+  position: absolute;
+  inset: 8%;
+  width: 84%;
+  height: 84%;
+}
+
+.mbd-jour-media figure {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+}
+
+.mbd-jour-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mbd-jour-media figcaption {
+  position: absolute;
+  bottom: 12px;
+  left: 18px;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  background: rgb(255 255 255 / 0.9);
+  font-size: 0.75rem;
+}
+
+.mbd-jour-text {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: clamp(28px, 4vw, 56px);
+}
+
+.mbd-jour-text h2 {
+  margin: 0;
+  font: 700 clamp(2.25rem, 4vw, 3.25rem) / 1.05 var(--font-titre);
+  letter-spacing: -0.02em;
+}
+
+.mbd-place {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.mbd-place i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--mbd-region);
+}
+
+.mbd-desc {
+  margin: 0;
+  max-width: 46ch;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.mbd-proverbe {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 16px 18px;
+  border-left: 3px solid var(--mbd-region);
+  border-radius: 0 16px 16px 0;
+  background: #eef4ea;
+  color: var(--brand-foret);
+  text-decoration: none;
+}
+
+.mbd-proverbe q {
+  font: 700 1.125rem / 1.4 var(--font-titre);
+  quotes: '« ' ' »';
+}
+
+.mbd-proverbe:hover q {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .mbd-jour {
+    grid-template-columns: 1fr;
+  }
+
+  .mbd-jour-media {
+    min-height: 260px;
+  }
+}
+
+/* ---------- Pages Jouer et Carnet ---------- */
+
+.mbd-jeu,
+.mbd-carnet {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 48px 0 96px;
+  color: var(--brand-foret);
+}
+
+.mbd-jeu {
+  max-width: 760px;
+}
+
+.mbd-jeu-head h1 {
+  margin: 8px 0 10px;
+  font: 700 clamp(2.25rem, 5vw, 3.25rem) / 1.05 var(--font-titre);
+  letter-spacing: -0.02em;
+}
+
+.mbd-jeu-head p:last-child {
+  margin: 0;
+  max-width: 56ch;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.mbd-jeu-wait {
+  color: rgb(23 65 35 / 0.7);
+}
+
+.mbd-jeu-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: clamp(22px, 4vw, 40px);
+  border-top: 6px solid var(--mbd-region, var(--brand-sauge));
+  border-radius: 28px;
+  background: var(--brand-blanc);
+}
+
+.mbd-jeu-progress {
+  display: flex;
+  justify-content: space-between;
+  color: rgb(23 65 35 / 0.7);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.mbd-jeu-card h2 {
+  margin: 0;
+  font: 700 1.625rem / 1.2 var(--font-titre);
+}
+
+.mbd-jeu-prompt {
+  display: grid;
+  min-height: 200px;
+  place-items: center;
+  padding: 18px;
+  border-radius: 20px;
+  background: #eef4ea;
+}
+
+.mbd-jeu-prompt svg {
+  width: 100%;
+  max-width: 320px;
+  height: 260px;
+}
+
+.mbd-jeu-shape {
+  fill: var(--brand-foret);
+  stroke: var(--brand-sauge);
+  stroke-width: 2;
+  vector-effect: non-scaling-stroke;
+}
+
+.mbd-jeu-proverbe {
+  margin: 0;
+  font: 700 clamp(1.25rem, 3vw, 1.625rem) / 1.4 var(--font-titre);
+  text-align: center;
+}
+
+.mbd-jeu-ville {
+  margin: 0;
+  font: 700 clamp(2rem, 5vw, 3rem) / 1.1 var(--font-titre);
+}
+
+.mbd-jeu-choices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mbd-jeu-choices button {
+  display: flex;
+  width: 100%;
+  min-height: 56px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 0 20px;
+  border: 1.5px solid var(--brand-trait-fort);
+  border-radius: 16px !important;
+  background: var(--brand-blanc) !important;
+  color: var(--brand-foret) !important;
+  font: 600 1rem / 1.2 var(--font-texte);
+  text-align: left;
+  cursor: pointer;
+}
+
+.mbd-jeu-choices button:hover:not(:disabled) {
+  border-color: var(--brand-foret);
+  background: #eef4ea !important;
+}
+
+.mbd-jeu-choices button[data-state='juste'] {
+  border-color: var(--brand-foret);
+  background: var(--brand-foret) !important;
+  color: var(--brand-blanc) !important;
+}
+
+.mbd-jeu-choices button[data-state='faux'] {
+  border-color: var(--brand-terre);
+  background: rgb(217 74 58 / 0.1) !important;
+}
+
+.mbd-jeu-choices button[data-state='neutre'] {
+  opacity: 0.55;
+}
+
+.mbd-jeu-choices button:disabled {
+  cursor: default;
+}
+
+.mbd-jeu-reveal {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mbd-jeu-reveal p:not(.mbd-kicker) {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.mbd-jeu-fin h2 {
+  font-size: clamp(3rem, 8vw, 4.5rem);
+}
+
+.mbd-jeu-fin p {
+  margin: 0;
+  font-size: 1.0625rem;
+}
+
+/* Carnet */
+.mbd-carnet-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 24px;
+}
+
+.mbd-carnet-map {
+  padding: 24px;
+  border-radius: 28px;
+  background: #eef4ea;
+}
+
+.mbd-carnet-side {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 28px;
+  border-radius: 28px;
+  background: var(--brand-blanc);
+}
+
+.mbd-carnet-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin: 0;
+}
+
+.mbd-carnet-stats dt {
+  color: rgb(23 65 35 / 0.65);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mbd-carnet-stats dd {
+  margin: 4px 0 0;
+  font: 700 2.25rem / 1 var(--font-titre);
+}
+
+.mbd-carnet-stats small {
+  color: rgb(23 65 35 / 0.55);
+  font-size: 1rem;
+}
+
+.mbd-carnet-regions {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mbd-carnet-regions li {
+  display: grid;
+  grid-template-columns: 150px 1fr 50px;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.mbd-carnet-regions li span:last-child {
+  text-align: right;
+}
+
+.mbd-bar {
+  height: 8px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #eef4ea;
+}
+
+.mbd-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  background: var(--mbd-region);
+}
+
+.mbd-carnet-section h2 {
+  margin: 0 0 14px;
+  font: 700 1.5rem / 1.2 var(--font-titre);
+}
+
+.mbd-badges {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mbd-badges li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px;
+  border: 1.5px dashed var(--brand-trait-fort);
+  border-radius: 20px;
+  color: rgb(23 65 35 / 0.55);
+}
+
+.mbd-badges li[data-ok] {
+  border: 0;
+  background: var(--brand-foret);
+  color: var(--brand-blanc);
+}
+
+.mbd-badges li[data-ok] svg {
+  color: var(--brand-ambre);
+}
+
+.mbd-badges strong {
+  font: 700 1.0625rem / 1.2 var(--font-titre);
+}
+
+.mbd-badges span {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+.mbd-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mbd-chips a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-blanc);
+  color: var(--brand-foret);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.mbd-chips a i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--mbd-region, var(--brand-sauge));
+}
+
+.mbd-chips a:hover {
+  background: #eef4ea;
+}
+
+.mbd-carnet-reset button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: rgb(23 65 35 / 0.65);
+  font: inherit;
+  font-size: 0.875rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .mbd-jeu,
+  .mbd-carnet {
+    padding: 28px 0 72px;
+  }
+
+  .mbd-carnet-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mbd-jeu-choices {
+    grid-template-columns: 1fr;
+  }
+
+  .mbd-carnet-regions li {
+    grid-template-columns: 120px 1fr 44px;
+  }
+}
+
+/* ---------- Trois façons de voyager (accueil) ---------- */
+.mbd-facons h2 {
+  margin: 0 0 24px;
+  color: var(--brand-foret);
+  font: 700 clamp(2rem, 4vw, 2.75rem) / 1.1 var(--font-titre);
+  letter-spacing: -0.02em;
+}
+
+.mbd-facons ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mbd-facon {
+  position: relative;
+  display: flex;
+  height: 100%;
+  min-height: 220px;
+  flex-direction: column;
+  gap: 10px;
+  padding: 28px 28px 56px;
+  border-radius: 28px;
+  background: var(--brand-foret);
+  color: var(--brand-blanc);
+  text-decoration: none;
+  transition: transform var(--duration-base, 0.25s) var(--ease-out, ease);
+}
+
+.mbd-facon:hover {
+  transform: translateY(-3px);
+}
+
+.mbd-facon .mbd-kicker {
+  color: var(--brand-ambre);
+}
+
+.mbd-facon strong {
+  font: 700 1.5rem / 1.15 var(--font-titre);
+}
+
+.mbd-facon > span:not(.mbd-kicker) {
+  color: rgb(255 255 255 / 0.82);
+  line-height: 1.5;
+}
+
+.mbd-facon > svg {
+  position: absolute;
+  right: 26px;
+  bottom: 24px;
+}
+
+/* Une couleur secondaire par carte, en fond (jamais l'ambre en texte sur clair) */
+.mbd-facon--frise {
+  background: var(--brand-abysse);
+}
+
+.mbd-facon--jeu {
+  background: var(--brand-ambre);
+  color: var(--brand-foret);
+}
+
+.mbd-facon--jeu .mbd-kicker {
+  color: var(--brand-foret);
+}
+
+.mbd-facon--jeu > span:not(.mbd-kicker) {
+  color: var(--brand-foret);
+}
+
+.mbd-facon--frise .mbd-kicker {
+  color: var(--brand-creme);
+}
+
+@media (max-width: 900px) {
+  .mbd-facons ul {
+    grid-template-columns: 1fr;
+  }
+}

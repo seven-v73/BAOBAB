@@ -15,6 +15,11 @@ import './App.css'
 const BlogAdmin = lazy(() => import('./pages/BlogAdmin').then(module => ({ default: module.BlogAdmin })))
 const CountryDetail = lazy(() => import('./pages/CountryDetail').then(module => ({ default: module.CountryDetail })))
 const AdminDashboard = lazy(() => import('./pages/AdminDashboard').then(module => ({ default: module.AdminDashboard })))
+const Jeu = lazy(() => import('./pages/Jeu').then(module => ({ default: module.Jeu })))
+const Carnet = lazy(() => import('./pages/Carnet').then(module => ({ default: module.Carnet })))
+const ParcoursListe = lazy(() => import('./pages/Parcours').then(module => ({ default: module.ParcoursListe })))
+const ParcoursDetail = lazy(() => import('./pages/Parcours').then(module => ({ default: module.ParcoursDetail })))
+const Frise = lazy(() => import('./pages/Frise').then(module => ({ default: module.Frise })))
 const Dashboard = lazy(() => import('./pages/Dashboard').then(module => ({ default: module.Dashboard })))
 const HistoricalFigureDetail = lazy(() => import('./pages/HistoricalFigureDetail').then(module => ({ default: module.HistoricalFigureDetail })))
 const CollectionDetail = lazy(() => import('./pages/CollectionDetail').then(module => ({ default: module.CollectionDetail })))
@@ -187,6 +192,12 @@ function App() {
             </Suspense>
           }
         />
+        {/* Découverte : jeu, carnet, parcours narratifs, frise */}
+        <Route path="/jeu" element={<Suspense fallback={<LoadingFallback />}><Jeu /></Suspense>} />
+        <Route path="/carnet" element={<Suspense fallback={<LoadingFallback />}><Carnet /></Suspense>} />
+        <Route path="/parcours" element={<Suspense fallback={<LoadingFallback />}><ParcoursListe /></Suspense>} />
+        <Route path="/parcours/:slug" element={<Suspense fallback={<LoadingFallback />}><ParcoursDetail /></Suspense>} />
+        <Route path="/frise" element={<Suspense fallback={<LoadingFallback />}><Frise /></Suspense>} />
         <Route path="/blog" element={<Navigate to="/recits?type=articles" replace />} />
         <Route path="/stories" element={<Navigate to="/recits?type=histoires" replace />} />
         <Route path="/collections" element={<Navigate to="/recits?type=dossiers" replace />} />

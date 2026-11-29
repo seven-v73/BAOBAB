@@ -144,3 +144,103 @@
 .mba-prov label.mba-prov-add {
   cursor: pointer;
 }
+
+/* Enregistrements audio */
+.mba-audio {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mba-audio audio {
+  flex: 1;
+  min-width: 0;
+}
+
+.mba-audio-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 6px;
+}
+
+.mba-audio-fields input {
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid var(--brand-trait-champ);
+  border-radius: 10px;
+  font: 500 0.875rem / 1 var(--font-texte);
+}
+
+/* Parcours : étapes, liens collés depuis le site */
+.mba-etape legend {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.mba-etape-tools {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.mba-etape-tools button {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: var(--brand-vert-pale);
+  color: var(--brand-foret);
+  cursor: pointer;
+}
+
+.mba-etape-tools button:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+
+.mba-liens {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.mba-liens li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.875rem;
+}
+
+.mba-liens li span {
+  padding: 2px 8px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-vert-pale);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.mba-lien-add {
+  display: flex;
+  gap: 8px;
+}
+
+.mba-lien-add input {
+  flex: 1;
+  min-width: 0;
+  height: 38px;
+  padding: 0 10px;
+  border: 1px solid var(--brand-trait-champ);
+  border-radius: 10px;
+  font: 500 0.875rem / 1 var(--font-texte);
+}
+
+.mba-lien-add .mba-prov-add {
+  margin-top: 0;
+}

@@ -554,13 +554,18 @@ ${seeAlso(stories, s, (o) => link(`/stories/${slugOf(o)}`, o.title), 5)}`,
       aliases: aliasOf('proverbs', p),
       title: `« ${texte} »`,
       heading: `« ${texte} »`,
-      description: `${p.language ? `Proverbe ${String(p.language).toLowerCase()}` : 'Proverbe'}${p.countryName ? `, ${p.countryName}` : ''}${p.explanation ? ` : ${p.explanation}` : ''}`,
+      description: `${p.language ? `Proverbe ${String(p.language).toLowerCase()}` : 'Proverbe'}${p.community ? `, ${p.community}` : ''}${p.countryName ? `, ${p.countryName}` : ''}${p.explanation ? ` : ${p.explanation}` : ''}`,
+      // Image de partage générée (WhatsApp, Facebook lisent cette page, pas l'application)
+      image: `/api/decouverte/partage/proverbe/${p._id}.png`,
+      imageAlt: `« ${texte} »`,
       type: 'article',
-      lastmod: p.updatedAt,
+      // updatedAt bougeait à chaque visite : date de révision, sinon de mise en ligne
+      lastmod: p.revisedAt || p.createdAt,
       breadcrumbs: crumbs,
       priority: '0.5',
-      body: `<p><em>${esc([p.language, p.countryName].filter(Boolean).join(' · '))}</em></p>
+      body: `<p><em>${esc([p.language, p.community, p.countryName].filter(Boolean).join(' · '))}</em></p>
 ${p.explanation ? `<h2>Ce qu’il veut dire</h2><p>${esc(p.explanation)}</p>` : ''}
+${(p.variants || []).length ? `<h2>Ailleurs, autrement</h2>${list(p.variants, (v) => esc(`${v.language} : « ${v.text} »${v.translation ? ` (${v.translation})` : ''}${v.community ? `, ${v.community}` : ''}`))}` : ''}
 ${pays ? `<p>Pays : ${link(`/country/${pays.id.toLowerCase()}`, countryName(pays))}</p>` : ''}
 ${memePays.length ? `<h2>Autres proverbes${p.countryName ? `, ${esc(p.countryName)}` : ''}</h2>${list(memePays, (o) => link(`/proverbs/${slugOf(o)}`, o.text))}` : ''}`,
       jsonLd: {

@@ -4,7 +4,7 @@ import logger from '../utils/logger.js'
 
 const COUNTRY = /^[a-z]{2}$/i
 const CITY_ID = /^[a-z0-9-]{1,80}$/
-const PUBLIC_FIELDS = 'cityId name description images -_id'
+const PUBLIC_FIELDS = 'cityId name description images audio -_id'
 
 const countryParam = (req) => {
   const country = String(req.params.country || '')
@@ -57,6 +57,11 @@ export const upsertCity = catchAsync(async (req, res) => {
   if (typeof published === 'boolean') update.published = published
   const images = cleanImages(req.body?.images)
   if (images) update.images = images
+  const audio = req.body?.audio
+  if (audio && typeof audio === 'object') {
+    const url = typeof audio.url === 'string' && /^(https:\/\/|\/)/.test(audio.url.trim()) ? audio.url.trim() : ''
+    update.audio = { url, credit: typeof audio.credit === 'string' ? audio.credit.trim().slice(0, 200) : '' }
+  }
 
   const city = await City.findOneAndUpdate(
     { country, cityId },

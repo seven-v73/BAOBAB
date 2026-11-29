@@ -72,7 +72,9 @@ export const getContributions = catchAsync(async (req, res) => {
 })
 
 export const createContribution = catchAsync(async (req, res) => {
-  const { country, tags, ...body } = req.body
+  // La relecture appartient à l'équipe : un membre ne la renseigne pas à l'envoi
+  // eslint-disable-next-line no-unused-vars
+  const { country, tags, reviewNote, reviewedBy, reviewedAt, submittedBy, status, ...body } = req.body
   const resolvedCountry = await resolveCountry(country || body.countryName)
 
   const contribution = await Contribution.create({
