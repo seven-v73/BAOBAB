@@ -104,9 +104,12 @@ step "8. Vérifications"
 check() { # libellé, commande
   if eval "$2"; then echo "OK  $1"; else warn "$1 : échec"; return 1; fi
 }
-check "API via https://monbaobab.com" "curl -fsS --max-time 10 https://monbaobab.com/api/health | grep -q OK"
-check "nouvelle version en ligne (Récits dans le sitemap)" "curl -fsS --max-time 10 https://monbaobab.com/sitemap.xml | grep -q /recits"
-check "page d'accueil" "curl -fsS --max-time 10 https://monbaobab.com/ | grep -q /assets/index-"
+# grep -c lit toute la réponse : avec grep -q, grep s'arrête au premier résultat, curl écrit dans
+# un tuyau fermé (« curl: (23) Failure writing output ») et pipefail fait échouer la vérification
+# alors que la page est bonne (cas du sitemap devenu long, le 2026-11-29).
+check "API via https://monbaobab.com" "curl -fsS --max-time 10 https://monbaobab.com/api/health | grep -c OK >/dev/null"
+check "nouvelle version en ligne (Récits dans le sitemap)" "curl -fsS --max-time 10 https://monbaobab.com/sitemap.xml | grep -c /recits >/dev/null"
+check "page d'accueil" "curl -fsS --max-time 10 https://monbaobab.com/ | grep -c /assets/index- >/dev/null"
 for page in /recits /reperes /country/sn /login; do
   check "$page" "[ \"\$(curl -s -o /dev/null -w '%{http_code}' --max-time 10 https://monbaobab.com$page)\" = 200 ]"
 done
