@@ -20,6 +20,14 @@ GIT=(sudo -u www -H git -C "$APP")
 
 [ "$(id -u)" -eq 0 ] || { echo "Lancez ce script avec sudo."; exit 1; }
 
+# Git et le build tournent en www : le dépôt doit lui appartenir (sinon « dubious ownership »)
+if [ "$(stat -c %U "$APP/.git")" != "www" ]; then
+  echo "Le dossier $APP appartient à $(stat -c %U "$APP/.git"), pas à www : git et le build ne peuvent pas tourner."
+  echo "Rendez-le à www puis relancez :"
+  echo "  sudo chown -R www:www $APP && sudo bash $0"
+  exit 1
+fi
+
 step() { printf '\n\033[1;32m== %s\033[0m\n' "$*"; }
 warn() { printf '\033[1;33m/!\\ %s\033[0m\n' "$*"; }
 
