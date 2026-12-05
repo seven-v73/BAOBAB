@@ -1,5 +1,5 @@
-import { useCallback, useEffect, useMemo, useState } from 'react'
-import { AlertTriangle, ArrowUpRight, CheckCircle2, Eye, RotateCcw, Search, ShieldAlert, XCircle } from 'lucide-react'
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import { AlertTriangle, ArrowUpRight, CheckCircle2, ChevronLeft, ChevronRight, Eye, RotateCcw, Search, ShieldAlert, XCircle } from 'lucide-react'
 import { ficheService } from '../../services/api'
 import { useNotifications } from '../../hooks/useNotifications'
 import { Dropdown } from '../../components/UX/Dropdown'
@@ -125,6 +125,10 @@ export const AdminFiches = () => {
   const [ouverte, setOuverte] = useState<Fiche | null>(null)
   const [note, setNote] = useState('')
   const [enCours, setEnCours] = useState(false)
+  // Relecture en série : après une décision, la fiche suivante de la liste s'ouvre directement
+  const [enchainer, setEnchainer] = useState(() => localStorage.getItem('mb:admin:fiches:enchainer') !== 'non')
+  const dialogRef = useRef<HTMLElement | null>(null)
+  const retourFocus = useRef<HTMLElement | null>(null)
 
   const paysOptions = useMemo(
     () => Object.keys(stats?.pays || {}).map((code) => `${countryNameOf(code) || code} (${code})`).sort((a, b) => a.localeCompare(b, 'fr')),
@@ -161,6 +165,7 @@ export const AdminFiches = () => {
 
   const ouvrir = async (fiche: Fiche) => {
     setNote('')
+    if (!ouverte) retourFocus.current = document.activeElement as HTMLElement | null
     try {
       const { data } = await ficheService.getById(fiche.ficheId)
       setOuverte(data)
@@ -169,13 +174,46 @@ export const AdminFiches = () => {
     }
   }
 
+  const fermer = useCallback(() => {
+    setOuverte(null)
+    // La ligne d'origine a pu quitter la liste (fiche décidée) : on revient alors en tête de liste
+    const cible = retourFocus.current?.isConnected ? retourFocus.current : document.querySelector<HTMLElement>('.maf-ligne')
+    window.setTimeout(() => cible?.focus(), 0)
+  }, [])
+
+  const details = ouverte
+    ? DETAILS.map(([cle, libelle]) => [cle, libelle, afficher(ouverte.contenu?.[cle])] as const).filter(([, , valeur]) => valeur)
+    : []
+  const indexOuverte = ouverte ? fiches.findIndex((f) => f.ficheId === ouverte.ficheId) : -1
+  const precedente = indexOuverte > 0 ? fiches[indexOuverte - 1] : undefined
+  const suivante = indexOuverte >= 0 ? fiches[indexOuverte + 1] : undefined
+
+  // Focus dans la fenêtre à chaque fiche ouverte ; Échap ferme
+  const ficheOuverteId = ouverte?.ficheId
+  useEffect(() => {
+    if (!ficheOuverteId) return
+    dialogRef.current?.focus()
+    dialogRef.current?.scrollTo?.({ top: 0 })
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') fermer()
+    }
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [ficheOuverteId, fermer])
+
+  const basculerEnchainer = (valeur: boolean) => {
+    setEnchainer(valeur)
+    localStorage.setItem('mb:admin:fiches:enchainer', valeur ? 'oui' : 'non')
+  }
+
   const decider = async (nouveau: string) => {
     if (!ouverte) return
     setEnCours(true)
     try {
       await ficheService.setStatut(ouverte.ficheId, nouveau, note)
       success(`« ${ouverte.titre} » : ${STATUT_LABELS[nouveau].toLowerCase()}.`)
-      setOuverte(null)
+      if (enchainer && suivante) ouvrir(suivante)
+      else fermer()
       charger()
       ficheService.getStats().then(({ data }) => setStats(data)).catch(() => undefined)
     } catch (err) {
@@ -311,8 +349,19 @@ export const AdminFiches = () => {
       )}
 
       {ouverte && (
-        <div className="maf-voile" role="dialog" aria-modal="true" aria-label={ouverte.titre} onClick={() => setOuverte(null)}>
-          <article className="maf-fiche" onClick={(event) => event.stopPropagation()}>
+        <div className="maf-voile" onClick={fermer}>
+          <article ref={dialogRef} tabIndex={-1} className="maf-fiche" role="dialog" aria-modal="true" aria-label={ouverte.titre} onClick={(event) => event.stopPropagation()}>
+            <div className="maf-nav">
+              <button type="button" className="btn btn-ghost btn-small" disabled={!precedente} onClick={() => precedente && ouvrir(precedente)}>
+                <ChevronLeft size={16} aria-hidden="true" /> Précédente
+              </button>
+              <span>
+                {indexOuverte >= 0 ? `${(page - 1) * 30 + indexOuverte + 1} sur ${total}` : ''}
+              </span>
+              <button type="button" className="btn btn-ghost btn-small" disabled={!suivante} onClick={() => suivante && ouvrir(suivante)}>
+                Suivante <ChevronRight size={16} aria-hidden="true" />
+              </button>
+            </div>
             <p className="maf-kicker">
               {TYPE_LABELS[ouverte.type] || ouverte.type} · {countryNameOf(ouverte.pays) || ouverte.pays} · {ouverte.ficheId}
             </p>
@@ -327,17 +376,16 @@ export const AdminFiches = () => {
               </p>
             )}
             <p className="maf-description">{ouverte.description}</p>
-            <dl className="maf-details">
-              {DETAILS.map(([cle, libelle]) => {
-                const valeur = afficher(ouverte.contenu?.[cle])
-                return valeur ? (
+            {details.length > 0 && (
+              <dl className="maf-details">
+                {details.map(([cle, libelle, valeur]) => (
                   <div key={cle}>
                     <dt>{libelle}</dt>
                     <dd>{valeur}</dd>
                   </div>
-                ) : null
-              })}
-            </dl>
+                ))}
+              </dl>
+            )}
             <h4>Sources</h4>
             <ol className="maf-sources-liste">
               {ouverte.sources.map((source) => (
@@ -373,10 +421,13 @@ export const AdminFiches = () => {
                   <RotateCcw size={16} aria-hidden="true" /> Remettre en revue
                 </button>
               )}
-              <button type="button" className="btn btn-ghost" onClick={() => setOuverte(null)}>
+              <button type="button" className="btn btn-ghost" onClick={fermer}>
                 Fermer
               </button>
             </div>
+            <label className="maf-case maf-enchainer">
+              <input type="checkbox" checked={enchainer} onChange={(event) => basculerEnchainer(event.target.checked)} /> Ouvrir la fiche suivante après chaque décision
+            </label>
           </article>
         </div>
       )}
