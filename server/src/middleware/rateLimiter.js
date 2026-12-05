@@ -25,15 +25,11 @@ export const apiLimiter = rateLimit({
       retryAfter: '15 minutes'
     })
   },
-  // En développement, ignorer les erreurs de connexion
-  skip: (req) => {
-    // En développement, ignorer le rate limiting pour certaines routes
-    if (env.NODE_ENV === 'development') {
-      // Ignorer pour les routes de santé et de statut
-      return req.path === '/api/health' || req.path === '/api/status'
-    }
-    return false
-  }
+  // La route de santé ne compte jamais : elle ne lit pas la base, et la vérification du déploiement
+  // (lancée depuis le serveur, donc avec l'IP du serveur) ne doit pas échouer parce que d'autres
+  // requêtes de cette IP ont rempli le quota (retour arrière à tort le 2026-12-05).
+  // Monté sur « /api/ », req.path vaut « /health » : on teste l'URL d'origine.
+  skip: (req) => /^\/api\/(?:health|status)\/?(?:\?|$)/.test(req.originalUrl)
 })
 
 // Rate limiting strict pour l'authentification (protection contre brute force)
