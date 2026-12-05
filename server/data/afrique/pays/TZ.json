@@ -1,0 +1,3602 @@
+{
+  "code": "TZ",
+  "nom": "Tanzanie",
+  "region": "est",
+  "wikidata": "Q924",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République unie de Tanzanie",
+    "capitale": "Dodoma",
+    "langues_officielles": [
+      "swahili",
+      "anglais"
+    ],
+    "langues_nationales": [
+      "swahili"
+    ],
+    "population": {
+      "valeur": 70545865,
+      "annee": 2025,
+      "source": "S13"
+    },
+    "superficie_km2": 947303,
+    "monnaie": "Shilling tanzanien (TZS)",
+    "resume": "La Tanzanie est un pays d'Afrique de l'Est, bordé par l'océan Indien, dont la capitale est Dodoma, tandis que Dar es Salaam reste le grand pôle commercial. Elle est née en 1964 de l'union du Tanganyika, devenu indépendant en 1961, et de Zanzibar, indépendant en 1963. Le pays réunit une grande diversité de communautés, avec environ 125 groupes ethniques selon Wikipédia, et plus de cent langues parlées, le swahili et l'anglais servant de langues de communication. Son sol conserve certaines des plus anciennes traces de l'évolution humaine, à Olduvai et à Laetoli, et sa côte porte les vestiges de grands ports swahilis comme Kilwa et Zanzibar. Sept biens figurent sur la Liste du patrimoine mondial, et la musique singeli a été inscrite en 2026 sur la Liste représentative du patrimoine culturel immatériel.",
+    "sources": [
+      "S1",
+      "S9",
+      "S12",
+      "S13",
+      "S14",
+      "S16",
+      "S17"
+    ],
+    "note_superficie": "947 303 km² d'après le profil BBC ; la Banque mondiale indique 945 500 km² pour 2024 (S14), et Wikipédia fr 945 087 km². Population : estimation 2025 de la Banque mondiale ; la graine Wikidata donnait 61 741 120 (2022)."
+  },
+  "langues": [
+    {
+      "id": "TZ-langue-swahili",
+      "nom": "Swahili",
+      "description": "Le swahili est une langue bantoue de la côte est-africaine, devenue langue de communication entre les nombreuses communautés du pays. Il est la langue nationale de la Tanzanie, et il y a plus de locuteurs de swahili que d'anglais dans le pays. La politique linguistique de 1984 en fait la langue de la vie sociale et politique et de l'enseignement primaire. Glottolog le classe parmi les langues non menacées.",
+      "nom_local": "Kiswahili",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "swah1253",
+      "statut_linguistique": [
+        "nationale",
+        "officielle",
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S18",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "tout le pays",
+        "Zanzibar",
+        "côte"
+      ],
+      "wikidata": "Q7838"
+    },
+    {
+      "id": "TZ-langue-sukuma",
+      "nom": "Sukuma",
+      "description": "Le sukuma est une langue bantoue parlée dans le nord-ouest du pays, autour du lac Victoria. Wikipédia, qui reprend les données d'Ethnologue, indique environ 8,13 millions de locuteurs en 2016, ce qui en fait la plus parlée des langues maternelles du pays. Glottolog ne la classe pas parmi les langues menacées.",
+      "nom_local": "Kisukuma",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "suku1261",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S19"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "Mwanza",
+        "Shinyanga"
+      ],
+      "locuteurs": {
+        "valeur": 8130000,
+        "annee": 2016,
+        "source": "S15"
+      },
+      "wikidata": "Q2638144"
+    },
+    {
+      "id": "TZ-langue-gogo",
+      "nom": "Gogo",
+      "description": "Le gogo est une langue bantoue du centre de la Tanzanie. Wikipédia, d'après Ethnologue, lui donne environ 1,08 million de locuteurs en 2009. Glottolog la considère comme non menacée.",
+      "nom_local": "Cigogo",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "gogo1263",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "Dodoma"
+      ],
+      "locuteurs": {
+        "valeur": 1080000,
+        "annee": 2009,
+        "source": "S15"
+      },
+      "wikidata": "Q3272630"
+    },
+    {
+      "id": "TZ-langue-nyakyusa",
+      "nom": "Nyakyusa-Ngonde",
+      "description": "Le nyakyusa-ngonde est une langue bantoue du sud-ouest de la Tanzanie. Glottolog la classe parmi les langues non menacées. Elle figure dans la liste des langues majeures du pays établie par Wikipédia.",
+      "nom_local": "Kinyakyusa",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "nyak1260",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "wikidata": "Q3272620"
+    },
+    {
+      "id": "TZ-langue-haya",
+      "nom": "Haya",
+      "description": "Le haya est une langue bantoue parlée à l'ouest du lac Victoria. Wikipédia indique environ 1,94 million de locuteurs en 2016, d'après Ethnologue. Glottolog ne la considère pas comme menacée.",
+      "nom_local": "Ruhaya",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "haya1250",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "Kagera"
+      ],
+      "locuteurs": {
+        "valeur": 1940000,
+        "annee": 2016,
+        "source": "S15"
+      },
+      "wikidata": "Q35756"
+    },
+    {
+      "id": "TZ-langue-makonde",
+      "nom": "Makonde",
+      "description": "Le makonde est la langue des Makonde, établis de part et d'autre du fleuve Ruvuma, dans le sud de la Tanzanie et le nord du Mozambique. Wikipédia lui attribue environ 1,47 million de locuteurs en 2016. Glottolog la classe parmi les langues non menacées.",
+      "nom_local": "Chimakonde",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "mako1251",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S23",
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "sud (Mtwara, Ruvuma)"
+      ],
+      "locuteurs": {
+        "valeur": 1470000,
+        "annee": 2016,
+        "source": "S15"
+      },
+      "wikidata": "Q35172"
+    },
+    {
+      "id": "TZ-langue-nyamwezi",
+      "nom": "Nyamwezi",
+      "description": "Le nyamwezi est une langue bantoue du centre-ouest de la Tanzanie. Wikipédia donne environ 1,47 million de locuteurs en 2016. Glottolog ne la classe pas parmi les langues menacées.",
+      "nom_local": "Kinyamwezi",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "nyam1276",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S24"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "Tabora"
+      ],
+      "locuteurs": {
+        "valeur": 1470000,
+        "annee": 2016,
+        "source": "S15"
+      },
+      "wikidata": "Q4121131"
+    },
+    {
+      "id": "TZ-langue-hehe",
+      "nom": "Hehe",
+      "description": "Le hehe est une langue bantoue des hautes terres du sud, dans la région d'Iringa, où régnait le chef Mkwawa. Wikipédia indique environ 1,21 million de locuteurs en 2016. Glottolog la classe comme menacée.",
+      "nom_local": "Kihehe",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "hehe1240",
+      "statut_linguistique": [
+        "régionale",
+        "menacée"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S25",
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "Iringa"
+      ],
+      "locuteurs": {
+        "valeur": 1210000,
+        "annee": 2016,
+        "source": "S15"
+      },
+      "wikidata": "Q3129390"
+    },
+    {
+      "id": "TZ-langue-iraqw",
+      "nom": "Iraqw",
+      "description": "L'iraqw est une langue couchitique du nord du pays, rattachée à la famille afro-asiatique. Wikipédia la range parmi les langues des minorités de Tanzanie, avec le burunge, l'alagwa et le gorowa. Glottolog la classe parmi les langues non menacées.",
+      "nom_local": "Iraqw",
+      "famille": "Afro-asiatique (couchitique)",
+      "glottocode": "iraq1241",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "nord"
+      ],
+      "wikidata": "Q33595"
+    },
+    {
+      "id": "TZ-langue-hadza",
+      "nom": "Hadza",
+      "description": "Le hadza est la langue des Hadzabe, chasseurs-cueilleurs du bassin du lac Eyasi. Elle comporte des consonnes à clic, mais elle est aujourd'hui considérée comme une langue isolée, sans parenté démontrée avec une autre langue. Wikipédia rapporte que l'UNESCO la juge vulnérable, car les enfants l'apprennent mais l'usage reste limité à certains domaines ; Glottolog signale un état de transmission « en recul » (shifting).",
+      "nom_local": "Hazane",
+      "famille": "isolat (possible)",
+      "glottocode": "hadz1240",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S27",
+        "S74"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "Arusha (lac Eyasi)"
+      ],
+      "wikidata": "Q33411"
+    },
+    {
+      "id": "TZ-langue-sandawe",
+      "nom": "Sandawe",
+      "description": "Le sandawe est une langue à clics parlée dans le centre du pays. Wikipédia la présente comme peut-être apparentée aux langues khoe de Botswana et de Namibie, ou comme isolat possible. Glottolog la classe parmi les langues menacées.",
+      "nom_local": "Sandawe",
+      "famille": "khoisan (classement incertain)",
+      "glottocode": "sand1273",
+      "statut_linguistique": [
+        "minoritaire",
+        "menacée"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S16",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "wikidata": "Q34016"
+    },
+    {
+      "id": "TZ-langue-maasai",
+      "nom": "Maasai",
+      "description": "Le maa est la langue des Maasaï, pasteurs semi-nomades installés au nord de la Tanzanie et au Kenya. Elle relève du groupe nilotique de la famille nilo-saharienne. Wikipédia indique environ 682 000 locuteurs en Tanzanie en 2016. Glottolog la classe parmi les langues non menacées.",
+      "nom_local": "Maa",
+      "famille": "Nilo-saharien (nilotique)",
+      "glottocode": "masa1300",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S29",
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "Arusha",
+        "Ngorongoro"
+      ],
+      "locuteurs": {
+        "valeur": 682000,
+        "annee": 2016,
+        "source": "S15"
+      },
+      "wikidata": "Q35787"
+    },
+    {
+      "id": "TZ-langue-chagga",
+      "nom": "Machame (groupe chagga)",
+      "description": "Le machame est une variété bantoue du groupe chagga, parlée sur les pentes du Kilimandjaro. Wikipédia classe le chagga parmi les langues majeures du pays. Glottolog décrit le machame comme non menacé.",
+      "nom_local": "Kimachame",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "mach1266",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15",
+        "S30"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog (S18-S30) ; QID Wikidata désigne bien la langue ; locuteurs conformes à S15."
+      },
+      "regions": [
+        "Kilimandjaro"
+      ],
+      "wikidata": "Q12952751"
+    }
+  ],
+  "peuples": [
+    {
+      "id": "TZ-peuple-sukuma",
+      "nom": "Sukuma (Basukuma)",
+      "description": "Les Sukuma sont un peuple bantou de la région des Grands Lacs, installé au sud et à l'est du lac Victoria. Wikipédia les présente comme le premier groupe du pays, avec environ 10 millions de personnes selon une estimation, soit 16 % de la population ; la page Démographie confirme qu'ils comptent plus d'un million de membres. Leur médecine traditionnelle s'appuie sur les plantes et sur les animaux.",
+      "langues": [
+        "sukuma"
+      ],
+      "regions": [
+        "Mwanza",
+        "Shinyanga"
+      ],
+      "sources": [
+        "S72",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia (S72/S16) : premier groupe du pays, ~10 millions, 16 %."
+      },
+      "activites": [
+        "élevage",
+        "agriculture"
+      ],
+      "pays_partages": [
+        "UG"
+      ]
+    },
+    {
+      "id": "TZ-peuple-chagga",
+      "nom": "Chagga (Wachagga)",
+      "description": "Les Chagga forment un peuple bantou des pentes du Kilimandjaro, dans les régions de Kilimandjaro et d'Arusha. Ils comptent parmi les groupes de plus d'un million de personnes et ont vécu historiquement dans des États chagga indépendants. La montagne était aussi une étape des réseaux de commerce reliant l'intérieur à la côte. Lucy Lameck, première ministre de la Tanzanie, était issue de parents chagga.",
+      "langues": [
+        "chagga",
+        "machame"
+      ],
+      "regions": [
+        "Kilimandjaro",
+        "Arusha"
+      ],
+      "sources": [
+        "S73",
+        "S16",
+        "S61"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source non-Wikipédia ouverte pour ce peuple."
+      }
+    },
+    {
+      "id": "TZ-peuple-maasai",
+      "nom": "Maasaï",
+      "description": "Les Maasaï sont des pasteurs semi-nomades du nord de la Tanzanie. Dans l'aire de conservation de Ngorongoro, créée en 1959, la faune sauvage cohabite avec leur élevage traditionnel du bétail, selon l'UNESCO. Leur langue est le maa.",
+      "langues": [
+        "maasai"
+      ],
+      "regions": [
+        "Ngorongoro",
+        "Arusha"
+      ],
+      "sources": [
+        "S4",
+        "S15"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le statut des populations dans l'aire de Ngorongoro est un sujet de débat public non traité ici ; à documenter avec les positions des parties."
+      },
+      "activites": [
+        "pastoralisme"
+      ],
+      "pays_partages": [
+        "KE"
+      ]
+    },
+    {
+      "id": "TZ-peuple-hadzabe",
+      "nom": "Hadzabe (Hadza)",
+      "description": "Les Hadzabe sont un peuple de chasseurs-cueilleurs établi autour du lac Eyasi, dans le centre de la vallée du Rift. Wikipédia estime qu'ils étaient entre 1 200 et 1 300 en 2015, dont environ un tiers seulement vit exclusivement de la cueillette et de la chasse. Leurs camps réunissent 20 à 30 personnes, dans une organisation égalitaire. Leur langue, le hadza, est une langue isolée.",
+      "langues": [
+        "hadza",
+        "swahili"
+      ],
+      "regions": [
+        "Arusha (district de Karatu)",
+        "lac Eyasi"
+      ],
+      "sources": [
+        "S74",
+        "S27"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S74 : 1 200-1 300 personnes, lac Eyasi."
+      },
+      "organisation": "Camps d'environ 20 à 30 personnes, structure égalitaire et non hiérarchique (Wikipédia).",
+      "activites": [
+        "chasse",
+        "cueillette"
+      ]
+    },
+    {
+      "id": "TZ-peuple-makonde",
+      "nom": "Makonde",
+      "description": "Les Makonde vivent de part et d'autre du fleuve Ruvuma, dans le sud de la Tanzanie et le nord du Mozambique. Ils sont connus pour leurs sculptures sur bois, boîtes ornementales, objets rituels et masques. Le Metropolitan Museum conserve notamment un tambour makonde de Tanzanie datant du milieu du XXe siècle.",
+      "langues": [
+        "makonde"
+      ],
+      "regions": [
+        "Mtwara",
+        "Ruvuma"
+      ],
+      "sources": [
+        "S67",
+        "S23",
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "activites": [
+        "sculpture sur bois"
+      ],
+      "pays_partages": [
+        "MZ"
+      ]
+    },
+    {
+      "id": "TZ-peuple-swahili",
+      "nom": "Swahilis (Waswahili)",
+      "description": "Les communautés swahilies ont fondé, le long de la côte, des cités marchandes comme Kilwa, Songo Mnara ou Zanzibar. Selon l'UNESCO, la ville de pierre de Zanzibar est née du métissage d'éléments africains, arabes, indiens et européens sur plus d'un millénaire. Ces sociétés ont développé la poésie, le taarab et une architecture reconnaissable à ses portes sculptées.",
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "côte",
+        "Zanzibar",
+        "Pemba"
+      ],
+      "sources": [
+        "S3",
+        "S8",
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le terme « swahili » recouvre des communautés diverses (Wahadimu, Watumbatu, etc.) : à nuancer avec un spécialiste."
+      },
+      "pays_partages": [
+        "KE"
+      ]
+    },
+    {
+      "id": "TZ-peuple-nyamwezi",
+      "nom": "Nyamwezi",
+      "description": "Les Nyamwezi, peuple bantou de l'ouest de la Tanzanie, ont compté parmi les groupes de plus d'un million de personnes. Au XIXe siècle, le roi Mirambo a bâti un vaste État dans l'actuelle région de Tabora. Ses caravanes reliaient la région des Grands Lacs à la côte.",
+      "langues": [
+        "nyamwezi"
+      ],
+      "regions": [
+        "Tabora"
+      ],
+      "sources": [
+        "S16",
+        "S59",
+        "S24"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source non-Wikipédia ouverte pour ce peuple."
+      }
+    },
+    {
+      "id": "TZ-peuple-hehe",
+      "nom": "Hehe (Wahehe)",
+      "description": "Les Hehe vivent dans la région d'Iringa, au sud-ouest du pays. Leur chef Mkwawa, installé à Kalenga, s'est opposé à la colonisation allemande jusqu'en 1898. Son crâne, restitué en 1954, est exposé au musée de Kalenga.",
+      "langues": [
+        "hehe"
+      ],
+      "regions": [
+        "Iringa (Kalenga)"
+      ],
+      "sources": [
+        "S52",
+        "S39",
+        "S25"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "sensible": true,
+      "note_sensibilite": "Évoque des restes humains et une mémoire de résistance : validation par la communauté hehe nécessaire."
+    },
+    {
+      "id": "TZ-peuple-zaramo",
+      "nom": "Zaramo",
+      "description": "Les Zaramo sont un peuple de la côte, autour de Dar es Salaam. Wikipédia rapporte que le genre musical singeli est né chez les Zaramo, dans le quartier de Tandale. Le Metropolitan Museum conserve des figures et sièges attribués aux Zaramo ou aux Kwere.",
+      "langues": [
+        "zaramo"
+      ],
+      "regions": [
+        "Dar es Salaam",
+        "Pwani"
+      ],
+      "sources": [
+        "S65",
+        "S45",
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source non-Wikipédia limitée aux objets de musée ; origine du singeli rapportée par Wikipédia."
+      }
+    },
+    {
+      "id": "TZ-peuple-haya",
+      "nom": "Haya (Bahaya)",
+      "description": "Les Haya sont un peuple bantou installé à l'ouest du lac Victoria. Wikipédia les compte parmi les groupes de plus d'un million de personnes. Leur langue, le haya, comptait environ 1,94 million de locuteurs en 2016.",
+      "langues": [
+        "haya"
+      ],
+      "regions": [
+        "Kagera"
+      ],
+      "sources": [
+        "S16",
+        "S15",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source non-Wikipédia pour la description du peuple ; région à confirmer."
+      }
+    }
+  ],
+  "sites": [
+    {
+      "id": "TZ-site-kilimandjaro",
+      "nom": "Parc national du Kilimandjaro",
+      "description": "Le Kilimandjaro, qui culmine à 5 895 m, est le point le plus élevé d'Afrique. Ce massif volcanique isolé domine la savane environnante, sa cime est enneigée et une forêt de montagne l'entoure. Le parc, d'environ 75 575 ha, a été créé en 1973 et agrandi en 2005 pour inclure toute la forêt de montagne ; il a été inscrit en 1987 au titre du critère (vii).",
+      "type": "patrimoine_mondial",
+      "sources": [
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Identifiant et année d'inscription (403, 1987) confirmés par la page UNESCO de l'État partie (S9) et la fiche du bien ; QID Wikidata correct."
+      },
+      "unesco_id": "403",
+      "inscription": 1987,
+      "coordonnees": {
+        "lat": -3.066666666,
+        "lng": 37.366666666
+      },
+      "regions": [
+        "Kilimandjaro"
+      ],
+      "wikidata": "Q756790"
+    },
+    {
+      "id": "TZ-site-stone-town",
+      "nom": "Ville de pierre de Zanzibar (Stone Town)",
+      "description": "Stone Town est un exemple remarquable des villes marchandes côtières swahilies d'Afrique de l'Est. Son tissu urbain et son paysage sont restés presque intacts, avec de nombreux beaux édifices qui reflètent une culture mêlant éléments africains, arabes, indiens et européens depuis plus d'un millénaire. L'UNESCO souligne aussi son importance dans l'histoire de l'abolition de l'esclavage, Zanzibar ayant été un grand port de la traite avant d'être un lieu d'action de ses opposants.",
+      "type": "patrimoine_mondial",
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Identifiant et année d'inscription (173, 2000) confirmés par la page UNESCO de l'État partie (S9) et la fiche du bien ; QID Wikidata correct."
+      },
+      "sensible": true,
+      "note_sensibilite": "L'histoire de la traite est un sujet sensible ; présentation à valider avec des historiens zanzibarites.",
+      "unesco_id": "173",
+      "inscription": 2000,
+      "coordonnees": {
+        "lat": -6.164944444,
+        "lng": 39.198788888
+      },
+      "regions": [
+        "Zanzibar (Unguja)"
+      ],
+      "wikidata": "Q844417"
+    },
+    {
+      "id": "TZ-site-ngorongoro",
+      "nom": "Aire de conservation de Ngorongoro",
+      "description": "Créée en 1959 comme zone à usages multiples, l'aire de conservation associe faune sauvage et pasteurs maasaï semi-nomades qui élèvent leur bétail. Elle comprend le cratère du Ngorongoro, la plus grande caldeira du monde, et accueille chaque année la migration de gnous, zèbres et gazelles vers les plaines du nord. Les fouilles y ont livré une très longue séquence de l'évolution humaine, dont des empreintes de pas de 3,6 millions d'années.",
+      "type": "patrimoine_mondial",
+      "sources": [
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Identifiant et année d'inscription (39, 1979) confirmés par la page UNESCO de l'État partie (S9) et la fiche du bien ; QID Wikidata correct."
+      },
+      "unesco_id": "39",
+      "inscription": 1979,
+      "coordonnees": {
+        "lat": -3.21,
+        "lng": 35.46
+      },
+      "regions": [
+        "Arusha (Ngorongoro)"
+      ],
+      "wikidata": "Q1217726"
+    },
+    {
+      "id": "TZ-site-kondoa",
+      "nom": "Sites d'art rupestre de Kondoa",
+      "description": "Sur les pentes orientales de l'escarpement masaï, au bord du Grand Rift, plus de 150 abris sous roche portent des peintures réalisées depuis au moins deux millénaires. Ces images témoignent du passage de sociétés de chasseurs-cueilleurs à des sociétés d'agro-pasteurs et des croyances de chacune. Certains abris restent liés à des pratiques rituelles des habitants voisins, notamment pour invoquer la pluie, la divination et la guérison.",
+      "type": "patrimoine_mondial",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Identifiant et année d'inscription (1183, 2006) confirmés par la page UNESCO de l'État partie (S9) et la fiche du bien ; QID Wikidata correct."
+      },
+      "sensible": true,
+      "note_sensibilite": "Certains abris sont encore utilisés pour des rites : accès, photographie et description à valider avec les communautés locales.",
+      "unesco_id": "1183",
+      "inscription": 2006,
+      "coordonnees": {
+        "lat": -4.72444,
+        "lng": 35.83389
+      },
+      "regions": [
+        "Dodoma (Kondoa)"
+      ],
+      "wikidata": "Q1404282"
+    },
+    {
+      "id": "TZ-site-selous",
+      "nom": "Réserve de gibier de Selous",
+      "description": "Cette vaste réserve de 50 000 km², peu touchée par l'activité humaine, abrite éléphants, rhinocéros noirs, guépards, girafes, hippopotames et crocodiles. Sa végétation va des fourrés denses aux prairies boisées ouvertes. Elle est inscrite depuis 1982 au titre des critères (ix) et (x).",
+      "type": "patrimoine_mondial",
+      "sources": [
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Identifiant et année d'inscription (199, 1982) confirmés par la page UNESCO de l'État partie (S9) et la fiche du bien ; QID Wikidata correct."
+      },
+      "unesco_id": "199",
+      "inscription": 1982,
+      "coordonnees": {
+        "lat": -9,
+        "lng": 37.4
+      },
+      "regions": [
+        "sud-est"
+      ],
+      "wikidata": "Q2268839"
+    },
+    {
+      "id": "TZ-site-serengeti",
+      "nom": "Parc national du Serengeti",
+      "description": "Les vastes plaines du Serengeti couvrent 1,5 million d'hectares de savane. La migration annuelle de grands troupeaux d'herbivores (gnous, gazelles, zèbres), suivis de leurs prédateurs, vers des points d'eau permanents est l'un des phénomènes naturels les plus impressionnants du monde. L'inscription date de 1981, et non de 1960 comme l'indiquait la graine.",
+      "type": "patrimoine_mondial",
+      "sources": [
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Identifiant et année d'inscription (156, 1981) confirmés par la page UNESCO de l'État partie (S9) et la fiche du bien ; QID Wikidata correct."
+      },
+      "unesco_id": "156",
+      "inscription": 1981,
+      "coordonnees": {
+        "lat": -2.4,
+        "lng": 34.6
+      },
+      "regions": [
+        "Mara",
+        "Simiyu",
+        "Arusha"
+      ],
+      "wikidata": "Q11812902"
+    },
+    {
+      "id": "TZ-site-kilwa",
+      "nom": "Ruines de Kilwa Kisiwani et de Songo Mnara",
+      "description": "Sur deux petites îles proches de la côte, à environ 300 km au sud de Dar es Salaam, subsistent les vestiges de deux ports swahilis. Kilwa Kisiwani a été occupée du IXe au XIXe siècle, avec un apogée aux XIIIe et XIVe siècles ; Songo Mnara était une autre ville marchande. Leur prospérité venait du commerce maritime de l'océan Indien, où l'or et l'ivoire de l'intérieur s'échangeaient contre argent, parfums, faïences de Perse et porcelaines de Chine. Kilwa a frappé sa propre monnaie du XIe au XIVe siècle, et l'arrivée des Portugais au XVIe siècle a marqué le déclin des deux îles.",
+      "type": "patrimoine_mondial",
+      "sources": [
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Identifiant et année d'inscription (144, 1981) confirmés par la page UNESCO de l'État partie (S9) et la fiche du bien ; QID Wikidata correct."
+      },
+      "unesco_id": "144",
+      "inscription": 1981,
+      "coordonnees": {
+        "lat": -8.95777778,
+        "lng": 39.52277778
+      },
+      "regions": [
+        "Lindi (Kilwa)"
+      ],
+      "periode": "IXe-XIXe siècle",
+      "wikidata": "Q15726282"
+    },
+    {
+      "id": "TZ-site-olduvai",
+      "nom": "Gorge d'Olduvai",
+      "description": "Cette gorge de la vallée du Grand Rift, longue d'environ 48 km, se trouve dans l'aire de conservation de Ngorongoro. Ses couches ont fourni des données essentielles sur l'évolution humaine : selon Wikipédia, Homo habilis y vivait il y a environ 1,9 million d'années, suivi de Paranthropus boisei puis d'Homo erectus. Elle est proche de Laetoli, autre site majeur des premières occupations humaines.",
+      "type": "site_archeologique",
+      "sources": [
+        "S79",
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées non renseignées faute de source ouverte. Les datations proviennent de Wikipédia."
+      },
+      "regions": [
+        "Arusha (Ngorongoro)"
+      ],
+      "periode": "il y a 1,9 million d'années et après"
+    },
+    {
+      "id": "TZ-site-bagamoyo",
+      "nom": "Bagamoyo et ruines de Kaole",
+      "description": "Bagamoyo est une ville côtière historique, à environ 75 km au nord de Dar es Salaam, prolongeant le plus ancien établissement swahili de Kaole, fondé vers 800. Les ruines de Kaole comprennent deux mosquées et trente tombes du XIIIe siècle. La ville a prospéré aux XVIIIe et XIXe siècles comme étape du commerce caravanier et de la traite, et son nom signifie en swahili « dépose ton fardeau ».",
+      "type": "ville_historique",
+      "sources": [
+        "S75",
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Faits issus de Wikipédia ; l'UNESCO (S10) confirme Bagamoyo comme point de départ de la route caravanière."
+      },
+      "sensible": true,
+      "note_sensibilite": "La traite est un sujet sensible ; formulation à valider.",
+      "regions": [
+        "Pwani (Bagamoyo)"
+      ],
+      "periode": "VIIIe siècle - XIXe siècle"
+    },
+    {
+      "id": "TZ-site-route-esclaves-ivoire",
+      "nom": "Route centrale des esclaves et de l'ivoire (Ujiji - Bagamoyo)",
+      "description": "Cette route de caravanes, longue de plus de 1 200 km, reliait Ujiji, sur le lac Tanganyika, à Bagamoyo sur la côte. Elle était empruntée par les marchands d'esclaves et d'ivoire, et beaucoup d'experts la voient comme la principale des trois routes documentées en Afrique de l'Est. Elle figure depuis 2006 sur la liste indicative de la Tanzanie, avec l'objectif de protéger les vestiges, de documenter les mémoires et de développer la recherche.",
+      "type": "liste_indicative",
+      "sources": [
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La liste indicative donne Bagamoyo S 6°26' E 38°54' et Ujiji S 4°54' E 29°40' ; aucune coordonnée unique retenue."
+      },
+      "sensible": true,
+      "note_sensibilite": "Lieu de mémoire de la traite et de l'esclavage : formulation à valider.",
+      "regions": [
+        "Kigoma (Ujiji)",
+        "Tabora",
+        "Pwani (Bagamoyo)"
+      ],
+      "periode": "XIXe siècle"
+    },
+    {
+      "id": "TZ-site-tendaguru",
+      "nom": "Site paléontologique de Tendaguru",
+      "description": "Situé à environ 60 km de l'océan Indien, dans la région de Lindi, ce site a été découvert en 1908 par l'ingénieur allemand Bernard Wilhelm Sattler. Des expéditions allemandes y ont mis au jour, de 1909 à 1913, des dinosaures du Jurassique supérieur, dont le célèbre Giraffatitan brancai. La Tanzanie l'a proposé en 2022 sur sa liste indicative.",
+      "type": "liste_indicative",
+      "sources": [
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative UNESCO (S11) : site de Lindi, Giraffatitan brancai, fossiles au musée de Berlin, confirmés."
+      },
+      "regions": [
+        "Lindi"
+      ],
+      "periode": "Jurassique supérieur"
+    },
+    {
+      "id": "TZ-site-maison-des-merveilles",
+      "nom": "Maison des Merveilles (Beit al-Ajaib), Stone Town",
+      "description": "Achevé en 1883, ce palais de cérémonie a été construit pour Barghash bin Said, deuxième sultan de Zanzibar. Il aurait été le premier bâtiment de Zanzibar à recevoir l'électricité et le premier d'Afrique de l'Est à avoir un ascenseur. C'est le plus grand et le plus haut édifice de Stone Town.",
+      "type": "monument",
+      "sources": [
+        "S76",
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Achèvement en 1883 pour Barghash bin Said confirmé par S76."
+      },
+      "regions": [
+        "Zanzibar (Stone Town)"
+      ],
+      "periode": "1883"
+    },
+    {
+      "id": "TZ-site-musee-national",
+      "nom": "Musée national de Tanzanie (Dar es Salaam)",
+      "description": "Le Musée national de Tanzanie est un ensemble de musées dont le noyau est le musée de Dar es Salaam, fondé en 1934. Il comprend aussi le Village Museum, musée de plein air ouvert en 1967 et présentant des habitations traditionnelles de seize groupes ethniques. Il rassemble encore le musée de la Déclaration d'Arusha, le musée Mwalimu Julius K. Nyerere à Butiama et le musée du Maji Maji à Songea.",
+      "type": "musee",
+      "sources": [
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule ; site officiel non accessible depuis le serveur."
+      },
+      "regions": [
+        "Dar es Salaam",
+        "Arusha",
+        "Butiama",
+        "Songea"
+      ]
+    },
+    {
+      "id": "TZ-site-musee-mkwawa",
+      "nom": "Musée mémorial de Mkwawa, Kalenga",
+      "description": "Ce musée de Kalenga, dans la région hehe d'Iringa, conserve le crâne du chef Mkwawa, restitué à sa famille en 1954. Il est présenté sur un socle sous vitrine. Le musée rappelle la résistance des Hehe à la colonisation allemande.",
+      "type": "musee",
+      "sources": [
+        "S39",
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Nom officiel du musée tiré de Wikipédia (S52)."
+      },
+      "sensible": true,
+      "note_sensibilite": "Restes humains d'un chef de résistance : toute présentation doit être validée par la communauté hehe et l'institution.",
+      "regions": [
+        "Iringa (Kalenga)"
+      ]
+    },
+    {
+      "id": "TZ-site-ujiji",
+      "nom": "Ujiji",
+      "description": "Ujiji, sur le lac Tanganyika, est la plus ancienne ville de l'ouest de la Tanzanie, d'abord établissement swahili puis poste de commerce arabe. C'est là que Stanley a retrouvé Livingstone le 10 novembre 1871. Le site est un monument historique national et une extrémité de la route caravanière vers Bagamoyo.",
+      "type": "lieu_de_memoire",
+      "sources": [
+        "S78",
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source principale Wikipédia."
+      },
+      "regions": [
+        "Kigoma"
+      ]
+    }
+  ],
+  "traditions": [
+    {
+      "id": "TZ-tradition-singeli",
+      "nom": "Musique singeli",
+      "description": "Le singeli est un genre né au milieu des années 2000 à Tandale, quartier de Dar es Salaam, dans la communauté zaramo. Un MC y déclame, souvent à 200 ou 300 pulsations par minute, sur des rythmes rapides inspirés du taarab, pendant que des femmes dansent. Il a gagné tout le pays depuis la fin des années 2010. La Tanzanie l'a fait inscrire en 2026 sur la Liste représentative du patrimoine culturel immatériel de l'humanité.",
+      "categorie": "musique",
+      "sources": [
+        "S1",
+        "S65"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2026 sur la Liste représentative confirmée par la page UNESCO ICH (S1) ; origine Zaramo / Tandale confirmée par S65."
+      },
+      "nom_local": "Singeli",
+      "communautes": [
+        "Zaramo",
+        "jeunesse urbaine de Dar es Salaam"
+      ],
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "Dar es Salaam"
+      ],
+      "periode": "depuis les années 2000",
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": null,
+        "annee": 2026,
+        "url": "https://ich.unesco.org/en/state/united-republic-of-tanzania-TZ"
+      },
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-taarab",
+      "nom": "Taarab",
+      "description": "Le taarab est un genre musical de la côte swahilie, porté par des poèmes swahilis chantés sur un rythme soutenu, avec un ensemble d'instruments. Il a été influencé par les traditions des Grands Lacs, d'Afrique du Nord, du Moyen-Orient et d'Inde. Il devient populaire en 1928 avec la première vedette du genre, Siti binti Saad, et reste important à Zanzibar et à Tanga.",
+      "categorie": "musique",
+      "sources": [
+        "S66",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "Taarab",
+      "communautes": [
+        "communautés swahilies"
+      ],
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "Zanzibar",
+        "Tanga"
+      ],
+      "periode": "depuis le XXe siècle",
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-mapiko",
+      "nom": "Sculpture et masques makonde (mapiko)",
+      "description": "Les Makonde sculptent le bois de njala pour fabriquer boîtes, pipes, objets rituels et masques. Les masques lipiko, ou mapiko, accompagnaient des danses lors de rites de passage et représentaient des esprits, des ancêtres ou des personnages réels ou idéalisés. Après la colonisation, des masques adaptés au goût des acheteurs européens ont aussi été produits.",
+      "categorie": "artisanat",
+      "sources": [
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule ; la ligne Tanzanie/Mozambique du peuple est partagée."
+      },
+      "sensible": true,
+      "note_sensibilite": "Masques liés à des rites de passage : validation par la communauté makonde nécessaire.",
+      "communautes": [
+        "Makonde"
+      ],
+      "langues": [
+        "makonde"
+      ],
+      "regions": [
+        "Mtwara",
+        "Ruvuma"
+      ],
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-kanga",
+      "nom": "Kanga, pagne à messages",
+      "description": "La kanga est un tissu de coton imprimé porté surtout par les femmes en Afrique de l'Est, avec une bordure, une partie centrale et une inscription en swahili. Cette inscription, souvent un proverbe, une devinette ou une formule poétique, est ce qui donne son nom et son sens à chaque modèle. Les kangas sont nées sur la côte est-africaine au milieu du XIXe siècle et accompagnent la naissance, la puberté, le mariage et le deuil.",
+      "categorie": "textile",
+      "sources": [
+        "S33",
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le Metropolitan Museum conserve des kangas commémoratives tanzaniennes (1960-1975 et 1974)."
+      },
+      "nom_local": "Kanga",
+      "communautes": [
+        "communautés swahilies de la côte"
+      ],
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "Zanzibar",
+        "côte"
+      ],
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-bongo-flava",
+      "nom": "Bongo Flava",
+      "description": "Le bongo flava est un style de musique tanzanienne né dans les années 1990, d'abord comme dérivé du hip-hop américain et de styles tanzaniens comme le taarab et le dansi. Les paroles sont en swahili ou en anglais. Le mot « bongo » désignait à l'origine Dar es Salaam, ville où il faut de la ruse et de l'intelligence pour survivre.",
+      "categorie": "musique",
+      "sources": [
+        "S69"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule."
+      },
+      "communautes": [
+        "jeunesse urbaine"
+      ],
+      "langues": [
+        "swahili",
+        "anglais"
+      ],
+      "regions": [
+        "Dar es Salaam"
+      ],
+      "periode": "depuis les années 1990",
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-sauti-za-busara",
+      "nom": "Festival Sauti za Busara",
+      "description": "Sauti za Busara, « sons de sagesse » en swahili, est un festival de musiques africaines organisé chaque année en février à Zanzibar. Il est centré sur l'ancien fort de Stone Town. Des événements parallèles, dont une parade de carnaval beni, se déroulent aussi dans la ville.",
+      "categorie": "fete",
+      "sources": [
+        "S68"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia (article court) ; à compléter avec le site du festival."
+      },
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "Zanzibar"
+      ],
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-mwaka-kogwa",
+      "nom": "Mwaka Kogwa (nouvel an shirazi), Makunduchi",
+      "description": "À Makunduchi, dans le sud de Zanzibar, le Mwaka Kogwa célèbre le nouvel an de tradition shirazie et swahilie, en juillet ou août. On y livre un combat rituel, puis on brûle une case et on lit les prévisions de l'année d'après la direction de la fumée. À l'origine, la fête devait obtenir la protection des esprits pour la prospérité de la communauté.",
+      "categorie": "fete",
+      "sources": [
+        "S70"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Makunduchi, juillet/août, héritage shirazi et swahili, combat rituel confirmés par S70."
+      },
+      "sensible": true,
+      "note_sensibilite": "Rituel de protection par les esprits : description à valider avec la communauté.",
+      "communautes": [
+        "Wahadimu",
+        "communautés shirazies"
+      ],
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "Zanzibar (Makunduchi)"
+      ],
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-cuisine",
+      "nom": "Cuisine tanzanienne : ugali, pilau, nyama choma",
+      "description": "Sur le continent, la cuisine tanzanienne repose notamment sur le riz (wali), la bouillie de maïs (ugali), le poisson, les brochettes mishkaki et la viande grillée nyama choma. Le pilau, riz épicé, et le biryani rappellent les échanges de la côte. Au petit déjeuner, on mange des beignets maandazi, du chapati et du thé, et les régions n'ont pas toutes les mêmes plats.",
+      "categorie": "cuisine",
+      "sources": [
+        "S71"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule ; régions précises à documenter."
+      },
+      "langues": [
+        "swahili"
+      ],
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-pastoralisme-maasai",
+      "nom": "Pastoralisme maasaï à Ngorongoro",
+      "description": "Dans l'aire de conservation de Ngorongoro, des pasteurs maasaï semi-nomades pratiquent le pâturage traditionnel de leur bétail à côté de la faune sauvage. L'UNESCO décrit cette cohabitation comme un usage multiple des terres, établi en 1959. La présence humaine dans l'aire reste débattue ; ce point n'est pas traité ici.",
+      "categorie": "savoir",
+      "sources": [
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les débats actuels sur l'aire de conservation ne sont pas documentés ici."
+      },
+      "communautes": [
+        "Maasaï"
+      ],
+      "langues": [
+        "maasai"
+      ],
+      "regions": [
+        "Ngorongoro"
+      ],
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-rites-art-rupestre",
+      "nom": "Pratiques rituelles liées à l'art rupestre de Kondoa",
+      "description": "Certains abris peints de Kondoa restent considérés par les habitants voisins comme des lieux liés au rituel. L'UNESCO cite l'invocation de la pluie, la divination et la guérison. Ces pratiques maintiennent un lien culturel avec les sociétés qui ont réalisé les peintures.",
+      "categorie": "rite",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Communautés exactes non nommées par la source consultée."
+      },
+      "sensible": true,
+      "note_sensibilite": "Pratiques rituelles ; ne pas décrire les gestes ni localiser précisément les abris sans l'accord des communautés.",
+      "regions": [
+        "Dodoma (Kondoa)"
+      ],
+      "unesco": null,
+      "transmission": "vivante"
+    },
+    {
+      "id": "TZ-tradition-architecture-swahilie",
+      "nom": "Architecture swahilie et portes sculptées de Zanzibar",
+      "description": "Les villes marchandes swahilies, de Zanzibar à Kilwa, ont une architecture née de siècles d'échanges avec l'Arabie, l'Inde et l'Europe. À Stone Town, la maison swahilie s'accompagne de portes de bois sculptées. Le Metropolitan Museum conserve une porte sculptée swahilie de la seconde moitié du XIXe siècle, en bois et laiton, venue de Tanzanie.",
+      "categorie": "architecture",
+      "sources": [
+        "S3",
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La fragilité de la transmission est une hypothèse de travail à confirmer."
+      },
+      "communautes": [
+        "communautés swahilies"
+      ],
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "Zanzibar",
+        "Kilwa"
+      ],
+      "unesco": null,
+      "transmission": "fragile"
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "TZ-personne-nyerere",
+      "nom": "Julius Kambarage Nyerere",
+      "description": "Julius Nyerere, né à Butiama dans une famille de chef zanaki, a étudié à Makerere puis à Édimbourg avant de devenir enseignant. Il a cofondé la TANU en 1954, mené le Tanganyika à l'indépendance en 1961 et dirigé la Tanzanie comme président de 1964 à 1985. La Déclaration d'Arusha de 1967 a lancé une politique de socialisme et d'autosuffisance.",
+      "wikidata": "Q186525",
+      "sources": [
+        "S49",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (naissance 13 avril 1922 à Butiama, décès 14 octobre 1999) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1922-04-13",
+        "lieu": "Butiama"
+      },
+      "deces": {
+        "date": "1999-10-14"
+      },
+      "roles": [
+        "président",
+        "militant anticolonial",
+        "théoricien politique"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle"
+    },
+    {
+      "id": "TZ-personne-gurnah",
+      "nom": "Abdulrazak Gurnah",
+      "description": "Abdulrazak Gurnah est un romancier né à Zanzibar, qui a quitté l'île dans les années 1960, à l'époque de la révolution, pour s'installer au Royaume-Uni. Son œuvre dépeint une Afrique de l'Est aux cultures multiples, et traite du colonialisme et du sort des réfugiés. Il a reçu le prix Nobel de littérature en 2021.",
+      "wikidata": "Q317877",
+      "sources": [
+        "S36",
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (naissance 20 décembre 1948 à Zanzibar) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1948-12-20",
+        "lieu": "Zanzibar"
+      },
+      "roles": [
+        "romancier",
+        "universitaire"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècle"
+    },
+    {
+      "id": "TZ-personne-bibi-titi",
+      "nom": "Bibi Titi Mohammed",
+      "description": "Bibi Titi Mohammed est née en 1926 à Dar es Salaam. Entrée en politique en 1955, elle fut la première femme membre de la TANU et recruta plusieurs milliers de femmes pour le parti. Elle fut aussi l'une des fondatrices de l'Organisation panafricaine des femmes en 1962 ; l'Union africaine la désigne comme « mère de la nation ».",
+      "wikidata": "Q467426",
+      "sources": [
+        "S37",
+        "S51"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (naissance juin 1926 à Dar es Salaam, décès 5 novembre 2000) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1926-06",
+        "lieu": "Dar es Salaam"
+      },
+      "deces": {
+        "date": "2000-11-05"
+      },
+      "roles": [
+        "militante de l'indépendance",
+        "responsable politique"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle"
+    },
+    {
+      "id": "TZ-personne-mkwawa",
+      "nom": "Mkwawa (Mkwavinyika Munyigumba Mwamuyinga)",
+      "description": "Mkwawa, chef des Hehe, régnait depuis Kalenga, dans la région d'Iringa. Il s'est opposé à la colonisation allemande pendant plusieurs années et aurait préféré mourir de sa propre arme plutôt que de se rendre. Les récits rapportent qu'il est mort en juillet 1898 et que sa tête a été emportée en Allemagne, avant la restitution de son crâne en 1954.",
+      "wikidata": "Q705592",
+      "sources": [
+        "S39",
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (c. 1855 - 19 juillet 1898) ; QID Wikidata correct."
+      },
+      "sensible": true,
+      "note_sensibilite": "Évoque des restes humains ; formulation à valider avec la communauté hehe.",
+      "naissance": {
+        "date": "1855"
+      },
+      "deces": {
+        "date": "1898-07-19"
+      },
+      "roles": [
+        "chef hehe",
+        "résistant"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XIXe siècle"
+    },
+    {
+      "id": "TZ-personne-abushiri",
+      "nom": "Abushiri ibn Salim al-Harthi",
+      "description": "Abushiri, riche marchand né vers 1840 d'ascendance omanaise et oromo, a mené la révolte de 1888-1889 contre la Compagnie allemande d'Afrique orientale sur la côte. Il a réuni des marchands arabes et des communautés africaines de la côte. La BBC situe cette révolte parmi les grands épisodes de la période coloniale, et les troupes allemandes l'ont écrasée.",
+      "wikidata": "Q569690",
+      "sources": [
+        "S12",
+        "S53"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (c. 1840 - 15 décembre 1889) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1840"
+      },
+      "deces": {
+        "date": "1889-12-15"
+      },
+      "roles": [
+        "chef de révolte",
+        "marchand"
+      ],
+      "domaines": [
+        "résistance"
+      ],
+      "epoque": "XIXe siècle"
+    },
+    {
+      "id": "TZ-personne-kinjeketile",
+      "nom": "Kinjeketile Ngwale",
+      "description": "Kinjeketile Ngwale était un médium spirituel, considéré comme l'un des meneurs de la révolte Maji Maji de 1904-1905 contre la domination allemande. La BBC rattache ce soulèvement à la politique coloniale qui forçait les populations à cultiver du coton. Il est mort le 4 août 1905.",
+      "wikidata": "Q876815",
+      "sources": [
+        "S12",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (décès 4 août 1905) ; QID Wikidata correct."
+      },
+      "sensible": true,
+      "note_sensibilite": "Figure spirituelle d'un soulèvement réprimé massivement.",
+      "naissance": null,
+      "deces": {
+        "date": "1905-08-04"
+      },
+      "roles": [
+        "médium spirituel",
+        "chef de révolte"
+      ],
+      "domaines": [
+        "résistance",
+        "religion"
+      ],
+      "epoque": "XIXe-XXe siècle"
+    },
+    {
+      "id": "TZ-personne-bi-kidude",
+      "nom": "Bi Kidude (Fatuma binti Baraka)",
+      "description": "Bi Kidude, de son vrai nom Fatuma binti Baraka, est une chanteuse et percussionniste de Zanzibar, dite « reine du taarab et de la musique unyago ». Née dans le village de Kitumba, elle a mêlé traditions africaines et arabes ; son âge exact est inconnu et elle est morte à plus de cent ans. Sa vie a inspiré un documentaire primé, « As Old As My Tongue ».",
+      "wikidata": "Q1775226",
+      "sources": [
+        "S55",
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (c. 1910 à Kitumba - 17 avril 2013) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1910",
+        "lieu": "Kitumba (Unguja Sud)"
+      },
+      "deces": {
+        "date": "2013-04-17"
+      },
+      "roles": [
+        "chanteuse",
+        "percussionniste"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle"
+    },
+    {
+      "id": "TZ-personne-siti-binti-saad",
+      "nom": "Siti binti Saad",
+      "description": "Siti binti Saad, chanteuse de taarab née vers 1880 à Zanzibar, est une figure marquante de la musique swahilie du XXe siècle. Entre 1928 et 1930, elle a enregistré environ une centaine de chansons sur disques, éditées à Bombay pour l'Afrique de l'Est ; près de 72 000 exemplaires ont été vendus dès 1931. Elle est morte en 1950.",
+      "wikidata": "Q1775216",
+      "sources": [
+        "S41",
+        "S56"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (c. 1880 Zanzibar - août 1950) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1880",
+        "lieu": "Zanzibar"
+      },
+      "deces": {
+        "date": "1950-08"
+      },
+      "roles": [
+        "chanteuse"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe siècle"
+    },
+    {
+      "id": "TZ-personne-samia",
+      "nom": "Samia Suluhu Hassan",
+      "description": "Samia Suluhu Hassan, née en 1960, est originaire de Zanzibar. Ministre à Zanzibar de 2000 à 2010, puis députée, elle est devenue en 2015 la première femme vice-présidente de la Tanzanie. Elle a accédé à la présidence le 19 mars 2021, après la mort de John Magufuli, comme première femme à ce poste.",
+      "wikidata": "Q16193885",
+      "sources": [
+        "S57",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (27 janvier 1960, Zanzibar) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1960-01-27",
+        "lieu": "Zanzibar"
+      },
+      "roles": [
+        "présidente",
+        "responsable politique"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXIe siècle"
+    },
+    {
+      "id": "TZ-personne-shaaban-robert",
+      "nom": "Shaaban Robert",
+      "description": "Shaaban Robert, né dans la région de Tanga, est un poète, romancier et essayiste de langue swahilie, souvent présenté comme l'un des plus grands écrivains swahilis. Né d'un père yao et d'une mère digo, il a étudié à Dar es Salaam de 1922 à 1926. Parmi ses livres figure Kusadikika, récit d'un pays imaginaire.",
+      "wikidata": "Q45236",
+      "sources": [
+        "S58",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (1er janvier 1909 région de Tanga - 20 juin 1962) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1909-01-01",
+        "lieu": "région de Tanga"
+      },
+      "deces": {
+        "date": "1962-06-20"
+      },
+      "roles": [
+        "poète",
+        "écrivain",
+        "essayiste"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe siècle"
+    },
+    {
+      "id": "TZ-personne-mirambo",
+      "nom": "Mirambo",
+      "description": "Mirambo, roi nyamwezi (ntemi) de 1860 à 1884, a bâti le plus vaste État d'Afrique de l'Est au XIXe siècle, dans l'actuel district d'Urambo. Fils d'un petit chef et marchand de caravanes, il s'est doté d'armes et d'armées grâce au commerce. Sa capitale était Iselemagazi.",
+      "wikidata": "Q1392361",
+      "sources": [
+        "S59"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (c. 1840-1884) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1840"
+      },
+      "deces": {
+        "date": "1884"
+      },
+      "roles": [
+        "roi",
+        "marchand"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe siècle"
+    },
+    {
+      "id": "TZ-personne-bayi",
+      "nom": "Filbert Bayi",
+      "description": "Filbert Bayi, né en 1953 près de Karatu, est un coureur de demi-fond. En 1974, aux Jeux du Commonwealth de Christchurch, il a battu le record du monde du 1 500 m en 3 min 32 s 2, en menant la course du début à la fin.",
+      "wikidata": "Q470595",
+      "sources": [
+        "S40",
+        "S60"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Naissance 1953 à Karatu et record de 1974 (3:32,16, ratifié 3:32,2) confirmés par S60 ; la date précise du 2 février et la durée du record « jusqu'en 1979 » ne figurent dans aucune source citée : retirées de la description."
+      },
+      "naissance": {
+        "date": "1953",
+        "lieu": "Karatu"
+      },
+      "roles": [
+        "athlète"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXe siècle"
+    },
+    {
+      "id": "TZ-personne-lameck",
+      "nom": "Lucy Lameck",
+      "description": "Lucy Lameck, née en 1934 de parents chagga près du Kilimandjaro, fut la première femme à occuper un poste de ministre en Tanzanie. Infirmière de formation, elle a étudié à Ruskin College à Oxford grâce à une bourse. Elle est entrée à l'Assemblée nationale en 1960 et y a siégé jusqu'à sa mort en 1993, à l'exception de 1975-1980.",
+      "wikidata": "Q42753123",
+      "sources": [
+        "S61"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (1934 près du Kilimandjaro - 21 mars 1993) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1934",
+        "lieu": "près du Kilimandjaro"
+      },
+      "deces": {
+        "date": "1993-03-21"
+      },
+      "roles": [
+        "ministre",
+        "députée"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle"
+    },
+    {
+      "id": "TZ-personne-mongella",
+      "nom": "Gertrude Mongella",
+      "description": "Gertrude Mongella, née en 1945 sur l'île d'Ukerewe, a dirigé la quatrième Conférence mondiale sur les femmes à Beijing en 1995 comme secrétaire générale. À la clôture, elle a déclaré : « Une révolution a commencé. Il n'y a pas de retour en arrière. » Elle a ensuite présidé le Parlement panafricain.",
+      "wikidata": "Q455223",
+      "sources": [
+        "S35",
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (13 septembre 1945, Ukerewe) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1945-09-13",
+        "lieu": "île d'Ukerewe"
+      },
+      "roles": [
+        "diplomate",
+        "responsable politique"
+      ],
+      "domaines": [
+        "politique",
+        "droits des femmes"
+      ],
+      "epoque": "XXe-XXIe siècle"
+    },
+    {
+      "id": "TZ-personne-migiro",
+      "nom": "Asha-Rose Migiro",
+      "description": "Asha-Rose Migiro, née à Songea en 1956, a enseigné le droit à l'université de Dar es Salaam avant d'entrer au gouvernement. Elle a été ministre des Affaires étrangères en 2006-2007, première femme tanzanienne à ce poste, puis vice-secrétaire générale des Nations unies de 2007 à 2012.",
+      "wikidata": "Q461710",
+      "sources": [
+        "S34",
+        "S63"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (9 juillet 1956, Songea) ; QID Wikidata correct."
+      },
+      "naissance": {
+        "date": "1956-07-09",
+        "lieu": "Songea"
+      },
+      "roles": [
+        "juriste",
+        "diplomate"
+      ],
+      "domaines": [
+        "politique",
+        "droit"
+      ],
+      "epoque": "XXe-XXIe siècle"
+    },
+    {
+      "id": "TZ-personne-karume",
+      "nom": "Abeid Amani Karume",
+      "description": "Abeid Karume est devenu en 1964 le premier président de Zanzibar, après le renversement du dernier sultan. Trois mois plus tard, Zanzibar s'unissait au Tanganyika et il devenait vice-président de la Tanzanie. Il a été assassiné le 7 avril 1972.",
+      "wikidata": "Q318310",
+      "sources": [
+        "S64",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dates et lieux confirmés par la source Wikipédia citée (4 août 1905 - 7 avril 1972) ; QID Wikidata correct."
+      },
+      "sensible": true,
+      "note_sensibilite": "Figure d'un épisode violent et disputé (révolution de 1964) : présentation neutre à valider.",
+      "naissance": {
+        "date": "1905-08-04"
+      },
+      "deces": {
+        "date": "1972-04-07"
+      },
+      "roles": [
+        "président de Zanzibar",
+        "vice-président"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle"
+    }
+  ],
+  "evenements": [
+    {
+      "id": "TZ-evenement-migrations-2000-av",
+      "titre": "Vagues de migration vers la région",
+      "description": "La BBC situe à partir d'environ 2000 av. J.-C. l'arrivée de vagues de migration venant du nord et de l'ouest dans la région. Elle rappelle aussi que la Tanzanie est l'un des plus anciens territoires habités en continu, avec des restes de fossiles humains à Olduvai.",
+      "date": "-001999-01-01",
+      "date_affichee": "vers 2000 av. J.-C.",
+      "precision": "siecle",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date imprécise (« 2000 av. J.-C. et après »)."
+      }
+    },
+    {
+      "id": "TZ-evenement-commerce-ocean-indien",
+      "titre": "Arrivée de marchands du golfe Persique et d'Inde sur la côte",
+      "description": "Selon la BBC, des marchands venus du golfe Persique et d'Inde atteignent la côte est-africaine vers les VIIIe-IXe siècles et y apportent l'islam.",
+      "date": "0800-01-01",
+      "date_affichee": "VIIIe-IXe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chronologie rapportée par un profil de presse, à confirmer par des sources historiques."
+      },
+      "acteurs": [
+        "marchands du golfe Persique",
+        "marchands indiens"
+      ]
+    },
+    {
+      "id": "TZ-evenement-kilwa-apogee",
+      "titre": "Apogée de Kilwa Kisiwani",
+      "description": "Kilwa Kisiwani, occupée du IXe au XIXe siècle, connaît son plus grand éclat aux XIIIe et XIVe siècles. Ses marchands contrôlent le commerce de l'or et de l'ivoire contre les produits d'Arabie, d'Inde, de Perse et de Chine.",
+      "date": "1200-01-01",
+      "date_affichee": "XIIIe-XIVe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Apogée XIIIe-XIVe siècle confirmé par S8."
+      },
+      "regions": [
+        "Lindi (Kilwa)"
+      ]
+    },
+    {
+      "id": "TZ-evenement-ibn-battuta-kilwa",
+      "titre": "Escale d'Ibn Battouta à Kilwa",
+      "description": "En 1331-1332, le voyageur Ibn Battouta fait escale à Kilwa et la décrit comme l'une des plus belles villes du monde, d'après l'UNESCO.",
+      "date": "1331-01-01",
+      "date_affichee": "1331-1332",
+      "precision": "annee",
+      "sources": [
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Escale de 1331-1332 confirmée par S8."
+      },
+      "fin": "1332-12-31",
+      "acteurs": [
+        "Ibn Battouta"
+      ],
+      "regions": [
+        "Lindi (Kilwa)"
+      ]
+    },
+    {
+      "id": "TZ-evenement-vasco-de-gama",
+      "titre": "Passage de Vasco de Gama sur la côte",
+      "description": "Le navigateur portugais Vasco de Gama visite la côte tanzanienne en 1498. Le Portugal contrôlera ensuite une grande partie de la côte est-africaine, jusqu'à son éviction de Zanzibar en 1699.",
+      "date": "1498-01-01",
+      "date_affichee": "1498",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1498 confirmé par S12 (BBC)."
+      },
+      "acteurs": [
+        "Vasco de Gama",
+        "Portugal"
+      ]
+    },
+    {
+      "id": "TZ-evenement-omanais-zanzibar",
+      "titre": "Éviction des Portugais de Zanzibar par les Omanais",
+      "description": "En 1699, les Arabes d'Oman chassent les Portugais de Zanzibar, selon la BBC. L'île entre alors dans la sphère d'influence omanaise.",
+      "date": "1699-01-01",
+      "date_affichee": "1699",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1699 confirmé par S12."
+      },
+      "acteurs": [
+        "Oman",
+        "Portugal"
+      ],
+      "regions": [
+        "Zanzibar"
+      ]
+    },
+    {
+      "id": "TZ-evenement-zanzibar-capitale",
+      "titre": "Le sultan Said bin Sultan installe sa capitale à Zanzibar",
+      "description": "Le sultan omanais Said bin Sultan transfère sa capitale à Zanzibar en 1840. La BBC indique que l'île devient alors le centre de la traite négrière d'Afrique de l'Est.",
+      "date": "1840-01-01",
+      "date_affichee": "1840",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1840 confirmé par S12."
+      },
+      "sensible": true,
+      "note_sensibilite": "Histoire de la traite et de l'esclavage.",
+      "acteurs": [
+        "Said bin Sultan"
+      ],
+      "regions": [
+        "Zanzibar"
+      ]
+    },
+    {
+      "id": "TZ-evenement-stanley-livingstone",
+      "titre": "Rencontre de Stanley et de Livingstone à Ujiji",
+      "description": "À Ujiji, sur le lac Tanganyika, Henry Stanley retrouve David Livingstone, que beaucoup croyaient mort. Cette rencontre est restée célèbre en Europe.",
+      "date": "1871-11-10",
+      "date_affichee": "10 novembre 1871",
+      "precision": "jour",
+      "sources": [
+        "S78"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "10 novembre 1871 à Ujiji confirmé par S78."
+      },
+      "acteurs": [
+        "Henry Stanley",
+        "David Livingstone"
+      ],
+      "regions": [
+        "Kigoma (Ujiji)"
+      ]
+    },
+    {
+      "id": "TZ-evenement-interdiction-traite-1873",
+      "titre": "Interdiction officielle de la traite sous pression britannique",
+      "description": "La liste indicative de la Tanzanie rappelle que la traite fut interdite officiellement en 1873 sous la pression britannique, mais qu'elle s'est poursuivie en secret plusieurs années.",
+      "date": "1873-01-01",
+      "date_affichee": "1873",
+      "precision": "annee",
+      "sources": [
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1873 confirmé par S10."
+      },
+      "sensible": true,
+      "note_sensibilite": "Histoire de la traite et de l'esclavage."
+    },
+    {
+      "id": "TZ-evenement-acquisitions-allemandes",
+      "titre": "La Société allemande de colonisation acquiert des territoires sur le continent",
+      "description": "En 1884, la Société allemande de colonisation commence à acquérir des territoires sur le continent. En 1886, un accord entre la Grande-Bretagne et l'Allemagne délimite une sphère d'influence allemande, hors d'une bande côtière du sultan de Zanzibar.",
+      "date": "1884-01-01",
+      "date_affichee": "1884",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Allemagne",
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "TZ-evenement-revolte-abushiri",
+      "titre": "Révolte d'Abushiri",
+      "description": "Une révolte menée par Abushiri ibn Salim al-Harthi touche les populations arabes et swahilies de la côte, dans les territoires concédés à l'Allemagne par le sultan de Zanzibar. Les troupes allemandes l'ont écrasée.",
+      "date": "1888-01-01",
+      "date_affichee": "1888-1889",
+      "precision": "annee",
+      "sources": [
+        "S12",
+        "S53"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1888-1889 confirmé par S12."
+      },
+      "fin": "1889-12-31",
+      "acteurs": [
+        "Abushiri ibn Salim al-Harthi"
+      ],
+      "regions": [
+        "côte"
+      ]
+    },
+    {
+      "id": "TZ-evenement-mort-mkwawa",
+      "titre": "Mort du chef Mkwawa",
+      "description": "Le chef hehe Mkwawa, qui résistait à la colonisation allemande, meurt en juillet 1898 après une chasse à l'homme. Son crâne est emporté en Allemagne.",
+      "date": "1898-07-19",
+      "date_affichee": "19 juillet 1898",
+      "precision": "jour",
+      "sources": [
+        "S39",
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "19 juillet 1898 confirmé par S52."
+      },
+      "sensible": true,
+      "note_sensibilite": "Restes humains et mémoire d'une résistance ; à valider avec la communauté hehe.",
+      "acteurs": [
+        "Mkwawa",
+        "Hehe"
+      ],
+      "regions": [
+        "Iringa"
+      ]
+    },
+    {
+      "id": "TZ-evenement-maji-maji",
+      "titre": "Révolte Maji Maji",
+      "description": "La révolte Maji Maji éclate contre la politique allemande qui oblige les populations à cultiver du coton pour l'exportation. La BBC rapporte que les forces allemandes ont employé la famine, avec 75 000 à 300 000 morts, surtout par la faim.",
+      "date": "1905-01-01",
+      "date_affichee": "1905-1907",
+      "precision": "annee",
+      "sources": [
+        "S12",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1905-1907 confirmé par S12."
+      },
+      "sensible": true,
+      "note_sensibilite": "Violences de masse coloniales ; chiffres variables selon les sources.",
+      "fin": "1907-12-31",
+      "acteurs": [
+        "Kinjeketile Ngwale"
+      ]
+    },
+    {
+      "id": "TZ-evenement-mandat-britannique",
+      "titre": "Mandat britannique sur le Tanganyika",
+      "description": "En 1919, la Société des Nations confie à la Grande-Bretagne un mandat sur le Tanganyika, aujourd'hui la Tanzanie continentale. Il est converti en tutelle de l'ONU en 1946.",
+      "date": "1919-01-01",
+      "date_affichee": "1919",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Société des Nations",
+        "Grande-Bretagne"
+      ]
+    },
+    {
+      "id": "TZ-evenement-taa-1929",
+      "titre": "Création de la Tanganyika African Association",
+      "description": "La Tanganyika African Association est fondée en 1929. En 1954, Julius Nyerere et Oscar Kambona la transforment en Tanganyika African National Union (TANU).",
+      "date": "1929-01-01",
+      "date_affichee": "1929",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Fondation 1929 confirmée par S12 ; acteurs Nyerere et Kambona retirés (ils ont transformé la TAA en TANU en 1954, pas fondé la TAA)."
+      }
+    },
+    {
+      "id": "TZ-evenement-tanu-1954",
+      "titre": "Fondation de la TANU",
+      "description": "Nyerere et Oscar Kambona transforment la Tanganyika African Association en Tanganyika African National Union (TANU). Le parti devient le moteur de la marche vers l'indépendance.",
+      "date": "1954-01-01",
+      "date_affichee": "1954",
+      "precision": "annee",
+      "sources": [
+        "S12",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Julius Nyerere",
+        "Oscar Kambona",
+        "Bibi Titi Mohammed"
+      ]
+    },
+    {
+      "id": "TZ-evenement-retour-crane-mkwawa",
+      "titre": "Restitution du crâne de Mkwawa",
+      "description": "Le crâne de Mkwawa, retrouvé en 1953 dans un musée de Brême, est restitué un an plus tard. Il est aujourd'hui exposé à Kalenga. Selon D+C, le gouverneur Twining voulait aussi se concilier les Hehe.",
+      "date": "1954-01-01",
+      "date_affichee": "1954",
+      "precision": "annee",
+      "sources": [
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Crâne retrouvé en 1953, restitué en 1954, gouverneur Twining : confirmé par S39."
+      },
+      "sensible": true,
+      "note_sensibilite": "Restes humains.",
+      "acteurs": [
+        "Edward Twining",
+        "Hehe"
+      ],
+      "regions": [
+        "Iringa (Kalenga)"
+      ]
+    },
+    {
+      "id": "TZ-evenement-independance-tanganyika",
+      "titre": "Indépendance du Tanganyika",
+      "description": "En 1961, le Tanganyika devient indépendant, avec Julius Nyerere comme Premier ministre. Il devient une république l'année suivante, avec Nyerere comme président.",
+      "date": "1961-01-01",
+      "date_affichee": "1961",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Julius Nyerere"
+      ]
+    },
+    {
+      "id": "TZ-evenement-independance-zanzibar",
+      "titre": "Indépendance de Zanzibar",
+      "description": "Zanzibar devient indépendant en 1963, selon la BBC.",
+      "date": "1963-01-01",
+      "date_affichee": "1963",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Zanzibar"
+      ]
+    },
+    {
+      "id": "TZ-evenement-revolution-zanzibar",
+      "titre": "Révolution de Zanzibar",
+      "description": "Le sultan de Zanzibar est renversé en janvier 1964 lors d'une révolution menée par le Parti Afro-Shirazi. La BBC rapporte que jusqu'à 20 000 personnes, surtout des habitants arabes, auraient été tuées ; ces estimations sont discutées.",
+      "date": "1964-01-01",
+      "date_affichee": "janvier 1964",
+      "precision": "mois",
+      "sources": [
+        "S12",
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "sensible": true,
+      "note_sensibilite": "Violences et mémoires disputées : présentation neutre, chiffres incertains.",
+      "acteurs": [
+        "Parti Afro-Shirazi",
+        "Abeid Karume"
+      ],
+      "regions": [
+        "Zanzibar"
+      ]
+    },
+    {
+      "id": "TZ-evenement-union-1964",
+      "titre": "Union du Tanganyika et de Zanzibar",
+      "description": "Le Tanganyika et Zanzibar fusionnent pour former la République unie de Tanzanie. Nyerere en devient le président et Abeid Karume le vice-président.",
+      "date": "1964-04-26",
+      "date_affichee": "26 avril 1964",
+      "precision": "jour",
+      "sources": [
+        "S17",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "26 avril 1964 confirmé par S17, Nyerere président et Karume vice-président par S12."
+      },
+      "acteurs": [
+        "Julius Nyerere",
+        "Abeid Karume"
+      ]
+    },
+    {
+      "id": "TZ-evenement-declaration-arusha",
+      "titre": "Déclaration d'Arusha",
+      "description": "En 1967, Nyerere publie la Déclaration d'Arusha, qui lance une politique de socialisme et d'autosuffisance économique.",
+      "date": "1967-01-01",
+      "date_affichee": "1967",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Julius Nyerere"
+      ]
+    },
+    {
+      "id": "TZ-evenement-record-bayi",
+      "titre": "Record du monde de Filbert Bayi sur 1 500 m",
+      "description": "Aux Jeux du Commonwealth de Christchurch, Filbert Bayi bat le record du monde du 1 500 m en 3 min 32 s 2, en menant la course de bout en bout.",
+      "date": "1974-01-01",
+      "date_affichee": "1974",
+      "precision": "annee",
+      "sources": [
+        "S40",
+        "S60"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Année, lieu, temps (3:32,16 ratifié 3:32,2) confirmés par S40 et S60 ; jour précis et « jusqu'en 1979 » non sourcés : retirés, précision ramenée à l'année."
+      },
+      "acteurs": [
+        "Filbert Bayi"
+      ]
+    },
+    {
+      "id": "TZ-evenement-kagera-1979",
+      "titre": "Intervention tanzanienne en Ouganda",
+      "description": "Après l'occupation d'une partie du territoire tanzanien par l'Ouganda en 1978, les forces tanzaniennes entrent en 1979 en Ouganda et occupent Kampala. Elles aident à renverser Idi Amin.",
+      "date": "1979-01-01",
+      "date_affichee": "1978-1979",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1979-12-31"
+    },
+    {
+      "id": "TZ-evenement-ngorongoro-1979",
+      "titre": "Inscription de Ngorongoro au patrimoine mondial",
+      "description": "L'aire de conservation de Ngorongoro est inscrite sur la Liste du patrimoine mondial en 1979. Kilwa et le Serengeti suivent en 1981, Selous en 1982, le Kilimandjaro en 1987, Kondoa en 2006 et Stone Town en 2000.",
+      "date": "1979-01-01",
+      "date_affichee": "1979",
+      "precision": "annee",
+      "sources": [
+        "S4",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "TZ-evenement-multipartisme",
+      "titre": "Retour du multipartisme",
+      "description": "La Constitution est amendée en 1992 pour autoriser le multipartisme. Les premières élections pluralistes ont lieu en 1995 ; Benjamin Mkapa devient président.",
+      "date": "1992-01-01",
+      "date_affichee": "1992-1995",
+      "precision": "annee",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1995-12-31"
+    },
+    {
+      "id": "TZ-evenement-beijing-1995",
+      "titre": "Conférence mondiale sur les femmes de Beijing",
+      "description": "La quatrième Conférence mondiale sur les femmes s'ouvre à Beijing, dirigée par la Tanzanienne Gertrude Mongella comme secrétaire générale. 181 nations y participent.",
+      "date": "1995-09-04",
+      "date_affichee": "4 septembre 1995",
+      "precision": "jour",
+      "sources": [
+        "S35"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "4 septembre 1995 confirmé par la légende photo de S35."
+      },
+      "acteurs": [
+        "Gertrude Mongella"
+      ]
+    },
+    {
+      "id": "TZ-evenement-nobel-gurnah",
+      "titre": "Prix Nobel de littérature pour Abdulrazak Gurnah",
+      "description": "L'écrivain né à Zanzibar reçoit le prix Nobel de littérature 2021 pour sa pénétration sans compromis et compatissante des effets du colonialisme et du sort des réfugiés.",
+      "date": "2021-01-01",
+      "date_affichee": "2021",
+      "precision": "annee",
+      "sources": [
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour de l'annonce non lu dans la source."
+      },
+      "acteurs": [
+        "Abdulrazak Gurnah"
+      ]
+    },
+    {
+      "id": "TZ-evenement-samia-2021",
+      "titre": "Samia Suluhu Hassan devient présidente",
+      "description": "Après la mort de John Magufuli, la vice-présidente Samia Suluhu Hassan prend la présidence, première femme à ce poste.",
+      "date": "2021-03-19",
+      "date_affichee": "19 mars 2021",
+      "precision": "jour",
+      "sources": [
+        "S12",
+        "S57"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Samia Suluhu Hassan"
+      ]
+    },
+    {
+      "id": "TZ-evenement-singeli-2026",
+      "titre": "Inscription du singeli sur la Liste représentative de l'UNESCO",
+      "description": "La musique singeli de Tanzanie est inscrite en 2026 sur la Liste représentative du patrimoine culturel immatériel de l'humanité.",
+      "date": "2026-01-01",
+      "date_affichee": "2026",
+      "precision": "annee",
+      "sources": [
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Mois de l'inscription non lu."
+      }
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "TZ-oeuvre-porte-sculptee",
+      "titre": "Porte sculptée swahilie",
+      "description": "Cette porte de bois et de laiton, haute de 270 cm, est attribuée à un artiste de Zanzibar et date du milieu à la fin du XIXe siècle. Elle illustre l'artisanat d'ébénisterie de la côte swahilie. Le Met la classe parmi les œuvres du domaine public.",
+      "type": "architecture",
+      "sources": [
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice vérifiée sur l'API du Met / S11 : 2026.331, bois, peuples swahilis, milieu-fin XIXe, domaine public."
+      },
+      "createur": "artiste de Zanzibar",
+      "communaute": "peuples swahilis",
+      "materiaux": [
+        "bois",
+        "laiton"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "2026.331",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/930571",
+      "droits": "Domaine public (Met Open Access)",
+      "periode": "milieu à fin du XIXe siècle"
+    },
+    {
+      "id": "TZ-oeuvre-kanga-1974",
+      "titre": "Kanga commémorative (1974)",
+      "description": "Cette kanga de coton teint, datée de 1974, est un pagne commémoratif tanzanien conservé au Metropolitan Museum. Elle illustre l'usage de la kanga comme support de messages et d'événements. Elle a été offerte au musée en 1985.",
+      "type": "textile",
+      "sources": [
+        "S44",
+        "S33"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice vérifiée sur l'API du Met / S11 : 1985.375.47, 1974, coton."
+      },
+      "createur": "artiste tanzanien",
+      "materiaux": [
+        "coton",
+        "teinture"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "1985.375.47",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/85584",
+      "droits": "Notice libre (Met Open Access) ; image non reprise ici",
+      "periode": "1974"
+    },
+    {
+      "id": "TZ-oeuvre-mwana-hiti",
+      "titre": "Figure mwana hiti",
+      "description": "Cette petite figure de bois, haute d'environ 11,7 cm, est attribuée aux Zaramo ou aux Kwere. Elle date du XIXe ou du XXe siècle. Le Met la conserve avec la mention de la région de la côte tanzanienne.",
+      "type": "sculpture",
+      "sources": [
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice vérifiée sur l'API du Met / S11 : 1993.381.1, Zaramo ou Kwere."
+      },
+      "sensible": true,
+      "note_sensibilite": "Fonction possiblement rituelle non documentée par la source ; avis des communautés à solliciter.",
+      "communaute": "Zaramo ou Kwere",
+      "materiaux": [
+        "bois"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "1993.381.1",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/316787",
+      "droits": "Notice libre (Met Open Access) ; image non reprise ici",
+      "periode": "XIXe-XXe siècle"
+    },
+    {
+      "id": "TZ-oeuvre-siege-prestige",
+      "titre": "Siège de prestige zaramo ou kwere",
+      "description": "Ce siège de bois, de peau, de tissu et de perles, haut d'environ 50 cm, est attribué aux Zaramo ou aux Kwere. Il date du XXe siècle. La notice du Met le classe parmi les sièges de prestige.",
+      "type": "sculpture",
+      "sources": [
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice vérifiée sur l'API du Met / S11 : 1995.596.1a–c, Zaramo ou Kwere."
+      },
+      "communaute": "Zaramo ou Kwere",
+      "materiaux": [
+        "bois",
+        "peau",
+        "tissu",
+        "perles"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "1995.596.1a–c",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/317775",
+      "droits": "Notice libre (Met Open Access) ; image non reprise ici",
+      "periode": "XXe siècle"
+    },
+    {
+      "id": "TZ-oeuvre-tambour-makonde",
+      "titre": "Tambour makonde",
+      "description": "Ce tambour de bois, de galets et de peau de vache, haut d'environ 29 cm, est attribué aux Makonde de Tanzanie et date du milieu du XXe siècle. Il fait partie des collections d'instruments du Met.",
+      "type": "instrument",
+      "sources": [
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice vérifiée sur l'API du Met / S11 : 2010.222, Makonde."
+      },
+      "communaute": "Makonde",
+      "materiaux": [
+        "bois",
+        "galets",
+        "peau de vache"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "2010.222",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/506150",
+      "droits": "Notice libre (Met Open Access) ; image non reprise ici",
+      "periode": "milieu du XXe siècle"
+    },
+    {
+      "id": "TZ-oeuvre-megaphone",
+      "titre": "Mégaphone tanzanien",
+      "description": "Ce mégaphone de bois, de métal et de cuir, long d'environ 1,29 m, date d'environ 1850-1900. Le Met le conserve parmi ses instruments ; la notice est dans le domaine public.",
+      "type": "instrument",
+      "sources": [
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice vérifiée sur l'API du Met / S11 : 2003.419, vers 1850-1900, domaine public."
+      },
+      "materiaux": [
+        "bois",
+        "métal",
+        "cuir"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "2003.419",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/503582",
+      "droits": "Domaine public (Met Open Access)",
+      "periode": "vers 1850-1900"
+    },
+    {
+      "id": "TZ-oeuvre-giraffatitan",
+      "titre": "Squelette de Giraffatitan brancai (Tendaguru)",
+      "description": "Le dinosaure sauropode découvert à Tendaguru entre 1909 et 1913, d'abord nommé Brachiosaurus brancai et reclassé en Giraffatitan, est exposé dans une salle spéciale à Berlin. D'autres fossiles de Tendaguru sont conservés au Naturkundemuseum de l'université Humboldt. Le plus grand dinosaure connu d'Afrique y est donc éloigné du pays d'origine.",
+      "type": "sculpture",
+      "sources": [
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice vérifiée sur l'API du Met / S11 : Tendaguru, Giraffatitan brancai, Museum für Naturkunde de Berlin (S11)."
+      },
+      "sensible": true,
+      "note_sensibilite": "Restes fossiles emportés pendant la période coloniale ; débat sur la restitution non traité ici.",
+      "institution": "Museum für Naturkunde, Berlin",
+      "url_notice": "https://whc.unesco.org/en/tentativelists/6615/",
+      "droits": "Voir conditions de l'institution"
+    },
+    {
+      "id": "TZ-oeuvre-crane-mkwawa",
+      "titre": "Crâne du chef Mkwawa",
+      "description": "Ce crâne, attribué au chef hehe Mkwawa, a été retrouvé en 1953 dans un musée de Brême puis rendu en 1954. Il est aujourd'hui exposé dans une vitrine sur un socle au musée de Kalenga. L'identification du crâne a été discutée.",
+      "type": "sculpture",
+      "sources": [
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Type « sculpture » par défaut faute de catégorie adaptée ; l'objet n'est pas une œuvre d'art."
+      },
+      "sensible": true,
+      "note_sensibilite": "Restes humains : ne pas diffuser d'image ; validation par la communauté hehe nécessaire.",
+      "communaute": "Hehe",
+      "institution": "Musée mémorial de Mkwawa, Kalenga",
+      "droits": "Sans objet"
+    },
+    {
+      "id": "TZ-oeuvre-paradise",
+      "titre": "Paradise (roman, 1994)",
+      "description": "Paradise est un roman d'Abdulrazak Gurnah publié en 1994, qui a été sélectionné pour le Booker Prize et le Whitbread Prize. Il s'inscrit dans l'œuvre qui a valu à l'auteur le Nobel en 2021 et situe son récit dans une Afrique de l'Est aux cultures mêlées.",
+      "type": "livre",
+      "sources": [
+        "S50",
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Lieu du récit déduit de la présentation du Nobel sur l'œuvre de l'auteur (« une Afrique de l'Est culturellement diverse ») ; à confirmer."
+      },
+      "createur": "Abdulrazak Gurnah",
+      "institution": "Bibliothèques et éditeurs (œuvre publiée)",
+      "droits": "Œuvre sous droit d'auteur",
+      "periode": "1994"
+    },
+    {
+      "id": "TZ-oeuvre-kusadikika",
+      "titre": "Kusadikika (Shaaban Robert)",
+      "description": "Kusadikika est un récit en swahili de Shaaban Robert, qui décrit un pays imaginaire. Une édition avec traduction de Ruth Yudelowitz est consultable sur l'Internet Archive.",
+      "type": "livre",
+      "sources": [
+        "S42",
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de première publication non vérifiée."
+      },
+      "createur": "Shaaban Robert",
+      "institution": "Internet Archive (numérisation)",
+      "url_notice": "https://archive.org/details/Kusadikika",
+      "droits": "Voir conditions de l'Internet Archive"
+    },
+    {
+      "id": "TZ-oeuvre-disques-siti",
+      "titre": "Enregistrements de Siti binti Saad (1928-1929)",
+      "description": "En 1928, puis en mars 1929, Siti binti Saad et son orchestre se rendent à Bombay pour enregistrer pour His Master's Voice : 56 chansons à la première session, 98 à la seconde. En 1931, la firme avait vendu plus de 72 000 disques en Afrique de l'Est, en grande majorité de Siti et de quelques autres artistes de taarab. Ces disques sont des témoignages majeurs du taarab.",
+      "type": "musique",
+      "sources": [
+        "S41",
+        "S56"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Corrigé d'après S41 : sessions 1928 et 1929 (56 + 98 chansons), pas « une centaine » ; 72 000 disques = ventes totales de la firme en Afrique de l'Est (« plus de »), pas de Siti seule ; période 1928-1929."
+      },
+      "createur": "Siti binti Saad",
+      "institution": "Collections diverses (non vérifiées)",
+      "droits": "Sous droits",
+      "periode": "1928-1929"
+    },
+    {
+      "id": "TZ-oeuvre-as-old-as-my-tongue",
+      "titre": "As Old As My Tongue (documentaire sur Bi Kidude)",
+      "description": "« As Old As My Tongue » est un documentaire primé sur la vie de la chanteuse zanzibarite Bi Kidude. Rita Ray, sa productrice associée, en parle dans une émission de The World.",
+      "type": "film",
+      "sources": [
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Réalisateur, année et distributeur non vérifiés."
+      },
+      "institution": "Non vérifiée",
+      "droits": "Sous droits"
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "TZ-proverbe-pole-pole",
+      "texte_original": "Pole pole ndio mwendo",
+      "langue": "swahili",
+      "traduction": "Doucement, doucement : c'est la bonne allure.",
+      "sens": "Procéder avec constance et soin est important pour mener une tâche à bien.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-haraka",
+      "texte_original": "Haraka haraka haina baraka",
+      "langue": "swahili",
+      "traduction": "Hâte, hâte : sans bénédiction.",
+      "sens": "Il faut faire une tâche correctement, sans se presser pour la terminer.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-dawa-moto",
+      "texte_original": "Dawa ya moto ni moto",
+      "langue": "swahili",
+      "traduction": "Le remède du feu, c'est le feu.",
+      "sens": "Les situations difficiles demandent des décisions hardies.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-mtu-ni-watu",
+      "texte_original": "Mtu ni watu",
+      "langue": "swahili",
+      "traduction": "Une personne, c'est des gens.",
+      "sens": "Nul n'est une île : chacun a besoin de la compagnie et de l'aide des autres.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-tisa-kumi",
+      "texte_original": "Tisa karibu na kumi",
+      "langue": "swahili",
+      "traduction": "Neuf est proche de dix.",
+      "sens": "Il ne faut pas renoncer quand on approche de la fin d'une tâche.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-akili-mali",
+      "texte_original": "Akili ni mali",
+      "langue": "swahili",
+      "traduction": "L'intelligence est une richesse.",
+      "sens": "Le savoir peut servir à améliorer sa vie.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-haba-na-haba",
+      "texte_original": "Haba na haba hujaza kibaba",
+      "langue": "swahili",
+      "traduction": "Peu à peu, on remplit la mesure.",
+      "sens": "De grands biens naissent de petites économies ; un long voyage commence par un pas.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-hasira-hasara",
+      "texte_original": "Hasira hasara",
+      "langue": "swahili",
+      "traduction": "La colère apporte la perte.",
+      "sens": "La prudence est importante quand on décide.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-mtoto-nyoka",
+      "texte_original": "Mtoto wa nyoka ni nyoka",
+      "langue": "swahili",
+      "traduction": "L'enfant du serpent est un serpent.",
+      "sens": "Tel père, tel fils : on apprend des comportements autour de soi.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-tabia-ngozi",
+      "texte_original": "Tabia ni ngozi",
+      "langue": "swahili",
+      "traduction": "L'habitude est une peau.",
+      "sens": "Il est difficile de changer ses habitudes ou son caractère.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign (collection d'Albert Scheven, d'après Swahili Proverbs: Nia zikiwa moja, kilicho mbali huja, University Press of America, 1981 ; sélection pédagogique de Peter Otiato Ojiambo), page « Proverbs », https://swahiliproverbs.afrst.illinois.edu/proverbs.htm. Aucune pagination (site web).",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Proverbs) ; traduction française rédigée par l'équipe."
+      }
+    },
+    {
+      "id": "TZ-proverbe-mkono-mmoja",
+      "texte_original": "Mkono mmoja haubebi mtoto",
+      "langue": "swahili",
+      "traduction": "Une seule main ne porte pas un enfant.",
+      "sens": "L'entraide est nécessaire : personne n'accomplit seul les grandes tâches.",
+      "publication": "Swahili Proverbs : Methali za Kiswahili, Center for African Studies, Université d'Illinois à Urbana-Champaign, page « Background », https://swahiliproverbs.afrst.illinois.edu/background.html. Aucune pagination (site web).",
+      "sources": [
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et sens confirmés sur la page source (Background) ; traduction française rédigée par l'équipe."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Tanzanie : patrimoine culturel immatériel (page État partie)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/state/united-republic-of-tanzania-TZ",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Parc national du Kilimandjaro",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/403",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "La ville de pierre de Zanzibar",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/173",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Zone de conservation de Ngorongoro",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/39",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Sites d'art rupestre de Kondoa",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1183",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Réserve de gibier de Selous",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/199",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "Parc national de Serengeti",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/156",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Ruines de Kilwa Kisiwani et de Songo Mnara",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/144",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "République unie de Tanzanie (État partie à la Convention du patrimoine mondial)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/statesparties/tz",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "The Central Slave and Ivory Trade Route (liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/tentativelists/2095/",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Tendaguru Paleontological Site (liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/tentativelists/6615/",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Tanzania country profile",
+      "institution": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14095776",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Population, total — Tanzanie (SP.POP.TOTL)",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/TZA/indicator/SP.POP.TOTL?format=json",
+      "type": "base_de_donnees",
+      "licence": "voir conditions de la Banque mondiale",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Surface area (AG.SRF.TOTL.K2) — Tanzanie",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/TZA/indicator/AG.SRF.TOTL.K2?format=json",
+      "type": "base_de_donnees",
+      "licence": "voir conditions de la Banque mondiale",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Languages of Tanzania",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Tanzania",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Demographics of Tanzania",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Demographics_of_Tanzania",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Tanzanie",
+      "institution": "Wikipédia (fr)",
+      "url": "https://fr.wikipedia.org/wiki/Tanzanie",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Swahili (Glottolog, swah1253)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/swah1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Sukuma (Glottolog, suku1261)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/suku1261",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Gogo (Glottolog, gogo1263)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/gogo1263",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Nyakyusa-Ngonde (Glottolog, nyak1260)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/nyak1260",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Haya (Glottolog, haya1250)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/haya1250",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Makonde (Glottolog, mako1251)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/mako1251",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Nyamwezi (Glottolog, nyam1276)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/nyam1276",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Hehe (Glottolog, hehe1240)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/hehe1240",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Iraqw (Glottolog, iraq1241)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/iraq1241",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Hadza (Glottolog, hadz1240)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/hadz1240",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Sandawe (Glottolog, sand1273)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/sand1273",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Masai (Glottolog, masa1300)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/masa1300",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Machame (Glottolog, mach1266)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/mach1266",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Swahili Proverbs : Methali za Kiswahili — page « Proverbs »",
+      "institution": "Université d'Illinois à Urbana-Champaign, Center for African Studies",
+      "url": "https://swahiliproverbs.afrst.illinois.edu/proverbs.htm",
+      "type": "universite",
+      "licence": "voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Swahili Proverbs : Background",
+      "institution": "Université d'Illinois à Urbana-Champaign, Center for African Studies",
+      "url": "https://swahiliproverbs.afrst.illinois.edu/background.html",
+      "type": "universite",
+      "licence": "voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Swahili Proverbs : Kangas",
+      "institution": "Université d'Illinois à Urbana-Champaign, Center for African Studies",
+      "url": "https://swahiliproverbs.afrst.illinois.edu/kangas.htm",
+      "type": "universite",
+      "licence": "voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Asha-Rose Migiro, Former Deputy Secretary-General",
+      "institution": "Organisation des Nations unies",
+      "url": "https://www.un.org/sg/en/former-dsg/asha-rose-migiro",
+      "type": "institution",
+      "licence": "© ONU, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Gertrude Mongella, 80, reflects on the landmark Beijing Conference and lessons for the future",
+      "institution": "Organisation des Nations unies (UNIS Nairobi), d'après Africa Renewal",
+      "url": "https://www.un.org/en/unis-nairobi/gertrude-mongella-80-reflects-landmark-beijing-conference-and-lessons-future",
+      "type": "institution",
+      "licence": "© ONU, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Abdulrazak Gurnah — Facts (Nobel Prize in Literature 2021)",
+      "institution": "Nobel Prize Outreach",
+      "url": "https://www.nobelprize.org/prizes/literature/2021/gurnah/facts/",
+      "type": "institution",
+      "licence": "© Nobel Prize Outreach",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "Founding Mothers (OUA/UA 60)",
+      "institution": "Union africaine",
+      "url": "https://oau60.au.int/en/founding-mothers",
+      "type": "institution",
+      "licence": "voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Remembering Bi Kidude, Zanzibar's Queen of Music",
+      "institution": "The World (PRX)",
+      "url": "https://theworld.org/stories/2013/08/15/remembering-bi-kidude-zanzibars-queen-music",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "The story of the skull of the resistant Chief Mkwawa",
+      "institution": "D+C Development and Cooperation",
+      "url": "https://dandc.eu/en/article/story-skull-resistant-chief-mkwawa-example-arbitrariness-which-colonisers-treated-their",
+      "type": "presse",
+      "licence": "voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Bayi recounts legendary 1974 1500m world record run",
+      "institution": "World Athletics",
+      "url": "https://worldathletics.org/heritage/news/filbert-bayi-recounts-1500m-world-record",
+      "type": "institution",
+      "licence": "© World Athletics",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Between Print and Public in Indian Ocean Africa: The Diasporic Publics of the Zanzibar Protectorate",
+      "institution": "History in Africa (Cambridge University Press)",
+      "url": "https://www.cambridge.org/core/journals/history-in-africa/article/between-print-and-public-in-indian-ocean-africa-the-diasporic-publics-of-the-zanzibar-protectorate/84C685317AB205D887BFD3E053C73D7A",
+      "type": "article_scientifique",
+      "licence": "voir conditions de l'éditeur",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Kusadikika: Nchi Iliyo Angani (Shaaban Robert ; Ruth Yudelowitz)",
+      "institution": "Internet Archive",
+      "url": "https://archive.org/details/Kusadikika",
+      "type": "archive",
+      "licence": "voir conditions de l'Internet Archive",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Carved door (notice Met 930571)",
+      "institution": "The Metropolitan Museum of Art, API Open Access",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/930571",
+      "type": "musee",
+      "licence": "CC0 (données de l'API Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Kanga (commemorative wrapper) (notice Met 85584)",
+      "institution": "The Metropolitan Museum of Art, API Open Access",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/85584",
+      "type": "musee",
+      "licence": "CC0 (données de l'API Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Mwana Hiti figure (notice Met 316787)",
+      "institution": "The Metropolitan Museum of Art, API Open Access",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/316787",
+      "type": "musee",
+      "licence": "CC0 (données de l'API Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Prestige seat (notice Met 317775)",
+      "institution": "The Metropolitan Museum of Art, API Open Access",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/317775",
+      "type": "musee",
+      "licence": "CC0 (données de l'API Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Drum (Makonde) (notice Met 506150)",
+      "institution": "The Metropolitan Museum of Art, API Open Access",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/506150",
+      "type": "musee",
+      "licence": "CC0 (données de l'API Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Megaphone (notice Met 503582)",
+      "institution": "The Metropolitan Museum of Art, API Open Access",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/503582",
+      "type": "musee",
+      "licence": "CC0 (données de l'API Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Julius Nyerere",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Julius_Nyerere",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Abdulrazak Gurnah",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Abdulrazak_Gurnah",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Bibi Titi Mohammed",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Bibi_Titi_Mohammed",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Mkwawa",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Mkwawa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Abushiri ibn Salim al-Harthi",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Abushiri_ibn_Salim_al-Harthi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Kinjeketile Ngwale",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Kinjeketile_Ngwale",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Bi Kidude",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Bi_Kidude",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Siti binti Saad",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Siti_binti_Saad",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Samia Suluhu Hassan",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Samia_Suluhu_Hassan",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Shaaban Robert",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Shaaban_Robert",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Mirambo",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Mirambo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Filbert Bayi",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Filbert_Bayi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Lucy Lameck",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Lucy_Lameck",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Gertrude Mongella",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Gertrude_Mongella",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Asha-Rose Migiro",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Asha-Rose_Migiro",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Abeid Karume",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Abeid_Karume",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Singeli",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Singeli",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Taarab",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Taarab",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S67",
+      "titre": "Makonde art",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Makonde_art",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "Sauti za Busara",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Sauti_za_Busara",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Bongo Flava",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Bongo_Flava",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Makunduchi (Mwaka Kogwa)",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Makunduchi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "Cuisine of Tanzania",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Cuisine_of_Tanzania",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Sukuma people",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Sukuma_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Chaga people",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Chaga_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Hadza people",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Hadza_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S75",
+      "titre": "Bagamoyo",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Bagamoyo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S76",
+      "titre": "House of Wonders",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/House_of_Wonders",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S77",
+      "titre": "National Museum of Tanzania",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Tanzania",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S78",
+      "titre": "Ujiji",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Ujiji",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S79",
+      "titre": "Olduvai Gorge",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Olduvai_Gorge",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

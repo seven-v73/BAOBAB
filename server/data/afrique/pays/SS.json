@@ -1,0 +1,3837 @@
+{
+  "code": "SS",
+  "nom": "Soudan du Sud",
+  "region": "est",
+  "wikidata": "Q958",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République du Soudan du Sud",
+    "capitale": "Juba",
+    "langues_officielles": [
+      "anglais"
+    ],
+    "langues_nationales": [
+      "toutes les langues autochtones du Soudan du Sud (article 6 de la Constitution transitoire de 2011)"
+    ],
+    "population": {
+      "valeur": 12188788,
+      "annee": 2025,
+      "source": "S102"
+    },
+    "superficie_km2": 644329,
+    "monnaie": "Livre sud-soudanaise (SSP)",
+    "resume": "Le Soudan du Sud est un État d'Afrique de l'Est sans accès à la mer, traversé par le Nil Blanc et ses vastes marais du Sudd. Il compte plus de soixante groupes ethniques majeurs, parmi lesquels les Dinka, les Nuer, les Shilluk, les Azande, les Bari, les Murle et les Toposa, et parle des dizaines de langues, l'anglais étant la langue officielle de travail. Son histoire a été marquée par le commerce d'ivoire et d'esclaves du XIXe siècle, le condominium anglo-égyptien, puis deux longues guerres civiles avec le Nord. Indépendant depuis le 9 juillet 2011, le pays a vu en 2026 son premier site inscrit au patrimoine mondial, le paysage migratoire de Boma–Badingilo, et son premier élément du patrimoine culturel immatériel, le yigga.",
+    "sources": [
+      "S2",
+      "S102",
+      "S29",
+      "S103",
+      "S32",
+      "S55",
+      "S99",
+      "S51"
+    ],
+    "note": "Plusieurs zones de frontière restent disputées, notamment la région d'Abyei, dont le statut n'est pas tranché ; la fiche s'abstient de trancher et ne prend aucune position. Juba est capitale de droit selon la Constitution ; un projet de capitale à Ramciel annoncé en 2011 n'a pas été réalisé selon Wikipédia (août 2026)."
+  },
+  "langues": [
+    {
+      "id": "SS-langue-dinka",
+      "nom": "Dinka",
+      "description": "Le dinka est un ensemble de parlers nilotiques que Glottolog range dans le nilotique occidental, au sein du groupe dinka-nuer. Il est parlé par le peuple dinka, présent le long du Nil et dans les régions du Bahr el-Ghazal et du Haut-Nil. Comme toutes les langues autochtones du pays, il a le statut de langue nationale selon la Constitution transitoire de 2011.",
+      "famille": "Nilotique occidental (groupe dinka-nuer)",
+      "glottocode": "dink1262",
+      "statut_linguistique": [
+        "nationale"
+      ],
+      "sources": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "nom_local": "Thuɔŋjäŋ",
+      "regions": [
+        "Bahr el-Ghazal",
+        "Jonglei",
+        "Haut-Nil",
+        "Abyei"
+      ],
+      "wikidata": "Q56466",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode dink1262 et QID Q56466 confirmés ; Glottolog : Nilotic > Western Nilotic > Dinka-Nuer > Dinka."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-nuer",
+      "nom": "Nuer",
+      "description": "Le nuer (thok naath) est une langue nilotique proche du dinka, que Glottolog distingue en dix variétés dialectales dont le nuer oriental, le lou et les parlers jikany. Il est parlé dans le Haut-Nil du Soudan du Sud et, de l'autre côté de la frontière, en Éthiopie.",
+      "famille": "Nilotique occidental (groupe dinka-nuer, sous-groupe nuer-reel)",
+      "glottocode": "nuer1246",
+      "statut_linguistique": [
+        "nationale"
+      ],
+      "sources": [
+        "S4",
+        "S2",
+        "S5"
+      ],
+      "nom_local": "Thok Naath",
+      "regions": [
+        "Haut-Nil",
+        "Liech (Bentiu)",
+        "Jonglei"
+      ],
+      "wikidata": "Q33675",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode nuer1246 (Nuer-Reel, Dinka-Nuer) et QID Q33675 confirmés sur Glottolog et Wikidata."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-shilluk",
+      "nom": "Shilluk (chollo)",
+      "description": "Le shilluk, que ses locuteurs appellent dhøg Cøllø, appartient au groupe luo du Nord du nilotique occidental, comme l'anuak. Il est la langue du peuple chollo installé sur la rive occidentale du Nil Blanc, dans le Haut-Nil, et il est aussi présent au Soudan selon Glottolog.",
+      "famille": "Nilotique occidental (luo du Nord)",
+      "glottocode": "shil1265",
+      "statut_linguistique": [
+        "nationale"
+      ],
+      "sources": [
+        "S6",
+        "S2",
+        "S7"
+      ],
+      "nom_local": "Dhøg Cøllø",
+      "regions": [
+        "Haut-Nil",
+        "Kodok (Fashoda)"
+      ],
+      "wikidata": "Q36486",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode shil1265 (Northern Lwoo, Western Nilotic) et QID confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-anuak",
+      "nom": "Anuak (anyuak)",
+      "description": "L'anuak (dha anywaa) est une langue luo du Nord, voisine du shilluk. Glottolog la signale au Soudan du Sud et en Éthiopie, où la région de Gambella accueille une grande partie des Anuak.",
+      "famille": "Nilotique occidental (luo du Nord)",
+      "glottocode": "anua1242",
+      "statut_linguistique": [
+        "nationale"
+      ],
+      "sources": [
+        "S8",
+        "S2",
+        "S9"
+      ],
+      "nom_local": "Dha Anywaa",
+      "regions": [
+        "Akobo",
+        "Haut-Nil"
+      ],
+      "wikidata": "Q56677",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode anua1242 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-bari",
+      "nom": "Bari",
+      "description": "Le bari est la langue des Bari des environs de Juba, sur les deux rives du Nil. Glottolog le classe dans le nilotique oriental, groupe barian, aux côtés du kuku, du kakwa et du mundari. Il est aussi parlé en Ouganda.",
+      "famille": "Nilotique oriental (groupe barian)",
+      "glottocode": "bari1284",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S10",
+        "S2",
+        "S11"
+      ],
+      "nom_local": "Kutuk ro Bari",
+      "regions": [
+        "Équatoria-Central",
+        "Juba"
+      ],
+      "wikidata": "Q35042",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode bari1284 (Nuclear Barian) et QID Q35042 confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-kakwa",
+      "nom": "Kakwa",
+      "description": "Le kakwa appartient au groupe barian du nilotique oriental. Selon Glottolog, il est parlé au Soudan du Sud, en Ouganda et en République démocratique du Congo, ce qui reflète la présence des Kakwa dans les trois pays voisins.",
+      "famille": "Nilotique oriental (groupe barian)",
+      "glottocode": "kakw1240",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S12",
+        "S2",
+        "S11"
+      ],
+      "regions": [
+        "Yei",
+        "Équatoria-Central"
+      ],
+      "wikidata": "Q3033547",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode kakw1240 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-madi",
+      "nom": "Ma'di",
+      "description": "Le ma'di fait partie du groupe moru-madi des langues soudaniques centrales, très différent des langues nilotiques voisines. Il est parlé dans le comté de Magwi (Équatoria-Oriental) et en Ouganda, de Nimule jusqu'à la rivière Nyolo.",
+      "famille": "Soudanique central (groupe moru-madi)",
+      "glottocode": "madi1260",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S13",
+        "S2",
+        "S14"
+      ],
+      "nom_local": "Ma'di ti",
+      "regions": [
+        "Équatoria-Oriental",
+        "Magwi",
+        "Nimule"
+      ],
+      "wikidata": "Q56670",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode madi1260 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-moru",
+      "nom": "Moru",
+      "description": "Le moru est une langue soudanique centrale du groupe moru-madi, parlée surtout dans le comté de Mundri, en Équatoria-Occidental. Glottolog ne la signale qu'au Soudan du Sud.",
+      "famille": "Soudanique central (groupe moru-madi)",
+      "glottocode": "moru1253",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S15",
+        "S2",
+        "S16"
+      ],
+      "regions": [
+        "Équatoria-Occidental",
+        "Mundri"
+      ],
+      "wikidata": "Q6915014",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode moru1253 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-otuho",
+      "nom": "Otuho (lotuko)",
+      "description": "L'otuho, ou lotuko, appartient au groupe lotuxo du nilotique oriental. Glottolog le signale au Soudan du Sud et en Ouganda ; ses locuteurs vivent dans l'Équatoria-Oriental, au pied des monts Imatong.",
+      "famille": "Nilotique oriental (groupe lotuxo)",
+      "glottocode": "otuh1238",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S17",
+        "S2",
+        "S18"
+      ],
+      "regions": [
+        "Équatoria-Oriental",
+        "Torit",
+        "monts Imatong"
+      ],
+      "wikidata": "Q56672",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode otuh1238 (Lotuko-Lokoya) et QID Q56672 confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-toposa",
+      "nom": "Toposa",
+      "description": "Le toposa est une langue du groupe turkanique du nilotique oriental, parlée autour de Kapoeta. Glottolog la signale au Kenya, au Soudan du Sud et en Ouganda, en accord avec les déplacements saisonniers des éleveurs toposa.",
+      "famille": "Nilotique oriental (groupe turkanique)",
+      "glottocode": "topo1242",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S19",
+        "S2",
+        "S20"
+      ],
+      "regions": [
+        "Kapoeta",
+        "Équatoria-Oriental"
+      ],
+      "wikidata": "Q3033588",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode topo1242 (Teso-Turkana, Eastern Nilotic) et QID confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-murle",
+      "nom": "Murle",
+      "description": "Le murle est une langue surmique, d'une famille distincte des langues nilotiques voisines. Il est parlé dans la zone administrative de Pibor et dans la région de Boma, ainsi qu'en Éthiopie selon Glottolog.",
+      "famille": "Surmique (groupe didinga-murle)",
+      "glottocode": "murl1244",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S21",
+        "S2",
+        "S22"
+      ],
+      "regions": [
+        "Pibor",
+        "Boma",
+        "Jonglei"
+      ],
+      "wikidata": "Q56727",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode murl1244 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-zande",
+      "nom": "Zande",
+      "description": "Le zande est une langue ubanguienne du groupe zandique, sans lien avec les langues nilotiques dominantes du pays. Glottolog la situe au Soudan du Sud, en République centrafricaine et en République démocratique du Congo ; au Soudan du Sud, elle est parlée en Équatoria-Occidental.",
+      "famille": "Atlantique-Congo (ubanguien, groupe zandique)",
+      "glottocode": "zand1248",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S23",
+        "S2",
+        "S24"
+      ],
+      "regions": [
+        "Équatoria-Occidental",
+        "Yambio",
+        "Tambura",
+        "Maridi"
+      ],
+      "wikidata": "Q35015",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode zand1248 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-acholi",
+      "nom": "Acholi (acoli)",
+      "description": "L'acholi est une langue luo, rattachée au nilotique occidental, parlée de part et d'autre de la frontière avec l'Ouganda. Glottolog la signale au Soudan du Sud et en Ouganda.",
+      "famille": "Nilotique occidental (luo du Sud)",
+      "glottocode": "acol1236",
+      "statut_linguistique": [
+        "nationale",
+        "régionale"
+      ],
+      "sources": [
+        "S25",
+        "S2"
+      ],
+      "regions": [
+        "Équatoria-Oriental"
+      ],
+      "wikidata": "Q34926",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode acol1236 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-arabe-juba",
+      "nom": "Arabe de Juba (arabe sud-soudanais)",
+      "description": "L'arabe de Juba est un parler dérivé de l'arabe soudanais qui sert de langue de communication entre des communautés aux langues différentes, d'abord en Équatoria puis bien au-delà. Sa grammaire est simplifiée et il emprunte à des langues locales comme le dinka, le bari et le shilluk. Glottolog le désigne aujourd'hui comme arabe créole sud-soudanais.",
+      "famille": "Afro-asiatique, sémitique (arabe, famille soudano-tchadienne)",
+      "glottocode": "suda1237",
+      "statut_linguistique": [
+        "véhiculaire"
+      ],
+      "sources": [
+        "S26",
+        "S27"
+      ],
+      "ecritures": [
+        "latin",
+        "arabe"
+      ],
+      "regions": [
+        "Juba",
+        "Équatoria"
+      ],
+      "wikidata": "Q1262143",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode suda1237 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-langue-anglais",
+      "nom": "Anglais",
+      "description": "L'anglais est la langue officielle de travail de la République du Soudan du Sud et la langue d'enseignement à tous les niveaux, d'après l'article 6 de la Constitution transitoire de 2011. Il coexiste avec des dizaines de langues autochtones, qui sont toutes des langues nationales.",
+      "famille": "Indo-européen, germanique",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "sources": [
+        "S28",
+        "S2",
+        "S29"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Tout le pays"
+      ],
+      "wikidata": "Q1860",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode stan1293 confirmé sur glottolog.org ; classification lue dans la fiche Glottolog."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "peuples": [
+    {
+      "id": "SS-peuple-dinka",
+      "nom": "Dinka (Jieng)",
+      "description": "Les Dinka, qui se nomment eux-mêmes Jieng, forment l'un des plus grands ensembles de populations du pays. Ils vivent le long du Nil, du Bahr el-Ghazal jusqu'au Haut-Nil, et associent élevage, agriculture et pêche. Le bétail, et en particulier le bœuf, occupe une place centrale dans leur vie sociale, leurs chants et leurs rites.",
+      "langues": [
+        "dinka"
+      ],
+      "regions": [
+        "Bahr el-Ghazal",
+        "Jonglei",
+        "Haut-Nil",
+        "Lacs",
+        "Abyei"
+      ],
+      "sources": [
+        "S30",
+        "S31",
+        "S32",
+        "S33",
+        "S3"
+      ],
+      "wikidata": "Q212106",
+      "organisation": "Sections territoriales (wut, issues du campement de bétail) ; offices politico-rituels héréditaires des « maîtres du harpon »",
+      "activites": [
+        "élevage",
+        "agriculture",
+        "pêche",
+        "chant et danse"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Sources non-Wikipédia : notes de F. M. Deng (Folkways, 1976), Bonte (2004), UNESCO 1808, Gore (1993)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-nuer",
+      "nom": "Nuer (Naath)",
+      "description": "Les Nuer, qui se désignent comme Naath, sont des éleveurs installés dans le Haut-Nil et, de l'autre côté de la frontière, dans la région éthiopienne de Gambella. Evans-Pritchard les a décrits comme un « peuple du bétail », ce qui souligne le rôle du bovin dans l'identité et l'ordre social nuer. Ils ont aussi une longue histoire de prophètes, dont Ngundeng Bong.",
+      "langues": [
+        "nuer"
+      ],
+      "regions": [
+        "Haut-Nil",
+        "Liech (Bentiu)",
+        "Jonglei"
+      ],
+      "sources": [
+        "S31",
+        "S32",
+        "S34",
+        "S5"
+      ],
+      "wikidata": "Q822279",
+      "activites": [
+        "élevage",
+        "agriculture",
+        "pêche"
+      ],
+      "pays_partages": [
+        "ET"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-shilluk",
+      "nom": "Shilluk (Chollo)",
+      "description": "Les Chollo, ou Shilluk, vivent sur la rive occidentale du Nil Blanc, dans le Haut-Nil. Leur royaume, dirigé par un roi appelé reth rattaché au héros Nyikang, a eu pour capitale Fashoda, aujourd'hui Kodok. Agriculture et pêche tiennent chez eux plus de place que dans beaucoup de sociétés nilotiques pastorales.",
+      "langues": [
+        "shilluk"
+      ],
+      "regions": [
+        "Haut-Nil",
+        "Kodok"
+      ],
+      "sources": [
+        "S34",
+        "S33",
+        "S7",
+        "S35"
+      ],
+      "wikidata": "Q1134682",
+      "organisation": "Royauté (reth), lignages et groupes de hameaux (podh)",
+      "activites": [
+        "agriculture",
+        "pêche",
+        "élevage"
+      ],
+      "pays_partages": [
+        "SD"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Rive occidentale du Nil Blanc, reth, Nyikang et Fashoda/Kodok relus sur Wikipédia ; QID Q1134682 confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-azande",
+      "nom": "Azande",
+      "description": "Les Azande sont un peuple non nilotique de la ceinture forestière de l'Équatoria-Occidental, qui déborde sur la République centrafricaine et la République démocratique du Congo. Leurs royaumes ont été dominés par des familles aristocratiques avungara jusqu'à la conquête coloniale, et le dernier roi souverain, Gbudwe, est mort en 1905. L'anthropologue E. E. Evans-Pritchard y a travaillé entre 1926 et 1930, ce qui les a rendus célèbres dans la discipline.",
+      "langues": [
+        "zande"
+      ],
+      "regions": [
+        "Équatoria-Occidental",
+        "Yambio",
+        "Tambura",
+        "Maridi"
+      ],
+      "sources": [
+        "S36",
+        "S37",
+        "S38",
+        "S24"
+      ],
+      "wikidata": "Q793575",
+      "organisation": "Royaumes dirigés par le clan aristocratique avungara",
+      "activites": [
+        "agriculture",
+        "chasse"
+      ],
+      "pays_partages": [
+        "CF",
+        "CD"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-bari",
+      "nom": "Bari",
+      "description": "Les Bari vivent autour de Juba et le long du Nil, dans l'Équatoria-Central. Agriculteurs avant tout, ils élèvent aussi du bétail, qui sert surtout aux échanges sociaux, aux mariages et aux sacrifices. Ils appartiennent à l'ensemble des peuples « karo », avec les Mundari, les Kakwa, les Kuku et d'autres.",
+      "langues": [
+        "bari"
+      ],
+      "regions": [
+        "Équatoria-Central",
+        "Juba"
+      ],
+      "sources": [
+        "S33",
+        "S10",
+        "S11",
+        "S39"
+      ],
+      "wikidata": "Q200453",
+      "activites": [
+        "agriculture",
+        "élevage"
+      ],
+      "pays_partages": [
+        "UG"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-murle",
+      "nom": "Murle",
+      "description": "Les Murle habitent le comté de Pibor et la région de Boma, dans la zone administrative de Pibor, avec des communautés apparentées en Éthiopie. Leur langue est surmique, donc distincte des langues nilotiques voisines. L'UNESCO cite les Murle parmi les gardiens des paysages de Boma-Badingilo.",
+      "langues": [
+        "murle"
+      ],
+      "regions": [
+        "Pibor",
+        "Boma"
+      ],
+      "sources": [
+        "S32",
+        "S21",
+        "S22"
+      ],
+      "wikidata": "Q116203",
+      "pays_partages": [
+        "ET"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-toposa",
+      "nom": "Toposa",
+      "description": "Les Toposa vivent autour de Kapoeta, dans l'Équatoria-Oriental, et mènent leurs troupeaux de saison en saison entre pâturages de pluie et de saison sèche. Leur culture se transmet surtout par les chants, les danses, la poésie et le folklore. L'UNESCO les cite parmi les communautés liées au paysage de Boma-Badingilo.",
+      "langues": [
+        "toposa"
+      ],
+      "regions": [
+        "Kapoeta",
+        "Équatoria-Oriental"
+      ],
+      "sources": [
+        "S32",
+        "S19",
+        "S20"
+      ],
+      "wikidata": "Q115864",
+      "activites": [
+        "élevage"
+      ],
+      "pays_partages": [
+        "KE",
+        "UG"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-madi",
+      "nom": "Ma'di",
+      "description": "Les Ma'di vivent dans le comté de Magwi, en Équatoria-Oriental, et de l'autre côté de la frontière ougandaise. Leur langue appartient à la branche soudanique centrale, très différente du nilotique voisin. Joseph Lagu, figure de la première guerre du Sud, est originaire de cette communauté.",
+      "langues": [
+        "ma'di"
+      ],
+      "regions": [
+        "Magwi",
+        "Nimule",
+        "Équatoria-Oriental"
+      ],
+      "sources": [
+        "S40",
+        "S13",
+        "S14"
+      ],
+      "wikidata": "Q1905026",
+      "pays_partages": [
+        "UG"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-moru",
+      "nom": "Moru",
+      "description": "Les Moru vivent surtout dans le sud du comté de Mundri, en Équatoria-Occidental, et sont apparentés aux Ma'di par la langue. Leur histoire récente est marquée par les raids venus des Azande et des marchands d'esclaves, puis par l'action des missions chrétiennes et de la santé dès les années 1920.",
+      "langues": [
+        "moru"
+      ],
+      "regions": [
+        "Mundri",
+        "Équatoria-Occidental"
+      ],
+      "sources": [
+        "S15",
+        "S16"
+      ],
+      "wikidata": "Q10589456",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Une seule famille de sources (Glottolog pour la langue, Wikipédia) : source non-Wikipédia sur le peuple à compléter."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-anuak",
+      "nom": "Anuak (Anyuak)",
+      "description": "Les Anuak vivent au Soudan du Sud, notamment dans la région d'Akobo, et en Éthiopie dans la région de Gambella. Ce peuple luo est à la fois agriculteur et éleveur, proche des Shilluk par la langue. L'UNESCO le cite parmi les communautés du paysage de Boma-Badingilo.",
+      "langues": [
+        "anuak"
+      ],
+      "regions": [
+        "Akobo",
+        "Haut-Nil"
+      ],
+      "sources": [
+        "S32",
+        "S34",
+        "S9"
+      ],
+      "wikidata": "Q612213",
+      "pays_partages": [
+        "ET"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-otuho",
+      "nom": "Otuho (Lotuko)",
+      "description": "Les Otuho, ou Lotuko, ont pour territoire l'Équatoria-Oriental, autour de Torit et des monts Imatong. Ils pratiquent l'agriculture de subsistance, avec le sorgho, l'arachide, le sésame et le maïs en plaine. Leur langue appartient au groupe lotuxo du nilotique oriental.",
+      "langues": [
+        "otuho"
+      ],
+      "regions": [
+        "Torit",
+        "monts Imatong",
+        "Équatoria-Oriental"
+      ],
+      "sources": [
+        "S17",
+        "S18",
+        "S41"
+      ],
+      "wikidata": "Q115862",
+      "activites": [
+        "agriculture"
+      ],
+      "pays_partages": [
+        "UG"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source non-Wikipédia limitée à Glottolog pour la langue."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-mundari",
+      "nom": "Mundari",
+      "description": "Les Mundari sont des éleveurs et agriculteurs dont le pays, autour de Terekeka dans l'Équatoria-Central, borde le Nil Blanc au nord de Juba. Ils font partie de l'ensemble des peuples karo avec les Bari, Kakwa et Kuku. Le bétail y est une marque de statut, et les campements de bétail de Terekeka sont connus.",
+      "langues": [
+        "mundari"
+      ],
+      "regions": [
+        "Terekeka",
+        "Équatoria-Central"
+      ],
+      "sources": [
+        "S33",
+        "S42",
+        "S43"
+      ],
+      "wikidata": "Q116299",
+      "activites": [
+        "élevage",
+        "agriculture",
+        "lutte"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Terekeka, lutte et appartenance au groupe karo relus sur Wikipédia ; QID Q116299 = Mandari people."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-peuple-atuot",
+      "nom": "Atuot (Reel)",
+      "description": "Les Atuot, dont le nom local est aussi Reel ou Apek, vivent à Yirol, dans l'État des Lacs. Leur langue, reconnue comme distincte du dinka en 1987, est proche du nuer. Ils partagent beaucoup de leur culture avec leurs voisins dinka et nuer, notamment le pastoralisme semi-sédentaire.",
+      "langues": [
+        "reel (atuot)"
+      ],
+      "regions": [
+        "Yirol",
+        "Lacs"
+      ],
+      "sources": [
+        "S31",
+        "S44"
+      ],
+      "wikidata": "Q4818813",
+      "activites": [
+        "élevage"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "sites": [
+    {
+      "id": "SS-site-boma-badingilo",
+      "nom": "Paysage migratoire de Boma–Badingilo",
+      "type": "patrimoine_mondial",
+      "description": "Ce bien naturel réunit les parcs nationaux de Boma et de Badingilo et les plaines inondables et savanes qui les entourent, à la jonction du marais du Sudd et de la savane soudanienne orientale. Il abrite l'une des plus grandes migrations de mammifères terrestres encore existantes, avec environ six millions de cobs à oreilles blanches, de tiangs et de gazelles de Mongalla. L'UNESCO souligne aussi que les Murle, Dinka, Nuer, Anyuak, Toposa et d'autres communautés en sont les gardiens par l'élevage, l'agriculture et la pêche. Le bien a été inscrit en 2026, en même temps qu'il était placé sur la Liste du patrimoine mondial en péril.",
+      "regions": [
+        "Est du pays (frontière éthiopienne)",
+        "Équatoria-Oriental",
+        "Équatoria-Central"
+      ],
+      "sources": [
+        "S32",
+        "S45",
+        "S46"
+      ],
+      "wikidata": "Q60848196",
+      "periode": "inscrit en 2026",
+      "unesco_id": "1808",
+      "inscription": 2026,
+      "coordonnees": {
+        "lat": 6.5138,
+        "lng": 32.9586
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Id 1808, description, six millions d'animaux et communautés relus sur whc.unesco.org/fr/list/1808 ; inscription 2026 (48e session) et mise en péril relues dans l'actualité UNESCO ; QID Q60848196 confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-site-sudd",
+      "nom": "Marais du Sudd",
+      "type": "liste_indicative",
+      "description": "Le Sudd est l'une des plus vastes zones humides d'eau douce du monde, d'environ 57 000 km² dont l'étendue varie fortement selon les saisons et les crues du Nil Blanc. La liste indicative du pays y décrit un million d'habitants, Nuer, Dinka, Shilluk et Anuak, qui ont adapté agro-pastoralisme, pêche et collecte de produits végétaux aux inondations, notamment en bâtissant des habitats sur de petites îles. Le site est proposé comme bien mixte, naturel et culturel.",
+      "regions": [
+        "Liech",
+        "Nil Occidental",
+        "Bieh Occidental",
+        "Jonglei",
+        "Lacs orientaux"
+      ],
+      "sources": [
+        "S34",
+        "S47"
+      ],
+      "wikidata": "Q654544",
+      "periode": "liste indicative déposée en 2017",
+      "coordonnees": {
+        "lat": 7.93718,
+        "lng": 31.3167
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Environ 57 000 km2, un million d'habitants, critère (v) et bien mixte relus dans la fiche de liste indicative 6276 ; QID Q654544 = Sudd."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-site-deim-zubeir",
+      "nom": "Deim Zubeir",
+      "type": "liste_indicative",
+      "description": "Deim Zubeir, dans le comté de Raja (Bahr el-Ghazal occidental), est un ancien établissement fortifié (zariba) du commerce d'ivoire et d'esclaves du XIXe siècle. Il doit son nom à Zubeir Rahma Mansur, marchand venu du nord, qui s'y installa à partir de 1856. Le site, proposé comme bien culturel sur la liste indicative, est situé dans une zone habitée par les Balanda, les Baya et les Zande.",
+      "regions": [
+        "Bahr el-Ghazal occidental",
+        "Raja"
+      ],
+      "sources": [
+        "S37",
+        "S36",
+        "S47"
+      ],
+      "wikidata": "Q985357",
+      "periode": "XIXe siècle",
+      "coordonnees": {
+        "lat": 7.715453,
+        "lng": 26.192068
+      },
+      "sensible": true,
+      "note_sensibilite": "Lieu de mémoire de la traite des esclaves : la présentation doit être relue avec les communautés riveraines et des historiens.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Fiche de liste indicative 6275 relue (Zubeir Rahma Mansur, 1856, soumission 04/10/2017) ; QID Q985357 = Deim Zubeir."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-site-juba",
+      "nom": "Juba",
+      "type": "ville_historique",
+      "description": "Juba, sur le Nil Blanc, est la capitale du pays selon la Constitution transitoire de 2011. La ville actuelle s'est développée à partir de 1920-1921 sur le site d'un petit village bari, autour d'une mission de la Church Missionary Society, puis est devenue capitale de la province de Mongalla à la fin des années 1920. Elle a connu une croissance rapide après l'accord de paix de 2005.",
+      "regions": [
+        "Équatoria-Central"
+      ],
+      "sources": [
+        "S2",
+        "S39"
+      ],
+      "wikidata": "Q1947",
+      "periode": "depuis 1920-1921",
+      "coordonnees": {
+        "lat": 4.8539,
+        "lng": 31.5825
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Capitale de droit selon l'article 'National capital' de la Constitution ; le projet de déplacement vers Ramciel annoncé en 2011 n'a pas été mis en œuvre selon Wikipédia (août 2026)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-site-torit",
+      "nom": "Torit",
+      "type": "lieu_de_memoire",
+      "description": "Torit, en Équatoria-Oriental, est le lieu où des soldats du Corps d'Équatoria se sont mutinés le 18 août 1955, un événement considéré comme le début de la première guerre civile soudanaise. La ville est aujourd'hui le chef-lieu du comté de Torit.",
+      "regions": [
+        "Équatoria-Oriental"
+      ],
+      "sources": [
+        "S40",
+        "S48",
+        "S49"
+      ],
+      "wikidata": "Q1010278",
+      "periode": "depuis 1955 (mémoire de la mutinerie)",
+      "coordonnees": {
+        "lat": 4.40806,
+        "lng": 32.575
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de la mutinerie lue sur Eye Radio et Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-site-kodok",
+      "nom": "Kodok (Fashoda)",
+      "type": "ville_historique",
+      "description": "Kodok, anciennement Fashoda, est une ville du Haut-Nil considérée comme la capitale du pays shilluk. Fondée comme résidence permanente des rois shilluk à la fin du XVIIe siècle selon la tradition rapportée, elle a ensuite servi de siège à un gouverneur égyptien en 1869. Le royaume shilluk est dirigé par un roi, le reth, héritier du héros Nyikang.",
+      "regions": [
+        "Haut-Nil",
+        "comté de Fashoda"
+      ],
+      "sources": [
+        "S50",
+        "S35",
+        "S34"
+      ],
+      "wikidata": "Q1888763",
+      "periode": "depuis la fin du XVIIe siècle",
+      "coordonnees": {
+        "lat": 9.8875,
+        "lng": 32.11028
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Ancien nom Fashoda, comté de Fashoda (Haut-Nil), coordonnées relues sur Wikipédia ; QID Q1888763 confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-site-kinyeti",
+      "nom": "Mont Kinyeti (monts Imatong)",
+      "type": "site_naturel",
+      "description": "Le Kinyeti, dans les monts Imatong près de la frontière ougandaise, est le point culminant du Soudan du Sud avec 3 187 mètres. Les monts Imatong forment le cœur du pays des Otuho, en Équatoria-Oriental.",
+      "regions": [
+        "Équatoria-Oriental"
+      ],
+      "sources": [
+        "S51",
+        "S52",
+        "S18"
+      ],
+      "wikidata": "Q948298",
+      "coordonnees": {
+        "lat": 3.9475,
+        "lng": 32.90889
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "3 187 m, monts Imatong, Équatoria-Oriental, près de la frontière ougandaise relus sur Wikipédia ; QID Q948298 confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-site-yambio",
+      "nom": "Yambio",
+      "type": "ville_historique",
+      "description": "Yambio, en Équatoria-Occidental, est l'un des trois centres, avec Tambura et Maridi, où l'administration anglo-égyptienne installa des commissaires civils en 1910-1911. C'est le cœur du pays zande : le roi Gbudwe y avait sa résidence, et l'anthropologue E. E. Evans-Pritchard a mené ses recherches à proximité entre 1926 et 1930.",
+      "regions": [
+        "Équatoria-Occidental"
+      ],
+      "sources": [
+        "S36",
+        "S53"
+      ],
+      "wikidata": "Q986355",
+      "periode": "XIXe siècle - aujourd'hui",
+      "coordonnees": {
+        "lat": 4.565,
+        "lng": 28.375
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées lues sur Wikipédia ; faits historiques lus dans la thèse de B. J. Braak (2022)."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "SS-tradition-yigga",
+      "nom": "Yigga : cérémonie du deuxième jour des rites funéraires",
+      "categorie": "rite",
+      "description": "Le yigga est une rencontre tenue le deuxième jour des derniers rites en l'honneur d'une personne défunte, surtout d'un ancien aux liens familiaux étendus. Les proches rassemblent des ressources pour une journée entière de repas, de boisson et de danse, qui marque l'adieu à l'âme du défunt et laisse un moment pour le deuil. Les familles maternelle et paternelle y ont chacune des rôles précis, et les alliés par mariage sont attendus pour contribuer ; les plus jeunes aident à organiser et à servir. L'élément a été inscrit par l'UNESCO en 2026.",
+      "communautes": [
+        "communauté non précisée sur la page UNESCO consultée"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "sources": [
+        "S54",
+        "S55"
+      ],
+      "transmission": "vivante",
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "02401",
+        "annee": 2026,
+        "url": "https://ich.unesco.org/en/RL/yigga-02401"
+      },
+      "nom_local": "Yigga",
+      "sensible": true,
+      "note_sensibilite": "Rite funéraire : la fiche suit le résumé publié par l'UNESCO ; une relecture par la communauté porteuse est recommandée avant publication.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Id 02401, inscription 2026 (21.COM 7.b.24) et résumé du rite relus sur ich.unesco.org. Communauté porteuse non nommée sur la page."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-chants-boeufs-dinka",
+      "nom": "Chants de bœuf et de danse dinka",
+      "categorie": "musique",
+      "description": "Chez les Dinka, tout le monde chante et danse dès l'enfance, et ces pratiques sont liées à la dignité (dheeng), à la beauté du geste et à l'estime de soi. Les « chants de bœuf » célèbrent le bœuf associé à un homme : chanteur et animal avancent ensemble, l'homme paré de perles et de lances, son bœuf agitant ses franges et sa cloche. Les chants prennent aussi la forme d'échanges entre un soliste aigu et un chœur, accompagnés de tambours et de sauts. Francis Deng en a documenté un large répertoire pour Folkways en 1976.",
+      "communautes": [
+        "Dinka"
+      ],
+      "regions": [
+        "Bahr el-Ghazal",
+        "Jonglei",
+        "Haut-Nil"
+      ],
+      "sources": [
+        "S30",
+        "S31"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "langues": [
+        "dinka"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description lue dans les notes de Francis M. Deng (Folkways FE 4301-4303, 1976), section « The role of song and dance in Dinka society »."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-boeuf-personnalite",
+      "nom": "Bœuf-personnalité et motifs de robe (kit)",
+      "categorie": "savoir",
+      "description": "Chaque fils d'un foyer dinka reçoit, selon le rang de sa mère, un motif de robe de bovin (kit) dont il revendique les veaux nés dans la famille. Le lien devient effectif à l'initiation : l'homme est alors connu par le nom du motif de son bœuf, qui fonde des noms métaphoriques comme « La Tête qui danse » (la grue couronnée) ou « Le Respect de l'étable » (l'éléphant). Le bœuf devient un symbole du statut de son propriétaire, d'où l'importance de façonner ses cornes et de louer son mugissement.",
+      "communautes": [
+        "Dinka"
+      ],
+      "regions": [
+        "Bahr el-Ghazal",
+        "Jonglei",
+        "Haut-Nil"
+      ],
+      "sources": [
+        "S30",
+        "S31"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "nom_local": "kit (motif de robe)",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Motif de robe (kit) selon le rang de la mère et noms métaphoriques (« Dancing Head », « Respecter of the Cattle-byre ») relus dans le livret Folkways (notes de Deng)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-campements-betail",
+      "nom": "Campements de bétail et élevage transhumant",
+      "categorie": "savoir",
+      "description": "Chez les Dinka, les Nuer et d'autres groupes nilotiques, les troupeaux suivent un cycle de saisons, avec de grands campements de saison sèche et un retour aux villages à la saison des pluies. Selon l'anthropologue Godfrey Lienhardt, rapporté par Pierre Bonte, le mot dinka qui désigne l'unité territoriale (wut) renvoie au campement de bétail, qui sert de modèle à l'organisation sociale. Chez les Mundari de Terekeka, les campements de bétail sont aussi un lieu de vie quotidienne.",
+      "communautes": [
+        "Dinka",
+        "Nuer",
+        "Mundari"
+      ],
+      "regions": [
+        "Bahr el-Ghazal",
+        "Haut-Nil",
+        "Terekeka"
+      ],
+      "sources": [
+        "S31",
+        "S33",
+        "S34",
+        "S43"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wut = campement de bétail, d'après Lienhardt cité par P. Bonte (2004)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-sacrifice-bovin",
+      "nom": "Sacrifice de bovins et offices rituels du harpon",
+      "categorie": "rite",
+      "description": "Dans plusieurs sociétés nilotiques, le bovin est au cœur du sacrifice, qui relie le monde humain et le monde divin. Chez les Dinka et les Atuot, des « maîtres du harpon » héréditaires assument des fonctions politico-rituelles ; chez les Nuer, des « prêtres de la terre », aussi appelés chefs à la peau de léopard, tiennent un rôle voisin. Pierre Bonte montre que l'attention portée au bétail structure aussi le mariage et la parenté.",
+      "communautes": [
+        "Dinka",
+        "Atuot",
+        "Nuer"
+      ],
+      "regions": [
+        "Bahr el-Ghazal",
+        "Lacs",
+        "Haut-Nil"
+      ],
+      "sources": [
+        "S31",
+        "S3"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Pratiques rituelles et sacrificielles : relecture par des représentants des communautés concernées avant publication.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Faits lus dans l'article de P. Bonte (Techniques & Culture, 2004), paragraphes 16-17 et 26."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-scarification",
+      "nom": "Marques d'initiation et scarification (gaar chez les Nuer)",
+      "categorie": "rite",
+      "description": "Plusieurs communautés du pays marquent le passage à l'âge adulte par des scarifications du front : chez les Nuer, ces marques, appelées gaar, forment le plus souvent six lignes horizontales chez les garçons ; chez les Mundari, deux séries de trois lignes obliques. Les Bari avaient aussi des initiations avec retrait de dents ou scarifications chez les filles. Chez les Dinka, les notes de Francis Deng rattachent l'initiation à la maturité et à la parure personnelle.",
+      "communautes": [
+        "Nuer",
+        "Mundari",
+        "Bari",
+        "Dinka"
+      ],
+      "regions": [
+        "Haut-Nil",
+        "Équatoria-Central"
+      ],
+      "sources": [
+        "S30",
+        "S5",
+        "S43",
+        "S11"
+      ],
+      "transmission": "fragile",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Rite d'initiation et marques corporelles : la fiche décrit des usages « traditionnels » ; leur persistance actuelle est inégale. Relecture communautaire recommandée.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Gaar nuer (six lignes horizontales), Mundari (deux séries de trois lignes) et initiations bari relus dans les pages Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-royaute-shilluk",
+      "nom": "Royauté sacrée chollo (reth) et culte de Nyikang",
+      "categorie": "rite",
+      "description": "La royauté chollo repose sur un souverain, le reth, descendant du héros fondateur Nyikang, dont la santé est liée à celle du pays. Les cérémonies s'inspirent du mythe national de Nyikang, étudié au début du XXe siècle par Charles Seligman puis cité par James Frazer, et la capitale royale est Fashoda (Kodok). Le roi actuel est cité dans les sources comme Reth Kwongo Dak Padiet, entré en fonction en 1993.",
+      "communautes": [
+        "Chollo (Shilluk)"
+      ],
+      "regions": [
+        "Haut-Nil",
+        "Kodok"
+      ],
+      "sources": [
+        "S35",
+        "S7",
+        "S34"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Institution politique et religieuse vivante : la présentation doit être validée par la cour royale et des représentants chollo.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Reth, Nyikang, Fashoda et Kwongo Dak Padiet (succède en 1993 selon Shilluk people ; l'infobox du royaume indique 1992) relus sur Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-oracle-poison-zande",
+      "nom": "Oracle à poison et savoirs de divination zande",
+      "categorie": "savoir",
+      "description": "Dans les royaumes zande, la justice recourait à l'épreuve et à un oracle à poison pour établir la culpabilité ou l'innocence. La pratique est surtout connue par E. E. Evans-Pritchard, qui a mené ses recherches chez les Azande entre 1926 et 1930 et en a tiré un ouvrage de référence sur la sorcellerie, les oracles et la magie, publié par Clarendon Press. Des travaux récents, comme la thèse de B. J. Braak, critiquent l'image figée que l'anthropologie classique a donnée des Zande.",
+      "communautes": [
+        "Azande"
+      ],
+      "regions": [
+        "Équatoria-Occidental"
+      ],
+      "sources": [
+        "S38",
+        "S36",
+        "S47"
+      ],
+      "transmission": "fragile",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Savoirs de divination et de sorcellerie : relecture communautaire nécessaire ; vocabulaire de l'anthropologie coloniale à manier avec précaution.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Existence de l'ouvrage et période de terrain lues sur archive.org et dans la thèse de Braak ; détail de la procédure de l'oracle non relu dans l'ouvrage (exemplaire en prêt numérique)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-lutte-mundari",
+      "nom": "Lutte des Mundari",
+      "categorie": "jeu_sport",
+      "description": "La lutte est un jeu prestigieux chez les Mundari, dont les terres s'étendent autour de Terekeka au nord de Juba. Elle s'inscrit dans une vie de campements de bétail où le bétail sert de marque de statut.",
+      "communautes": [
+        "Mundari"
+      ],
+      "regions": [
+        "Terekeka",
+        "Équatoria-Central"
+      ],
+      "sources": [
+        "S43",
+        "S42"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Lutte « prestigieuse » chez les Mundari et Terekeka relus sur Wikipédia (source unique)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-lyres-harpes",
+      "nom": "Lyres et cors des savanes du Soudan du Sud",
+      "categorie": "musique",
+      "description": "Le Metropolitan Museum conserve plusieurs instruments du Soudan du Sud : une lyre tom attribuée aux Shilluk, des lyres à cordes pincées attribuées aux Zande Jur, un instrument à vent yuge dinka et une corne attribuée aux Mundari. Ils montrent la diversité des instruments à cordes et à vent utilisés par les communautés du pays au XIXe et au début du XXe siècle.",
+      "communautes": [
+        "Shilluk",
+        "Zande",
+        "Dinka",
+        "Mundari"
+      ],
+      "regions": [
+        "Haut-Nil",
+        "Équatoria",
+        "Bahr el-Ghazal"
+      ],
+      "sources": [
+        "S56",
+        "S57",
+        "S58",
+        "S42"
+      ],
+      "transmission": "fragile",
+      "unesco": null,
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description établie à partir des notices du Met ; les pratiques musicales actuelles ne sont pas documentées dans ces notices."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-perles-dinka",
+      "nom": "Parures de perles dinka",
+      "categorie": "artisanat",
+      "description": "Les perles font partie de la parure des Dinka : les notes de Francis Deng évoquent l'homme « paré de perles » dans la danse, et le Metropolitan Museum conserve une ceinture en perles de verre sur coton attribuée aux Dinka. Wikipédia mentionne aussi des colliers de perles présentés au Sudan Ethnographic Museum.",
+      "communautes": [
+        "Dinka"
+      ],
+      "regions": [
+        "Bahr el-Ghazal",
+        "Jonglei"
+      ],
+      "sources": [
+        "S30",
+        "S59",
+        "S3"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pratique contemporaine de la perlerie non documentée dans les sources lues."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-tradition-habitat-sudd",
+      "nom": "Habitat sur îlots et pêche dans le Sudd",
+      "categorie": "savoir",
+      "description": "Les communautés du Sudd ont développé des techniques adaptées aux crues : construction saisonnière d'habitats sur de petites îles dans les zones inondées, chasse et pêche traditionnelles, et récolte de produits non ligneux. La liste indicative du pays y voit un exemple d'interaction entre les populations et leur milieu naturel.",
+      "communautes": [
+        "Nuer",
+        "Dinka",
+        "Shilluk",
+        "Anuak"
+      ],
+      "regions": [
+        "Liech",
+        "Lacs orientaux",
+        "Haut-Nil",
+        "Akobo"
+      ],
+      "sources": [
+        "S34"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Habitats saisonniers sur petites îles, chasse et pêche, critère (v) relus dans la fiche 6276."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "SS-personnalite-ngundeng-bong",
+      "nom": "Ngundeng Bong",
+      "wikidata": "Q17153011",
+      "description": "Ngundeng Bong est un prophète nuer qui se présentait comme le représentant sur terre de Deng, le dieu du ciel de la religion nuer. Il est associé à la construction de la grande pyramide-sanctuaire de Wec Deng, dans le comté de Nyirol, détruite par l'administration britannique en 1928, et ses prophéties sur l'avenir du Soudan restent citées dans les débats politiques actuels. Ses dates varient selon les sources.",
+      "roles": [
+        "prophète",
+        "chef religieux nuer"
+      ],
+      "domaines": [
+        "religion",
+        "résistance"
+      ],
+      "epoque": "XIXe siècle",
+      "sources": [
+        "S60",
+        "S61"
+      ],
+      "naissance": {
+        "date": "vers 1830-1835 (incertain)"
+      },
+      "deces": {
+        "date": "1890 ou 1906 selon les sources"
+      },
+      "sensible": true,
+      "note_sensibilite": "Figure religieuse et prophétique ; relecture par des représentants nuer recommandée.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia donne vers 1830-1890 (article personne), 1906 (article pyramide) ; Wikidata 1835-1906. Aucune source académique ouverte n'a pu être lue : dates à confirmer (D. H. Johnson, Nuer Prophets, 1994, à consulter)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-gbudwe",
+      "nom": "Gbudwe (Yambio)",
+      "wikidata": "Q5529354",
+      "description": "Gbudwe est le dernier roi zande souverain, dont le règne s'étend sur la fin du XIXe siècle. Il a combattu des Turco-Égyptiens, des mahdistes, des Belges et des Britanniques tout en entretenant une correspondance avec le gouverneur d'Équatoria Emin Pacha puis avec le gouverneur général anglo-égyptien. Il meurt le 10 février 1905, pendant ou après une patrouille anglo-égyptienne ; les récits britanniques parlent d'une blessure au combat, tandis que des récits zande le disent blessé puis mort après avoir refusé de vivre sous la domination britannique.",
+      "roles": [
+        "roi (Zande)",
+        "chef de guerre"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XIXe siècle - 1905",
+      "sources": [
+        "S36",
+        "S62",
+        "S63"
+      ],
+      "naissance": {
+        "date": "vers 1835"
+      },
+      "deces": {
+        "date": "1905-02-10",
+        "lieu": "Équatoria-Occidental"
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance vers 1835, mort le 10 février 1905 relues sur Wikipédia ; récits divergents sur la mort (blessure ou mort en détention)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-john-garang",
+      "nom": "John Garang de Mabior",
+      "wikidata": "Q167444",
+      "description": "John Garang est le chef de l'Armée et du Mouvement populaire de libération du Soudan (SPLA/M), qu'il dirige de 1983 à 2005 pendant la deuxième guerre civile. Né dans une famille dinka de Twic Est, il avait rejoint les rebelles du Sud dès 1962 puis était entré dans l'armée soudanaise après l'accord de 1972. Il est premier vice-président du Soudan dans le cadre de l'accord de paix de 2005 et meurt en juillet 2005 dans un accident d'hélicoptère.",
+      "roles": [
+        "chef de la rébellion",
+        "homme politique",
+        "économiste"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle - 2005",
+      "sources": [
+        "S64",
+        "S65",
+        "S29"
+      ],
+      "naissance": {
+        "date": "1945-06-23",
+        "lieu": "Wangkulei, comté de Twic Est (Jonglei)"
+      },
+      "deces": {
+        "date": "2005-07-30",
+        "lieu": "sud du Soudan"
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 23 juin 1945, mort 30 juillet 2005 (accident d'hélicoptère), rebelles dès 1962 relus sur Wikipédia ; Wikidata donne 1946 pour la naissance (divergence signalée)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-joseph-lagu",
+      "nom": "Joseph Lagu",
+      "wikidata": "Q1559200",
+      "description": "Joseph Lagu est un officier madi, passé à la rébellion du Sud en 1963, qui devient en 1968 le chef du Mouvement de libération du Soudan du Sud et le commandant en chef de sa branche armée, Anyanya. Sous son autorité, le mouvement négocie l'accord d'Addis-Abeba de 1972 avec le président Nimeiry. Il a ensuite été président du Conseil exécutif de la région du Sud, vice-président du Soudan et ambassadeur, puis conseiller après l'indépendance ; il est mort à Juba le 27 octobre 2026.",
+      "roles": [
+        "chef militaire",
+        "homme politique",
+        "diplomate",
+        "auteur de mémoires"
+      ],
+      "domaines": [
+        "politique",
+        "résistance",
+        "diplomatie"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S66",
+        "S40",
+        "S67",
+        "S68"
+      ],
+      "naissance": {
+        "date": "1931-11-21",
+        "lieu": "Momokwe, Moli (comté de Magwi, Équatoria-Oriental)"
+      },
+      "deces": {
+        "date": "2026-10-27",
+        "lieu": "Juba"
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 21 novembre 1931 à Momokwe, mort à Juba le 27 octobre 2026 à 94 ans relues sur Radio Tamazuj et Wikipédia ; sa fille avancerait 1924 pour la naissance."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-abel-alier",
+      "nom": "Abel Alier",
+      "wikidata": "Q3823906",
+      "description": "Abel Alier est un juriste et homme politique du Sud, né dans le district de Bor, ancien élève du collège secondaire de Rumbek et diplômé en droit de l'université de Khartoum. Il a été premier vice-président du Soudan de 1971 à 1982 et président du Conseil exécutif de la région autonome du Sud-Soudan de 1972 à 1978, au moment de l'application de l'accord d'Addis-Abeba.",
+      "roles": [
+        "juriste",
+        "homme politique",
+        "vice-président du Soudan"
+      ],
+      "domaines": [
+        "politique",
+        "droit"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S69",
+        "S70"
+      ],
+      "naissance": {
+        "date": "1933-06-23",
+        "lieu": "district de Bor"
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 23 juin 1933 dans le district de Bor relue sur Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-aggrey-jaden",
+      "nom": "Aggrey Jaden Ladu",
+      "wikidata": "Q4692292",
+      "description": "Aggrey Jaden, originaire du peuple pojulu, est connu comme l'un des hommes politiques du Sud qui ont défendu l'indépendance du Sud vis-à-vis du Soudan. Il a étudié à l'école missionnaire de Loka puis à Nabumali en Ouganda, et il est sorti de l'université de Khartoum en 1954.",
+      "roles": [
+        "homme politique"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S71",
+        "S72"
+      ],
+      "naissance": {
+        "date": "vers 1927 (entre 1924 et 1928)",
+        "lieu": "Loka"
+      },
+      "deces": {
+        "date": "1985 ou 1987"
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates incertaines dans les deux sources (naissance 1924, 1927 ou 1928 ; mort 1985 ou 1987) ; Wikidata donne 1927-1987."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-rebecca-nyandeng",
+      "nom": "Rebecca Nyandeng De Mabior",
+      "wikidata": "Q3379134",
+      "description": "Rebecca Nyandeng De Mabior est une femme politique dinka de Twic Est, née à Bor. Elle a suivi un entraînement militaire à Cuba en 1986 et a exercé des fonctions de vice-présidente du pays, à la tête du pôle genre et jeunesse.",
+      "roles": [
+        "femme politique",
+        "vice-présidente"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S73",
+        "S74"
+      ],
+      "naissance": {
+        "date": "1956-07-15",
+        "lieu": "Bor"
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Fonctions actuelles (vice-présidente) lues sur Wikipédia sans date : à vérifier ; aucun lien familial affirmé dans cette fiche."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-ann-itto",
+      "nom": "Ann Itto Leonardo",
+      "wikidata": "Q4766470",
+      "description": "Ann Itto Leonardo est une universitaire et femme politique, d'abord enseignante à l'université de Juba puis docteure de la Kansas State University, qui rejoint le Mouvement populaire de libération du Soudan en 1994. Nommée ministre de l'Agriculture et des Forêts en juillet 2011, elle est secrétaire générale par intérim du SPLM en 2014-2015 et plaide pour la place des femmes dans la conduite de la paix.",
+      "roles": [
+        "ministre",
+        "universitaire",
+        "secrétaire générale par intérim du SPLM"
+      ],
+      "domaines": [
+        "politique",
+        "agriculture"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S75",
+        "S76"
+      ],
+      "naissance": {
+        "date": "1964 (Wikidata)"
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année de naissance 1964 : Wikidata seulement ; lieu non trouvé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-awut-deng-acuil",
+      "nom": "Awut Deng Acuil",
+      "wikidata": "Q12748065",
+      "description": "Awut Deng Acuil est une femme politique dont le père appartenait à une communauté vivant à la frontière entre Nuer et Dinka. Elle a été la première femme ministre de l'Éducation du Soudan du Sud et, de août 2019 à mars 2020, ministre des Affaires étrangères et de la Coopération internationale.",
+      "roles": [
+        "ministre de l'Éducation",
+        "ministre des Affaires étrangères"
+      ],
+      "domaines": [
+        "politique",
+        "éducation"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S77",
+        "S78"
+      ],
+      "naissance": {
+        "date": "1962",
+        "lieu": "Soudan du Sud"
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année de naissance 1962 (Wikipédia marque « citation needed ») et lieu « South Sudan » (Wikidata) : à préciser."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-francis-deng",
+      "nom": "Francis Mading Deng",
+      "wikidata": "Q12230458",
+      "description": "Francis Deng est un diplomate, juriste et écrivain ngok dinka, fils du chef suprême Deng Majok, né près d'Abyei. Il a été ministre d'État aux Affaires étrangères du Soudan de 1976 à 1980, puis représentant spécial de l'ONU pour les déplacés internes de 1992 à 2004. Spécialiste de la société dinka, il a publié des travaux sur ses chants et ses contes et rédigé les notes de la série de disques « Songs of the Dinka » publiée par Folkways en 1976.",
+      "roles": [
+        "diplomate",
+        "juriste",
+        "écrivain",
+        "anthropologue"
+      ],
+      "domaines": [
+        "savoirs",
+        "diplomatie",
+        "littérature"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S79",
+        "S80",
+        "S30"
+      ],
+      "naissance": {
+        "date": "1938",
+        "lieu": "près d'Abyei"
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Né près d'Abyei en 1938 (Wikipédia), territoire dont le statut est discuté ; la fiche reste neutre sur ce point."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-taban-lo-liyong",
+      "nom": "Taban lo Liyong",
+      "wikidata": "Q508335",
+      "description": "Taban lo Liyong est un poète, romancier et critique littéraire né en 1939 à Kajo-Keji, dans l'Équatoria, mais emmené très jeune en Ouganda où il a grandi. Il a étudié en Ouganda puis aux États-Unis, publié plus de vingt livres, dont le recueil de récits Fixions (1969) et le recueil de poèmes Carrying Knowledge Up a Palm Tree (1998), et critiqué l'enseignement postcolonial en Afrique de l'Est.",
+      "roles": [
+        "poète",
+        "romancier",
+        "critique littéraire"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S81",
+        "S82"
+      ],
+      "naissance": {
+        "date": "1939",
+        "lieu": "Kajo-Keji"
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 1939 à Kajo-Keji relue sur Wikipédia ; Wikidata indique 1938 (divergence signalée)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-stella-gaitano",
+      "nom": "Stella Gaitano",
+      "wikidata": "Q96256787",
+      "description": "Stella Gaitano est une écrivaine née à Khartoum de parents venus du Sud, qui grandit en parlant l'arabe soudanais et le latuka. Elle écrit en arabe, malgré les critiques de ceux qui voient dans cette langue un héritage de la domination du Nord, et ses nouvelles disent les déplacements et les discriminations vécues par les gens du Sud. Son roman Edo's Souls a été le premier roman sud-soudanais à recevoir un prix de traduction de PEN anglais.",
+      "roles": [
+        "écrivaine",
+        "militante",
+        "pharmacienne"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S41",
+        "S83"
+      ],
+      "naissance": {
+        "date": "1979-11-17",
+        "lieu": "Khartoum"
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Naissance lue sur Wikipédia et Wikidata."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-alek-wek",
+      "nom": "Alek Wek",
+      "wikidata": "Q239508",
+      "description": "Alek Wek est une mannequin et créatrice de mode sud-soudanaise et britannique, née à Wau dans une famille dinka. Elle a fui la guerre pour la Grande-Bretagne en 1991 et a commencé sa carrière dans la mode à 18 ans. Elle a été classée par la BBC parmi les 100 femmes de 2015.",
+      "roles": [
+        "mannequin",
+        "créatrice"
+      ],
+      "domaines": [
+        "arts",
+        "mode"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S84",
+        "S85"
+      ],
+      "naissance": {
+        "date": "1977-04-16",
+        "lieu": "Wau"
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 16 avril 1977 à Wau relue sur Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-manute-bol",
+      "nom": "Manute Bol",
+      "wikidata": "Q313479",
+      "description": "Manute Bol, né dans un village dinka près de Turalei, est l'un des deux joueurs les plus grands de l'histoire de la NBA, avec environ 2,29 à 2,31 mètres selon les sources. Reconnu pour son jeu de contreur, il a consacré une grande partie de sa vie à des actions humanitaires pour le Soudan, notamment avec Sudan Sunrise. Il est mort le 19 juin 2010 aux États-Unis.",
+      "roles": [
+        "basketteur",
+        "militant humanitaire"
+      ],
+      "domaines": [
+        "sport",
+        "action humanitaire"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S86",
+        "S87",
+        "S88"
+      ],
+      "naissance": {
+        "date": "1962-10-16 (date contestée : Wikipédia indique entre 1946 et 1962)",
+        "lieu": "Turalei"
+      },
+      "deces": {
+        "date": "2010-06-19",
+        "lieu": "Charlottesville (Virginie, États-Unis)"
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de naissance contestée entre les sources ; date de décès confirmée par Wikipédia, Wikidata et la presse."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-luol-deng",
+      "nom": "Luol Deng",
+      "wikidata": "Q275183",
+      "description": "Luol Deng est un ancien basketteur sud-soudanais et britannique, né à Wau et arrivé enfant au Royaume-Uni après avoir fui son pays. Deux fois All-Star de la NBA, il préside depuis 2019 la fédération sud-soudanaise de basket-ball et encadre l'équipe nationale.",
+      "roles": [
+        "basketteur",
+        "dirigeant sportif"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S89",
+        "S90"
+      ],
+      "naissance": {
+        "date": "1985-04-16",
+        "lieu": "Wau"
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 16 avril 1985 à Wau relue sur Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-emmanuel-jal",
+      "nom": "Emmanuel Jal",
+      "wikidata": "Q1338331",
+      "description": "Emmanuel Jal est un rappeur, auteur et militant sud-soudanais, ancien enfant soldat. Né à Tonj dans une famille de langue nuer, il ignore sa date de naissance exacte, qu'il fixe au 1er janvier 1980. Son autobiographie « War Child: A Child Soldier's Story » est parue en 2009.",
+      "roles": [
+        "musicien",
+        "auteur",
+        "militant"
+      ],
+      "domaines": [
+        "musique",
+        "littérature"
+      ],
+      "epoque": "XXe - XXIe siècle",
+      "sources": [
+        "S91",
+        "S92"
+      ],
+      "naissance": {
+        "date": "1980-01-01 (date déclarée, naissance exacte inconnue)",
+        "lieu": "Tonj"
+      },
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de naissance reconnue comme approximative par l'artiste (Wikipédia)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-personnalite-rose-lokonyen",
+      "nom": "Rose Nathike Lokonyen",
+      "wikidata": "Q26220592",
+      "description": "Rose Nathike Lokonyen est une coureuse de 800 mètres qui a fui son village de Chukudum enfant et a grandi dans le camp de réfugiés de Kakuma, au Kenya. Choisie pour l'équipe olympique des réfugiés en 2016, elle a porté le drapeau de cette première équipe à la cérémonie d'ouverture de Rio, puis a été sélectionnée de nouveau pour Tokyo.",
+      "roles": [
+        "athlète",
+        "porte-drapeau olympique"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S93",
+        "S94",
+        "S95",
+        "S96"
+      ],
+      "naissance": {
+        "date": "1995-02-24",
+        "lieu": "Chukudum"
+      },
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 24 février 1995 près de Chukudum, porte-drapeau à Rio 2016 relus sur Wikipédia et World Athletics ; Wikidata indique 1993."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "evenements": [
+    {
+      "id": "SS-evenement-1840-sudd",
+      "titre": "Expédition égyptienne à travers le Sudd",
+      "date": "1840-01-01",
+      "date_affichee": "1840",
+      "precision": "annee",
+      "description": "En 1840, une expédition envoyée par le gouvernement égyptien sous la direction d'un officier turc franchit la végétation du Sudd, sur le Nil, et ouvre la voie aux incursions qui suivent dans le sud ; elle s'inscrit dans la série d'expéditions de Salim Qapudan entre 1839 et 1842. La chercheuse Leonardi, citée par B. J. Braak, fait commencer à cette date l'histoire des chefferies et de l'État dans la région.",
+      "sources": [
+        "S36",
+        "S47"
+      ],
+      "acteurs": [
+        "gouvernement égyptien"
+      ],
+      "regions": [
+        "Nil Blanc",
+        "Sudd"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Titre « première expédition » retiré : Wikipédia (History of South Sudan) décrit des expéditions de Salim Qapudan entre 1839 et 1842 ; l'année 1840 reste celle de Braak/Leonardi, non relue dans la thèse."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1856-zubeir",
+      "titre": "Zubeir Rahma Mansur s'installe dans le Bahr el-Ghazal",
+      "date": "1856-01-01",
+      "date_affichee": "1856",
+      "precision": "annee",
+      "description": "Marchand venu du nord du Soudan, Zubeir Rahma Mansur arrive dans le Bahr el-Ghazal en 1856 et y établit une grande zariba à Deim Zubeir, qui prendra son nom. La traite d'esclaves y atteint ensuite des volumes considérables, jusqu'à mettre la population du Sud en danger selon la fiche de liste indicative.",
+      "sources": [
+        "S37",
+        "S47"
+      ],
+      "acteurs": [
+        "Zubeir Rahma Mansur"
+      ],
+      "regions": [
+        "Bahr el-Ghazal occidental"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Histoire de la traite des esclaves : présentation à relire avec des historiens et les communautés concernées.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Arrivée de Zubeir Rahma Mansur en 1856 (citation de Deng D. Akol Ruay) relue dans la fiche UNESCO 6275."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1898-reconquete",
+      "titre": "Invasion anglo-égyptienne et début du condominium",
+      "date": "1898-01-01",
+      "date_affichee": "1898",
+      "precision": "annee",
+      "description": "En 1898, des forces britanniques et égyptiennes envahissent le Soudan ; après l'incident de Fachoda et des accords en 1899, le condominium anglo-égyptien étend ses revendications sur le territoire du futur Soudan du Sud. Les « barons des marais » britanniques administrent les provinces du Sud par des chefs nommés.",
+      "sources": [
+        "S36",
+        "S47"
+      ],
+      "acteurs": [
+        "Royaume-Uni",
+        "Égypte"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "periode": "1898-1956",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "1898 lu dans la thèse de Braak (qui cite Massoud) ; condominium et accords de 1899 lus sur Wikipédia (History of South Sudan)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1905-gbudwe",
+      "titre": "Mort du roi zande Gbudwe",
+      "date": "1905-02-10",
+      "date_affichee": "10 février 1905",
+      "precision": "jour",
+      "description": "Le 10 février 1905, le roi Gbudwe, dernier souverain zande indépendant, meurt après une patrouille anglo-égyptienne menée par le major Boulnois. Cette date marque pour beaucoup de Zande la fin de leur autodétermination et le début de la domination coloniale ; les circonstances exactes de sa mort restent discutées.",
+      "sources": [
+        "S36",
+        "S62"
+      ],
+      "acteurs": [
+        "Gbudwe",
+        "Major Boulnois"
+      ],
+      "regions": [
+        "Équatoria-Occidental"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Mort d'un roi lors d'une expédition coloniale : des récits divergents existent ; présentation neutre.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date et divergences lues dans la thèse de Braak (2022), chapitre 2."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1910-1911-commissaires",
+      "titre": "Premiers commissaires civils à Yambio, Tambura et Maridi",
+      "date": "1910-01-01",
+      "date_affichee": "1910-1911",
+      "precision": "annee",
+      "description": "L'administration anglo-égyptienne installe en 1910-1911 ses premiers commissaires civils dans les trois districts zande de Yambio, Tambura et Maridi, après la fin du royaume de Gbudwe.",
+      "sources": [
+        "S36"
+      ],
+      "fin": "1911-12-31",
+      "acteurs": [
+        "administration anglo-égyptienne"
+      ],
+      "regions": [
+        "Équatoria-Occidental"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Tableau 1 de la thèse de Braak (2022)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1914-revolte-zande",
+      "titre": "« Soulèvement zande » de 1914",
+      "date": "1914-01-01",
+      "date_affichee": "1914",
+      "precision": "annee",
+      "description": "En 1914, un soulèvement dans le pays zande, désigné dans les archives par l'expression « Zande Uprising », conduit à l'arrestation de quatre chefs.",
+      "sources": [
+        "S36"
+      ],
+      "acteurs": [
+        "chefs zande",
+        "administration anglo-égyptienne"
+      ],
+      "regions": [
+        "Équatoria-Occidental"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de résistance et de répression coloniales, décrit d'après la thèse de Braak ; sources de première main non consultées.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Seule la mention du tableau 1 de la thèse de Braak a été lue ; détails à compléter."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1926-1930-evans-pritchard",
+      "titre": "Recherches d'E. E. Evans-Pritchard chez les Azande",
+      "date": "1926-01-01",
+      "date_affichee": "1926-1930",
+      "precision": "annee",
+      "description": "De 1926 à 1930, l'anthropologue britannique E. E. Evans-Pritchard mène des enquêtes chez les Azande, notamment autour de Yambio. Ses travaux, dont un ouvrage sur la sorcellerie, les oracles et la magie, fixent durablement l'image du peuple dans l'anthropologie.",
+      "sources": [
+        "S36",
+        "S38"
+      ],
+      "fin": "1930-12-31",
+      "acteurs": [
+        "E. E. Evans-Pritchard"
+      ],
+      "regions": [
+        "Yambio"
+      ],
+      "periode": "1926-1930",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Période lue dans la thèse de Braak (Tableau 1) ; exemplaire de l'ouvrage consulté sur archive.org."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1947-juba",
+      "titre": "Conférence de Juba",
+      "date": "1947-06-01",
+      "date_affichee": "juin 1947",
+      "precision": "mois",
+      "description": "En juin 1947, des délégués britanniques et soudanais se réunissent à Juba pour décider de l'unification politique du nord et du sud du Soudan, jusque-là administrés séparément. Les représentants du Sud avaient des réserves, et leur sous-représentation dans les postes administratifs pesa sur les décennies suivantes.",
+      "sources": [
+        "S97",
+        "S47"
+      ],
+      "acteurs": [
+        "administration britannique",
+        "délégués soudanais"
+      ],
+      "regions": [
+        "Juba"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source non-Wikipédia non trouvée pour cette conférence ; à compléter (minutes de la conférence)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1955-torit",
+      "titre": "Mutinerie de Torit",
+      "date": "1955-08-18",
+      "date_affichee": "18 août 1955",
+      "precision": "jour",
+      "description": "Le 18 août 1955, des soldats du Corps d'Équatoria se mutinent à Torit plutôt que d'être mutés vers le nord. L'événement est considéré comme le début de la première guerre civile soudanaise, qui dure jusqu'en 1972.",
+      "sources": [
+        "S40",
+        "S49",
+        "S48"
+      ],
+      "fin": "1955-08-30",
+      "acteurs": [
+        "Corps d'Équatoria"
+      ],
+      "regions": [
+        "Torit",
+        "Équatoria-Oriental"
+      ],
+      "wikidata": "Q118967607",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Date du 18 août 1955 relue sur Wikipédia (Torit mutiny)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1956-independance-soudan",
+      "titre": "Indépendance du Soudan",
+      "date": "1956-01-01",
+      "date_affichee": "1956",
+      "precision": "annee",
+      "description": "Le Soudan devient indépendant en 1956. Les États du Sud, mécontents du manque d'autonomie, entrent dans une période de tensions qui ne s'apaise pas.",
+      "sources": [
+        "S29",
+        "S47"
+      ],
+      "acteurs": [
+        "Soudan"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année lue dans la chronologie de la BBC (jour non vérifié)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1972-addis-abeba",
+      "titre": "Accord d'Addis-Abeba",
+      "date": "1972-01-01",
+      "date_affichee": "1972",
+      "precision": "annee",
+      "description": "En 1972, le gouvernement du président Nimeiry et le mouvement du Sud, mené par Joseph Lagu, signent à Addis-Abeba un accord qui met fin à la première guerre civile et accorde une autonomie régionale au Sud pour dix ans environ.",
+      "sources": [
+        "S29",
+        "S66",
+        "S40"
+      ],
+      "acteurs": [
+        "Gaafar Nimeiry",
+        "Joseph Lagu"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année lue dans la BBC, Radio Tamazuj et Eye Radio (jour non vérifié)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1973-sommet-juba",
+      "titre": "Sommet des chefs bari, mundari et dinka à Juba",
+      "date": "1973-01-01",
+      "date_affichee": "1973",
+      "precision": "annee",
+      "description": "En 1973, un sommet réunit à Juba les chefs bari, mundari et dinka pour délimiter les zones propres aux Dinka, après les tensions de 1968 entre éleveurs et agriculteurs autour des mêmes ressources.",
+      "sources": [
+        "S33"
+      ],
+      "acteurs": [
+        "chefs bari",
+        "chefs mundari",
+        "chefs dinka"
+      ],
+      "regions": [
+        "Juba",
+        "Équatoria-Central"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit entre communautés autour de l'usage des terres ; la fiche s'en tient à l'analyse publiée par Paul Gore (1993).",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Sommet de 1973 à Juba et conflit de 1968 relus dans l'article de Gore (OpenEdition)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1976-folkways",
+      "titre": "Publication des disques « Songs of the Dinka »",
+      "date": "1976-01-01",
+      "date_affichee": "1976",
+      "precision": "annee",
+      "description": "En 1976, Folkways Records publie trois albums de chants dinka accompagnés de notes détaillées de Francis M. Deng, qui expliquent le rôle du chant, de la danse et du bœuf dans la société dinka.",
+      "sources": [
+        "S30"
+      ],
+      "acteurs": [
+        "Francis M. Deng",
+        "Folkways Records"
+      ],
+      "regions": [
+        "Pays dinka"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Mention © 1976 et albums FE 4301-4303 relues dans le livret PDF Folkways."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-1983-abrogation",
+      "titre": "Abrogation de l'autonomie du Sud et reprise de la guerre",
+      "date": "1983-01-01",
+      "date_affichee": "1983",
+      "precision": "annee",
+      "description": "En 1983, le président Nimeiry met fin unilatéralement à l'accord d'Addis-Abeba et introduit la charia, ce qui contribue à la reprise du conflit. L'Armée populaire de libération du Soudan, menée par John Garang, combat ensuite le gouvernement central jusqu'en 2005.",
+      "sources": [
+        "S29",
+        "S66",
+        "S64"
+      ],
+      "fin": "2005-01-09",
+      "acteurs": [
+        "Gaafar Nimeiry",
+        "John Garang",
+        "SPLA/M"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "periode": "1983-2005",
+      "sensible": true,
+      "note_sensibilite": "Conflit armé ; la fiche s'en tient aux faits attestés par la BBC.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La BBC estime à environ deux millions le nombre de morts liés à la guerre, à la famine et aux maladies (guerre de 1983-2005)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2005-cpa",
+      "titre": "Accord de paix global de Naivasha",
+      "date": "2005-01-09",
+      "date_affichee": "9 janvier 2005",
+      "precision": "jour",
+      "description": "Le 9 janvier 2005, à Naivasha (Kenya), le gouvernement du Soudan et le SPLM signent l'Accord de paix global, qui met fin à la deuxième guerre civile. Il prévoit un référendum d'autodétermination au Sud, tenu en janvier 2011.",
+      "sources": [
+        "S98",
+        "S99",
+        "S29"
+      ],
+      "acteurs": [
+        "gouvernement du Soudan",
+        "SPLM"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "wikidata": "Q1424647",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date lue sur Wikipédia (infobox) ; l'ONU et la BBC confirment l'accord de 2005 et son lien avec le référendum."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2005-mort-garang",
+      "titre": "Mort de John Garang",
+      "date": "2005-07-30",
+      "date_affichee": "30 juillet 2005",
+      "precision": "jour",
+      "description": "John Garang meurt le 30 juillet 2005 dans un accident d'hélicoptère, peu après son entrée dans les institutions issues de l'accord de paix. Salva Kiir lui succède à la tête du SPLM.",
+      "sources": [
+        "S29",
+        "S64",
+        "S65"
+      ],
+      "acteurs": [
+        "John Garang",
+        "Salva Kiir"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La BBC confirme l'accident et la succession ; la date précise est lue sur Wikipédia et Wikidata."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2011-referendum",
+      "titre": "Référendum d'autodétermination",
+      "date": "2011-01-01",
+      "date_affichee": "janvier 2011",
+      "precision": "mois",
+      "description": "En janvier 2011, les habitants du Sud votent lors d'un référendum d'autodétermination prévu par l'Accord de paix global. Son résultat ouvre la voie à l'indépendance du Soudan du Sud.",
+      "sources": [
+        "S99",
+        "S47"
+      ],
+      "acteurs": [
+        "habitants du Sud"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Mois lu dans l'article d'UN News (« January 2011 referendum »)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2011-independance",
+      "titre": "Indépendance du Soudan du Sud",
+      "date": "2011-07-09",
+      "date_affichee": "9 juillet 2011",
+      "precision": "jour",
+      "description": "Le 9 juillet 2011, le Soudan du Sud devient indépendant du Soudan, au terme d'un accord de 2005 qui avait mis fin à la plus longue guerre civile d'Afrique. Salva Kiir devient président du nouvel État.",
+      "sources": [
+        "S29",
+        "S99",
+        "S51"
+      ],
+      "acteurs": [
+        "Salva Kiir"
+      ],
+      "regions": [
+        "Juba"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date lue dans la BBC ; l'ONU confirme la fête de l'indépendance à Juba « samedi dernier »."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2011-onu",
+      "titre": "Admission à l'ONU comme 193e État membre",
+      "date": "2011-07-14",
+      "date_affichee": "14 juillet 2011",
+      "precision": "jour",
+      "description": "Le 14 juillet 2011, l'Assemblée générale des Nations unies admet par acclamation le Soudan du Sud comme 193e État membre, sur recommandation du Conseil de sécurité.",
+      "sources": [
+        "S99"
+      ],
+      "acteurs": [
+        "Assemblée générale de l'ONU",
+        "Ban Ki-moon"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "14 juillet 2011, 193e État membre, résolution adoptée par acclamation relus sur UN News."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2013-guerre-civile",
+      "titre": "Début de la guerre civile de 2013",
+      "date": "2013-01-01",
+      "date_affichee": "2013",
+      "precision": "annee",
+      "description": "En 2013, une guerre civile éclate après que le président Salva Kiir a limogé tout son gouvernement et accusé son vice-président Riek Machar d'avoir préparé un coup d'État manqué. Elle déplace des millions de personnes.",
+      "sources": [
+        "S29"
+      ],
+      "acteurs": [
+        "Salva Kiir",
+        "Riek Machar"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit politique récent, accusations réciproques : présentation neutre, positions des parties citées d'après la BBC.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Faits lus dans la BBC ; la date exacte de décembre 2013 n'a pas été lue dans une source ouverte."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2016-conventions",
+      "titre": "Ratification des conventions de l'UNESCO sur le patrimoine",
+      "date": "2016-03-09",
+      "date_affichee": "9 mars 2016",
+      "precision": "jour",
+      "description": "Le 9 mars 2016, le Soudan du Sud ratifie la Convention du patrimoine mondial et la Convention pour la sauvegarde du patrimoine culturel immatériel, ce qui ouvre la voie à d'éventuelles inscriptions.",
+      "sources": [
+        "S46",
+        "S55"
+      ],
+      "acteurs": [
+        "Soudan du Sud",
+        "UNESCO"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Ratification du 9 mars 2016 relue sur la page d'état partie du Centre du patrimoine mondial et sur ich.unesco.org."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2016-rio-refugies",
+      "titre": "Rose Nathike Lokonyen porte-drapeau de l'équipe olympique des réfugiés",
+      "date": "2016-08-01",
+      "date_affichee": "août 2016",
+      "precision": "mois",
+      "description": "Aux Jeux olympiques de Rio, en août 2016, la coureuse Rose Nathike Lokonyen, née au Soudan du Sud, porte le drapeau de la première équipe olympique des réfugiés de l'histoire.",
+      "sources": [
+        "S95",
+        "S96"
+      ],
+      "acteurs": [
+        "Rose Nathike Lokonyen"
+      ],
+      "regions": [
+        "Rio de Janeiro"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Mois lu dans l'article de World Athletics ; jour exact non vérifié."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2017-listes-indicatives",
+      "titre": "Dépôt de deux sites sur la liste indicative du patrimoine mondial",
+      "date": "2017-10-04",
+      "date_affichee": "4 octobre 2017",
+      "precision": "jour",
+      "description": "Le 4 octobre 2017, le Soudan du Sud dépose deux sites sur sa liste indicative : le marais du Sudd et le site de la route des esclaves de Deim Zubeir.",
+      "sources": [
+        "S34",
+        "S37",
+        "S46"
+      ],
+      "acteurs": [
+        "Ministère de la Culture, de la Jeunesse et des Sports"
+      ],
+      "regions": [
+        "Sudd",
+        "Bahr el-Ghazal occidental"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Date de soumission 04/10/2017 relue sur les fiches 6275 et 6276."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2018-accord-revitalise",
+      "titre": "Accord de partage du pouvoir de 2018",
+      "date": "2018-01-01",
+      "date_affichee": "2018",
+      "precision": "annee",
+      "description": "En 2018, après cinq ans de guerre, le président Kiir signe avec Riek Machar et d'autres groupes d'opposition un accord de partage du pouvoir qui vise à mettre fin au conflit.",
+      "sources": [
+        "S29"
+      ],
+      "acteurs": [
+        "Salva Kiir",
+        "Riek Machar"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Processus de paix en cours et disputé : présentation neutre d'après la BBC.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Mois (août 2018) lu dans la BBC ; fiche limitée à l'année."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2026-patrimoine-mondial",
+      "titre": "Inscription du paysage migratoire de Boma–Badingilo",
+      "date": "2026-07-01",
+      "date_affichee": "juillet 2026",
+      "precision": "mois",
+      "description": "En juillet 2026, lors de la 48e session du Comité du patrimoine mondial à Busan, le paysage migratoire de Boma–Badingilo est inscrit, en même temps qu'il est placé sur la Liste du patrimoine mondial en péril. Le Soudan du Sud rejoint ainsi la Liste du patrimoine mondial.",
+      "sources": [
+        "S45",
+        "S32",
+        "S46"
+      ],
+      "acteurs": [
+        "Comité du patrimoine mondial",
+        "Ministère de la Culture, des Musées et du Patrimoine national"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "wikidata": "Q60848196",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "48e session à Busan, inscription et mise en péril relues dans l'actualité UNESCO du 28 juillet 2026."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2026-yigga",
+      "titre": "Inscription du yigga sur la Liste représentative du patrimoine immatériel",
+      "date": "2026-01-01",
+      "date_affichee": "2026",
+      "precision": "annee",
+      "description": "En 2026, lors de la 21e session du Comité intergouvernemental (décision 21.COM 7.b.24), le yigga est inscrit sur la Liste représentative du patrimoine culturel immatériel de l'humanité. C'est le premier élément du Soudan du Sud sur cette liste.",
+      "sources": [
+        "S54",
+        "S55"
+      ],
+      "acteurs": [
+        "Comité intergouvernemental de l'UNESCO"
+      ],
+      "regions": [
+        "Soudan du Sud"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année et décision lues sur les pages ich.unesco.org ; mention « premier élément » déduite de la page d'état (1 élément inscrit)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-evenement-2026-deces-lagu",
+      "titre": "Mort de Joseph Lagu et deuil national",
+      "date": "2026-10-27",
+      "date_affichee": "27 octobre 2026",
+      "precision": "jour",
+      "description": "Joseph Lagu, ancien chef du mouvement Anyanya et négociateur de l'accord d'Addis-Abeba, meurt à Juba le 27 octobre 2026, à 94 ans selon plusieurs médias. Le président Salva Kiir décrète un deuil national et des funérailles d'État.",
+      "sources": [
+        "S66",
+        "S40",
+        "S67"
+      ],
+      "acteurs": [
+        "Joseph Lagu",
+        "Salva Kiir"
+      ],
+      "regions": [
+        "Juba"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Date confirmée par Radio Tamazuj (mardi, Juba) et Wikipédia."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "SS-oeuvre-ngya-bongo",
+      "titre": "Ngya (poteau commémoratif) bongo",
+      "type": "sculpture",
+      "description": "Cette longue sculpture en bois d'acajou, haute d'environ 1,92 m, est un poteau commémoratif des Bongo, un peuple de l'ouest du Soudan du Sud, daté de la fin du XIXe siècle par le musée. Elle est conservée au Metropolitan Museum de New York dans la section des arts d'Afrique, d'Océanie et des Amériques.",
+      "sources": [
+        "S100"
+      ],
+      "communaute": "Bongo",
+      "materiaux": [
+        "acajou"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "1973.264",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/309909",
+      "droits": "Domaine public (Met Open Access, CC0)",
+      "periode": "fin du XIXe siècle",
+      "sensible": true,
+      "note_sensibilite": "Objet commémoratif, probablement funéraire : la fonction exacte et son usage rituel sont à confirmer avec les communautés concernées.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Ngya, Bongo, acajou, 191,8 cm, fin XIXe, 1973.264 ; domaine public confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-yuge-dinka",
+      "titre": "Yuge (instrument à vent) dinka",
+      "type": "instrument",
+      "description": "Le yuge est un instrument à vent à lèvres, en bois et cuir, long d'environ 1,50 m, daté d'environ 1890 par le Metropolitan Museum. Il est attribué au peuple dinka.",
+      "sources": [
+        "S58",
+        "S3"
+      ],
+      "communaute": "Dinka",
+      "materiaux": [
+        "bois",
+        "cuir"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "2007.2a,b",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/504020",
+      "droits": "Domaine public (Met Open Access, CC0)",
+      "periode": "vers 1890",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Yuge, Dinka, vers 1890, bois et cuir, L. 149,9 cm, 2007.2a,b ; domaine public confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-tom-shilluk",
+      "titre": "Tom (lyre) attribuée aux Shilluk",
+      "type": "instrument",
+      "description": "Cette lyre à cordes pincées en bois, cuir, fil métallique et corde, datée du début du XXe siècle, est attribuée au peuple shilluk (Colo) avec un point d'interrogation par le Metropolitan Museum. Elle illustre les instruments à cordes des communautés du Haut-Nil.",
+      "sources": [
+        "S56",
+        "S7"
+      ],
+      "communaute": "Shilluk (Colo) ?",
+      "materiaux": [
+        "bois",
+        "cuir",
+        "fil métallique",
+        "corde"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "1990.131.3",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/504058",
+      "droits": "Données de notice Met Open Access (CC0) ; objet non versé au domaine public",
+      "periode": "début du XXe siècle",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Tom (lyre), Shilluk (Colo)?, début XXe, 1990.131.3."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-figure-bari",
+      "titre": "Figure masculine bari",
+      "type": "sculpture",
+      "description": "Cette statuette de bois pigmenté, haute d'environ 49 cm et datée du XIXe siècle, est attribuée aux Bari par le Metropolitan Museum. Elle fait partie de la collection Michael C. Rockefeller.",
+      "sources": [
+        "S101",
+        "S11"
+      ],
+      "communaute": "Bari",
+      "materiaux": [
+        "bois",
+        "pigment"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "1978.412.474",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/310935",
+      "droits": "Données de notice Met Open Access (CC0) ; objet non versé au domaine public",
+      "periode": "XIXe siècle",
+      "sensible": true,
+      "note_sensibilite": "Figure sculptée dont la fonction rituelle éventuelle n'est pas documentée : relecture communautaire recommandée.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Male figure, Bari, XIXe, 48,9 cm, 1978.412.474 (collection Rockefeller)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-corne-mundari",
+      "titre": "Corne attribuée aux Mundari",
+      "type": "instrument",
+      "description": "Cet instrument est une corne ornée de cuir et de métal, longue d'environ 50 cm, attribuée avec un doute aux Mundari par le Metropolitan Museum. Il date du XIXe ou du milieu du XXe siècle.",
+      "sources": [
+        "S42",
+        "S43"
+      ],
+      "communaute": "Mundari (?)",
+      "materiaux": [
+        "corne",
+        "cuir",
+        "métal"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "1978.412.506",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/310967",
+      "droits": "Données de notice Met Open Access (CC0) ; objet non versé au domaine public",
+      "periode": "XIXe - milieu du XXe siècle",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Horn, Mundari (?), 50,8 cm, 1978.412.506."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-lyre-zande-jur",
+      "titre": "Lyre « kudu ou kundi » attribuée aux Zande Jur",
+      "type": "instrument",
+      "description": "Cette lyre de bois, cuir, boyau et corne, haute d'environ 66 cm, datée du XIXe siècle, est attribuée aux « Zande Jur » du sud du Soudan par le Metropolitan Museum, avec un point d'interrogation sur la provenance. Elle a été donnée au musée par Lillian Caplin en 2002.",
+      "sources": [
+        "S57",
+        "S24"
+      ],
+      "communaute": "Zande Jur (selon le Met)",
+      "materiaux": [
+        "bois",
+        "cuir",
+        "boyau",
+        "corne"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "2002.573.2",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/503569",
+      "droits": "Données de notice Met Open Access (CC0) ; objet non versé au domaine public",
+      "periode": "XIXe siècle",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Kudu or Kundi, Zande Jur, XIXe, 66 cm, don Lillian Caplin 2002, 2002.573.2."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-ceinture-dinka",
+      "titre": "Ceinture de perles dinka",
+      "type": "textile",
+      "description": "Cette ceinture en perles de verre sur coton, large d'environ 15 cm et longue d'environ 86 cm, date du début du XXe siècle et est attribuée aux Dinka par le Metropolitan Museum. Elle a été offerte au musée par Muriel Kallis Newman en 2008.",
+      "sources": [
+        "S59",
+        "S3"
+      ],
+      "communaute": "Dinka",
+      "materiaux": [
+        "perles de verre",
+        "coton"
+      ],
+      "institution": "The Metropolitan Museum of Art, New York",
+      "numero_inventaire": "2008.190.107",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/321350",
+      "droits": "Données de notice Met Open Access (CC0) ; objet non versé au domaine public",
+      "periode": "début du XXe siècle",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Belt, Dinka, début XXe, don Muriel Kallis Newman 2008, 2008.190.107."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-songs-of-the-dinka",
+      "titre": "Music of the Sudan: Songs of the Dinka (FE 4301-4303)",
+      "type": "musique",
+      "description": "Cette série de trois albums, publiée en 1976 par Folkways Records, rassemble des chants dinka enregistrés avec des notes détaillées de Francis M. Deng. Elle documente le rôle du chant et de la danse, les chants de bœuf et les valeurs de dignité de la société dinka.",
+      "sources": [
+        "S30"
+      ],
+      "createur": "Francis M. Deng (notes)",
+      "communaute": "Dinka",
+      "institution": "Smithsonian Folkways Recordings",
+      "url_notice": "https://folkways-media.si.edu/docs/folkways/artwork/FW04301.pdf",
+      "droits": "tous droits réservés",
+      "periode": "1976",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Livret PDF Folkways lu : albums FE 4301-4303, © 1976, notes de Francis M. Deng."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-dinka-and-their-songs",
+      "titre": "The Dinka and Their Songs",
+      "type": "livre",
+      "description": "Ouvrage de Francis M. Deng sur les chants dinka, publié chez Clarendon Press en 1973. Il prolonge les notes de la série Folkways en analysant la place du chant dans la société dinka.",
+      "sources": [
+        "S3",
+        "S79",
+        "S30"
+      ],
+      "createur": "Francis M. Deng",
+      "communaute": "Dinka",
+      "droits": "tous droits réservés",
+      "periode": "1973",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Référence bibliographique lue dans les pages Wikipédia consacrées aux Dinka et à Francis Deng ; l'ouvrage lui-même n'a pas été consulté."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-witchcraft-azande",
+      "titre": "Witchcraft, Oracles and Magic among the Azande",
+      "type": "livre",
+      "description": "Cet ouvrage d'E. E. Evans-Pritchard, issu de ses recherches chez les Azande entre 1926 et 1930, traite de la sorcellerie, des oracles et de la magie dans la société zande. Il a fait de ce peuple l'un des plus étudiés en anthropologie, au point que des chercheurs actuels parlent d'un peuple « figé » par l'anthropologie classique.",
+      "sources": [
+        "S38",
+        "S36"
+      ],
+      "createur": "E. E. Evans-Pritchard",
+      "communaute": "Azande",
+      "institution": "Internet Archive (exemplaire numérisé en prêt)",
+      "url_notice": "https://archive.org/details/witchcraftoracle00evan",
+      "droits": "tous droits réservés (prêt numérique)",
+      "periode": "XXe siècle",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Notice archive.org lue ; l'exemplaire numérisé est une édition de 1976 chez Clarendon Press."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-sudan-odyssey",
+      "titre": "Sudan Odyssey: Through a State from Ruin to Hope",
+      "type": "livre",
+      "description": "Ces mémoires de Joseph Lagu, achevés en 2006, retracent la rébellion du Sud, les négociations de paix et les années d'autonomie vues par un de leurs principaux acteurs.",
+      "sources": [
+        "S66"
+      ],
+      "createur": "Joseph Lagu",
+      "droits": "tous droits réservés",
+      "periode": "2006",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Titre et année lus sur Radio Tamazuj ; le contenu n'a pas été consulté."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-withered-flowers",
+      "titre": "Withered Flowers (recueil de nouvelles de Stella Gaitano)",
+      "type": "livre",
+      "description": "Premier recueil de nouvelles de Stella Gaitano, publié en 2002 et écrit entre 1998 et 2002 alors qu'elle était étudiante, il raconte des personnes déplacées par les conflits du sud du Soudan, du Darfour et des monts Nouba, vivant dans des camps près de Khartoum.",
+      "sources": [
+        "S41"
+      ],
+      "createur": "Stella Gaitano",
+      "droits": "tous droits réservés",
+      "periode": "2002",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Faits lus sur Wikipédia ; le titre arabe original n'a pas été relevé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SS-oeuvre-war-child-jal",
+      "titre": "War Child: A Child Soldier's Story",
+      "type": "livre",
+      "description": "L'autobiographie d'Emmanuel Jal, publiée en 2009, retrace son enfance de soldat pendant la guerre civile et son parcours jusqu'à la musique.",
+      "sources": [
+        "S91"
+      ],
+      "createur": "Emmanuel Jal",
+      "droits": "tous droits réservés",
+      "periode": "2009",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Titre et année lus sur Wikipédia seulement."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "proverbes": [],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Glottolog 5.4 — Dinka (dink1262)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/dink1262",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Transitional Constitution of the Republic of South Sudan, 2011 (texte)",
+      "institution": "Constitute Project (Comparative Constitutions Project)",
+      "url": "https://www.constituteproject.org/constitution/South_Sudan_2011",
+      "type": "base_de_donnees",
+      "licence": "licence non précisée",
+      "consulte_le": "2026-12-05",
+      "annee": 2011
+    },
+    {
+      "id": "S3",
+      "titre": "Dinka people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Dinka_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Glottolog 5.4 — Nuer (nuer1246)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/nuer1246",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Nuer people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Nuer_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Glottolog 5.4 — Shilluk (shil1265)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/shil1265",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "Shilluk people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Shilluk_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Glottolog 5.4 — Anuak (anua1242)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/anua1242",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "Anuak people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Anuak_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Glottolog 5.4 — Bari (bari1284)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/bari1284",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Bari people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Bari_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Glottolog 5.4 — Kakwa (kakw1240)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/kakw1240",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Glottolog 5.4 — Ma'di (madi1260)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/madi1260",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Madi people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Madi_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Glottolog 5.4 — Moru (moru1253)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/moru1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Moru people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Moru_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Glottolog 5.4 — Otuho (otuh1238)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/otuh1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Lotuko people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lotuko_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Glottolog 5.4 — Toposa (topo1242)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/topo1242",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Toposa people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Toposa_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Glottolog 5.4 — Murle (murl1244)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/murl1244",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Murle people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Murle_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Glottolog 5.4 — Zande (zand1248)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/zand1248",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Zande people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Zande_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Glottolog 5.4 — Acoli (acol1236)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/acol1236",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Glottolog 5.4 — South Sudanese Creole Arabic (suda1237)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/suda1237",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Juba Arabic — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Juba_Arabic",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Glottolog 5.4 — English (stan1293)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "South Sudan country profile",
+      "institution": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14069082",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2023
+    },
+    {
+      "id": "S30",
+      "titre": "Music of the Sudan: Songs of the Dinka (FE 4301, 4302, 4303), notes de Francis M. Deng",
+      "institution": "Smithsonian Folkways Recordings",
+      "url": "https://folkways-media.si.edu/docs/folkways/artwork/FW04301.pdf",
+      "type": "archive",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "auteur": "Francis M. Deng",
+      "annee": 1976
+    },
+    {
+      "id": "S31",
+      "titre": "Des « peuples du bétail ». Origines mythiques et pratiques rituelles de l'élevage en Afrique de l'Est",
+      "institution": "Techniques & Culture (OpenEdition Journals)",
+      "url": "https://journals.openedition.org/tc/1116",
+      "type": "article_scientifique",
+      "licence": "OpenEdition Freemium",
+      "consulte_le": "2026-12-05",
+      "auteur": "Pierre Bonte",
+      "annee": 2004
+    },
+    {
+      "id": "S32",
+      "titre": "Paysage migratoire de Boma–Badingilo (Liste du patrimoine mondial, n° 1808)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1808",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S33",
+      "titre": "Notes sur l'ethnicité et les relations ethniques au Soudan",
+      "institution": "Égypte/Monde arabe (OpenEdition Journals)",
+      "url": "https://journals.openedition.org/ema/1105",
+      "type": "article_scientifique",
+      "licence": "OpenEdition Freemium",
+      "consulte_le": "2026-12-05",
+      "auteur": "Paul W. Gore",
+      "annee": 1993
+    },
+    {
+      "id": "S34",
+      "titre": "Sudd wetland (Liste indicative, réf. 6276)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/tentativelists/6276/",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2017
+    },
+    {
+      "id": "S35",
+      "titre": "Shilluk Kingdom — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Shilluk_Kingdom",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Overcoming ruptures: Zande identity, governance, and tradition during cycles of war and displacement in South Sudan and Uganda (2014-2019)",
+      "institution": "Université de Leyde (thèse de doctorat)",
+      "url": "https://scholarlypublications.universiteitleiden.nl/handle/1887/3304674",
+      "type": "universite",
+      "licence": "accès libre, droits de l'auteur",
+      "consulte_le": "2026-12-05",
+      "auteur": "B. J. Braak",
+      "annee": 2022
+    },
+    {
+      "id": "S37",
+      "titre": "Deim Zubeir – Slave route site (Liste indicative, réf. 6275)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/tentativelists/6275/",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2017
+    },
+    {
+      "id": "S38",
+      "titre": "Witchcraft, oracles, and magic among the Azande (notice et exemplaire numérisé)",
+      "institution": "Internet Archive",
+      "url": "https://archive.org/details/witchcraftoracle00evan",
+      "type": "archive",
+      "licence": "accès en prêt numérique",
+      "consulte_le": "2026-12-05",
+      "auteur": "E. E. Evans-Pritchard",
+      "annee": 1937
+    },
+    {
+      "id": "S39",
+      "titre": "Juba — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Juba",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Liberation Icon General Joseph Lagu Dies in Juba",
+      "institution": "Eye Radio",
+      "url": "https://eyeradio.org/liberation-icon-general-joseph-lagu-dies-in-juba/",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S41",
+      "titre": "Stella Gaitano — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Stella_Gaitano",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Horn, peuples mundari (?), 1978.412.506",
+      "institution": "The Metropolitan Museum of Art (Open Access)",
+      "url": "https://www.metmuseum.org/art/collection/search/310967",
+      "type": "musee",
+      "licence": "CC0 (données de notice)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Mundari people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Mundari_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Atuot people — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Atuot_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Three New Countries Join the World Heritage List: A Major Milestone for Africa and SIDS",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/news/2915",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S46",
+      "titre": "South Sudan – UNESCO World Heritage Convention (État partie)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/statesparties/ss",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "History of South Sudan — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/History_of_South_Sudan",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Torit — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Torit",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Torit mutiny — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Torit_mutiny",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Kodok — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kodok",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Soudan du Sud (fr) — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Soudan_du_Sud",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Mount Kinyeti — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Mount_Kinyeti",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Yambio — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Yambio",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Yigga (Liste représentative du patrimoine culturel immatériel, 2026)",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/yigga-02401",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S55",
+      "titre": "South Sudan – UNESCO Intangible Cultural Heritage (État partie)",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/south-sudan-SS",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Tom (lyre), Shilluk (Colo)?, 1990.131.3",
+      "institution": "The Metropolitan Museum of Art (Open Access)",
+      "url": "https://www.metmuseum.org/art/collection/search/504058",
+      "type": "musee",
+      "licence": "CC0 (données de notice)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Kudu or Kundi (lyre), Zande Jur, 2002.573.2",
+      "institution": "The Metropolitan Museum of Art (Open Access)",
+      "url": "https://www.metmuseum.org/art/collection/search/503569",
+      "type": "musee",
+      "licence": "CC0 (données de notice)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Yuge (corne), peuple dinka, 2007.2a,b",
+      "institution": "The Metropolitan Museum of Art (Open Access)",
+      "url": "https://www.metmuseum.org/art/collection/search/504020",
+      "type": "musee",
+      "licence": "CC0 (données de notice)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Belt, peuples dinka, 2008.190.107",
+      "institution": "The Metropolitan Museum of Art (Open Access)",
+      "url": "https://www.metmuseum.org/art/collection/search/321350",
+      "type": "musee",
+      "licence": "CC0 (données de notice)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Ngundeng Bong — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Ngundeng_Bong",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Wikidata Q17153011 — Ngundeng Bong",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q17153011",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Gbudwe — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Gbudwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Wikidata Q5529354 — Gbudwe",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q5529354",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "John Garang — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/John_Garang",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Wikidata Q167444 — John Garang",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q167444",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Veteran leader Joseph Lagu dies, Kiir declares national mourning",
+      "institution": "Radio Tamazuj",
+      "url": "https://www.radiotamazuj.org/en/news/article/veteran-leader-joseph-lagu-dies-kiir-declares-national-mourning",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S67",
+      "titre": "Wikidata Q1559200 — Joseph Lagu",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q1559200",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "Joseph Lagu — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Joseph_Lagu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Abel Alier — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Abel_Alier",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Wikidata Q3823906 — Abel Alier",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q3823906",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "Aggrey Jaden — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Aggrey_Jaden",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Wikidata Q4692292 — Aggrey Jaden",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q4692292",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Rebecca Nyandeng De Mabior — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Rebecca_Nyandeng_De_Mabior",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Wikidata Q3379134 — Rebecca Nyandeng De Mabior",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q3379134",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S75",
+      "titre": "Ann Itto Leonardo — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Ann_Itto_Leonardo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S76",
+      "titre": "Wikidata Q4766470 — Ann Itto Leonardo",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q4766470",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S77",
+      "titre": "Awut Deng Acuil — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Awut_Deng_Acuil",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S78",
+      "titre": "Wikidata Q12748065 — Awut Deng Acuil",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q12748065",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S79",
+      "titre": "Francis Deng — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Francis_Deng",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S80",
+      "titre": "Wikidata Q12230458 — Francis Deng",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q12230458",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S81",
+      "titre": "Taban lo Liyong — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Taban_lo_Liyong",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S82",
+      "titre": "Wikidata Q508335 — Taban lo Liyong",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q508335",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S83",
+      "titre": "Wikidata Q96256787 — Stella Gaitano",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q96256787",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S84",
+      "titre": "Alek Wek — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Alek_Wek",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S85",
+      "titre": "Wikidata Q239508 — Alek Wek",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q239508",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S86",
+      "titre": "Manute Bol — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Manute_Bol",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S87",
+      "titre": "Wikidata Q313479 — Manute Bol",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q313479",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S88",
+      "titre": "Manute Bol: Basketball star, humanitarian",
+      "institution": "Atlanta Journal-Constitution (AP)",
+      "url": "https://www.ajc.com/news/manute-bol-basketball-star-humanitarian/XPIW7DRCYNCETBZ2RMZJQIHPYY/",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2010
+    },
+    {
+      "id": "S89",
+      "titre": "Luol Deng — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Luol_Deng",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S90",
+      "titre": "Wikidata Q275183 — Luol Deng",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q275183",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S91",
+      "titre": "Emmanuel Jal — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Emmanuel_Jal",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S92",
+      "titre": "Wikidata Q1338331 — Emmanuel Jal",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q1338331",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S93",
+      "titre": "Rose Lokonyen — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Rose_Lokonyen",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S94",
+      "titre": "Wikidata Q26220592 — Rose Lokonyen",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q26220592",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S95",
+      "titre": "Lokonyen: « We can give hope to other refugees »",
+      "institution": "World Athletics",
+      "url": "https://worldathletics.org/athletics-better-world/news/refugee-olympic-team-lokonyen-tokyo",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2021
+    },
+    {
+      "id": "S96",
+      "titre": "Rio 2016: Refugee Olympic Team remember the Games that changed their lives",
+      "institution": "CNN",
+      "url": "https://edition.cnn.com/2017/08/08/sport/olympic-refugee-team-where-are-they-now-mardini-misenga-pur-biel-lokoro-nathike-loroupe-rio-2016/index.html",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2017
+    },
+    {
+      "id": "S97",
+      "titre": "Juba Conference — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Juba_Conference",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S98",
+      "titre": "Comprehensive Peace Agreement — Wikipédia",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Comprehensive_Peace_Agreement",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S99",
+      "titre": "UN welcomes South Sudan as 193rd Member State",
+      "institution": "Nations unies, UN News",
+      "url": "https://news.un.org/en/story/2011/07/381552",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2011
+    },
+    {
+      "id": "S100",
+      "titre": "Ngya (commemorative post), Bongo, 1973.264",
+      "institution": "The Metropolitan Museum of Art (Open Access)",
+      "url": "https://www.metmuseum.org/art/collection/search/309909",
+      "type": "musee",
+      "licence": "CC0 (données de notice)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S101",
+      "titre": "Male figure, peuples bari, 1978.412.474",
+      "institution": "The Metropolitan Museum of Art (Open Access)",
+      "url": "https://www.metmuseum.org/art/collection/search/310935",
+      "type": "musee",
+      "licence": "CC0 (données de notice)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S102",
+      "titre": "Population, total — Soudan du Sud (SP.POP.TOTL)",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/SSD/indicator/SP.POP.TOTL?format=json&mrv=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S103",
+      "titre": "Wikidata Q958 — Soudan du Sud",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q958",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

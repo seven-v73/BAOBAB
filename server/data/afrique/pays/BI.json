@@ -1,0 +1,3642 @@
+{
+  "code": "BI",
+  "nom": "Burundi",
+  "region": "est",
+  "wikidata": "Q967",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République du Burundi",
+    "capitale": "Gitega (capitale politique) ; Bujumbura (capitale économique)",
+    "langues_officielles": [
+      "kirundi",
+      "français"
+    ],
+    "langues_nationales": [
+      "kirundi"
+    ],
+    "population": {
+      "valeur": 14390003,
+      "annee": 2025,
+      "source": "S1"
+    },
+    "superficie_km2": 27834,
+    "monnaie": "Franc burundais (BIF)",
+    "resume": "Le Burundi est un petit pays de hauts plateaux d'Afrique des Grands Lacs, sans accès à la mer mais bordé à l'ouest par le lac Tanganyika ; il partage ses frontières avec le Rwanda, la Tanzanie et la République démocratique du Congo. Sa population parle en grande majorité une seule langue, le kirundi, que partagent les Hutu, les Tutsi et les Twa, ce qui est rare à l'échelle du continent. Un royaume gouverné par un mwami s'y est constitué à partir du XVIIe siècle ; il traverse l'époque allemande puis le mandat belge et devient indépendant le 1er juillet 1962, avant de basculer en république en 1966. Le pays garde la mémoire de décennies de violences politiques et de guerre civile, closes par l'accord d'Arusha de 2000 ; cette fiche les évoque avec prudence et sources. Sur le plan culturel, la danse rituelle au tambour royal, inscrite par l'UNESCO en 2014, en est l'emblème, aux côtés de la poésie orale, de la vannerie et de la musique de l'inanga. Le siège du gouvernement est à Gitega depuis 2019, tandis que Bujumbura, sur le lac, reste la ville la plus peuplée.",
+    "sources": [
+      "S1",
+      "S43",
+      "S16",
+      "S5",
+      "S4",
+      "S44"
+    ]
+  },
+  "langues": [
+    {
+      "id": "BI-langue-kirundi",
+      "nom": "Kirundi",
+      "nom_local": "Ikirundi",
+      "description": "Le kirundi est la langue nationale et la première langue officielle du Burundi ; Hutu, Tutsi et Twa le parlent comme langue maternelle, ce qui fait du pays un cas d'unilinguisme rare en Afrique. Il est très proche du kinyarwanda du Rwanda, avec lequel il forme un même ensemble linguistique bantou, et il compte des variétés dialectales largement intelligibles entre elles. Il a été noté en alphabet latin avec un usage orthographique commun au Burundi et au Rwanda à l'arrivée des missionnaires, et il emprunte des mots au français, au swahili et au lingala.",
+      "famille": "Niger-Congo, bantou, groupe rwanda-rundi (d'après Glottolog et Wikipédia)",
+      "glottocode": "rund1242",
+      "statut_linguistique": [
+        "nationale",
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "l'ensemble du pays"
+      ],
+      "wikidata": "Q33583",
+      "sources": [
+        "S16",
+        "S19",
+        "S45"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode rund1242 (page Glottolog Rundi) et QID Q33583 (langue bantoue) confirmés ; statut officiel/national et unilinguisme d'après Université Laval (98 %). Réserve déjà notée : Glottocode rund1242 lu sur Glottolog (« Rundi »). Part de locuteurs maternels : 97 % selon l'Université Laval ; Wikipédia cite 11 045 000 locuteurs au Burundi (d'après Joshua Project, consulté en 2021), non repris ici faute de date de collecte fiable."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-francais",
+      "nom": "Français",
+      "nom_local": "français",
+      "description": "Le français est la seconde langue co-officielle du Burundi, héritée de la période du mandat belge. Il s'apprend surtout à l'école et sert dans les situations formelles ; selon l'Université Laval, seule une minorité de Burundais le parle, avec des estimations qui vont de 3 % à 10 % de la population selon la définition retenue. Le français du Burundi a emprunté au kirundi, au swahili et à d'autres langues.",
+      "famille": "Indo-européen, roman",
+      "glottocode": "stan1290",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "wikidata": "Q150",
+      "sources": [
+        "S16",
+        "S20",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode stan1290 et Q150 confirmés ; fourchette de 3 % à 10 % de francophones présente chez Université Laval. Réserve déjà notée : Glottocode lu sur Glottolog (« French », stan1290). Pas de chiffre de locuteurs daté et sourcé : l'Université Laval donne une fourchette de 3 à 10 %."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-anglais",
+      "nom": "Anglais",
+      "nom_local": "English",
+      "description": "L'anglais est utilisé au Burundi comme langue d'ouverture régionale, depuis l'adhésion du pays à la Communauté d'Afrique de l'Est en juillet 2007. Il a été introduit par l'enseignement et reste parlé par une petite partie de la population. Son rang officiel est présenté de façon différente selon les sources : une loi votée en août 2014 en ferait une troisième langue officielle, mais Wikipédia indique qu'elle n'était pas promulguée à la date de rédaction de l'article.",
+      "famille": "Indo-européen, germanique",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle (statut débattu)",
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "wikidata": "Q1860",
+      "sources": [
+        "S16",
+        "S21",
+        "S43"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Statut officiel de l'anglais : Laval le décrit comme langue officielle de facto ; Wikipédia mentionne une loi d'août 2014 non promulguée. À confirmer par un juriste ou le texte de la loi du 3 novembre 2014 sur le statut des langues (citée par Laval)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-swahili",
+      "nom": "Swahili",
+      "nom_local": "Kiswahili",
+      "description": "Le swahili n'a pas de statut juridique au Burundi mais joue un rôle de langue véhiculaire dans le petit commerce, parmi de jeunes urbains, des musulmans et des étrangers, et il est enseigné à l'université. C'est la langue de communication la plus importante de la région des Grands Lacs. L'Université Laval signale aussi que l'Église catholique a cherché à freiner son expansion, car elle le jugeait trop lié à l'islam.",
+      "famille": "Niger-Congo, bantou",
+      "glottocode": "swah1253",
+      "statut_linguistique": [
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "wikidata": "Q7838",
+      "sources": [
+        "S16",
+        "S22"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode swah1253 (« Swahili ») lu sur Glottolog ; la graine mentionne aussi swah1254, qui est le code de la zone G.40."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-langue-des-signes",
+      "nom": "Langue des signes du Burundi",
+      "nom_local": "langue des signes du Burundi",
+      "description": "La langue des signes du Burundi est la langue des personnes sourdes du pays. L'Université Laval compte environ 132 000 personnes malentendantes parmi la population du Burundi (données Joshua Project 2023). Aucun statut officiel n'a été trouvé dans les sources ouvertes pour ce travail.",
+      "famille": "Langue des signes",
+      "glottocode": "buru1325",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "langue des signes"
+      ],
+      "wikidata": "Q105196488",
+      "sources": [
+        "S16",
+        "S23"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode buru1325 confirmé (Glottolog) ; 132 000 malentendants cités par Université Laval (Joshua Project 2023) ; QID Q105196488 au bon libellé. Réserve déjà notée : Glottocode buru1325 lu sur Glottolog (« Burundi Sign Language », niveau dialecte dans Glottolog). Effectif de 132 000 « malentendants » selon Laval, qui n'est pas un nombre de locuteurs de la langue des signes."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-kinyarwanda",
+      "nom": "Kinyarwanda",
+      "nom_local": "Ikinyarwanda",
+      "description": "Le kinyarwanda est la langue nationale du Rwanda, voisine et très proche du kirundi au point qu'on les confond parfois. Au Burundi, il est parlé par une minorité d'origine rwandaise. L'Université Laval recense environ un millier de personnes de ce groupe.",
+      "famille": "Niger-Congo, bantou, groupe rwanda-rundi",
+      "glottocode": "kiny1244",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "wikidata": "Q33573",
+      "sources": [
+        "S16",
+        "S24"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode kiny1244 lu sur Glottolog. Effectif d'environ 1 100 « Hutu rwandais » selon Laval (Joshua Project 2023) ; non repris comme nombre de locuteurs."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-lingala",
+      "nom": "Lingala",
+      "nom_local": "Lingála",
+      "description": "Le lingala est une langue bantoue de la République démocratique du Congo ; elle est parlée au Burundi par une petite communauté. L'Université Laval signale aussi que le kirundi lui a emprunté des mots.",
+      "famille": "Niger-Congo, bantou",
+      "glottocode": "ling1263",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "wikidata": "Q36217",
+      "sources": [
+        "S16",
+        "S25"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode ling1263 : Glottolog nomme la fiche « Kinshasa Lingala ». Environ 2 900 personnes selon Laval (Joshua Project 2023) ; non repris comme locuteurs."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-gujarati",
+      "nom": "Gujarati",
+      "nom_local": "ગુજરાતી",
+      "description": "Le gujarati est parlé au Burundi par une petite communauté d'origine indienne du Gujarat. L'Université Laval en dénombre environ 3 000 personnes.",
+      "famille": "Indo-européen, indo-aryen",
+      "glottocode": "guja1252",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "gujarati"
+      ],
+      "wikidata": "Q5137",
+      "sources": [
+        "S16",
+        "S26"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode guja1252 (page Glottolog Gujarati), Q5137 = gujarati, 3 000 locuteurs cités par Université Laval. Réserve déjà notée : Glottocode guja1252 lu sur Glottolog. Effectif de 3 000 personnes selon Laval (Joshua Project 2023) ; communauté et non locuteurs."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-arabe-levantin",
+      "nom": "Arabe levantin",
+      "nom_local": "العربية الشامية",
+      "description": "L'Université Laval signale au Burundi une communauté arabophone de langue arabe du Levant d'environ 3 700 personnes.",
+      "famille": "Afro-asiatique, sémitique",
+      "glottocode": "nort3139",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "arabe"
+      ],
+      "wikidata": "Q56593",
+      "sources": [
+        "S16",
+        "S27"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode nort3139 (« Levantine Arabic ») lu sur Glottolog. Usages de l'arabe dans d'autres contextes non documentés par les sources consultées."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-langue-grec",
+      "nom": "Grec moderne",
+      "nom_local": "Ελληνικά",
+      "description": "Le grec est la langue d'une très petite communauté d'origine grecque installée au Burundi. L'Université Laval compte environ 900 personnes de ce groupe, parmi les étrangers qui y vivent.",
+      "famille": "Indo-européen, hellénique",
+      "glottocode": "mode1248",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "grec"
+      ],
+      "wikidata": "Q36510",
+      "sources": [
+        "S16",
+        "S28"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode mode1248 lu sur Glottolog. Effectif de 900 personnes selon Laval (Joshua Project 2023)."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "peuples": [
+    {
+      "id": "BI-peuple-hutu",
+      "nom": "Hutu",
+      "description": "Les Hutu forment, selon les estimations citées par l'Université Laval, environ 85 % de la population du Burundi. Ils parlent le kirundi, comme les Tutsi et les Twa, partagent le fonds culturel et la foi en Imana, et vivent dans toutes les régions du pays. L'Université Laval rappelle que la distinction entre Hutu et Tutsi a été fortement accentuée par le pouvoir colonial, notamment avec les cartes d'identité des années 1930, et qu'elle reste débattue.",
+      "langues": [
+        "kirundi"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "pays_partages": [
+        "RW",
+        "CD",
+        "UG",
+        "TZ"
+      ],
+      "wikidata": "Q192647",
+      "sensible": true,
+      "note_sensibilite": "Les catégories « hutu », « tutsi » et « twa » ont été durcies par la période coloniale et ont été au cœur de violences politiques ; les chiffres par groupe sont contestés et aucun recensement ethnique n'est publié. À relire par des historiens et des représentants des communautés avant publication.",
+      "sources": [
+        "S16",
+        "S46",
+        "S36"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q192647 = Hutu ; 85 % (85,6 %) cités par Université Laval ; cartes d'identité des années 1930 confirmées. Réserve déjà notée : Pourcentage (85,6 % des 13 238 400 habitants en 2021) donné par Laval d'après Joshua Project 2023 ; chiffres non issus d'un recensement."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-peuple-tutsi",
+      "nom": "Tutsi",
+      "description": "Les Tutsi représentent environ 14 % de la population du Burundi selon l'Université Laval et parlent le kirundi. Avant la colonisation, le royaume était dirigé par un roi issu de la classe princière ganwa (certaines sources parlent plutôt de dynasties tutsi), au sein d'un ensemble où Hutu, Tutsi et Twa partageaient langue et culture. Pendant la période coloniale, les Belges ont appuyé l'administration sur l'aristocratie tutsi ; la différence d'appartenance est devenue un enjeu politique majeur après l'indépendance.",
+      "langues": [
+        "kirundi"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "pays_partages": [
+        "RW"
+      ],
+      "organisation": "Voir la fiche Ganwa pour la classe princière.",
+      "wikidata": "Q193092",
+      "sensible": true,
+      "note_sensibilite": "Les catégories « hutu », « tutsi » et « twa » ont été durcies par la période coloniale et ont été au cœur de violences politiques ; les chiffres par groupe sont contestés et aucun recensement ethnique n'est publié. À relire par des historiens et des représentants des communautés avant publication.",
+      "sources": [
+        "S16",
+        "S47",
+        "S17"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q193092 = Tutsi ; 13,8 % (Université Laval) ; appui belge sur l'aristocratie tutsi confirmé (Histoire du Burundi). Réserve déjà notée : Pourcentage (13,8 %) donné par Laval d'après Joshua Project 2023 ; Wikipédia parle de 15 à 20 % pour le Rwanda et le Burundi. Aucun recensement par groupe."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-peuple-twa",
+      "nom": "Twa",
+      "description": "Les Twa sont considérés comme les plus anciens habitants de la région des Grands Lacs, traditionnellement chasseurs-cueilleurs de la forêt ; ils représentent environ 1 % de la population du Burundi ou moins. Au Burundi, la chasse est interdite depuis les années 1970 et la déforestation a réduit leur accès à la terre, ce qui a fortement fragilisé leurs moyens d'existence. Beaucoup vivent de la poterie ; en 2020, Imelde Sabushimike est devenue la première Twa à entrer dans un gouvernement africain, comme ministre du Burundi.",
+      "langues": [
+        "kirundi"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "pays_partages": [
+        "RW",
+        "UG",
+        "CD",
+        "CG"
+      ],
+      "activites": [
+        "poterie",
+        "chasse (autrefois)"
+      ],
+      "wikidata": "Q107331",
+      "sensible": true,
+      "note_sensibilite": "Les catégories « hutu », « tutsi » et « twa » ont été durcies par la période coloniale et ont été au cœur de violences politiques ; les chiffres par groupe sont contestés et aucun recensement ethnique n'est publié. À relire par des historiens et des représentants des communautés avant publication. Les Twa sont en outre victimes de stéréotypes négatifs ; le vocabulaire doit rester respectueux.",
+      "sources": [
+        "S48",
+        "S16",
+        "S36"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q107331 = Twa ; Imelde Sabushimike, première Twa dans un gouvernement africain en 2020, et interdiction de chasse depuis les années 1970 confirmées par la fiche Twa. Réserve déjà notée : Effectif très variable : 0,2 % (37 000) selon Laval (Joshua Project 2023), 91 000 sur la page afriprov de 2013, 70 000 à 87 000 pour toute la région en 2000 selon Wikipédia. Discriminations documentées dans Wikipédia ; à compléter par des sources d'ONG de terrain."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-peuple-ganwa",
+      "nom": "Ganwa (aristocratie princière)",
+      "description": "Les Ganwa constituent la classe princière du royaume du Burundi, descendants en ligne masculine d'un roi. Le roi, le mwami, appartenait à cette catégorie, et chacun des princes portait le nom d'un cycle de règne (Ntare, Mwezi, Mutaga ou Mwambutsa). Ce n'est pas un groupe linguistique distinct : les Ganwa parlaient le kirundi comme le reste de la société.",
+      "langues": [
+        "kirundi"
+      ],
+      "regions": [
+        "Muramvya",
+        "Gitega"
+      ],
+      "organisation": "Classe princière dotée de terres et d'un droit de tribut selon l'histoire du royaume (voir Wikipédia, Histoire du Burundi).",
+      "activites": [
+        "gouvernement royal"
+      ],
+      "sources": [
+        "S17",
+        "S56"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Catégorie sociale, pas un « peuple » au sens linguistique ; description d'après le glossaire de Royal Ark (« Ganwa : princely class ») et la page du royaume."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-peuple-swahilis",
+      "nom": "Communauté swahilie",
+      "description": "Une petite communauté d'origine swahilie, d'environ 14 000 personnes selon l'Université Laval, vit au Burundi, surtout en ville. Le swahili y est la langue véhiculaire du petit commerce et de nombreux musulmans. Cette communauté fait partie de la diversité récente du pays à côté des trois groupes les plus anciens.",
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "Bujumbura"
+      ],
+      "activites": [
+        "commerce"
+      ],
+      "sources": [
+        "S16",
+        "S22"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Effectif de 14 000 donné par Laval (Joshua Project 2023). Région de résidence : Laval parle de « zones urbaines » ; Bujumbura indiqué à titre indicatif par MonBaobab, à confirmer."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-peuple-arabes",
+      "nom": "Communauté arabe",
+      "description": "Une communauté arabe d'environ 3 700 personnes est signalée au Burundi par l'Université Laval. Elle appartient aux populations d'immigration plus récente qui s'ajoutent aux groupes plus anciens du pays.",
+      "langues": [
+        "arabe levantin"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S16",
+        "S27"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Effectif de 3 700 donné par Laval (Joshua Project 2023) ; origines et régions précises non précisées par la source."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-peuple-gujaratis",
+      "nom": "Communauté gujarati (d'origine indienne)",
+      "description": "Une communauté d'origine indienne du Gujarat compte environ 3 000 personnes au Burundi selon l'Université Laval, qui la cite avec les Arabes parmi les populations étrangères installées dans le pays. Elle parle le gujarati.",
+      "langues": [
+        "gujarati"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S16",
+        "S26"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Effectif de 3 000 donné par Laval (Joshua Project 2023)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-peuple-grecs",
+      "nom": "Communauté grecque",
+      "description": "La communauté d'origine grecque est très petite au Burundi, environ 900 personnes selon l'Université Laval, qui la cite parmi les étrangers du pays aux côtés des Belges, des Français et des Italiens.",
+      "langues": [
+        "grec moderne"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S16",
+        "S28"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Effectif de 900 donné par Laval (Joshua Project 2023)."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "sites": [
+    {
+      "id": "BI-site-gishora",
+      "nom": "Résidence royale de Gishora",
+      "type": "liste_indicative",
+      "description": "La colline de Gishora, près de Gitega, est un lieu sacré du royaume du Burundi : une résidence royale y a été fondée par le roi Ntare Rugamba dans la première moitié du XIXe siècle. Chaque année, le roi y célébrait la fête des semailles du sorgho, l'umuganuro, en présence des ritualistes et des gardiens des tambours. L'ensemble comprend un sanctuaire des tambours sacrés, la résidence du roi et une arrière-cour avec la case de culte. Il est déposé sur la Liste indicative en février 2026 par la Commission nationale du Burundi pour l'UNESCO.",
+      "regions": [
+        "Gitega",
+        "colline de Gishora"
+      ],
+      "periode": "XIXe siècle",
+      "liste_indicative_ref": "6927",
+      "sensible": true,
+      "note_sensibilite": "Le site abrite un sanctuaire de tambours sacrés et des rites royaux : validation par les gardiens et le ministère de la Culture avant publication.",
+      "sources": [
+        "S9",
+        "S18",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Fiche UNESCO Liste indicative 6927 : déposée le 03/02/2026, fondation par Ntare Rugamba après sa victoire sur Ntibirangwa, tambours sacrés et umuganuro confirmés. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. Coordonnées non données par la fiche UNESCO. Les sources divergent sur la fondation du sanctuaire des tambours : Ntare Rugamba (XIXe siècle, fiche UNESCO) ou Mwezi Gisabo vers 1900 (allAfrica)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-paysages-sacres-muramvya",
+      "nom": "Paysages naturels sacrés de Muramvya, de Mpotsa et de Nkiko-Mugamba",
+      "type": "liste_indicative",
+      "description": "Ce bien mixte, naturel et culturel, regroupe des sites des provinces de Muramvya, Kayanza et Mwaro liés au pouvoir royal. Il comprend l'itinéraire d'intronisation des rois (de Mwihangarizo à la rivière Nyavyamo et à Kivyeyi) et des capitales royales comme Mbuye, résidence de Ntare Rugamba, de Mwezi Gisabo et de Mutaga Mbikije. Des bosquets de ficus, de dragonniers et d'érythrines marquent encore les anciens enclos royaux.",
+      "regions": [
+        "Muramvya",
+        "Kayanza",
+        "Mwaro"
+      ],
+      "liste_indicative_ref": "5143",
+      "sensible": true,
+      "note_sensibilite": "Lieux de rites d'intronisation et de culte : consultation des détenteurs de la tradition nécessaire.",
+      "sources": [
+        "S6"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. Critères (vi)(vii), soumission du 9 mai 2007. La fiche donne des intervalles de coordonnées (S 2°56'14\"–3°28'15\", E 29°32'20\"–29°37'47\") que nous ne réduisons pas à un point."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-gasumo",
+      "nom": "Gasumo, source la plus méridionale du Nil",
+      "type": "liste_indicative",
+      "description": "À Rutovu, dans la province de Bururi, un filet d'eau jaillit du flanc du mont Gikizi : la fiche déposée par le Burundi y voit la source la plus méridionale du Nil. Ses eaux rejoignent la Ruvyironza, la Ruvubu puis la Kagera avant d'alimenter le lac Victoria, d'où sort le Nil blanc. La fiche rappelle que l'explorateur Burckhart Waldecker l'a identifiée en 1934.",
+      "regions": [
+        "Bururi",
+        "Rutovu"
+      ],
+      "liste_indicative_ref": "5144",
+      "coordonnees": {
+        "lat": -3.913056,
+        "lng": 29.839444
+      },
+      "sources": [
+        "S7",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative 5144 (déposée 09/05/2007) : coordonnées S3°54'47\" E29°50'22\" concordent, Waldecker en 1934 confirmé. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. « Source la plus méridionale du Nil » est une affirmation de la fiche nationale."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-rusizi",
+      "nom": "Réserve naturelle de la Rusizi",
+      "type": "liste_indicative",
+      "description": "Créée en 1980 comme parc national, la Rusizi est devenue réserve naturelle en janvier 2000 ; elle couvre aujourd'hui environ 5 932 hectares dans les provinces de Bubanza et de Bujumbura rural. Son secteur de palmeraie abrite une concentration de faux palmiers Hyphaene benguellensis, et son secteur de delta accueille des oiseaux d'eau et migrateurs et sert de site pilote pour la convention de Ramsar. Elle est proche de Bujumbura.",
+      "regions": [
+        "Bubanza",
+        "Bujumbura rural"
+      ],
+      "liste_indicative_ref": "5147",
+      "coordonnees": {
+        "lat": -3.25,
+        "lng": 29.3
+      },
+      "sources": [
+        "S8",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative 5147 : créée en 1980, réserve naturelle en janvier 2000, 5 932 ha, coordonnées S3°15' E29°18' concordent. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. Critères (vii)(ix)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-lac-tanganyika",
+      "nom": "Lac Tanganyika (rive burundaise)",
+      "type": "liste_indicative",
+      "description": "Le lac Tanganyika occupe le fossé d'effondrement du rift est-africain ; il mesure environ 671 km de long et contiendrait près de 17 % de l'eau douce liquide du monde, selon la fiche déposée. Il est partagé entre la République démocratique du Congo, la Tanzanie, la Zambie et le Burundi, dont la capitale économique, Bujumbura, est sur sa rive. La fiche burundaise le propose sur la Liste indicative en 2026 au titre des critères (viii)(ix)(x).",
+      "regions": [
+        "Bujumbura",
+        "Burunga"
+      ],
+      "liste_indicative_ref": "6929",
+      "wikidata": "Q5511",
+      "sources": [
+        "S10",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative 6929 (03/02/2026, critères viii, ix, x) ; 671 km et près de 17 % de l'eau douce liquide mondiale confirmés ; Q5511 = lac Tanganyika. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. Sites transfrontaliers : la candidature concerne la seule partie burundaise. Coordonnées de la fiche : intervalles S 3°20'–8°48', E 29°03'–31°12'."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-faille-nyakazu",
+      "nom": "Faille de Nyakazu (monuments naturels de Nkoma)",
+      "type": "liste_indicative",
+      "description": "Dans le massif de Nkoma, à l'est du pays, une faille d'origine tectonique entaille le relief sur environ 600 hectares avec des falaises pouvant atteindre 300 m. Le nom de Nkoma vient du mot qui désigne le serpent cracheur, totem de plusieurs habitants et lié, dans la tradition burundaise, aux récits de fondation de la monarchie sacrée. Le site est déposé comme bien mixte en 2026.",
+      "regions": [
+        "Musongati",
+        "Burunga"
+      ],
+      "liste_indicative_ref": "6930",
+      "coordonnees": {
+        "lat": -3.895278,
+        "lng": 30.126944
+      },
+      "sensible": true,
+      "note_sensibilite": "Lieu associé à des récits de fondation de la royauté et à un totem : validation par les communautés locales.",
+      "sources": [
+        "S11",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative 6930 : bien mixte déposé le 03/02/2026, toponyme Nkoma/serpent cracheur et coordonnées S3°53'43\" E30°07'37\" concordent. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. Critères (iii)(vii)(viii). Wikipédia situe le massif dans la province de Rutana ; la fiche UNESCO cite Burunga et la commune de Musongati."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-ruvubu",
+      "nom": "Parc national de la Ruvubu",
+      "type": "liste_indicative",
+      "description": "Plus grande aire protégée du Burundi, le parc s'étire sur environ 50 800 hectares, soit 1,8 % du territoire, dans le nord-est du pays, de part et d'autre de la rivière Ruvubu, dont le nom signifie « rivière des hippopotames » en kirundi. Il comprend des savanes, des galeries forestières et des forêts claires, et abrite 44 espèces de mammifères selon la fiche. Il est proposé sur la Liste indicative en 2026.",
+      "regions": [
+        "Buhumuza",
+        "Nord-Est"
+      ],
+      "liste_indicative_ref": "6931",
+      "sources": [
+        "S12",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative 6931 : 50 800 ha, 1,8 % du territoire, 44 espèces de mammifères, nom de la rivière = rivière des hippopotames, confirmés. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. Critères (ix)(x). Coordonnées sous forme d'intervalles (S 2°54'–3°22', E 30°06'–30°33')."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-karera",
+      "nom": "Chutes de Karera",
+      "type": "liste_indicative",
+      "description": "Sur le massif de Nkoma, les chutes de Karera s'étendent sur 142 hectares, avec une chute principale d'environ 80 m en deux branches et une autre cascade d'une cinquantaine de mètres. Une grotte proche des premières cascades sert de lieu de culte à des populations de diverses origines. Le site est proposé comme bien mixte sur la Liste indicative en 2026.",
+      "regions": [
+        "Musongati",
+        "Rutana"
+      ],
+      "liste_indicative_ref": "6932",
+      "sensible": true,
+      "note_sensibilite": "Une grotte voisine des chutes est un lieu de culte : validation par les communautés.",
+      "sources": [
+        "S13",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative 6932 : 142 ha, chute principale d'environ 80 m, cascade de 50 m environ confirmés. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. Critères (vi)(vii)(x). Les coordonnées de la fiche (E 30°54'36\") semblent incohérentes avec la région décrite ; elles ne sont pas reprises. Wikipédia situe les chutes dans la province de Rutana."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-kibira",
+      "nom": "Parc national de la Kibira",
+      "type": "liste_indicative",
+      "description": "Au nord-ouest du pays, sur la crête Congo-Nil, ce parc de 40 600 hectares (1,4 % du territoire) abrite une forêt d'altitude entre 1 600 et 2 666 m, avec de fortes précipitations. La crête sépare les bassins du Congo à l'ouest et du Nil à l'est et se prolonge au Rwanda jusqu'au lac Kivu. Il est proposé sur la Liste indicative en 2026.",
+      "regions": [
+        "Butanyerera",
+        "Bujumbura"
+      ],
+      "liste_indicative_ref": "6933",
+      "sources": [
+        "S14",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative 6933 : 40 600 ha (1,4 %), altitude 1 600 à 2 666 m confirmés. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative. Critères (viii)(ix)(x). Coordonnées sous forme d'intervalles (S 2°36'–3°17', E 29°13'–29°39')."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-lacs-du-nord",
+      "nom": "Lacs du Nord du Burundi",
+      "type": "liste_indicative",
+      "description": "Huit lacs de la dépression du Bugesera (Cohoha, Gacamirindi, Gitamo, Kanzigiri, Mwungere, Narungazi, Rweru, Rwihinda) forment, avec leurs marais, un complexe de zones humides transfrontalier avec le Rwanda. Leur altitude varie de 1 324 à 1 380 m et leur surface de 20 à 7 850 hectares. Le bien est proposé en 2026 au titre du critère (x).",
+      "regions": [
+        "Kirundo",
+        "Butanyerera"
+      ],
+      "liste_indicative_ref": "6934",
+      "coordonnees": {
+        "lat": -2.548611,
+        "lng": 30.078056
+      },
+      "sources": [
+        "S15",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative 6934 : huit lacs nommés, altitude 1 324 à 1 380 m, 20 à 7 850 ha, coordonnées S2°32'55\" E30°04'41\" concordent. Réserve déjà notée : Aucun bien du Burundi n'est inscrit sur la Liste du patrimoine mondial (0 bien inscrit selon la page UNESCO de l'État partie, consultée le 2026-12-05) ; ce site figure sur la Liste indicative."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-musee-gitega",
+      "nom": "Musée national de Gitega",
+      "type": "musee",
+      "description": "Fondé en 1955 sous l'administration belge, le musée national est le plus grand des musées publics du Burundi. Il conserve des objets ethnographiques et historiques, notamment de la cour royale, ainsi que des photographies anciennes et une collection archéologique. Un catalogue de la collection a été publié en 2015 sous le titre « Le Patrimoine Burundais : le Musée de Gitega ».",
+      "regions": [
+        "Gitega"
+      ],
+      "periode": "depuis 1955",
+      "coordonnees": {
+        "lat": -3.417778,
+        "lng": 29.908611
+      },
+      "wikidata": "Q2688645",
+      "sources": [
+        "S49",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : fondé en 1955, catalogue publié en 2015 avec l'ambassade d'Allemagne ; Q2688645 = musée national de Gitega. Réserve déjà notée : Fréquentation et conditions de présentation citées par Wikipédia (2014-2017) : à actualiser. Coordonnées 3°25′04″ S, 29°54′31″ E lues sur la fiche Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-musee-vivant",
+      "nom": "Musée vivant de Bujumbura",
+      "type": "musee",
+      "description": "Ouvert le 18 juin 1977, ce musée de trois hectares réunit un parc animalier et un espace consacré à l'art et à l'artisanat du Burundi, avec des artisans en atelier et la reconstitution d'une maison traditionnelle (rugo). Son nombre de visiteurs a chuté après 2015. Depuis 2011, un centre culturel s'est développé autour du musée.",
+      "regions": [
+        "Bujumbura"
+      ],
+      "periode": "depuis 1977",
+      "coordonnees": {
+        "lat": -3.3875,
+        "lng": 29.354167
+      },
+      "wikidata": "Q5000987",
+      "sources": [
+        "S50",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : ouvert le 18 juin 1977, trois hectares, baisse des visiteurs après 2015 confirmés ; Q5000987 = musée vivant de Bujumbura. Réserve déjà notée : Coordonnées 3°23′15″ S, 29°21′15″ E lues sur la fiche Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-gitega",
+      "nom": "Gitega",
+      "type": "ville_historique",
+      "description": "Gitega, au centre du pays, est devenue en 2019 la capitale politique du Burundi à la place de Bujumbura. Elle abrite le musée national et se trouve à une dizaine de kilomètres de la colline royale de Gishora. Son estimation de population atteint environ 125 000 habitants en 2023 selon Wikipédia.",
+      "regions": [
+        "Gitega"
+      ],
+      "coordonnees": {
+        "lat": -3.433333,
+        "lng": 29.9
+      },
+      "wikidata": "Q167551",
+      "sources": [
+        "S43",
+        "S49"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q167551 = Gitega ; environ 125 000 habitants cités par la fiche Burundi (l'année 2023 n'est pas indiquée à cet endroit) ; capitale politique : 2019 selon la fiche Burundi, 2018 selon les fiches Gitega et Bujumbura. Réserve déjà notée : Date du transfert de capitale : 2019 (Wikipédia, Université Laval) ; une autre fiche Wikipédia parle de 2018. Coordonnées 3°26′ S, 29°54′ E lues dans l'encart de la fiche Burundi."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-bujumbura",
+      "nom": "Bujumbura",
+      "type": "ville_historique",
+      "description": "Située à 820 m d'altitude sur le lac Tanganyika, Bujumbura est la ville la plus peuplée du Burundi et sa capitale économique ; elle a été capitale politique jusqu'au transfert de 2019. Elle fut aussi le siège du mandat belge du Ruanda-Urundi. Le mausolée du prince Rwagasore, le musée vivant et l'aéroport international s'y trouvent.",
+      "regions": [
+        "Bujumbura"
+      ],
+      "coordonnees": {
+        "lat": -3.375556,
+        "lng": 29.359167
+      },
+      "wikidata": "Q3854",
+      "sources": [
+        "S55",
+        "S43",
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Population 1 350 150 en 2025 selon Wikipédia (non reprise). Coordonnées 3°22′32″ S, 29°21′33″ E lues sur Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-mausolee-rwagasore",
+      "nom": "Mausolée du prince Louis Rwagasore",
+      "type": "lieu_de_memoire",
+      "description": "Sur un belvédère qui domine Bujumbura se trouve le mausolée du prince Louis Rwagasore, fondateur de l'Uprona, assassiné en 1961 et considéré comme un héros de l'indépendance. La commémoration de sa mort, le 13 octobre, est un jour férié.",
+      "regions": [
+        "Bujumbura"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Lieu de mémoire d'un assassinat politique dont les responsabilités restent discutées ; présentation neutre.",
+      "sources": [
+        "S43",
+        "S61"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Mausolée sur le belvédère qui surplombe Bujumbura et commémoration du 13 octobre (liste des jours fériés) confirmés dans la fiche Burundi. Réserve déjà notée : Coordonnées non relevées ; année de construction non sourcée."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-site-pierre-livingstone-stanley",
+      "nom": "Pierre commémorative de la rencontre Livingstone-Stanley",
+      "type": "lieu_de_memoire",
+      "description": "À une dizaine de kilomètres au sud de Bujumbura, une pierre dressée rappelle la rencontre des explorateurs européens Livingstone et Stanley. C'est un monument de la période de l'exploration européenne, que la fiche Wikipédia du Burundi range parmi les monuments à voir.",
+      "regions": [
+        "Bujumbura (sud)"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Monument lié à l'exploration européenne ; lecture critique à prévoir dans la présentation publique.",
+      "sources": [
+        "S43"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia (fiche Burundi) donne la distance (10 km) et la section « Pierre de Stanley-Livingstone » ; année et date de la rencontre non reprises ici faute de source ouverte lue."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "BI-tradition-tambour-royal",
+      "nom": "Danse rituelle au tambour royal",
+      "categorie": "musique",
+      "description": "Cette danse associe un jeu de tambours synchronisé, des pas, de la poésie héroïque et des chants. Au moins une dizaine de tambours, toujours en nombre impair, sont disposés en demi-cercle autour du tambour central (inkiranya) : plusieurs frappent un rythme continu, tandis que deux ou trois tambourinaires dansent. Elle est jouée lors de fêtes nationales ou locales et pour accueillir des visiteurs de marque ; les porteurs sont recrutés dans les sanctuaires du pays, souvent des descendants de gardiens. Le décret du 20 octobre 2017 soumet les représentations à autorisation et réserve le jeu du tambour aux hommes, ce qui suscite des débats.",
+      "nom_local": "Ingoma",
+      "communautes": [
+        "tambourinaires (abatimbo) et gardiens des sanctuaires de tambours"
+      ],
+      "regions": [
+        "Gitega (Gishora)",
+        "Muramvya",
+        "tout le pays"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "00989",
+        "annee": 2014,
+        "url": "https://ich.unesco.org/en/RL/ritual-dance-of-the-royal-drum-00989"
+      },
+      "transmission": "vivante",
+      "sensible": true,
+      "note_sensibilite": "Les tambours sont des objets sacrés, symboles de la royauté, et l'exclusion des femmes du jeu fait débat. Validation par les gardiens des sanctuaires et le ministère de la Culture requise.",
+      "sources": [
+        "S2",
+        "S3",
+        "S51",
+        "S18",
+        "S9"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO ICH 00989 : inscrit en 2014 (9.COM) sur la Liste représentative, seul élément du Burundi ; décrit par la fiche UNESCO. Réserve déjà notée : Description rédigée à partir de la fiche UNESCO (inscription 9.COM 10.10, 2014) et d'allAfrica. Décret du 20 octobre 2017 : texte lu uniquement via allAfrica ; à vérifier sur la publication officielle. Le sanctuaire de Gishora est cité dans allAfrica et dans la fiche de Liste indicative."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-umuganuro",
+      "nom": "Umuganuro, fête des semailles du sorgho",
+      "categorie": "fete",
+      "description": "L'umuganuro était la fête annuelle des semailles du sorgho, que le roi célébrait dans ses capitales de la région de Muramvya, puis à Gishora en présence des ritualistes et des détenteurs du tambour. Dans le cadre de l'intronisation, le roi bénissait aussi le feu et les semences, symboles d'autorité et de fécondité. Selon l'Université Laval, l'Église catholique obtint des autorités belges la suppression de cette fête religieuse nationale (« Muganuro »).",
+      "nom_local": "Umuganuro",
+      "communautes": [
+        "cour royale",
+        "ritualistes biru",
+        "tambourinaires"
+      ],
+      "regions": [
+        "Muramvya",
+        "Gitega (Gishora)"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Rite royal et agraire : toute reprise publique doit être validée par les détenteurs de la tradition.",
+      "sources": [
+        "S9",
+        "S6",
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La bénédiction du feu et des semences est décrite dans la fiche 5143 à propos de l'intronisation, non de l'umuganuro ; l'orthographe (umuganuro, Muganuro, muganuro) varie selon les sources. Pratique actuelle non documentée dans les sources ouvertes lues."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-intronisation-roi",
+      "nom": "Rituel d'intronisation du mwami",
+      "categorie": "rite",
+      "description": "À la mort d'un roi, le deuil se tenait à Mwihangarizo, puis le futur souverain descendait vers la confluence des rivières Mucece et Nyavyamo, qu'il traversait assis sur le taureau Semasaka avant d'être proclamé roi. Il plantait ensuite un bosquet de ficus, d'érythrines et de dragonniers sur la colline de Rubumba, se rendait à Kivyeyi et recevait des cadeaux en bétail. L'itinéraire est décrit dans la fiche de Liste indicative des paysages sacrés de Muramvya, de Mpotsa et de Nkiko-Mugamba.",
+      "nom_local": "Intronisation des abami",
+      "communautes": [
+        "ritualistes biru",
+        "cour royale"
+      ],
+      "regions": [
+        "Muramvya",
+        "Kayanza",
+        "Mwaro"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "periode": "jusqu'en 1966",
+      "unesco": null,
+      "transmission": "fragile",
+      "sensible": true,
+      "note_sensibilite": "Rite royal et savoir initiatique des ritualistes : ne pas publier de détails sans accord des détenteurs de la tradition.",
+      "sources": [
+        "S6"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Rituel historique de la monarchie, aboli avec la république en 1966 ; il n'est pas pratiqué aujourd'hui sous cette forme (non documenté)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-inanga",
+      "nom": "Inanga, cithare et chant de cour",
+      "categorie": "musique",
+      "description": "L'inanga est une cithare sur table à cordes pincées, dont la table d'harmonie est creusée dans un tronc et ornée de motifs pyrogravés. Elle est jouée assise, pour accompagner une voix masculine murmurée, et servait autrefois à chanter les louanges et hauts faits des rois. Au Burundi, on la considère comme le premier instrument inventé dans le pays, joué pour le roi la nuit et même pour les vaches.",
+      "nom_local": "Inanga",
+      "communautes": [
+        "musiciens de cour (chanteurs-instrumentistes)"
+      ],
+      "regions": [
+        "Burundi",
+        "Rwanda",
+        "Ouganda"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "wikidata": "Q1660902",
+      "sources": [
+        "S52"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q1660902 = inanga ; premier instrument inventé au Burundi, joué la nuit pour les rois et pour les vaches, motifs pyrogravés confirmés. Réserve déjà notée : Fiche Wikipédia citant le Musée royal de l'Afrique centrale et Africultures ; à compléter par une source muséale ouverte (collections de l'AfricaMuseum). L'instrument est partagé avec le Rwanda et l'Ouganda."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-poesie-orale",
+      "nom": "Poésie et genres oraux (imigani, amazina, ivyivugo, indirimbo)",
+      "categorie": "oralite",
+      "description": "La tradition orale du Burundi transmet histoire et leçons de vie par des contes, des proverbes (imigani), des chants (indirimbo), des poèmes épiques de louange (amazina) et des poèmes d'éloge de soi (ivyivugo). Royal Ark définit les mazina comme des poèmes épiques. La poésie héroïque accompagne aussi la danse au tambour inscrite par l'UNESCO.",
+      "communautes": [
+        "poètes de cour",
+        "familles de conteurs"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "sources": [
+        "S43",
+        "S17",
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Genres cités par Wikipédia (fiche Burundi) ; glossaire de Royal Ark pour « Mazina : epic poems ». Distinctions fines entre genres à préciser par des spécialistes de la littérature orale."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-danses-traditionnelles",
+      "nom": "Danses féminines et masculines (urwedengwe, ihunja, agasimbo, danse du Buragane)",
+      "categorie": "danse",
+      "description": "Chaque danse a sa signification et correspond à un événement ou à un métier. Du côté féminin, la fiche Burundi cite l'urwedengwe, l'ihunja, l'umutsibo et l'amarwandama, dont les gestes évoquent la grâce des vaches inyambo ; du côté masculin, l'ingoma, l'agasimbo, la danse acrobatique du Buragane et l'umuyebe. Les abatimbo se dansent lors des cérémonies officielles et des rituels.",
+      "communautes": [
+        "danseuses et danseurs"
+      ],
+      "regions": [
+        "Buragane",
+        "Gitega",
+        "tout le pays"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "sources": [
+        "S43",
+        "S51"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Termes relevés sur Wikipédia (fiche Burundi). Lieu exact et usages de chaque danse non vérifiés par une source ouverte ; à compléter."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-intore",
+      "nom": "Intore, danse-parade des guerriers",
+      "categorie": "danse",
+      "description": "Les intore étaient de jeunes guerriers d'élite formés à la cour du mwami ou auprès de chefs, pour qui la danse guerrière faisait partie de la formation militaire. Le nom évoque les « meilleurs ». Cette tradition est partagée entre le Rwanda et le Burundi ; la fiche Wikipédia indique qu'elle a été inscrite à l'UNESCO en 2024 au titre du Rwanda seul.",
+      "nom_local": "Intore",
+      "communautes": [
+        "jeunes guerriers de cour"
+      ],
+      "regions": [
+        "Gitega",
+        "tout le pays"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "periode": "avant la colonisation",
+      "unesco": null,
+      "wikidata": "Q22039472",
+      "sources": [
+        "S53",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q22039472 = Intore ; inscription UNESCO 2024 au titre du Rwanda seul confirmée par la fiche Wikipédia, d'où unesco: null pour le Burundi. Réserve déjà notée : Inscription UNESCO 2024 portée par le Rwanda uniquement d'après Wikipédia : non reprise dans le champ unesco du Burundi. Je n'ai pas ouvert la page UNESCO correspondante."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-vannerie",
+      "nom": "Vannerie des paniers de prestige et des écrans",
+      "categorie": "artisanat",
+      "description": "La vannerie est l'un des arts les plus populaires du Burundi. Le Metropolitan Museum de New York conserve, parmi les objets associés aux peuples tutsi du Rwanda ou du Burundi, des paniers de prestige (igiseke), des écrans (insika, inyeqamo) et des disques de présentation (agakoko) en fibres végétales et pigments.",
+      "communautes": [
+        "artisans et artisanes de tout le pays"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "sources": [
+        "S43",
+        "S38",
+        "S39",
+        "S40",
+        "S41"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les notices du Met attribuent plusieurs objets à « Rwanda or Burundi » ; le Burundi n'est confirmé que pour la coiffe Umugara (voir œuvres)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-poterie-twa",
+      "nom": "Poterie des Twa",
+      "categorie": "artisanat",
+      "description": "Les Twa se sont spécialisés dans la fabrication de poteries, que la fiche Wikipédia du Burundi présente comme une de leurs activités. La vente de poteries établissait aussi un lien économique avec les autres communautés. Leur accès à la terre et à l'argile s'est réduit avec la déforestation et la redistribution des terres.",
+      "communautes": [
+        "Twa"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "sources": [
+        "S43",
+        "S48"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Sources secondaires uniquement (Wikipédia). Lieux de production non précisés ; à enrichir avec des enquêtes de terrain publiées."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-cuisine-haricot",
+      "nom": "Cuisine du haricot, du manioc et de l'éleusine",
+      "categorie": "cuisine",
+      "description": "La cuisine burundaise repose sur les produits de l'agriculture vivrière, avec le haricot comme aliment de base qui accompagne la plupart des plats. Les produits de base cités sont le sorgho rouge, l'éleusine, le tamarillo et l'ananas, et la viande grillée se sert souvent avec du manioc. Le café et le thé sont parmi les cultures importantes du pays.",
+      "communautes": [
+        "familles rurales et urbaines"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "sources": [
+        "S54",
+        "S43"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Page Wikipédia classée « ébauche » ; plats régionaux à préciser avec des sources culinaires fiables."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-inyambo",
+      "nom": "Inyambo, vaches aux longues cornes",
+      "categorie": "savoir",
+      "description": "Les inyambo sont de grandes vaches aux longues cornes, presque sacrées dans le Burundi traditionnel, élevées dans l'enclos royal : la grande cour de la capitale royale accueillait le bétail royal. Leur élégance inspire aussi les mouvements des danses féminines.",
+      "communautes": [
+        "éleveurs de la cour royale"
+      ],
+      "regions": [
+        "Muramvya",
+        "Gitega"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Bétail à valeur rituelle : à valider auprès d'éleveurs et d'historiens.",
+      "sources": [
+        "S43",
+        "S6"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Statut « presque sacré » : formulation de Wikipédia (fiche Burundi). Élevage actuel non documenté dans les sources ouvertes lues."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-religion-imana",
+      "nom": "Imana, Kiranga et le culte des ancêtres",
+      "categorie": "rite",
+      "description": "Imana est le dieu unique ancestral des Burundais et des Rwandais, dont le nom a été conservé après la conversion de beaucoup au christianisme. La religion traditionnelle comprenait aussi le culte de Kiranga, que les missionnaires ont combattu. Les ancêtres y occupent une place importante, et le bétail y est chargé d'une force spirituelle.",
+      "communautes": [
+        "Hutu",
+        "Tutsi",
+        "Twa"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "wikidata": "Q3148951",
+      "sensible": true,
+      "note_sensibilite": "Pratiques religieuses et savoirs rituels : ne pas décrire de rites initiatiques sans accord des communautés.",
+      "sources": [
+        "S58",
+        "S16",
+        "S36",
+        "S59"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q3148951 = Imana ; dieu unique ancestral, maintien du nom chez les convertis confirmé. Réserve déjà notée : La pratique actuelle (15 à 20 % selon Wikipédia, 20 % selon Laval) est difficile à mesurer, car beaucoup de pratiquants portent des noms chrétiens (Laval). Description des croyances reprise de sources secondaires ; il faut une relecture par des spécialistes."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-jeu-ikibuguzo",
+      "nom": "Ikibuguzo, jeu de mancala",
+      "categorie": "jeu_sport",
+      "description": "L'ikibuguzo (ou kibuguzo) est un jeu de la famille du mancala pratiqué au Burundi, parmi les jeux populaires cités dans la fiche Culture du Burundi. Le jeu de dames est également pratiqué à Rumonge et la popularité de l'isigoro y est mentionnée.",
+      "communautes": [
+        "joueurs de tout âge"
+      ],
+      "regions": [
+        "tout le pays",
+        "Rumonge"
+      ],
+      "langues": [
+        "kirundi"
+      ],
+      "unesco": null,
+      "sources": [
+        "S59"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Kibuguzo/ikibuguzo décrit comme un mancala, jeu de dames à Rumonge, isigoro : confirmé dans la fiche Culture du Burundi (simple liste d'images). Réserve déjà notée : Entrée minimale tirée de la liste des jeux de Wikipédia (Culture du Burundi) ; règles et signification locale à documenter. Isigoro non expliqué par la source."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-tradition-festicab",
+      "nom": "Festicab, festival du cinéma et de l'audiovisuel",
+      "categorie": "fete",
+      "description": "Le Festival international du cinéma et de l'audiovisuel du Burundi (Festicab) a été créé en 2009 pour promouvoir et récompenser films, cinéastes et acteurs burundais. Sa première édition ne mettait que trois films en compétition et le festival présentait déjà une vingtaine de films lors de sa troisième édition en 2011. Il a été lancé par Léonce Ngabo.",
+      "communautes": [
+        "cinéastes et acteurs burundais"
+      ],
+      "regions": [
+        "Bujumbura"
+      ],
+      "langues": [
+        "kirundi",
+        "français"
+      ],
+      "periode": "depuis 2009",
+      "unesco": null,
+      "sources": [
+        "S43",
+        "S73"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Festicab créé en 2009 par Léonce Ngabo ; trois films en compétition à la première édition et une vingtaine en 2011 confirmés (fiche Burundi, notes de la fiche Ngabo). Réserve déjà notée : Éditions suivantes non vérifiées. Le rôle de Léonce Ngabo comme organisateur vient de sa fiche Wikipédia (festival organisé en 2009)."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "BI-personnalite-ntare-rugamba",
+      "nom": "Ntare Rugamba (Ntare IV)",
+      "wikidata": "Q320807",
+      "description": "Roi du Burundi dans la première moitié du XIXe siècle, il est présenté par Wikipédia comme celui qui a réalisé la plus forte expansion du royaume en doublant son territoire. La fiche UNESCO de la Liste indicative lui attribue la fondation de la résidence royale de Gishora après sa victoire sur le chef rebelle Ntibirangwa. Il est le père de Mwezi Gisabo.",
+      "roles": [
+        "roi (mwami)",
+        "bâtisseur de Gishora"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "lieu": "Mugera (infobox) ou Bugendana (texte), selon Wikipédia"
+      },
+      "deces": {
+        "date": "1850"
+      },
+      "sources": [
+        "S64",
+        "S9",
+        "S44",
+        "S6"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates de règne divergentes : 1795-1850 (fiche Wikipédia) ou 1796-1850 (Histoire du Burundi) ; date de naissance inconnue ; lieu : Mugera (infobox) et Bugendana (texte) selon la même fiche Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-mwezi-gisabo",
+      "nom": "Mwezi IV Gisabo",
+      "wikidata": "Q431156",
+      "description": "Souverain du Burundi de 1852 à sa mort en 1908, il s'oppose à l'ingérence européenne en refusant les vêtements européens et la présence de missionnaires et d'administrateurs. Les Allemands soutiennent contre lui son gendre Maconco, ce qui l'oblige à leur faire allégeance ; un traité signé à Kiganda le 6 juin 1903, que Wikipédia présente comme reconnaissant la souveraineté du roi, ouvre le pays aux affaires allemandes. Il reste une figure de la résistance à la colonisation.",
+      "roles": [
+        "roi (mwami)",
+        "résistant à la colonisation"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XIXe-XXe siècle",
+      "naissance": {
+        "date": "1840",
+        "lieu": "Mugera (selon Wikipédia)"
+      },
+      "deces": {
+        "date": "1908-08-21"
+      },
+      "sources": [
+        "S65",
+        "S44",
+        "S17"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q431156 ; né en 1840 (Mugera), mort le 21 août 1908, règne depuis 1852, traité de Kiganda du 6 juin 1903 confirmés. Le bandeau de la fiche indique toutefois le 28 août 1908 pour la fin du règne. Réserve déjà notée : Date de mort : 21 août 1908 (fiche Wikipédia) mais l'infobox donne la fin de règne au 28 août 1908 ; à vérifier. La formulation du traité de Kiganda vient de Wikipédia (« reconnaît la souveraineté du roi ») alors que Histoire du Burundi parle d'allégeance : sources en tension, à confronter à un historien."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-mwambutsa-iv",
+      "nom": "Mwambutsa IV",
+      "wikidata": "Q627267",
+      "description": "Roi du Burundi de 1915 à 1966, couronné en décembre 1915, il règne pendant les mandats allemand puis belge jusqu'à l'indépendance de 1962. Son fils aîné, le prince Louis Rwagasore, fonde le parti Uprona. Il est déposé en 1966 par son fils Ntare V et meurt en exil à Genève en 1977.",
+      "roles": [
+        "roi (mwami)"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1911-03-13",
+        "lieu": "Muramvya"
+      },
+      "deces": {
+        "date": "1977-04-26",
+        "lieu": "Genève"
+      },
+      "sources": [
+        "S66",
+        "S44",
+        "S17"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q627267 ; né le 13 mars 1911 à Muramvya, mort le 26 avril 1977 à Genève, intronisé le 16 décembre 1915, déposé en 1966 confirmés. Réserve déjà notée : Dates de naissance, de règne et de couronnement lues sur la fiche Wikipédia (13 mars 1911 ; règne du 30 novembre 1915 au 8 juillet 1966, couronnement le 16 décembre 1915) ; royalark ne fixe pas les dates."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-ntare-v",
+      "nom": "Ntare V Ndizeye",
+      "wikidata": "Q627261",
+      "description": "Dernier roi du Burundi, il règne du 8 juillet au 28 novembre 1966, avant d'être renversé par son Premier ministre Michel Micombero qui abolit la monarchie. Il est tué en avril 1972, pendant la crise qui conduit à la répression de masse de 1972 (l'Ikiza), ce qui met fin à toute possibilité de restauration royale selon l'Histoire du Burundi.",
+      "roles": [
+        "roi (mwami)"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1947-12",
+        "lieu": "palais royal de Gitega"
+      },
+      "deces": {
+        "date": "1972-04-29",
+        "lieu": "Gitega"
+      },
+      "sensible": true,
+      "note_sensibilite": "Mort violente et responsabilités politiques disputées : présentation neutre, relecture par des historiens requise.",
+      "sources": [
+        "S67",
+        "S44",
+        "S56"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q627261 ; né le 2 décembre 1947 au palais royal de Gitega, mort le 29 avril 1972, règne du 8 juillet au 28 novembre 1966 confirmés. Réserve déjà notée : Date de naissance : seulement le mois (décembre 1947) sur la fiche Wikipédia. Lieu de mort : « palais royal de Gitega » selon l'infobox, sans discussion."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-louis-rwagasore",
+      "nom": "Louis Rwagasore",
+      "wikidata": "Q739990",
+      "description": "Fils aîné du roi Mwambutsa IV, le prince Louis Rwagasore fonde et dirige l'Union pour le progrès national (Uprona), parti multiethnique qui remporte 58 des 64 sièges aux législatives du 18 septembre 1961. Premier ministre fin septembre 1961, il est assassiné le 13 octobre 1961, quelques mois avant l'indépendance. Il est commémoré comme héros de l'indépendance et son mausolée domine Bujumbura.",
+      "roles": [
+        "Premier ministre",
+        "fondateur de l'Uprona"
+      ],
+      "domaines": [
+        "politique",
+        "indépendance"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1932-01-10",
+        "lieu": "Gitega"
+      },
+      "deces": {
+        "date": "1961-10-13",
+        "lieu": "Bujumbura"
+      },
+      "sensible": true,
+      "note_sensibilite": "Mort violente et responsabilités politiques disputées : présentation neutre, relecture par des historiens requise.",
+      "sources": [
+        "S61",
+        "S44",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q739990 ; né le 10 janvier 1932 à Gitega, mort le 13 octobre 1961 à Bujumbura, Premier ministre le 29 septembre 1961, 58 sièges sur 64 confirmés. Réserve déjà notée : Responsabilités de l'assassinat discutées (Wikipédia, Histoire du Burundi mentionnent des commanditaires belges présumés) ; formulation prudente. À compléter par le recueil de discours publié chez Karthala, non lu ici."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-pierre-ngendandumwe",
+      "nom": "Pierre Ngendandumwe",
+      "wikidata": "Q719834",
+      "description": "Premier ministre hutu à deux reprises sous la monarchie, du 13 juin 1963 au 6 avril 1964 puis du 7 au 15 janvier 1965, il est assassiné le 15 janvier 1965 à Bujumbura. Sa mort déclenche des émeutes, et dans les milieux hutu elle est attribuée à des Tutsi, selon l'Histoire du Burundi, ce qui accentue les tensions de l'année 1965.",
+      "roles": [
+        "Premier ministre"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1930",
+        "lieu": "Ngozi"
+      },
+      "deces": {
+        "date": "1965-01-15",
+        "lieu": "Bujumbura"
+      },
+      "sensible": true,
+      "note_sensibilite": "Mort violente et responsabilités politiques disputées : présentation neutre, relecture par des historiens requise.",
+      "sources": [
+        "S62",
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q719834 ; né en 1930 à Ngozi, mort le 15 janvier 1965 à Bujumbura, deux mandats confirmés (Wikipédia : 18 juin 1963 au 6 avril 1964, la fiche écrit 13 juin). Réserve déjà notée : Seule l'année de naissance (1930) est donnée par Wikipédia. Responsabilités de l'assassinat : attribuées dans les milieux hutu aux Tutsi (Histoire du Burundi), sans enquête citée."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-melchior-ndadaye",
+      "nom": "Melchior Ndadaye",
+      "wikidata": "Q457201",
+      "description": "Premier président hutu du Burundi, élu à la présidentielle du 1er juin 1993 avec le Front pour la démocratie au Burundi (Frodebu), il prend ses fonctions le 10 juillet 1993. Il est assassiné par des militaires le 21 octobre 1993, ce qui ouvre une période de violences et de guerre civile. Sa mort est commémorée le 21 octobre.",
+      "roles": [
+        "président de la République"
+      ],
+      "domaines": [
+        "politique",
+        "démocratie"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1953-03-28",
+        "lieu": "Murama (commune de Nyabihanga)"
+      },
+      "deces": {
+        "date": "1993-10-21",
+        "lieu": "Bujumbura"
+      },
+      "sensible": true,
+      "note_sensibilite": "Mort violente et responsabilités politiques disputées : présentation neutre, relecture par des historiens requise.",
+      "sources": [
+        "S63",
+        "S44",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q457201 ; né le 28 mars 1953 à Murama (Nyabihanga), élu le 1er juin 1993, investi le 10 juillet, mort le 21 octobre 1993 confirmés. Réserve déjà notée : Mort par assassinat ; responsabilités traitées de façon neutre. Le mandat de 3 mois et 11 jours vient de la fiche Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-sylvie-kinigi",
+      "nom": "Sylvie Kinigi",
+      "wikidata": "Q291550",
+      "description": "Sylvie Kinigi est Première ministre à partir du 10 juillet 1993 sous le président Ndadaye. Après l'assassinat de celui-ci, elle assure l'intérim de la présidence du 27 octobre 1993 au 5 février 1994. Elle est diplômée de l'Université du Burundi et membre de l'Uprona.",
+      "roles": [
+        "Première ministre",
+        "présidente par intérim"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1952",
+        "lieu": "Mugoyi"
+      },
+      "sources": [
+        "S68",
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q291550 ; née en 1952 à Mugoyi, Première ministre dès le 10 juillet 1993, chef de l'État par intérim du 27 octobre 1993 au 5 février 1994 confirmés. Réserve déjà notée : Naissance : année 1952 uniquement (infobox, sans date exacte)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-marguerite-barankitse",
+      "nom": "Marguerite Barankitse",
+      "wikidata": "Q459706",
+      "description": "Née à Ruyigi en 1957, cette Burundaise tutsi a abrité, pendant les massacres de la guerre civile, ses sept enfants adoptifs hutu et tutsi, puis a aidé des milliers d'autres enfants en créant trois centres pour enfants traumatisés. Son organisation, Maison Shalom, lui vaut le prix Nansen pour les réfugiés, remis par l'ONU et la Belgique à Bruxelles en juin 2005. Elle y défend l'idée d'accepter son prochain et de vivre ensemble.",
+      "roles": [
+        "fondatrice de Maison Shalom",
+        "humanitaire"
+      ],
+      "domaines": [
+        "action humanitaire",
+        "paix"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1957",
+        "lieu": "Ruyigi"
+      },
+      "sources": [
+        "S32",
+        "S33"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q459706 ; née en 1957 à Ruyigi, sept enfants adoptifs, trois centres, prix Nansen 2005 remis à Bruxelles (UN News du 23 juin 2005) confirmés. Réserve déjà notée : Berkley Center : « née en 1957 à Ruyigi, dans le sud du Burundi » ; Ruyigi est à l'est du pays, formulation non reprise. Nansen 2005 : remis à Bruxelles le 22 juin 2005 selon UN News (publié le 23)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-khadja-nin",
+      "nom": "Khadja Nin",
+      "wikidata": "Q455308",
+      "description": "Chanteuse et auteure-compositrice née Jeanine Rema à Ruvyagira, près de Gitega, en 1959, elle forme un groupe musical en 1973 et s'établit en Europe en 1980. Son premier album (1992) est chanté en swahili, et elle se fait connaître en France en 1995 avec le titre « Sambolera mali son », issu de l'album Ya Pili. Elle est ambassadrice de bonne volonté.",
+      "roles": [
+        "chanteuse",
+        "compositrice"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1959-06-27",
+        "lieu": "Ruvyagira"
+      },
+      "sources": [
+        "S69"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q455308 ; née Jeanine Rema le 27 juin 1959 à Ruvyagira, groupe en 1973, départ en 1980, premier album 1992 en swahili, succès de 1995 confirmés. Réserve déjà notée : Source Wikipédia seule : aucune source non Wikipédia ouverte pour cette personne (sites officiels inaccessibles depuis le serveur). Titre « ambassadrice de bonne volonté » lu dans l'infobox, institution non précisée."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-francine-niyonsaba",
+      "nom": "Francine Niyonsaba",
+      "wikidata": "Q452213",
+      "description": "Athlète spécialiste du 800 m, Francine Niyonsaba est née en 1993 à Nkanda, dans la commune de Bweru, province de Ruyigi. Elle remporte la médaille d'argent du 800 m aux Jeux olympiques de Rio en 2016, l'une des deux seules médailles olympiques du Burundi jusqu'en 2022 selon Olympedia.",
+      "roles": [
+        "athlète",
+        "médaillée olympique"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1993-05-05",
+        "lieu": "Nkanda, Bweru (Ruyigi)"
+      },
+      "sources": [
+        "S31",
+        "S29"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q452213 ; née le 5 mai 1993 à Nkanda, Bweru (Olympedia) ; argent au 800 m à Rio 2016 et deux seules médailles du Burundi confirmés. Réserve déjà notée : Olympedia : « Born 5 May 1993 in Nkanda Bweru, Ruyigi » ; la page pays d'Olympedia indique que Niyonsaba (argent, 800 m, 2016) et Niyongabo (or, 5 000 m, 1996) sont les seuls médaillés burundais jusqu'en 2022."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-diane-nukuri",
+      "nom": "Diane Nukuri",
+      "wikidata": "Q512115",
+      "description": "Née à Bujumbura en 1984, la fondeuse participe aux Jeux olympiques de 2000 (5 000 m) puis de 2012 (marathon, 31e). Elle remporte le bronze du 10 000 m aux Jeux de la Francophonie de 2001 à Ottawa, et décide pendant les Jeux de ne pas rentrer dans un Burundi en guerre civile. Elle est naturalisée américaine en 2020.",
+      "roles": [
+        "athlète",
+        "marathonienne"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1984-12-01",
+        "lieu": "Bujumbura"
+      },
+      "sources": [
+        "S70"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q512115 ; née le 1er décembre 1984 à Bujumbura, JO 2000 (5 000 m) et 2012 (marathon, 31e), bronze du 10 000 m aux Jeux de la Francophonie 2001, naturalisée américaine en 2020 confirmés. Réserve déjà notée : Source Wikipédia seule : aucune source non Wikipédia retrouvée. Le texte « elle représente le Burundi à nouveau en 2012 » vient de la même page."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-venuste-niyongabo",
+      "nom": "Vénuste Niyongabo",
+      "wikidata": "Q353988",
+      "description": "Né le 9 décembre 1973 à Vugizo, dans la province de Makamba, il devient en 1996 à Atlanta le premier champion olympique de l'histoire du Burundi en remportant le 5 000 m. Plus connu comme coureur de 1 500 m, il avait gagné l'argent aux Championnats du monde juniors de 1992 et le bronze aux Mondiaux de 1995. Il a été blessé ensuite, et a participé à Sydney en 2000.",
+      "roles": [
+        "athlète",
+        "champion olympique"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1973-12-09",
+        "lieu": "Vugizo (Makamba)"
+      },
+      "sources": [
+        "S30",
+        "S29"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q353988 ; né le 9 décembre 1973 à Vugizo (Makamba), or du 5 000 m à Atlanta 1996, argent juniors 1992, bronze mondial 1995, JO 2000 confirmés par Olympedia. Réserve déjà notée : Lu sur Olympedia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-esther-kamatari",
+      "nom": "Esther Kamatari",
+      "wikidata": "Q449023",
+      "description": "Princesse de la dynastie ganwa et nièce du roi Mwambutsa IV, née en 1951 à Giheta, elle est élue première miss Burundi en 1963. Après l'assassinat de son père en 1964 et la chute de la monarchie, elle s'exile en France en 1970, où elle devient mannequin pour de grandes maisons de couture. Elle s'engage ensuite pour les orphelins et la santé des femmes, et a organisé une exposition dont les bénéfices ont été reversés à un orphelinat de Gao, au Mali.",
+      "roles": [
+        "mannequin",
+        "princesse",
+        "écrivaine"
+      ],
+      "domaines": [
+        "mode",
+        "action humanitaire"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1951-11-30",
+        "lieu": "Giheta"
+      },
+      "sources": [
+        "S71",
+        "S17"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Naissance (30 novembre 1951, Giheta), nièce de Mwambutsa IV, miss Burundi 1963, exil en 1970 confirmés. Corrigé : la source ne mentionne pas de fondation créée au Mali, seulement des bénéfices d'exposition et des dons à un orphelinat de Gao."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-gael-faye",
+      "nom": "Gaël Faye",
+      "wikidata": "Q16638763",
+      "description": "Né à Bujumbura en 1982, Gaël Faye est chanteur, rappeur, slameur et écrivain. Son premier roman, « Petit Pays » (2016), inspiré de son enfance, remporte le prix Goncourt des lycéens ; son premier album solo « Pili Pili sur un croissant au beurre » sort en 2013. Il reçoit le prix Renaudot en 2024 pour « Jacaranda ».",
+      "roles": [
+        "chanteur",
+        "écrivain",
+        "slameur"
+      ],
+      "domaines": [
+        "musique",
+        "littérature"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1982-08-06",
+        "lieu": "Bujumbura"
+      },
+      "sources": [
+        "S72"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q16638763 ; né le 6 août 1982 à Bujumbura, Goncourt des lycéens 2016 (Petit Pays), Renaudot 2024 (Jacaranda), premier album solo en 2013 chez Motown France confirmés. Réserve déjà notée : Source Wikipédia seule ; sa nationalité (française et rwandaise selon l'infobox) n'est pas détaillée ici. Prix Goncourt des lycéens et Renaudot : lus sur la fiche."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-leonce-ngabo",
+      "nom": "Léonce Ngabo",
+      "wikidata": "Q16267954",
+      "description": "Né à Bujumbura en 1951, il est chanteur, acteur, producteur et réalisateur. Il réalise « Gito, l'ingrat », sorti en 1992, premier long métrage de l'histoire du cinéma burundais, qui obtient plusieurs prix dans des festivals internationaux. De retour à Bujumbura en 2006, il lance le festival Festicab en 2009.",
+      "roles": [
+        "réalisateur",
+        "chanteur",
+        "producteur"
+      ],
+      "domaines": [
+        "cinéma",
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1951",
+        "lieu": "Bujumbura"
+      },
+      "sources": [
+        "S73",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q16267954 ; né en 1951 à Bujumbura, Gito l'ingrat sorti en 1992, premier long métrage burundais, retour en 2006, Festicab en 2009 confirmés. Réserve déjà notée : Source Wikipédia seule pour la biographie. Date de naissance : année seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-personnalite-justine-bitagoye",
+      "nom": "Justine Bitagoye",
+      "wikidata": "Q58456613",
+      "description": "Journaliste et cinéaste burundaise, travailleuse de la Radio télévision nationale du Burundi, elle a étudié l'histoire à l'Université du Burundi et le journalisme environnemental à l'université Makerere en Ouganda. Elle réalise des documentaires, dont « Rwagasore : vie, combat, espoir » (2012, avec Pascal Capitolin), consacré au prince Louis Rwagasore.",
+      "roles": [
+        "cinéaste",
+        "journaliste"
+      ],
+      "domaines": [
+        "cinéma",
+        "journalisme"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S74"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q58456613 ; études d'histoire à l'Université du Burundi et journalisme environnemental à Makerere, documentaire de 2012 avec Pascal Capitolin confirmés. Réserve déjà notée : Source Wikipédia seule ; pas de date ni de lieu de naissance trouvés."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "evenements": [
+    {
+      "id": "BI-evenement-fer-poterie",
+      "titre": "Premières traces d'une civilisation du fer et de la poterie",
+      "date": "-000999-01-01",
+      "date_affichee": "vers 1000 av. J.-C.",
+      "precision": "siecle",
+      "description": "Selon Wikipédia, les premiers signes de présence humaine attestés sur le territoire actuel du Burundi remontent à environ 3 000 ans, avec des traces d'une civilisation maîtrisant le fer et la poterie, comparable à celle du site d'Urewe au Kenya. La datation est approximative.",
+      "acteurs": [
+        "populations de l'âge du fer"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S44"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Conversion de « -1000 (3000 ans AP) » ; source Wikipédia unique, à remplacer par une publication archéologique (OpenEdition, Persée). L'Université Laval avance une autre chronologie (Twa vers le VIIIe siècle av. J.-C.) : sources divergentes."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-domination-twa",
+      "titre": "Les Twa soumis à des agriculteurs et éleveurs",
+      "date": "1001-01-01",
+      "date_affichee": "à partir du XIe siècle",
+      "precision": "siecle",
+      "description": "Les Twa, considérés comme parmi les plus anciens habitants de la région des Grands Lacs, subissent à partir du XIe siècle la domination de peuples d'agriculteurs et d'éleveurs, hutu puis tutsi au XVe siècle, selon l'Histoire du Burundi. L'Université Laval propose un récit voisin, avec des étapes différentes pour l'arrivée des communautés.",
+      "acteurs": [
+        "Twa",
+        "Hutu",
+        "Tutsi"
+      ],
+      "regions": [
+        "région des Grands Lacs"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Récit des origines des groupes Hutu, Tutsi et Twa : disputé, utilisé dans les conflits politiques ; relecture par des historiens requise.",
+      "sources": [
+        "S44",
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chronologie issue de sources secondaires, qui diffèrent entre elles ; la question des origines des groupes est disputée. Aucune source archéologique lue."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-fondation-royaume",
+      "titre": "Fondation du royaume du Burundi",
+      "date": "1680-01-01",
+      "date_affichee": "vers 1680",
+      "precision": "siecle",
+      "description": "Le royaume du Burundi se constitue sous le roi Ntare Rushatsi, dit Ntare Ier, au XVIIe siècle. Royal Ark précise que les travaux menés dans les années 1960 aux tombes royales ont fait remonter la dynastie à 1675-1680 environ, alors que la tradition la datait de 1530. Wikipédia hésite entre le XVe siècle et 1680.",
+      "acteurs": [
+        "Ntare Rushatsi"
+      ],
+      "regions": [
+        "Muramvya",
+        "Gitega"
+      ],
+      "sources": [
+        "S17",
+        "S56",
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Royal Ark : dynastie datée d'environ 1675-1680, tradition à 1530 ; Wikipédia hésite entre le XVe siècle et 1680 : confirmé, date par siècle. Réserve déjà notée : Dates contradictoires : 1530 (listes royales traditionnelles), vers 1650 (page d'ouverture de Royal Ark), 1675-1680 (études), XVe siècle (Wikipédia, royaume). Date retenue : 1680, avec « siècle » comme précision."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-ntare-rugamba",
+      "titre": "Règne de Ntare Rugamba et grande expansion du royaume",
+      "date": "1796-01-01",
+      "date_affichee": "1796-1850",
+      "precision": "annee",
+      "fin": "1850-01-01",
+      "description": "Sous Ntare IV Rugamba, le royaume atteint sa plus grande extension en doublant son territoire, selon l'Histoire du Burundi. Le roi fonde aussi la résidence royale de Gishora, selon la fiche de Liste indicative.",
+      "acteurs": [
+        "Ntare Rugamba"
+      ],
+      "regions": [
+        "Burundi",
+        "Gitega (Gishora)"
+      ],
+      "sources": [
+        "S44",
+        "S64",
+        "S9"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Début de règne : 1795 (fiche Ntare Rugamba) ou 1796 (Histoire du Burundi)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-gishora",
+      "titre": "Fondation de la résidence royale de Gishora",
+      "date": "1801-01-01",
+      "date_affichee": "première moitié du XIXe siècle",
+      "precision": "siecle",
+      "description": "La résidence royale de Gishora est fondée par Ntare Rugamba après sa victoire contre le chef rebelle Ntibirangwa ; elle abrite le sanctuaire des tambours sacrés. D'autres sources attribuent la fondation du sanctuaire des tambours à Mwezi Gisabo vers 1900.",
+      "acteurs": [
+        "Ntare Rugamba"
+      ],
+      "regions": [
+        "Gitega"
+      ],
+      "sources": [
+        "S9",
+        "S18"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Datation approximative du XIXe siècle (« première moitié ») ; la date au 1801-01-01 est un repère de siècle. Sources divergentes sur le fondateur du sanctuaire des tambours."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-avenement-gisabo",
+      "titre": "Avènement de Mwezi Gisabo",
+      "date": "1852-01-01",
+      "date_affichee": "1852",
+      "precision": "annee",
+      "description": "Mwezi IV Gisabo succède à Ntare Rugamba comme souverain du Burundi. Son long règne, jusqu'en 1908, est marqué par la résistance aux ingérences européennes et par des conflits internes.",
+      "acteurs": [
+        "Mwezi Gisabo"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S65",
+        "S44"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de 1852 : fiche Wikipédia et Histoire du Burundi."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-premiers-europeens",
+      "titre": "Premières incursions d'explorateurs et de missionnaires européens",
+      "date": "1856-01-01",
+      "date_affichee": "à partir de 1856",
+      "precision": "annee",
+      "description": "Les premiers explorateurs et missionnaires européens font de brèves incursions dans la région à partir de 1856. La fiche de la source du Nil rappelle aussi que Richard Burton et John Speke ont atteint le lac Tanganyika en 1858 ; le roi Mwezi Gisabo s'oppose à toute ingérence.",
+      "acteurs": [
+        "explorateurs européens",
+        "Mwezi Gisabo"
+      ],
+      "regions": [
+        "lac Tanganyika"
+      ],
+      "sources": [
+        "S44",
+        "S7"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chronologie lue sur Wikipédia et sur la fiche 5144 de la Liste indicative."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-afrique-orientale-allemande",
+      "titre": "Le Burundi intégré à l'Afrique orientale allemande",
+      "date": "1890-01-01",
+      "date_affichee": "1890",
+      "precision": "annee",
+      "description": "Le Burundi devient, nominalement, une composante de l'Afrique orientale allemande en 1890. Royal Ark parle d'un protectorat allemand dès 1884. Mwezi Gisabo résiste jusqu'à devoir faire allégeance aux Allemands après plusieurs conflits.",
+      "acteurs": [
+        "Empire allemand",
+        "Mwezi Gisabo"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S44",
+        "S17"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Royal Ark : protectorat en 1884 puis Afrique orientale allemande en 1890 ; Wikipédia : 1885-1890. Date retenue : 1890."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-traite-kiganda",
+      "titre": "Traité de Kiganda",
+      "date": "1903-06-06",
+      "date_affichee": "6 juin 1903",
+      "precision": "jour",
+      "description": "Par le traité de Kiganda, l'Allemagne reconnaît officiellement, selon la fiche Wikipédia de Mwezi Gisabo, la souveraineté du roi tandis que celui-ci accorde le droit de faire des affaires au Burundi sous son autorité. Cette « colonisation indirecte » dure jusqu'en 1916.",
+      "acteurs": [
+        "Mwezi Gisabo",
+        "Empire allemand"
+      ],
+      "regions": [
+        "Muramvya"
+      ],
+      "sources": [
+        "S65"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Traité de Kiganda du 6 juin 1903 confirmé par la fiche Mwezi IV. Réserve déjà notée : Source unique (Wikipédia, fiche Mwezi IV Gisabo) ; à confronter à un historien (la page Histoire du Burundi évoque une allégeance imposée)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-mort-gisabo",
+      "titre": "Mort de Mwezi Gisabo",
+      "date": "1908-08-21",
+      "date_affichee": "21 août 1908",
+      "precision": "jour",
+      "description": "Mwezi IV Gisabo meurt en 1908 après un règne de plus d'un demi-siècle. Son fils Mutaga IV lui succède.",
+      "acteurs": [
+        "Mwezi Gisabo",
+        "Mutaga IV"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S65",
+        "S44"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date exacte : 21 août (fiche Wikipédia) ou 28 août (fin de règne dans l'infobox)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-mandat-belge",
+      "titre": "Mandat belge sur le Ruanda-Urundi",
+      "date": "1919-01-01",
+      "date_affichee": "1919",
+      "precision": "annee",
+      "description": "En 1916, des troupes belges occupent la région pendant la Première Guerre mondiale. Après la défaite de l'Allemagne, la Belgique obtient en 1919 un mandat sur le Ruanda-Urundi, renouvelé par la Société des Nations en 1923. Elle s'appuie sur l'aristocratie tutsi pour administrer le territoire. En 1925, le territoire est rattaché administrativement au Congo belge.",
+      "acteurs": [
+        "Belgique",
+        "Société des Nations"
+      ],
+      "regions": [
+        "Burundi",
+        "Rwanda"
+      ],
+      "sources": [
+        "S44",
+        "S16"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1916, 1919 (Versailles), 1923 (SDN), 1925 (rattachement au Congo belge) confirmés. Réserve déjà notée : Dates de 1916, 1919, 1923 et 1925 lues sur Wikipédia et l'Université Laval (qui date le rattachement de 1925 de la même façon)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-peres-blancs",
+      "titre": "Arrivée des Pères blancs et du catholicisme de masse",
+      "date": "1931-01-01",
+      "date_affichee": "1931",
+      "precision": "annee",
+      "description": "Selon l'Université Laval, les missionnaires de la Société des Missionnaires d'Afrique arrivent en 1931 et introduisent un alphabet latin et une orthographe communs au kirundi et au kinyarwanda. L'Église catholique prend en charge l'enseignement et la santé et devient très influente. Elle obtient la suppression de la fête religieuse nationale de l'umuganuro.",
+      "acteurs": [
+        "Pères blancs",
+        "administration belge"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Histoire de la colonisation et de l'Église : lecture critique et sources complémentaires à prévoir.",
+      "sources": [
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique (Université Laval) ; la date de 1931 pour les Pères blancs est celle donnée par la page, alors que la première mission catholique date de 1898 selon la page afriprov de 2013."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-cartes-identite",
+      "titre": "Cartes d'identité avec mention ethnique",
+      "date": "1933-01-01",
+      "date_affichee": "1933-1934",
+      "precision": "annee",
+      "fin": "1934-01-01",
+      "description": "L'administration coloniale belge impose en 1933-1934 des cartes d'identité portant la mention « Tutsi » ou « Hutu », ce qui accentue la séparation sociale entre les groupes. L'Université Laval relie cette mesure à une segmentation sociale qui deviendra plus tard une ségrégation.",
+      "acteurs": [
+        "administration belge"
+      ],
+      "regions": [
+        "Burundi",
+        "Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Origine des catégories ethniques administratives : sujet sensible et très débattu.",
+      "sources": [
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique (Université Laval) ; à confronter à une étude historique (Persée ou OpenEdition)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-multipartisme",
+      "titre": "Légalisation du multipartisme",
+      "date": "1959-11-10",
+      "date_affichee": "10 novembre 1959",
+      "precision": "jour",
+      "description": "Le 10 novembre 1959, la Belgique accepte de réformer la politique et légalise le multipartisme au Ruanda-Urundi. Deux partis apparaissent alors : l'Union pour le progrès national (Uprona), fondée et dirigée par le prince Louis Rwagasore, et le Parti chrétien-démocrate soutenu par la Belgique.",
+      "acteurs": [
+        "Belgique",
+        "Louis Rwagasore"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "10 novembre 1959 : multipartisme légalisé, confirmé. Réserve déjà notée : Source Wikipédia unique."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-legislatives-1961",
+      "titre": "Législatives de 1961 : victoire de l'Uprona",
+      "date": "1961-09-18",
+      "date_affichee": "18 septembre 1961",
+      "precision": "jour",
+      "description": "Aux élections législatives du 18 septembre 1961, l'Uprona du prince Louis Rwagasore remporte 58 des 64 sièges de la nouvelle assemblée.",
+      "acteurs": [
+        "Uprona",
+        "Louis Rwagasore"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Législatives du 18 septembre 1961, 58 sièges sur 64 pour l'Uprona confirmés. Réserve déjà notée : Chiffres : 58 sièges sur 64 selon Wikipédia (Histoire du Burundi)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-assassinat-rwagasore",
+      "titre": "Assassinat du prince Louis Rwagasore",
+      "date": "1961-10-13",
+      "date_affichee": "13 octobre 1961",
+      "precision": "jour",
+      "description": "Quelques semaines après sa victoire électorale, le prince Rwagasore, devenu Premier ministre, est assassiné à Bujumbura. L'auteur, un jeune résident grec, aurait été engagé par des Belges, d'après l'Histoire du Burundi. Le 13 octobre est aujourd'hui un jour de commémoration nationale.",
+      "acteurs": [
+        "Louis Rwagasore"
+      ],
+      "regions": [
+        "Bujumbura"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de violence politique : présentation neutre, qualifications et bilans contestés ; relecture par des historiens obligatoire.",
+      "sources": [
+        "S44",
+        "S61",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "13 octobre 1961, assassin Georges Kageorgis, jeune résident grec, engagé selon la source par des Belges : confirmé (formulation prudente). Réserve déjà notée : Commanditaires présumés : attribués à des Belges par une source de presse citée par Wikipédia ; formulation prudente et à vérifier."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-independance",
+      "titre": "Indépendance du Burundi",
+      "date": "1962-07-01",
+      "date_affichee": "1er juillet 1962",
+      "precision": "jour",
+      "description": "Le Burundi proclame son indépendance le 1er juillet 1962 sous le régime d'une monarchie constitutionnelle dirigée par Mwambutsa IV. Cette date est devenue la fête nationale.",
+      "acteurs": [
+        "Mwambutsa IV"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S44",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Indépendance le 1er juillet 1962 sous monarchie constitutionnelle confirmée (Histoire du Burundi, fiche Burundi). Réserve déjà notée : Fête nationale lue sur la fiche Burundi."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-assassinat-ngendandumwe",
+      "titre": "Assassinat du Premier ministre Pierre Ngendandumwe",
+      "date": "1965-01-15",
+      "date_affichee": "15 janvier 1965",
+      "precision": "jour",
+      "description": "Le Premier ministre Pierre Ngendandumwe est assassiné le 15 janvier 1965. Des émeutes éclatent et sont réprimées, et dans les milieux hutu sa mort est attribuée à des Tutsi, selon l'Histoire du Burundi.",
+      "acteurs": [
+        "Pierre Ngendandumwe"
+      ],
+      "regions": [
+        "Bujumbura"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de violence politique : présentation neutre, qualifications et bilans contestés ; relecture par des historiens obligatoire.",
+      "sources": [
+        "S44",
+        "S62"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Responsabilités disputées ; aucun jugement cité."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-fin-monarchie",
+      "titre": "Chute de la monarchie et proclamation de la république",
+      "date": "1966-11-28",
+      "date_affichee": "28 novembre 1966",
+      "precision": "jour",
+      "description": "Déposé par son fils Ntare V en juillet 1966, le roi Mwambutsa IV est suivi de Ntare V, renversé à son tour le 28 novembre 1966 par son Premier ministre Michel Micombero. Celui-ci abolit la monarchie et proclame la république.",
+      "acteurs": [
+        "Michel Micombero",
+        "Ntare V"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S44",
+        "S67"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates de juillet et de novembre 1966 lues sur Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-ikiza-1972",
+      "titre": "Insurrection d'avril 1972 et répression de masse (Ikiza)",
+      "date": "1972-04-29",
+      "date_affichee": "29 avril 1972",
+      "precision": "jour",
+      "fin": "1972-08-31",
+      "description": "Le 29 avril 1972, des groupes hutu tentent de prendre le pouvoir, et l'ex-roi Ntare V est tué. La répression qui suit, appelée Ikiza (« catastrophe » en kirundi), fait de nombreuses victimes parmi les Hutu, surtout parmi les intellectuels : les estimations vont de moins de 100 000 morts (maximum de 93 600 selon l'unique étude démographique citée par l'Histoire du Burundi) à 300 000, et la qualification est débattue.",
+      "acteurs": [
+        "armée burundaise",
+        "groupes insurgés"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de violence politique : présentation neutre, qualifications et bilans contestés ; relecture par des historiens obligatoire.",
+      "sources": [
+        "S44",
+        "S57"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "29 avril 1972 et mort de Ntare V confirmés. Corrigé : 93 600 est un plafond démographique, pas le bas d'une fourchette ; la fiche Ikiza donne 100 000 à 300 000."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-coup-bagaza",
+      "titre": "Coup d'État du colonel Bagaza",
+      "date": "1976-11-01",
+      "date_affichee": "1er novembre 1976",
+      "precision": "jour",
+      "description": "Le régime de Michel Micombero tombe le 1er novembre 1976, et le colonel Jean-Baptiste Bagaza prend le pouvoir ; il lance une politique économique de grande envergure. Pierre Buyoya lui succède le 3 septembre 1987.",
+      "acteurs": [
+        "Jean-Baptiste Bagaza"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de violence politique : présentation neutre, qualifications et bilans contestés ; relecture par des historiens obligatoire.",
+      "sources": [
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1er novembre 1976 (Bagaza) et 3 septembre 1987 (Buyoya) confirmés. Réserve déjà notée : Source Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-election-1993",
+      "titre": "Premières élections présidentielles pluralistes",
+      "date": "1993-06-01",
+      "date_affichee": "1er juin 1993",
+      "precision": "jour",
+      "description": "Le 1er juin 1993, Melchior Ndadaye, candidat du Frodebu, remporte la première élection présidentielle pluraliste du pays ; il devient président le 10 juillet. Sylvie Kinigi est nommée Première ministre.",
+      "acteurs": [
+        "Melchior Ndadaye",
+        "Sylvie Kinigi"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S44",
+        "S63"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date du scrutin : 1er juin 1993 lue sur Wikipédia (Histoire du Burundi)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-assassinat-ndadaye",
+      "titre": "Assassinat du président Ndadaye et début de la guerre civile",
+      "date": "1993-10-21",
+      "date_affichee": "21 octobre 1993",
+      "precision": "jour",
+      "fin": "2005-08-26",
+      "description": "Le 21 octobre 1993, des militaires exécutent le président Melchior Ndadaye et plusieurs de ses ministres. Des massacres suivent dans le pays, et une guerre civile de douze ans commence. L'ONU a conclu, dans le rapport S/1996/682, à des actes de génocide contre les Tutsi, selon Wikipédia. Le 21 octobre est commémoré.",
+      "acteurs": [
+        "Melchior Ndadaye",
+        "militaires"
+      ],
+      "regions": [
+        "Bujumbura",
+        "Burundi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de violence politique : présentation neutre, qualifications et bilans contestés ; relecture par des historiens obligatoire.",
+      "sources": [
+        "S44",
+        "S63",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "21 octobre 1993, six ministres, rapport S/1996/682 cité par la fiche Histoire du Burundi, confirmés. Réserve déjà notée : Bilans de victimes très variables (50 000 à 300 000) ; pas de source non Wikipédia lue sur le rapport ONU cité. Qualification et responsabilités sensibles."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-arusha",
+      "titre": "Accord d'Arusha",
+      "date": "2000-08-28",
+      "date_affichee": "28 août 2000",
+      "precision": "jour",
+      "description": "L'accord de paix d'Arusha est signé le 28 août 2000 en Tanzanie sous la médiation de Nelson Mandela. Il prévoit une période de transition à partir de 2001 et des institutions de partage du pouvoir inscrites dans la Constitution de 2005.",
+      "acteurs": [
+        "Nelson Mandela",
+        "gouvernement burundais",
+        "partis politiques"
+      ],
+      "regions": [
+        "Arusha (Tanzanie)",
+        "Burundi"
+      ],
+      "sources": [
+        "S44",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Accord d'Arusha signé le 28 août 2000 sous l'égide de Nelson Mandela confirmé. Réserve déjà notée : Date lue sur Wikipédia (Histoire du Burundi) ; texte de l'accord non consulté (le site peacemaker.un.org était inaccessible)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-constitution-2005",
+      "titre": "Constitution de 2005 et fin de la transition",
+      "date": "2005-08-19",
+      "date_affichee": "19 août 2005",
+      "precision": "jour",
+      "description": "Après la fin de la transition, une nouvelle Constitution est adoptée en 2005 ; le 19 août 2005, Pierre Nkurunziza est élu président par l'Assemblée nationale et le Sénat, étape finale du processus de paix selon Wikipédia.",
+      "acteurs": [
+        "Pierre Nkurunziza"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de violence politique : présentation neutre, qualifications et bilans contestés ; relecture par des historiens obligatoire.",
+      "sources": [
+        "S43",
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Nkurunziza élu président le 19 août 2005 (investi le 26 août) confirmé. Réserve déjà notée : Date de l'élection du président : lu sur Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-eac-2007",
+      "titre": "Adhésion du Burundi à la Communauté d'Afrique de l'Est",
+      "date": "2007-07-01",
+      "date_affichee": "juillet 2007",
+      "precision": "mois",
+      "description": "En juillet 2007, le Burundi rejoint la Communauté d'Afrique de l'Est, ce qui renforce l'importance de l'anglais et du swahili dans le pays.",
+      "acteurs": [
+        "Burundi",
+        "Communauté d'Afrique de l'Est"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Université Laval (adhésion juillet 2007)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-tambour-unesco",
+      "titre": "Inscription de la danse rituelle au tambour royal par l'UNESCO",
+      "date": "2014-11-01",
+      "date_affichee": "2014",
+      "precision": "annee",
+      "description": "En 2014, lors de la neuvième session du Comité intergouvernemental, la danse rituelle au tambour royal est inscrite sur la Liste représentative du patrimoine culturel immatériel de l'humanité.",
+      "acteurs": [
+        "UNESCO",
+        "Burundi"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sources": [
+        "S2",
+        "S4"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2014 (9.COM 10.10) confirmée sur la fiche UNESCO. Réserve déjà notée : La date précise de la décision 9.COM 10.10 n'a pas été lue ; seule l'année est certaine (précision « annee »)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-crise-2015",
+      "titre": "Crise de 2015 autour du troisième mandat présidentiel",
+      "date": "2015-05-13",
+      "date_affichee": "13 mai 2015",
+      "precision": "jour",
+      "description": "En avril 2015, le président Pierre Nkurunziza se porte candidat à un troisième mandat, ce que ses opposants jugent contraire à la Constitution. Le 13 mai 2015, une tentative de coup d'État échoue, suivie d'une répression et du départ de centaines de milliers de personnes vers l'étranger, selon Wikipédia.",
+      "acteurs": [
+        "Pierre Nkurunziza",
+        "opposition"
+      ],
+      "regions": [
+        "Bujumbura"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de violence politique : présentation neutre, qualifications et bilans contestés ; relecture par des historiens obligatoire.",
+      "sources": [
+        "S44",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Tentative de coup d'État du 13 mai 2015 confirmée. Réserve déjà notée : Événement politique récent : présentation neutre ; bilans humains et responsabilités à documenter avec des sources onusiennes ou de la presse de référence."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-decret-tambour",
+      "titre": "Décret réglementant l'exploitation du tambour",
+      "date": "2017-10-20",
+      "date_affichee": "20 octobre 2017",
+      "precision": "jour",
+      "description": "Le décret du 20 octobre 2017 encadre l'usage du tambour au Burundi : les représentations hors cérémonies officielles requièrent l'autorisation du ministre de la Culture, et le jeu est interdit aux femmes. Il institue une journée nationale dédiée au tambour.",
+      "acteurs": [
+        "Présidence du Burundi"
+      ],
+      "regions": [
+        "Burundi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Réglementation débattue (exclusion des femmes, contrôle étatique d'un symbole culturel) : présentation neutre, avec positions des acteurs.",
+      "sources": [
+        "S18",
+        "S51"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Décret du 20 octobre 2017 : autorisation du ministre, interdiction aux femmes (article 3), journée nationale du tambour confirmés par AllAfrica. Réserve déjà notée : Décret lu via allAfrica et Wikipédia ; à comparer au texte officiel."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-gitega-capitale",
+      "titre": "Gitega devient capitale politique",
+      "date": "2019-01-01",
+      "date_affichee": "2019",
+      "precision": "annee",
+      "description": "Gitega succède à Bujumbura comme capitale politique du Burundi en 2019 ; Bujumbura reste la capitale économique et la ville la plus peuplée. Les fiches Wikipédia de Gitega et de Bujumbura datent toutefois ce transfert de 2018.",
+      "acteurs": [
+        "gouvernement burundais"
+      ],
+      "regions": [
+        "Gitega",
+        "Bujumbura"
+      ],
+      "sources": [
+        "S43",
+        "S16"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Dates divergentes selon les sources : 2019 (fiche Burundi, Université Laval) contre 2018 (fiches Gitega et Bujumbura, Wikidata). Mention ajoutée dans la description."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-niyongabo-1996",
+      "titre": "Premier titre olympique du Burundi",
+      "date": "1996-07-01",
+      "date_affichee": "1996",
+      "precision": "annee",
+      "description": "Aux Jeux olympiques d'Atlanta de 1996, Vénuste Niyongabo remporte le 5 000 m, première médaille d'or du Burundi.",
+      "acteurs": [
+        "Vénuste Niyongabo"
+      ],
+      "regions": [
+        "Atlanta"
+      ],
+      "sources": [
+        "S30",
+        "S29"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Or du 5 000 m en 1996 (premier champion olympique du Burundi) confirmé par Olympedia. Réserve déjà notée : La date de la finale n'a pas été lue (seulement l'année 1996)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-niyonsaba-2016",
+      "titre": "Médaille d'argent de Francine Niyonsaba aux Jeux de Rio",
+      "date": "2016-08-01",
+      "date_affichee": "2016",
+      "precision": "annee",
+      "description": "Aux Jeux olympiques de Rio en 2016, Francine Niyonsaba remporte l'argent au 800 m, deuxième médaille olympique du Burundi.",
+      "acteurs": [
+        "Francine Niyonsaba"
+      ],
+      "regions": [
+        "Rio de Janeiro"
+      ],
+      "sources": [
+        "S31",
+        "S29"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Argent au 800 m à Rio en 2016 confirmé par Olympedia. Réserve déjà notée : La date de l'épreuve n'a pas été lue (seulement l'année 2016)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-evenement-gito",
+      "titre": "Sortie de « Gito, l'ingrat », premier long métrage burundais",
+      "date": "1992-01-01",
+      "date_affichee": "1992",
+      "precision": "annee",
+      "description": "Réalisé par Léonce Ngabo, « Gito, l'ingrat » est le premier long métrage de l'histoire du cinéma burundais. Le film est primé dans plusieurs festivals en 1993.",
+      "acteurs": [
+        "Léonce Ngabo"
+      ],
+      "regions": [
+        "Bujumbura"
+      ],
+      "sources": [
+        "S73",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Film sorti en 1992, primé en 1993 à Ouagadougou, Cannes (section jeunes), Montréal, Lisbonne confirmé. Réserve déjà notée : Source Wikipédia seule."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "BI-oeuvre-umugara",
+      "titre": "Umugara, coiffe de guerrier",
+      "type": "sculpture",
+      "description": "Cette coiffe de guerrier est faite de peau et de fourrure de singe colobe guéréza, de coton et de raphia. Elle est attribuée par le Met aux peuples tutsi du Burundi et date du début ou du milieu du XXe siècle. Elle est entrée au musée en 2025 comme don.",
+      "communaute": "Tutsi (selon la notice du Met)",
+      "materiaux": [
+        "peau et fourrure de singe colobe",
+        "coton",
+        "raphia"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2025.831.1",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/898431",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "début-milieu du XXe siècle",
+      "sensible": true,
+      "note_sensibilite": "Objet d'apparat guerrier incluant des matériaux d'origine animale ; présentation à valider avec des spécialistes burundais.",
+      "sources": [
+        "S37"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice du Met (API, objet 898431) : Umugara, 2025.831.1, Tutsi peoples, peau et fourrure de singe colobe, coton, raphia, don de Marie-Louise Laband 2025, début-milieu XXe siècle, non domaine public. Réserve déjà notée : Seul objet du Met retenu dont le pays est précisé « Burundi ». Matériaux d'origine animale : nature à signaler dans une fiche publique. Typologie « sculpture » approximative (coiffe)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-igiseke",
+      "titre": "Igiseke, panier de prestige",
+      "type": "textile",
+      "description": "Ce grand panier de prestige est fait de fibres végétales et de pigment, avec un couvercle (pièce « a, b »). Le Met l'attribue aux peuples tutsi du Rwanda ou du Burundi, au début du XXe siècle. Il illustre la vannerie d'apparat de la région.",
+      "communaute": "Tutsi (selon la notice du Met)",
+      "materiaux": [
+        "fibres végétales",
+        "pigment"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2021.224a, b",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/852811",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "début du XXe siècle",
+      "sources": [
+        "S38",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice du Met (API, objet 852811) : Igiseke, 2021.224a, b, Tutsi peoples, fibres végétales et pigment, aile Rockefeller. Réserve déjà notée : Provenance « Rwanda ou Burundi » selon le Met : le Burundi n'est pas certifié. Type « textile » par défaut pour une vannerie."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-inyeqamo",
+      "titre": "Inyeqamo, écran tressé",
+      "type": "textile",
+      "description": "Cet écran en fibres végétales fait partie d'une série de panneaux d'intérieur tressés conservés au Met, avec les insika et les inyeqamo. Il est daté d'environ 1940 et attribué aux peuples tutsi du Rwanda ou du Burundi.",
+      "communaute": "Tutsi (selon la notice du Met)",
+      "materiaux": [
+        "fibres"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2007.186",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/319903",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "vers 1940",
+      "sources": [
+        "S39"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice du Met (API, objet 319903) : Inyeqamo, 2007.186, Tutsi peoples, fibre, vers 1940. Réserve déjà notée : Provenance « Rwanda ou Burundi » ; fonction exacte non précisée par la notice lue."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-insika",
+      "titre": "Insika, écran intérieur",
+      "type": "textile",
+      "description": "Cet écran tressé en fibres végétales date des années 1930-1959 et provient, selon le Met, du Rwanda ou du Burundi. Il fait partie de la série de panneaux (insika) conservés dans ce musée.",
+      "communaute": "Tutsi (selon la notice du Met)",
+      "materiaux": [
+        "fibres végétales"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2023.409",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/898884",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "1930-1959",
+      "sources": [
+        "S41"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice du Met (API, objet 898884) : Insika, 2023.409, fibres, 1930-1959. Réserve déjà notée : Provenance « Rwanda ou Burundi » ; ne pas confondre avec l'autre insika du Met (2010.127)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-agakoko",
+      "titre": "Agakoko, disque de présentation",
+      "type": "textile",
+      "description": "Ce disque tressé de fibres végétales et de pigment est daté d'environ 1930-1950 et attribué au Rwanda ou au Burundi dans la notice du Met. Il appartient à la vannerie de présentation de la région.",
+      "communaute": "Tutsi (selon la notice du Met)",
+      "materiaux": [
+        "fibres végétales",
+        "pigment"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2023.408",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/898882",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "vers 1930-1950",
+      "sources": [
+        "S40"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice du Met (API, objet 898882) : Agakoko, 2023.408, fibres et pigment, vers 1930-1950. Réserve déjà notée : Fonction d'« assiette de présentation » déduite du titre anglais « presentation disk » ; à vérifier."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-catalogue-gitega",
+      "titre": "« Le Patrimoine Burundais : le Musée de Gitega »",
+      "type": "livre",
+      "description": "Ce catalogue de la collection du musée national de Gitega a été publié en 2015 avec le soutien de l'ambassade d'Allemagne au Burundi. Il présente des objets ethnographiques et historiques, dont des pièces de la cour royale.",
+      "institution": "Musée national de Gitega",
+      "url_notice": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_de_Gitega",
+      "droits": "Notice Wikipédia ; ouvrage non consulté, référence à retrouver à l'ISBN ou en bibliothèque.",
+      "periode": "2015",
+      "sources": [
+        "S49"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Existence du catalogue : mention dans la fiche Wikipédia du musée (article d'Iwacu cité, non rouvert). Auteurs et éditeur inconnus."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-gito",
+      "titre": "« Gito, l'ingrat »",
+      "type": "film",
+      "description": "Premier long métrage de l'histoire du cinéma burundais, réalisé par Léonce Ngabo et sorti en 1992. Il suit Gito, un jeune homme parti étudier en France qui rentre avec mépris pour son pays. Le film est récompensé dans plusieurs festivals, dont Ouagadougou et Montréal.",
+      "createur": "Léonce Ngabo",
+      "institution": "Production financée par le producteur suisse Jacques Sandoz",
+      "url_notice": "https://fr.wikipedia.org/wiki/L%C3%A9once_Ngabo",
+      "droits": "Film non reproduit ici ; notice Wikipédia.",
+      "periode": "1991-1992",
+      "sources": [
+        "S73",
+        "S43"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Prix : trois distinctions au Fespaco 1993, deuxième prix section jeunes à Cannes, meilleur film à Montréal et à Lisbonne (Wikipédia) ; jamais confirmées par une source non Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-pieds-et-mains",
+      "titre": "« Les Pieds et les Mains » (Amaguru n'amaboko)",
+      "type": "film",
+      "description": "Deuxième long métrage burundais, réalisé par Roland Rugero et sorti en 2012. Il raconte les débuts d'un jeune footballeur prometteur dont l'oncle tente de détourner la bourse de soutien.",
+      "createur": "Roland Rugero",
+      "institution": "Production burundaise",
+      "url_notice": "https://fr.wikipedia.org/wiki/Burundi",
+      "droits": "Film non reproduit ici ; notice Wikipédia (fiche Burundi).",
+      "periode": "2012",
+      "sources": [
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Les Pieds et les Mains (Amaguru n'amaboko), Roland Rugero, 2012 confirmé par la fiche Burundi. Réserve déjà notée : Source Wikipédia seule (fiche Burundi) ; pas de notice institutionnelle lue."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-rwagasore-doc",
+      "titre": "« Rwagasore : vie, combat, espoir »",
+      "type": "film",
+      "description": "Documentaire biographique de 2012 réalisé par Justine Bitagoye et Pascal Capitolin à l'occasion du cinquantenaire de l'indépendance. Il retrace la vie du prince Louis Rwagasore, à partir surtout de témoignages. Il est sélectionné dans des festivals en 2013-2014 et finaliste d'un concours de l'Union radiophonique et télévisuelle internationale.",
+      "createur": "Justine Bitagoye, Pascal Capitolin",
+      "institution": "Production burundaise",
+      "url_notice": "https://fr.wikipedia.org/wiki/Justine_Bitagoye",
+      "droits": "Film non reproduit ici ; notice Wikipédia.",
+      "periode": "2012",
+      "sources": [
+        "S74",
+        "S61"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule (fiche Justine Bitagoye)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-petit-pays",
+      "titre": "« Petit Pays »",
+      "type": "livre",
+      "description": "Premier roman de Gaël Faye, publié en 2016 et inspiré de sa propre histoire à l'époque du génocide des Tutsi au Rwanda et des violences au Burundi en 1994. Il remporte le prix Goncourt des lycéens en 2016.",
+      "createur": "Gaël Faye",
+      "institution": "Édition française (éditeur non relevé)",
+      "url_notice": "https://fr.wikipedia.org/wiki/Ga%C3%ABl_Faye",
+      "droits": "Ouvrage sous droits ; notice Wikipédia.",
+      "periode": "2016",
+      "sensible": true,
+      "note_sensibilite": "Récit lié aux violences de 1994 : propos mesurés.",
+      "sources": [
+        "S72"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Éditeur et ISBN non relevés ; Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-pili-pili",
+      "titre": "« Pili Pili sur un croissant au beurre »",
+      "type": "musique",
+      "description": "Premier album solo de Gaël Faye, sorti en 2013 chez Motown France, enregistré entre Paris et Bujumbura. Il fait participer notamment le chanteur angolais Bonga.",
+      "createur": "Gaël Faye",
+      "institution": "Label Motown France",
+      "url_notice": "https://fr.wikipedia.org/wiki/Ga%C3%ABl_Faye",
+      "droits": "Disque sous droits ; notice Wikipédia.",
+      "periode": "2013",
+      "sources": [
+        "S72"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Premier album solo de Gaël Faye, 2013, Motown France, enregistré entre Paris et Bujumbura confirmé. Réserve déjà notée : Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-oeuvre-burundi-bwacu",
+      "titre": "« Burundi bwacu » (Burundi aimé)",
+      "type": "musique",
+      "description": "Hymne national du Burundi depuis 1962, les paroles sont de Jean-Baptiste Ntahokaja et d'autres auteurs, et la musique de Marc Barengayabo. Le titre signifie « Notre Burundi » en kirundi.",
+      "createur": "Jean-Baptiste Ntahokaja (paroles), Marc Barengayabo (musique)",
+      "institution": "République du Burundi",
+      "url_notice": "https://fr.wikipedia.org/wiki/Burundi_bwacu",
+      "droits": "Œuvre d'intérêt public ; notice Wikipédia.",
+      "periode": "1962",
+      "wikidata": "Q326886",
+      "sources": [
+        "S60",
+        "S59"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q326886 = Burundi bwacu ; paroles de Jean-Baptiste Ntahokaja et d'autres, musique de Marc Barengayabo, adopté en 1962 confirmés. Réserve déjà notée : Auteurs et date d'adoption lus sur la fiche Wikipédia ; à vérifier sur le texte officiel."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "BI-proverbe-icaanzo",
+      "texte_original": "Umwáansi aguciira icoobo, Imáana ikaguciira icaanzo.",
+      "langue": "kirundi",
+      "traduction": "Quand l'ennemi creuse une tombe pour toi, Dieu te prépare une issue de secours.",
+      "sens": "L'icaanzo est une petite ouverture ménagée dans la clôture de l'enclos familial, qui sert d'issue de secours en cas de danger : le proverbe oppose la tombe creusée par l'ennemi à cette issue ouverte par Dieu. On l'emploie quand une personne se sent menacée.",
+      "publication": "Dennis J. Bukuru, « Proverbe du mois, juin 1999 : Kirundi (Burundi) », African Proverbs, Sayings and Stories, Tangaza University College (Nairobi), https://afriprov.tangaza.ac.ke/jun1999/",
+      "note": "Traduction française fournie par la publication. Sens d'après les explications de Bukuru, qui y ajoute des parallèles bibliques.",
+      "sources": [
+        "S34"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte kirundi, traduction française et explication de l'icaanzo (ouverture dans la clôture, issue de secours) conformes à la page de Dennis J. Bukuru (juin 1999)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-proverbe-umuhoro",
+      "texte_original": "Ahari amahoro umuhoro uramwa.",
+      "langue": "rundi",
+      "traduction": "Là où il y a la paix, une serpette peut raser ou couper les cheveux.",
+      "sens": "Là où règne la paix, même ce qui paraît impossible devient possible : une serpette, outil agricole, peut servir à se raser. Le proverbe est invoqué pour rappeler la valeur de la paix.",
+      "publication": "Jean Nyandwi, « Proverbe du mois, septembre 2003 : Rundi (Burundi) », African Proverbs, Sayings and Stories, Tangaza University College (Nairobi), https://afriprov.tangaza.ac.ke/september-2003-proverb-qwhere-there-is-peace-a-billhook-sickle-can-be-used-to-shave-your-beard-or-cut-your-hairq-rundi-burundi/",
+      "note": "Traduction française fournie par la publication ; la page est signée Jean Nyandwi (University of Nairobi) et fait partie de sa collection de 100 proverbes rundi (no 48, 2003). Orthographe du kirundi telle que publiée.",
+      "sources": [
+        "S35"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Texte rundi, traduction et sens conformes à la page. Corrigé : auteur ajouté dans la publication (Jean Nyandwi, signature de la page, proverbe no 48 de sa collection de 2003)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "BI-proverbe-umwigeme",
+      "texte_original": "Ukwitonda k'umwigeme gushemeza abavyeyi. Kumuhero kubaha ibirori.",
+      "langue": "rundi",
+      "traduction": "La patience d'une jeune fille procure de la joie à ses parents et, à la fin, la fête.",
+      "sens": "Selon la publication, le proverbe est dit lors d'une cérémonie de mariage et célèbre la retenue d'une jeune fille ; il est aussi employé pour encourager l'obéissance et la retenue des enfants en général. L'interprétation de la page est d'ordre moral et religieux.",
+      "publication": "Angelique Chelo et Jemina Birungi, « Proverbe du mois, août 2013 : Rundi (Burundi et Rwanda) », African Proverbs, Sayings and Stories, Tangaza University College (Nairobi), https://afriprov.tangaza.ac.ke/august-2013-the-patience-of-a-young-girl-brings-joy-to-the-parents-at-the-end-it-brings-celebration-rundi-burundi-and-rwanda-proverb/",
+      "note": "Traduction française de la publication, légèrement raccourcie. Le sens est gendré (virginité des filles avant le mariage) : à contextualiser dans une présentation publique. La collection de 100 proverbes rundi de Jean Nyandwi (2003) est signalée par la même université mais non consultée.",
+      "sources": [
+        "S36",
+        "S42"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte rundi, traduction et usage lors du mariage conformes à la page d'Angelique Chelo et Jemina Birungi (août 2013)."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Banque mondiale, Population totale (SP.POP.TOTL), Burundi",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/BI/indicator/SP.POP.TOTL?format=json&mrv=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2025
+    },
+    {
+      "id": "S2",
+      "titre": "Danse rituelle au tambour royal (Liste représentative, 2014)",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/ritual-dance-of-the-royal-drum-00989",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2014
+    },
+    {
+      "id": "S3",
+      "titre": "Danse rituelle au tambour royal — fiche en français",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/fr/RL/danse-rituelle-au-tambour-royal-00989",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2014
+    },
+    {
+      "id": "S4",
+      "titre": "Burundi, éléments inscrits au patrimoine culturel immatériel",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/burundi-BI",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Burundi, État partie : biens inscrits et Liste indicative",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/etatsparties/bi",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Les paysages naturels sacrés de Muramvya, de Mpotsa et de Nkiko-Mugamba (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/5143",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2007
+    },
+    {
+      "id": "S7",
+      "titre": "Gasumo, la source la plus méridionale du Nil (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/5144",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2007
+    },
+    {
+      "id": "S8",
+      "titre": "La réserve naturelle de la Rusizi (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/5147",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2007
+    },
+    {
+      "id": "S9",
+      "titre": "Résidence Royale de Gishora (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6927",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S10",
+      "titre": "Le lac Tanganyika (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6929",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S11",
+      "titre": "La faille de Nyakazu (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6930",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S12",
+      "titre": "Le Parc National de la Ruvubu (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6931",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S13",
+      "titre": "Les Chutes de Karera (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6932",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S14",
+      "titre": "Le Parc National de la Kibira (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6933",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S15",
+      "titre": "Les Lacs du Nord du Burundi (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6934",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation UNESCO (tous droits réservés)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S16",
+      "titre": "Burundi (aménagement linguistique dans le monde)",
+      "institution": "Université Laval, CEFAN (Jacques Leclerc)",
+      "url": "https://axl.cefan.ulaval.ca/afrique/burundi.htm",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2023
+    },
+    {
+      "id": "S17",
+      "titre": "Burundi (histoire de la monarchie, titres, glossaire)",
+      "institution": "Royal Ark (Christopher Buyers)",
+      "url": "https://royalark.net/Burundi/Burundi.htm",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Burundi : Le tambour burundais, une richesse culturelle",
+      "institution": "allAfrica (Rénovat Ndabashinze)",
+      "url": "https://fr.allafrica.com/stories/202208080406.html",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2022
+    },
+    {
+      "id": "S19",
+      "titre": "Glottolog : Rundi (rund1242)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/rund1242",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Glottolog : French (stan1290)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1290",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Glottolog : English (stan1293)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Glottolog : Swahili (swah1253)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/swah1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Glottolog : Burundi Sign Language (buru1325)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/buru1325",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Glottolog : Kinyarwanda (kiny1244)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/kiny1244",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Glottolog : Kinshasa Lingala (ling1263)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/ling1263",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Glottolog : Gujarati (guja1252)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/guja1252",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Glottolog : Levantine Arabic (nort3139)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/nort3139",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Glottolog : Modern Greek (mode1248)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/mode1248",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Olympedia : Burundi (BDI)",
+      "institution": "Olympedia (OlyMADMen)",
+      "url": "https://www.olympedia.org/countries/BDI",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Olympedia : Vénuste Niyongabo",
+      "institution": "Olympedia (OlyMADMen)",
+      "url": "https://www.olympedia.org/athletes/65098",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Olympedia : Francine Niyonsaba",
+      "institution": "Olympedia (OlyMADMen)",
+      "url": "https://www.olympedia.org/athletes/120158",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "« Angel of Burundi » awarded refugee prize cosponsored by UN (23 juin 2005)",
+      "institution": "ONU, UN News",
+      "url": "https://news.un.org/en/node/142202",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2005
+    },
+    {
+      "id": "S33",
+      "titre": "Marguerite Barankitse (profil)",
+      "institution": "Berkley Center, Georgetown University",
+      "url": "https://berkleycenter.georgetown.edu/people/marguerite-barankitse",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Proverbe du mois, juin 1999 : Kirundi (Burundi)",
+      "institution": "Tangaza University College, African Proverbs, Sayings and Stories",
+      "url": "https://afriprov.tangaza.ac.ke/jun1999/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 1999,
+      "auteur": "Dennis J. Bukuru"
+    },
+    {
+      "id": "S35",
+      "titre": "Proverbe du mois, septembre 2003 : Rundi (Burundi)",
+      "institution": "Tangaza University College, African Proverbs, Sayings and Stories",
+      "url": "https://afriprov.tangaza.ac.ke/september-2003-proverb-qwhere-there-is-peace-a-billhook-sickle-can-be-used-to-shave-your-beard-or-cut-your-hairq-rundi-burundi/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2003
+    },
+    {
+      "id": "S36",
+      "titre": "Proverbe du mois, août 2013 : Rundi (Burundi et Rwanda)",
+      "institution": "Tangaza University College, African Proverbs, Sayings and Stories",
+      "url": "https://afriprov.tangaza.ac.ke/august-2013-the-patience-of-a-young-girl-brings-joy-to-the-parents-at-the-end-it-brings-celebration-rundi-burundi-and-rwanda-proverb/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2013,
+      "auteur": "Angelique Chelo et Jemina Birungi"
+    },
+    {
+      "id": "S37",
+      "titre": "Umugara (warrior's headdress), Met Museum 2025.831.1",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/898431",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée par l'API collectionapi.metmuseum.org)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Igiseke (prestige basket), Met Museum 2021.224a, b",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/852811",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée par l'API collectionapi.metmuseum.org)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Inyeqamo (screen), Met Museum 2007.186",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/319903",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée par l'API collectionapi.metmuseum.org)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Agakoko presentation disk, Met Museum 2023.408",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/898882",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée par l'API collectionapi.metmuseum.org)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Insika (interior screen), Met Museum 2023.409",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/898884",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée par l'API collectionapi.metmuseum.org)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Endangered African Proverbs Collections: Rundi (Burundi) Proverbs (Jean Nyandwi, 2003)",
+      "institution": "Tangaza University College, African Proverbs, Sayings and Stories",
+      "url": "https://afriprov.tangaza.ac.ke/endangered-african-proverbs-collections-rundi-burundi-proverbs/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2003
+    },
+    {
+      "id": "S43",
+      "titre": "Burundi (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Burundi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Histoire du Burundi (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Histoire_du_Burundi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Kirundi (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Kirundi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Hutu (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Hutu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Tutsi (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Tutsi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Twa (peuple) (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Twa_%28peuple%29",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Musée national de Gitega (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_de_Gitega",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Musée vivant de Bujumbura (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_vivant_de_Bujumbura",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Tambour du Burundi (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Tambour_du_Burundi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Inanga (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Inanga",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Intore (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Intore",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Cuisine burundaise (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Cuisine_burundaise",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Bujumbura (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Bujumbura",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Royaume du Burundi (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Royaume_du_Burundi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Ikiza (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Ikiza",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Imana (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Imana",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Culture du Burundi (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Culture_du_Burundi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Burundi Bwacu (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Burundi_bwacu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Louis Rwagasore (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Louis_Rwagasore",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Pierre Ngendandumwe (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Pierre_Ngendandumwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Melchior Ndadaye (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Melchior_Ndadaye",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Ntare Rugamba (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Ntare_Rugamba",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Mwezi IV Gisabo (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Mwezi_IV_Gisabo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Mwambutsa IV (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Mwambutsa_IV",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S67",
+      "titre": "Ntare V (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Ntare_V",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "Sylvie Kinigi (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Sylvie_Kinigi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Khadja Nin (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Khadja_Nin",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Diane Nukuri (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Diane_Nukuri",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "Esther Kamatari (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Esther_Kamatari",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Gaël Faye (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Ga%C3%ABl_Faye",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Léonce Ngabo (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/L%C3%A9once_Ngabo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Justine Bitagoye (Wikipédia)",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Justine_Bitagoye",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

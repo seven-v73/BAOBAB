@@ -1,0 +1,3462 @@
+{
+  "code": "KM",
+  "nom": "Comores",
+  "region": "est",
+  "wikidata": "Q970",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "Union des Comores",
+    "capitale": "Moroni",
+    "langues_officielles": [
+      "comorien (shikomori)",
+      "français",
+      "arabe"
+    ],
+    "langues_nationales": [
+      "comorien (shikomori)"
+    ],
+    "population": {
+      "valeur": 882847,
+      "annee": 2025,
+      "source": "S1"
+    },
+    "superficie_km2": 1870,
+    "monnaie": "Franc comorien (KMF)",
+    "resume": "L'Union des Comores est un archipel volcanique de l'océan Indien occidental, à l'entrée du canal du Mozambique, formé de trois îles administrées par l'Union : Ngazidja (Grande Comore), Mwali (Mohéli) et Ndzuwani (Anjouan). Sa culture est décrite comme la branche méridionale de l'aire swahilie, marquée par l'islam sunnite chaféite, une organisation sociale matrilinéaire et des classes d'âge. Les médinas des sultanats historiques sont devenues en 2026 le premier bien du pays inscrit au patrimoine mondial. La population parle le comorien (shikomori), avec des variétés propres à chaque île, ainsi que le français et l'arabe. Mayotte, quatrième île de l'archipel, est administrée par la France : l'Union des Comores en revendique la souveraineté et l'Assemblée générale de l'ONU a adopté en 1976 une résolution en ce sens, tandis que les habitants de Mayotte se sont prononcés pour le maintien dans la République française.",
+    "sources": [
+      "S1",
+      "S2",
+      "S16",
+      "S3",
+      "S20",
+      "S33",
+      "S61"
+    ],
+    "verification": {
+      "etat": "corrige",
+      "le": "2026-12-05",
+      "note": "Superficie corrigée : la Banque mondiale (S2) donne 1 869,7 km2 en 2024 et 1 861 en 2023 ; l'ancienne valeur 1 862 ne figurait pas. Population 882 847 (2025) confirmée par S1."
+    }
+  },
+  "langues": [
+    {
+      "nom": "Comorien (shikomori)",
+      "description": "Le comorien, appelé officiellement shikomori, est la langue maternelle de la quasi-totalité de la population de l'Union. Il appartient à la famille bantoue, sous-famille orientale, comme le swahili, mais les deux langues ne sont pas mutuellement intelligibles ; une part importante de son vocabulaire vient de l'arabe. Selon l'Université Laval, 96,9 % de la population le parle (groupe majoritaire). Il se décline en variétés insulaires : shingazidja, shimwali, shindzuani et, à Mayotte, shimaore.",
+      "famille": "Bantoue (bantou oriental, groupe comorien)",
+      "statut_linguistique": [
+        "officielle",
+        "nationale",
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin",
+        "arabe (ajami)"
+      ],
+      "regions": [
+        "Ngazidja",
+        "Mwali",
+        "Ndzuwani"
+      ],
+      "sources": [
+        "S16",
+        "S17",
+        "S21"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode como1260 confirmé (Glottolog : famille Comorian Bantu)."
+      },
+      "id": "KM-langue-comorien",
+      "statut": "en_revue",
+      "nom_local": "shiKomori",
+      "glottocode": "como1260"
+    },
+    {
+      "nom": "Grand comorien (shingazidja)",
+      "description": "Le shingazidja est la variété du comorien parlée à Ngazidja (Grande Comore), île où se trouve la capitale Moroni. Avec le shimwali, il forme le groupe occidental du comorien selon le linguiste Mohamed Ahmed-Chamanga. Des différences existent même au sein de l'île, par exemple entre Moroni, Mbéni et Foumbouni.",
+      "famille": "Bantoue (comorien, groupe occidental)",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin",
+        "arabe (ajami)"
+      ],
+      "regions": [
+        "Ngazidja"
+      ],
+      "sources": [
+        "S17",
+        "S16",
+        "S22"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "ngaz1238 = Ngazidja Comorian dans Glottolog."
+      },
+      "id": "KM-langue-shingazidja",
+      "statut": "en_revue",
+      "nom_local": "shiNgazidja",
+      "glottocode": "ngaz1238"
+    },
+    {
+      "nom": "Mohélien (shimwali)",
+      "description": "Le shimwali est la variété du comorien de Mwali (Mohéli), la plus petite des trois îles de l'Union. Il appartient au groupe occidental, comme le shingazidja. Il varie entre localités, notamment entre Fomboni, Nyumashiwa et Miringoni.",
+      "famille": "Bantoue (comorien, groupe occidental)",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin",
+        "arabe (ajami)"
+      ],
+      "regions": [
+        "Mwali"
+      ],
+      "sources": [
+        "S17",
+        "S16",
+        "S24"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "mwal1237 = Mwali Comorian dans Glottolog."
+      },
+      "id": "KM-langue-shimwali",
+      "statut": "en_revue",
+      "nom_local": "shiMwali",
+      "glottocode": "mwal1237"
+    },
+    {
+      "nom": "Anjouanais (shindzuani)",
+      "description": "Le shindzuani est la variété du comorien d'Ndzuwani (Anjouan). Il fait partie du groupe oriental, avec le shimaore de Mayotte. Le linguiste Ahmed-Chamanga lui a consacré une thèse soutenue en 1991, et signale des différences entre Mutsamudu, Domoni et Koni-Djodjo.",
+      "famille": "Bantoue (comorien, groupe oriental)",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin",
+        "arabe (ajami)"
+      ],
+      "regions": [
+        "Ndzuwani"
+      ],
+      "sources": [
+        "S17",
+        "S16",
+        "S23",
+        "S48"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "ndzw1235 = Ndzwani Comorian dans Glottolog."
+      },
+      "id": "KM-langue-shindzuani",
+      "statut": "en_revue",
+      "nom_local": "shiNdzuani",
+      "glottocode": "ndzw1235"
+    },
+    {
+      "nom": "Mahorais (shimaore)",
+      "description": "Le shimaore est la variété du comorien parlée à Maore (Mayotte), classée dans le groupe oriental avec le shindzuani. Mayotte est administrée par la France ; la langue est citée ici parce qu'elle fait partie du continuum linguistique comorien. À Mayotte, un tiers des habitants environ parle comme langue première le kibushi, dialecte malgache, et beaucoup sont bilingues.",
+      "famille": "Bantoue (comorien, groupe oriental)",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin",
+        "arabe (ajami)"
+      ],
+      "regions": [
+        "Mayotte (Maore)"
+      ],
+      "sources": [
+        "S17",
+        "S16",
+        "S25"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "maor1244 = Maore Comorian dans Glottolog."
+      },
+      "id": "KM-langue-shimaore",
+      "statut": "en_revue",
+      "nom_local": "shiMaore",
+      "glottocode": "maor1244",
+      "sensible": true,
+      "note_sensibilite": "Mayotte est un territoire dont le statut est disputé (voir l'événement sur la résolution 31/4 de l'ONU) ; présentation neutre."
+    },
+    {
+      "nom": "Kibushi (malgache de Mayotte)",
+      "description": "Le kibushi est une variété de malgache, de famille austronésienne, proche du sakalava de Madagascar. Il est la langue première d'une partie de la population de Mayotte et de plusieurs villages. Il témoigne des liens anciens entre l'archipel et Madagascar, notamment depuis le XVIe siècle où des Sakalava se sont installés dans l'archipel.",
+      "famille": "Austronésienne (malgache)",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Mayotte (Maore)"
+      ],
+      "sources": [
+        "S16",
+        "S17",
+        "S26"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "bush1250 : Glottolog le nomme « Kibosy Kiantalaotsy-Majunga » et rattache le Bushi (buc) à cette entrée ; glottocode cohérent."
+      },
+      "id": "KM-langue-kibushi",
+      "statut": "en_revue",
+      "nom_local": "shibushi",
+      "glottocode": "bush1250",
+      "sensible": true,
+      "note_sensibilite": "Situé à Mayotte, territoire dont le statut est disputé ; présentation neutre."
+    },
+    {
+      "nom": "Français",
+      "description": "Le français est l'une des trois langues officielles de l'Union et la langue de l'enseignement secondaire et de l'administration, héritée de la période coloniale. Sa part de locuteurs de langue première est faible : environ 1 600 personnes selon l'Université Laval. Il reste la langue des lois et des relations extérieures.",
+      "famille": "Indo-européenne (romane)",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Moroni",
+        "Mutsamudu",
+        "Fomboni"
+      ],
+      "sources": [
+        "S16",
+        "S17",
+        "S27"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Informations croisées entre Glottolog et la littérature citée."
+      },
+      "id": "KM-langue-francais",
+      "statut": "en_revue",
+      "nom_local": "français",
+      "glottocode": "stan1290"
+    },
+    {
+      "nom": "Arabe standard",
+      "description": "L'arabe est langue officielle et surtout langue de la religion : les enfants en apprennent l'alphabet dès le plus jeune âge dans les écoles coraniques. L'Université Laval relève qu'aucun locuteur n'a l'arabe pour langue maternelle. Le comorien a longtemps été écrit en caractères arabes.",
+      "famille": "Afro-asiatique (sémitique)",
+      "statut_linguistique": [
+        "officielle",
+        "religieuse"
+      ],
+      "ecritures": [
+        "arabe"
+      ],
+      "regions": [
+        "Ngazidja",
+        "Mwali",
+        "Ndzuwani"
+      ],
+      "sources": [
+        "S16",
+        "S17",
+        "S28"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Informations croisées entre Glottolog et la littérature citée."
+      },
+      "id": "KM-langue-arabe",
+      "statut": "en_revue",
+      "nom_local": "al-ʿarabiyya",
+      "glottocode": "stan1318"
+    },
+    {
+      "nom": "Swahili",
+      "description": "Le swahili a longtemps servi de langue de communication régionale : chroniques, traités et correspondances sous le protectorat étaient souvent rédigés en swahili. Il reste prestigieux dans la mémoire collective et source de néologismes religieux et politiques. Il est proche du comorien sans lui être mutuellement intelligible ; quelque 1 000 locuteurs de langue première sont comptés dans l'Union.",
+      "famille": "Bantoue (swahili)",
+      "statut_linguistique": [
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin",
+        "arabe (ajami)"
+      ],
+      "regions": [
+        "archipel"
+      ],
+      "sources": [
+        "S17",
+        "S16",
+        "S29"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Informations croisées entre Glottolog et la littérature citée."
+      },
+      "id": "KM-langue-swahili",
+      "statut": "en_revue",
+      "nom_local": "kiswahili",
+      "glottocode": "swah1253"
+    },
+    {
+      "nom": "Gujarati",
+      "description": "Des communautés d'origine indienne musulmane présentes dans les îles parlent des langues apparentées au gujarati (un « katchi » est cité). Les sources disponibles ne permettent pas de chiffrer les locuteurs. Cette présence reflète les échanges anciens de l'océan Indien.",
+      "famille": null,
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [],
+      "regions": [
+        "archipel"
+      ],
+      "sources": [
+        "S38",
+        "S30"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "guja1252 = Gujarati dans Glottolog."
+      },
+      "id": "KM-langue-gujarati",
+      "statut": "en_revue",
+      "nom_local": "ગુજરાતી",
+      "glottocode": "guja1252"
+    }
+  ],
+  "peuples": [
+    {
+      "nom": "Habitants de Ngazidja (Grand-Comoriens)",
+      "description": "Les habitants de Ngazidja, la Grande Comore, forment le groupe le plus nombreux de l'Union : l'Université Laval en compte environ 384 000 en 2015, soit 48,8 % de la population. Ils parlent le shingazidja. Leur société associe filiation par les femmes, classes d'âge et grand mariage (anda), qui structurent la vie des villes et villages.",
+      "langues": [
+        "shingazidja",
+        "comorien",
+        "arabe"
+      ],
+      "regions": [
+        "Ngazidja",
+        "Moroni"
+      ],
+      "sources": [
+        "S16",
+        "S3",
+        "S19"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffres de 2015 (Université Laval) ; aucun recensement détaillé par île n'a été relu dans une source officielle."
+      },
+      "id": "KM-peuple-ngazidja",
+      "statut": "en_revue",
+      "organisation": "Villes historiques organisées en sultanats, classes d'âge, système matrilinéaire et matrilocal (UNESCO)",
+      "activites": [
+        "agriculture",
+        "pêche",
+        "artisanat",
+        "commerce"
+      ]
+    },
+    {
+      "nom": "Habitants d'Ndzuwani (Anjouanais)",
+      "description": "Les habitants d'Ndzuwani (Anjouan) représentent environ 337 000 personnes en 2015 selon l'Université Laval, soit 42,8 % de la population. Ils parlent le shindzuani, de la branche orientale du comorien. L'île a été un centre politique important : l'Université Laval rappelle que Mayotte et Mohéli ont été durant quelques siècles sous la domination de ses chefs.",
+      "langues": [
+        "shindzuani",
+        "comorien",
+        "arabe"
+      ],
+      "regions": [
+        "Ndzuwani",
+        "Mutsamudu",
+        "Domoni"
+      ],
+      "sources": [
+        "S16",
+        "S17",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffres de 2015 (Université Laval)."
+      },
+      "id": "KM-peuple-ndzuwani",
+      "statut": "en_revue",
+      "activites": [
+        "agriculture",
+        "plantes à parfum",
+        "pêche"
+      ]
+    },
+    {
+      "nom": "Habitants de Mwali (Mohéliens)",
+      "description": "Les habitants de Mwali (Mohéli), la plus petite des trois îles, sont environ 40 000 en 2015 selon l'Université Laval, soit 5 % de la population. Ils parlent le shimwali. Les ouvrages cités évoquent une histoire marquée au XIXe siècle par des souveraines, dont Djoumbé Fatima.",
+      "langues": [
+        "shimwali",
+        "comorien",
+        "arabe"
+      ],
+      "regions": [
+        "Mwali",
+        "Fomboni"
+      ],
+      "sources": [
+        "S16",
+        "S17",
+        "S39"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffres de 2015 (Université Laval)."
+      },
+      "id": "KM-peuple-mwali",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Makua",
+      "description": "Les Makua forment un petit groupe installé dans l'archipel : environ 13 000 personnes, soit 1,6 % de la population, selon l'Université Laval en 2015. Leur langue maternelle est le makua, de famille bantoue. Les sources lues ne précisent pas l'ancienneté ni les lieux d'installation.",
+      "langues": [
+        "makua"
+      ],
+      "regions": [
+        "archipel"
+      ],
+      "sources": [
+        "S16"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "13 000 personnes, 1,6 %, makua : confirmé dans le tableau de l'Université Laval (S16)."
+      },
+      "id": "KM-peuple-makua",
+      "statut": "en_revue",
+      "pays_partages": [
+        "MZ"
+      ]
+    },
+    {
+      "nom": "Communautés d'origine malgache",
+      "description": "Des populations malgaches, notamment sakalava, se sont établies dans l'archipel à partir du XVIe siècle, surtout à Mayotte, ce qui explique que des villages parlent encore une langue malgache. L'Université Laval compte environ 1 900 personnes de langue malgache dans l'Union en 2015. Ces liens avec Madagascar se lisent aussi dans l'histoire des raids du XVIIIe siècle et des migrations vers l'archipel.",
+      "langues": [
+        "kibushi",
+        "malgache"
+      ],
+      "regions": [
+        "archipel",
+        "Mayotte"
+      ],
+      "sources": [
+        "S16",
+        "S17"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre propre à l'Union (2015). Les situations de Mayotte relèvent d'un territoire administré par la France."
+      },
+      "id": "KM-peuple-malgaches",
+      "statut": "en_revue",
+      "pays_partages": [
+        "MG"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Le peuplement de Mayotte est lié à un territoire de statut disputé ; présentation factuelle seulement."
+    },
+    {
+      "nom": "Communautés d'origine indienne musulmane",
+      "description": "Des familles musulmanes d'origine indienne vivent dans les îles et parlent des langues apparentées au gujarati, selon l'article « Langues aux Comores ». Elles s'inscrivent dans les circulations anciennes de l'océan Indien. Les chiffres et l'histoire de leur installation ne sont pas documentés dans les sources lues.",
+      "langues": [
+        "gujarati",
+        "comorien"
+      ],
+      "regions": [
+        "archipel"
+      ],
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Indiens musulmans parlant des langues apparentées au gujarati : confirmé dans S38."
+      },
+      "id": "KM-peuple-indo-musulmans",
+      "statut": "en_revue",
+      "pays_partages": [
+        "IN"
+      ]
+    },
+    {
+      "nom": "Swahilis de la côte est-africaine",
+      "description": "L'Université Laval compte environ 1 000 personnes de langue swahilie dans l'Union. Plus largement, la culture comorienne est décrite comme la branche méridionale de l'aire culturelle swahilie, avec des villes-États liées au commerce de l'océan Indien (UNESCO). Les liens avec Zanzibar ont aussi façonné la formation religieuse et la langue de communication régionale.",
+      "langues": [
+        "swahili",
+        "comorien"
+      ],
+      "regions": [
+        "archipel"
+      ],
+      "sources": [
+        "S16",
+        "S3",
+        "S17"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre Université Laval (2015) ; l'aire culturelle est un cadre, non un groupe ethnique unique."
+      },
+      "id": "KM-peuple-swahilis",
+      "statut": "en_revue",
+      "pays_partages": [
+        "TZ",
+        "KE"
+      ]
+    },
+    {
+      "nom": "Habitants de Maore (Mahorais)",
+      "description": "Les habitants de Maore (Mayotte) parlent le shimaore, variété du comorien, ou le kibushi, variété malgache. Mayotte est administrée par la France depuis 1841 ; l'Union des Comores en revendique la souveraineté et l'Assemblée générale de l'ONU a adopté en 1976 une résolution allant dans ce sens, que la France a rejetée. Les habitants se sont prononcés à plusieurs reprises pour le maintien dans la République française.",
+      "langues": [
+        "shimaore",
+        "kibushi",
+        "français"
+      ],
+      "regions": [
+        "Mayotte (Maore)"
+      ],
+      "sources": [
+        "S17",
+        "S16",
+        "S20",
+        "S31"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Sujet disputé : présenter les positions sans arbitrer. Référendums de 1974 (65 % pour le maintien), 1976 et 2009 d'après Wikipédia ; à compléter par des sources officielles françaises."
+      },
+      "id": "KM-peuple-mahorais",
+      "statut": "en_revue",
+      "pays_partages": [
+        "FR"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Territoire de statut contesté : les positions de l'Union des Comores, de la France et de l'ONU doivent être citées avec leurs sources avant publication."
+    }
+  ],
+  "sites": [
+    {
+      "nom": "Les médinas des Sultanats historiques des Comores",
+      "type": "patrimoine_mondial",
+      "description": "Ce bien en série regroupe les parties les mieux préservées de six villes historiques : Moroni, Ikoni, Itsandra et Ntsudjini sur Ngazidja, Domoni et Mutsamudu sur Ndzuwani. Nées de noyaux urbains apparus au moins vers le XIe siècle, elles sont devenues des cités-États aux XIVe-XVe siècles. Leur tissu serré, leurs palais, leurs places publiques et leurs maisons de pierre reflètent les échanges de l'océan Indien et une organisation sociale matrilinéaire, avec classes d'âge. Le bien s'étend sur environ 30 hectares, inscrit en 2026 au titre des critères (iii) et (iv).",
+      "regions": [
+        "Ngazidja",
+        "Ndzuwani"
+      ],
+      "sources": [
+        "S3",
+        "S4",
+        "S5",
+        "S60"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Confirmé par UNESCO (S3/S4) : bien n° 1768, inscrit en 2026, critères (iii) et (iv), 30,47 ha, six villes. Coordonnées retirées : le point issu de Wikidata (-12,26 ; 44,53) correspond à Domoni, pas à un centre du bien en série."
+      },
+      "id": "KM-site-medinas",
+      "statut": "en_revue",
+      "unesco_id": "1768",
+      "inscription": 2026,
+      "wikidata": "Q65724639",
+      "periode": "XIe-XVe siècle"
+    },
+    {
+      "nom": "Mosquée du Vendredi de Moroni",
+      "type": "monument",
+      "description": "Une inscription de la mosquée du Vendredi de Moroni la date de 1427, d'après l'article de Wikipédia sur l'histoire de l'archipel. Moroni compte parmi les six médinas inscrites au patrimoine mondial en 2026. Les sources lues ne donnent pas davantage de détails architecturaux.",
+      "regions": [
+        "Moroni",
+        "Ngazidja"
+      ],
+      "sources": [
+        "S31",
+        "S5"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription de 1427 mentionnée par S31 (Wikipédia, histoire des Comores) ; XVe siècle cohérent."
+      },
+      "id": "KM-site-mosquee-vendredi-moroni",
+      "statut": "en_revue",
+      "periode": "XVe siècle"
+    },
+    {
+      "nom": "Parc marin de Mohéli",
+      "type": "liste_indicative",
+      "description": "Créé en 2001, le parc couvre une vaste zone marine et côtière autour de Mwali. Il protège des récifs coralliens, des plages de ponte de tortues marines et des habitats de baleines à bosse et de dauphins. Il est présenté comme un modèle de gestion associant habitants, pêcheurs, associations et autorités. Il figure sur la liste indicative de l'État depuis 2026.",
+      "regions": [
+        "Mwali"
+      ],
+      "sources": [
+        "S10"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative UNESCO (S10) : parc créé en 2001, coordonnées S12°25'0 E43°41'43 conformes."
+      },
+      "id": "KM-site-moheli-parc-marin",
+      "statut": "en_revue",
+      "coordonnees": {
+        "lat": -12.41667,
+        "lng": 43.69528
+      },
+      "periode": "depuis 2001"
+    },
+    {
+      "nom": "Parc national du Cœlacanthe",
+      "type": "liste_indicative",
+      "description": "Situé dans les eaux profondes et sur les pentes volcaniques sous-marines de Ngazidja, ce parc protège l'habitat du cœlacanthe, poisson présenté comme un « fossile vivant ». Des falaises basaltiques plongent vers des grottes sous-marines entre 150 et 300 mètres de profondeur. Ces formes résultent de l'activité du volcan Karthala. Il figure sur la liste indicative depuis 2026.",
+      "regions": [
+        "Ngazidja"
+      ],
+      "sources": [
+        "S11"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative (S11) ; coordonnées S11°57' E43°14'30 conformes."
+      },
+      "id": "KM-site-coelacanthe",
+      "statut": "en_revue",
+      "coordonnees": {
+        "lat": -11.95,
+        "lng": 43.24167
+      }
+    },
+    {
+      "nom": "Site royal et politique de Mbaé Trambwé",
+      "type": "liste_indicative",
+      "description": "À Koimbani (Oichili), Mbaé Trambwé comprend un ancien palais royal, une place publique appelée Shangani, des espaces de délibération et des sépultures royales. Le dossier de l'État présente la place comme le lieu des assemblées et des arbitrages entre représentants des régions de l'île. Il illustre l'organisation politique des anciens sultanats de Ngazidja. Il figure sur la liste indicative depuis 2026.",
+      "regions": [
+        "Oichili",
+        "Koimbani",
+        "Ngazidja"
+      ],
+      "sources": [
+        "S12"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative (S12) ; coordonnées S11°40' E43°18' conformes."
+      },
+      "id": "KM-site-mbae-trambwe",
+      "statut": "en_revue",
+      "coordonnees": {
+        "lat": -11.66667,
+        "lng": 43.3
+      },
+      "sensible": true,
+      "note_sensibilite": "Comprend des sépultures royales : consultation des gardiens du site avant publication."
+    },
+    {
+      "nom": "Paysage culturel sacré du Lac Salé et mosquée Chiouda",
+      "type": "liste_indicative",
+      "description": "À Bangoi Kouni, au nord de Ngazidja, le Lac Salé occupe une dépression volcanique entourée de falaises basaltiques et est associé à des mythes fondateurs et à d'anciennes pratiques rituelles. Tout près, la mosquée Chiouda est l'un des édifices religieux les plus anciens et les plus emblématiques du village. Le dossier de l'État présente l'ensemble comme un paysage culturel vivant. Il figure sur la liste indicative depuis 2026.",
+      "regions": [
+        "Bangoi Kouni",
+        "Ngazidja"
+      ],
+      "sources": [
+        "S13"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative (S13) ; coordonnées S11°22'03 E43°21'10 conformes."
+      },
+      "id": "KM-site-lac-sale-chiouda",
+      "statut": "en_revue",
+      "coordonnees": {
+        "lat": -11.3675,
+        "lng": 43.35278
+      },
+      "sensible": true,
+      "note_sensibilite": "Lieu à valeur sacrée et rituelle : consultation de la communauté de Bangoi avant publication."
+    },
+    {
+      "nom": "Site royal et paysage historique de Nyumbadju - Chongoduda",
+      "type": "liste_indicative",
+      "description": "Dans la région de Hambou, à Ngazidja, ce site réunit les vestiges de la résidence et de l'usine liées à la présence du botaniste Léon Humblot, des structures plus anciennes, ainsi que des espaces funéraires et de l'architecture vernaculaire. Le dossier de l'État y voit un témoin de transformations socio-politiques de l'océan Indien, après validation scientifique des datations. Il figure sur la liste indicative depuis 2026.",
+      "regions": [
+        "Hambou",
+        "Ngazidja"
+      ],
+      "sources": [
+        "S9"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative (S9) ; coordonnées S11°48'10 E43°18'25 conformes."
+      },
+      "id": "KM-site-nyumbadju-chongoduda",
+      "statut": "en_revue",
+      "coordonnees": {
+        "lat": -11.80278,
+        "lng": 43.30694
+      },
+      "sensible": true,
+      "note_sensibilite": "Comprend des tombes : consultation des communautés concernées."
+    },
+    {
+      "nom": "Paysage culturel des plantations à parfums des Iles de la Lune",
+      "type": "liste_indicative",
+      "description": "Ce paysage associe plantations d'ylang-ylang, de girofle et d'autres plantes à parfum, zones de forêt pour le bois de distillation, alambics et magasins, en particulier sur Ndzuwani. Il résulte en grande partie de l'histoire de la Société Comores Bambao, qui contrôlait avant 1927 plus du tiers de la superficie de l'archipel. Le dossier de 2007 présente un paysage culturel évolutif encore vivant.",
+      "regions": [
+        "Ndzuwani"
+      ],
+      "sources": [
+        "S14"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dossier de l'État partie (2007), sans coordonnées dans la page ouverte."
+      },
+      "id": "KM-site-plantations-parfums",
+      "statut": "en_revue",
+      "periode": "XXe siècle"
+    },
+    {
+      "nom": "Mont Karthala et parc national du Karthala",
+      "type": "site_naturel",
+      "description": "Le Karthala est un volcan bouclier de 2 361 mètres, point culminant des Comores, dans le sud de Ngazidja. Il compte vingt éruptions recensées aux XIXe et XXe siècles, et sa caldeira sommitale mesure environ trois kilomètres sur quatre. Il est devenu site Ramsar en 2006. Le parc national du Karthala figure sur la liste indicative depuis 2026.",
+      "regions": [
+        "Ngazidja"
+      ],
+      "sources": [
+        "S34",
+        "S15"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative du Parc national du Karthala (S15) ; coordonnées S11°45' E43°20' conformes."
+      },
+      "id": "KM-site-karthala",
+      "statut": "en_revue",
+      "coordonnees": {
+        "lat": -11.75,
+        "lng": 43.33333
+      }
+    }
+  ],
+  "traditions": [
+    {
+      "nom": "La zaffa, procession nuptiale traditionnelle",
+      "categorie": "rite",
+      "description": "La zaffa accompagne le passage des mariés de la vie de célibataire à celle de couple : purification de la mariée, henné, préparation des vêtements et des bijoux, puis cortège avec musique, cris de joie et lancer de bonbons et de fleurs. Des gestes symboliques de protection, comme boire du lait, casser un œuf ou porter la cape d'un parent, varient selon les communautés. Élément multinational porté par sept États dont les Comores, il a été inscrit en 2025 sur la Liste représentative.",
+      "communautes": [
+        "communautés comoriennes (déclaration des communautés en français et en comorien)",
+        "communautés de six autres États (Djibouti, Émirats arabes unis, Irak, Jordanie, Mauritanie, Somalie)"
+      ],
+      "regions": [
+        "Comores"
+      ],
+      "transmission": "vivante",
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "02283",
+        "annee": 2025,
+        "url": "https://ich.unesco.org/en/RL/the-zaffa-in-the-traditional-wedding-02283"
+      },
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO (S6, S7) : élément n° 02283, Liste représentative 2025, déclaration des communautés comoriennes présente, sept États (Comores, Djibouti, EAU, Irak, Jordanie, Mauritanie, Somalie)."
+      },
+      "id": "KM-tradition-zaffa",
+      "statut": "en_revue",
+      "nom_local": "zaffa"
+    },
+    {
+      "nom": "Le grand mariage (anda, ada)",
+      "categorie": "rite",
+      "description": "Le grand mariage de Ngazidja est une chaîne de fêtes, de danses et d'invitations qui se déroule sur plusieurs jours entre deux familles, avec une dot en argent, en or et en bétail. Il confère à celles et ceux qui l'ont accompli la reconnaissance sociale d'adultes accomplis, par opposition à la jeunesse du village. Il est aussi connu pour ses dépenses ostentatoires, que le régime d'Ali Soilih a cherché à limiter.",
+      "communautes": [
+        "Grand-Comoriens"
+      ],
+      "regions": [
+        "Ngazidja"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S18",
+        "S32",
+        "S41",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Termes locaux (anda, ãda, houlola ha ada) d'après Wikipédia ; plusieurs études (Walker, Blanchy) signalées par une recherche web mais non ouvertes : à citer après lecture."
+      },
+      "id": "KM-tradition-grand-mariage",
+      "statut": "en_revue",
+      "nom_local": "anda (ãda)"
+    },
+    {
+      "nom": "Systèmes de classes d'âge (hirimu, shikao)",
+      "categorie": "rite",
+      "description": "Dans les îles, la population est organisée en classes d'âge, appelées hirimu à Ngazidja et shikao à Mwali selon Wikipédia, auxquelles s'ajoutent des rituels et mérites accomplis. L'UNESCO les cite parmi les traditions vivantes qui donnent leur sens aux médinas. Ces systèmes permettent un certain brassage social mais leur poids varie selon les îles, plus hiérarchisé à Ngazidja d'après la même source.",
+      "communautes": [
+        "Grand-Comoriens",
+        "Mohéliens"
+      ],
+      "regions": [
+        "Ngazidja",
+        "Mwali"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S3",
+        "S4",
+        "S32"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S32 : hirimu (Grande Comore) et shikao (Mohéli) ; UNESCO (S3) cite les systèmes de groupes d'âge."
+      },
+      "id": "KM-tradition-classes-age",
+      "statut": "en_revue",
+      "sensible": true,
+      "note_sensibilite": "Organisation initiatique et rituels de passage : seul le cadre général est décrit ; validation communautaire nécessaire."
+    },
+    {
+      "nom": "Le twarab",
+      "categorie": "musique",
+      "description": "Le twarab est, aux Comores, un concours de chant dont l'équivalent à Zanzibar s'appelle taarab ; le terme vient d'une racine arabe signifiant « joie par la musique ». Né de concerts de violons arabes, il s'est enrichi d'influences indiennes et a gagné les Comores. Dans l'archipel, il est le plus souvent organisé lors des mariages, avec des paroles écrites pour l'occasion. La chanteuse Nawal cite le twarab parmi les sons de sa jeunesse.",
+      "communautes": [
+        "communautés des îles"
+      ],
+      "regions": [
+        "archipel"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S35",
+        "S56"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S35 : concours de chant, racine arabe, violons arabes et influences indiennes, organisé surtout lors des mariages ; S56 cite le twarab dans l'enfance de Nawal."
+      },
+      "id": "KM-tradition-twarab",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "La kofia, bonnet brodé",
+      "categorie": "textile",
+      "description": "La kofia est un bonnet masculin brodé à la main par des femmes, porté avec le kandu notamment les jours de prière du vendredi et de l'Aïd. Les motifs, parfois des versets du Coran en fils de soie, sont plus ou moins prisés ; elle prend de la valeur avec le temps et peut signaler un rang social. Elle se brode différemment à Ngazidja, Ndzuwani et Mwali.",
+      "communautes": [
+        "femmes brodeuses",
+        "hommes pratiquants"
+      ],
+      "regions": [
+        "Ngazidja",
+        "Ndzuwani",
+        "Mwali"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S36",
+        "S32"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Article encyclopédique court ; à compléter par une source ethnographique ou un musée."
+      },
+      "id": "KM-tradition-kofia",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Le msindzano (masque de beauté au santal)",
+      "categorie": "savoir",
+      "description": "Le msindzano, ou msindanu, est une pâte de bois de santal frotté sur du corail que des femmes appliquent sur le visage comme cosmétique. Elle protège aussi la peau du soleil et des insectes lors des travaux quotidiens. Elle est attestée à Mayotte et à Madagascar, et citée comme coutume des femmes comoriennes.",
+      "communautes": [
+        "femmes"
+      ],
+      "regions": [
+        "archipel"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S37",
+        "S32"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Présence aux Comores indiquée avec « référence nécessaire » dans Wikipédia ; à confirmer par une source indépendante."
+      },
+      "id": "KM-tradition-msindzano",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Costumes, foulards (chiromani) et couleurs de village",
+      "categorie": "textile",
+      "description": "Les costumes se distinguent surtout chez les femmes, par les couleurs propres à chaque village. D'après Wikipédia, la couleur du foulard de femme, le chiromani, indiquait encore en 2005 l'île d'origine, et les détails du vêtement le niveau dans la hiérarchie coutumière (célibataire, grand mariage, pèlerinage). Cet usage reste attaché à la lignée et à la communauté.",
+      "communautes": [
+        "femmes des villages"
+      ],
+      "regions": [
+        "Ngazidja",
+        "Mwali",
+        "Ndzuwani"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S32"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S32 : le foulard (chiromani) indique l'île d'origine de la femme."
+      },
+      "id": "KM-tradition-costumes",
+      "statut": "en_revue",
+      "nom_local": "chiromani"
+    },
+    {
+      "nom": "Musiques et danses de mariage de Mwali",
+      "categorie": "musique",
+      "description": "À Mwali, plusieurs genres accompagnent les mariages, selon la liste donnée par Wikipédia : shigoma, foumba yadjio, diridji, goma la malida et tari la massingo. Deux catégories de mariage, shungu et gori, y sont aussi distinguées. Les sources lues ne décrivent pas chacun de ces genres : la fiche attend un complément d'un ethnomusicologue.",
+      "communautes": [
+        "Mohéliens"
+      ],
+      "regions": [
+        "Mwali"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S32"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Liste de noms seulement, sans description ; à documenter par des sources spécialisées."
+      },
+      "id": "KM-tradition-musiques-mwali",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Les maoulida (fêtes de la naissance du Prophète)",
+      "categorie": "fete",
+      "description": "Les maoulida marquent la naissance du Prophète Muhammad et font partie du calendrier festif aux côtés des deux Aïd. Elles s'inscrivent dans un islam sunnite de rite chaféite pratiqué par la grande majorité de la population. L'Université Laval estime cette part à 98 %.",
+      "communautes": [
+        "musulmans sunnites des îles"
+      ],
+      "regions": [
+        "archipel"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S32",
+        "S16"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S32 : maoulides, fêtes de la naissance du prophète."
+      },
+      "id": "KM-tradition-maoulida",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Cuisine comorienne",
+      "categorie": "cuisine",
+      "description": "La cuisine comorienne mêle des influences indiennes, arabes, malgaches et africaines, avec pour bases le riz, le manioc, la banane verte (ndrovi), les produits de la mer et le lait de coco. Parmi les plats cités : poulet ou poisson au lait de coco, madaba (feuilles de manioc ou de taro pilées et longuement cuites), mkatra siniya (gâteau de riz et de coco). Certains plats sont liés à une localité, comme le fruit à pain de Mitsoudjé.",
+      "communautes": [
+        "familles des îles"
+      ],
+      "regions": [
+        "Ngazidja",
+        "Ndzuwani",
+        "Mwali"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S32"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Une seule source encyclopédique ; à croiser avec un ouvrage culinaire ou ethnographique."
+      },
+      "id": "KM-tradition-cuisine",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Distillation de l'ylang-ylang et plantes à parfum",
+      "categorie": "savoir",
+      "description": "La culture de plantes à parfum, dont l'ylang-ylang, a marqué le paysage agricole, surtout à Ndzuwani. Mise en place par les colons français, la production d'huiles essentielles s'est installée comme culture de rente. Le dossier de l'État présente ce paysage, avec ses zones de distillation et de stockage, comme un paysage culturel évolutif encore lié au mode de vie rural.",
+      "communautes": [
+        "planteurs et ouvriers agricoles"
+      ],
+      "regions": [
+        "Ndzuwani"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S14"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dossier de l'État (2007) ; les conditions de travail historiques sont mentionnées sans analyse."
+      },
+      "id": "KM-tradition-ylang-ylang",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Proverbes comoriens",
+      "categorie": "oralite",
+      "description": "Les proverbes comoriens sont étudiés surtout comme des maximes sociales qui affirment la cohésion du groupe et rappellent la tradition. Le recueil de Mohamed Bachirou en présente trente-trois, chacun accompagné de récits de circonstances. Plusieurs valorisent la parole, parfois risquée ou inutile, et d'autres l'effort, comme celui des pêcheurs.",
+      "communautes": [
+        "société comorienne"
+      ],
+      "regions": [
+        "archipel"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S18"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description tirée du compte rendu de Vincent Hecquet (2008) ; le recueil lui-même n'a pas été consulté."
+      },
+      "id": "KM-tradition-proverbes",
+      "statut": "en_revue"
+    }
+  ],
+  "personnalites": [
+    {
+      "nom": "Djoumbé Fatima (Fatima Soudi bint Abderremane)",
+      "wikidata": "Q912157",
+      "description": "Souveraine de Mwali (Mohéli) au XIXe siècle, couronnée très jeune sous l'influence des autorités françaises, elle a gouverné l'île à travers des alliances matrimoniales avec un prince de Zanzibar puis des négociations avec des commerçants et officiers français. Elle abdique en faveur de son fils en 1867 ; Fomboni est bombardée en 1871 avant son retour sur le trône, où elle reste jusqu'à sa mort en 1878. Son règne illustre l'emprise croissante de la France dans l'océan Indien.",
+      "roles": [
+        "sultane de Mohéli"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "1836 ou 1837",
+        "lieu": "Ouallah (Mohéli)"
+      },
+      "sources": [
+        "S59",
+        "S39",
+        "S62"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 1836/37 à Ouallah (Mohéli) et mort en 1878 : S39 et Wikidata ; sultane depuis 1849 selon S39. Mort à Fomboni issu de Wikidata."
+      },
+      "id": "KM-personnalite-djoumbe-fatima",
+      "statut": "en_revue",
+      "deces": {
+        "date": "1878",
+        "lieu": "Fomboni"
+      }
+    },
+    {
+      "nom": "Salima Machamba",
+      "wikidata": "Q933224",
+      "description": "Dernière reine de Mohéli, fille de Djoumbé Fatima selon les sources lues. Elle a vécu à La Réunion avant d'épouser un gendarme français, puis a quitté le trône et s'est installée en Côte-d'Or, où on la surnommait « la reine en sabots ». Elle est enterrée à Pesmes.",
+      "roles": [
+        "reine de Mohéli"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe-XXe siècle",
+      "naissance": {
+        "date": "1874-11-01",
+        "lieu": "Fomboni (Mohéli)"
+      },
+      "sources": [
+        "S40",
+        "S63",
+        "S59"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1er novembre 1874 à Fomboni, 7 août 1964 à Pesmes : confirmés par S40."
+      },
+      "id": "KM-personnalite-salima-machamba",
+      "statut": "en_revue",
+      "deces": {
+        "date": "1964-08-07",
+        "lieu": "Pesmes (France)"
+      }
+    },
+    {
+      "nom": "Chamsia Sagaf",
+      "wikidata": "Q2955934",
+      "description": "Chanteuse née à Mitsamiouli, elle commence à chanter dans les années 1970 dans des associations de femmes et d'étudiants. Elle est présentée comme la première Comorienne connue internationalement pour des chansons afro-zouk, aux thèmes d'émancipation des femmes, d'éducation et d'espoir. Elle a reçu en 2003 un trophée de meilleure chanteuse d'Afrique de l'Est.",
+      "roles": [
+        "chanteuse"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1955-12-29",
+        "lieu": "Mitsamiouli"
+      },
+      "sources": [
+        "S42",
+        "S64"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "29 décembre 1955 à Mitsamiouli : confirmé par S42."
+      },
+      "id": "KM-personnalite-chamsia-sagaf",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Zaïnaba Ahmed",
+      "wikidata": "Q3574983",
+      "description": "Surnommée la « voix d'or » des Comores, la chanteuse est la première artiste comorienne à signer avec une maison de disques à l'étranger tout en résidant dans l'archipel. Ses trois albums s'inspirent de la musique traditionnelle, avec des messages en faveur des femmes, de l'égalité et de l'éducation des enfants. Elle a fondé une association pour les droits des femmes.",
+      "roles": [
+        "chanteuse",
+        "militante"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1960",
+        "lieu": "Mitsamiouli"
+      },
+      "sources": [
+        "S43",
+        "S65"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "S43 donne seulement « née en 1960 à Mitsamiouli » ; le jour 31 décembre (Wikidata) n'est pas confirmé par la source, retiré."
+      },
+      "id": "KM-personnalite-zainaba-ahmed",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Nawal",
+      "wikidata": "Q3025370",
+      "description": "Chanteuse, auteure-compositrice et guitariste, issue d'une famille de musiciens, elle a grandi entre les îles et la France. Elle cite parmi ses influences le dhikr soufi, le twarab et la musique des années 1970. Après son retour aux Comores en 1985, elle redécouvre son héritage culturel et publie les albums Kweli (2001), Aman (2007) et Caresse de l'âme (2011).",
+      "roles": [
+        "chanteuse",
+        "guitariste",
+        "compositrice"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1965-04-10",
+        "lieu": "Moroni"
+      },
+      "sources": [
+        "S56",
+        "S66"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Nawal : 10 avril 1965 à Moroni d'après Wikidata ; S56 confirme album Kweli (2001)."
+      },
+      "id": "KM-personnalite-nawal",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Feta Ahamada",
+      "wikidata": "Q369779",
+      "description": "Sprinteuse comorienne née à Clichy, elle a été porte-drapeau des Comores à la cérémonie d'ouverture des Jeux olympiques de 2008 puis de 2012. Elle a la double nationalité comorienne et française selon Wikidata.",
+      "roles": [
+        "athlète",
+        "sprinteuse"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1987-06-24",
+        "lieu": "Clichy (France) selon Wikipédia et Wikidata ; Ouellah Mitsamiouli selon Olympedia"
+      },
+      "sources": [
+        "S57",
+        "S67"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Date 24 juin 1987 confirmée (Olympedia, Wikipédia). Lieu : Wikipédia et Wikidata donnent Clichy, mais Olympedia (S57) indique Ouellah Mitsamiouli (Grande Comore) ; désaccord entre sources à trancher."
+      },
+      "id": "KM-personnalite-feta-ahamada",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Hachimiya Ahamada",
+      "wikidata": "Q58544579",
+      "description": "Cinéaste née en 1976, formée à l'INSAS en Belgique, elle construit des univers entre fiction et observation du réel, à partir de son lien avec ses racines comoriennes. Son court métrage Ylang Ylang Résidence (2008) a été montré à la Semaine de la critique de Cannes. Son film Zanatany (2024) est son second court métrage.",
+      "roles": [
+        "réalisatrice"
+      ],
+      "domaines": [
+        "cinéma"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1976",
+        "lieu": "Dunkerque (France)"
+      },
+      "sources": [
+        "S58",
+        "S68"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Née en 1976, INSAS, Ylang Ylang Résidence (2008) et Zanatany (2024) : confirmés par IFFR (S58) ; lieu Dunkerque d'après Wikidata."
+      },
+      "id": "KM-personnalite-hachimiya-ahamada",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Touhfat Mouhtare",
+      "wikidata": "Q27924764",
+      "description": "Autrice comorienne née à Moroni, de langue maternelle comorienne, elle écrit en français. Elle a publié le recueil Âmes suspendues (2011), les romans Vert cru (2018) et Le feu du milieu (2022), et a reçu en 2022 le prix Alain Spiess du deuxième roman. Ses textes abordent la transmission de la mémoire et la condition des femmes.",
+      "roles": [
+        "autrice",
+        "poétesse"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1986-07",
+        "lieu": "Moroni"
+      },
+      "sources": [
+        "S44",
+        "S69"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Née en 1986 à Moroni (S44) ; mois (juillet) d'après Wikidata."
+      },
+      "id": "KM-personnalite-touhfat-mouhtare",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Sittou Raghadat Mohamed",
+      "wikidata": "Q3485519",
+      "description": "Enseignante de formation, elle est la première femme ministre et la première élue députée aux Comores d'après Wikipédia. Secrétaire d'État à la Condition féminine de 1991 à 1996, elle préside depuis février 2019 la Commission nationale des droits de l'Homme et des libertés.",
+      "roles": [
+        "enseignante",
+        "ministre",
+        "députée",
+        "présidente de la CNDHL"
+      ],
+      "domaines": [
+        "politique",
+        "droits humains"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1952-07-06",
+        "lieu": "Ouani (Ndzuwani)"
+      },
+      "sources": [
+        "S45",
+        "S70"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "6 juillet 1952 à Ouani : confirmé par S45."
+      },
+      "id": "KM-personnalite-sittou-raghadat",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Saïd Mohamed Cheikh",
+      "wikidata": "Q2688080",
+      "description": "Député des Comores à l'Assemblée nationale française de 1946 à 1962, puis président du Conseil de gouvernement du territoire de janvier 1962 à sa mort en mars 1970. Il a incarné l'autonomie progressive avant l'indépendance.",
+      "roles": [
+        "député",
+        "président du Conseil de gouvernement"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1904-07-01",
+        "lieu": "Mitsamiouli"
+      },
+      "sources": [
+        "S50",
+        "S71"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1er juillet 1904 à Mitsamiouli, mort le 16 mars 1970 : confirmés par S50."
+      },
+      "id": "KM-personnalite-said-mohamed-cheikh",
+      "statut": "en_revue",
+      "deces": {
+        "date": "1970-03-16"
+      }
+    },
+    {
+      "nom": "Ahmed Abdallah",
+      "wikidata": "Q401076",
+      "description": "Président du Conseil du territoire des Comores, il proclame unilatéralement l'indépendance le 6 juillet 1975, sauf pour Mayotte. Renversé le 3 août 1975, il revient au pouvoir le 13 mai 1978 grâce à des mercenaires emmenés par Bob Denard, puis dirige le pays jusqu'à son assassinat en novembre 1989.",
+      "roles": [
+        "homme d'État",
+        "président"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1919-06-12",
+        "lieu": "Domoni (Ndzuwani) selon Wikidata"
+      },
+      "sources": [
+        "S51",
+        "S19",
+        "S72"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "12 juin 1919 à Domoni, assassiné à Moroni le 26 novembre 1989 : confirmé par S51 (S19 donne le 27)."
+      },
+      "id": "KM-personnalite-ahmed-abdallah",
+      "statut": "en_revue",
+      "deces": {
+        "date": "1989-11",
+        "lieu": "Moroni"
+      },
+      "sensible": true,
+      "note_sensibilite": "Figure d'une période de coups d'État ; présenter sans jugement."
+    },
+    {
+      "nom": "Ali Soilih",
+      "wikidata": "Q878868",
+      "description": "Dirigeant des Comores du 3 janvier 1976 au 13 mai 1978, il mène une politique de modernisation inspirée de la Révolution culturelle chinoise, en soutenant l'émancipation des femmes et l'alphabétisation en comorien, et en s'attaquant à des coutumes comme la dépense des grands mariages. Il est renversé par Bob Denard et assassiné peu après.",
+      "roles": [
+        "chef de l'État"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1937-01-07",
+        "lieu": "Mahajanga (Madagascar)"
+      },
+      "sources": [
+        "S41",
+        "S19",
+        "S17",
+        "S73"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "7 janvier 1937 à Majunga, mort le 29 mai 1978 : confirmés par S41."
+      },
+      "id": "KM-personnalite-ali-soilih",
+      "statut": "en_revue",
+      "deces": {
+        "date": "1978-05-29",
+        "lieu": "Moroni"
+      },
+      "sensible": true,
+      "note_sensibilite": "Période politique encore débattue."
+    },
+    {
+      "nom": "Saïd Mohamed Jaffar",
+      "wikidata": "Q3173401",
+      "description": "Prince et homme politique, il préside le Conseil national exécutif de l'État comorien du 3 août 1975 au 3 janvier 1976, après le renversement d'Ahmed Abdallah. Herodote.net le décrit comme proche de dirigeants de la droite française de l'époque.",
+      "roles": [
+        "président du Conseil national exécutif"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1918-04-14",
+        "lieu": "Mutsamudu"
+      },
+      "sources": [
+        "S49",
+        "S19",
+        "S74"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "14 avril 1918 à Mutsamudu, mort le 22 octobre 1993 : confirmés par S49."
+      },
+      "id": "KM-personnalite-said-mohamed-jaffar",
+      "statut": "en_revue",
+      "deces": {
+        "date": "1993-10-22"
+      },
+      "sensible": true,
+      "note_sensibilite": "Acteur d'un coup d'État ; présentation neutre."
+    },
+    {
+      "nom": "Mohamed Taki Abdoulkarim",
+      "wikidata": "Q888837",
+      "description": "Élu président de la République fédérale islamique des Comores le 25 mars 1996, il meurt en fonction en novembre 1998, dans des circonstances que Herodote.net dit non élucidées.",
+      "roles": [
+        "président"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1936-02-20",
+        "lieu": "Mbéni"
+      },
+      "sources": [
+        "S52",
+        "S19",
+        "S75"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "20 février 1936 à Mbéni, mort le 6 novembre 1998 à Moroni : confirmés par S52."
+      },
+      "id": "KM-personnalite-mohamed-taki",
+      "statut": "en_revue",
+      "deces": {
+        "date": "1998-11-06",
+        "lieu": "Moroni"
+      }
+    },
+    {
+      "nom": "Saïd Mohamed Djohar",
+      "wikidata": "Q888465",
+      "description": "Président de 1989 à 1996, il est le premier chef de l'État élu dans le cadre d'un scrutin régulier, d'après Herodote.net. Il est renversé en septembre 1995 par un coup de force de Bob Denard, avant l'intervention de militaires français.",
+      "roles": [
+        "président"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1918-08-22",
+        "lieu": "Mahajanga (Madagascar)"
+      },
+      "sources": [
+        "S53",
+        "S19",
+        "S76"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "22 août 1918 à Majunga, mort le 22 février 2006 : confirmés par S53."
+      },
+      "id": "KM-personnalite-said-mohamed-djohar",
+      "statut": "en_revue",
+      "deces": {
+        "date": "2006-02-22"
+      },
+      "sensible": true,
+      "note_sensibilite": "Acteur d'un coup d'État ; présentation neutre."
+    },
+    {
+      "nom": "Mohamed Toihiri",
+      "wikidata": "Q3318862",
+      "description": "Écrivain et diplomate, né à Mitsoudjé, il a étudié à Bordeaux où il a obtenu un doctorat en 1981. Son roman La République des Imberbes (1985) lui vaut le prix des Mascareignes et des Comores, et il fait de lui le premier romancier comorien d'expression française d'après Wikipédia. Il a aussi publié Le Kafir du Karthala (1992). Il est chevalier de la Légion d'honneur depuis 2001.",
+      "roles": [
+        "romancier",
+        "diplomate"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1955-08-20",
+        "lieu": "Mitsoudjé (Ngazidja)"
+      },
+      "sources": [
+        "S55",
+        "S54",
+        "S77"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "20 août 1955 à Mitsoudjé : confirmé par S54."
+      },
+      "id": "KM-personnalite-mohamed-toihiri",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Soeuf Elbadawi",
+      "wikidata": "Q3488805",
+      "description": "Auteur, journaliste puis homme de théâtre né à Moroni, il dirige la compagnie BillKiss I O Mcezo et le groupe Mwezi WaQ. Après des années dans la presse et à RFI, il retourne à la scène en 2005 et crée en 2009 le spectacle La Fanfare des fous. Son travail interroge la mémoire et le vécu politique des Comoriens.",
+      "roles": [
+        "auteur",
+        "metteur en scène",
+        "journaliste"
+      ],
+      "domaines": [
+        "arts",
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1970-05-29",
+        "lieu": "Moroni"
+      },
+      "sources": [
+        "S47",
+        "S19",
+        "S78"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né en 1970 à Moroni (S47) ; jour (29 mai) d'après Wikidata."
+      },
+      "id": "KM-personnalite-soeuf-elbadawi",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Maalesh",
+      "wikidata": "Q3273674",
+      "description": "Chanteur et musicien né Othman Mohamed Elyas à Moroni, de père comorien et de mère ougandaise. Après des séjours à l'étranger, il rentre aux Comores en 1989. Révélation du MASA 1995 et lauréat du Prix Découvertes RFI la même année, il enregistre Wassi Wassi (1998) et mène des tournées en Afrique, en Europe et au Canada.",
+      "roles": [
+        "chanteur",
+        "guitariste",
+        "auteur-compositeur"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1961-07-22",
+        "lieu": "Moroni"
+      },
+      "sources": [
+        "S46",
+        "S79"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "22 juillet 1961 à Moroni : confirmé par S46."
+      },
+      "id": "KM-personnalite-maalesh",
+      "statut": "en_revue"
+    },
+    {
+      "nom": "Mohamed Ahmed-Chamanga",
+      "wikidata": "Q3318321",
+      "description": "Linguiste, enseignant et écrivain né à Ouani, il propose en 1976 une méthode de transcription du shikomori et soutient en 1991 une thèse sur le shindzuani. Son chapitre « La langue comorienne : unité et diversité » décrit les dialectes de l'archipel. Il a aussi travaillé à la reconnaissance de la culture comorienne, notamment par les contes.",
+      "roles": [
+        "linguiste",
+        "écrivain"
+      ],
+      "domaines": [
+        "savoirs",
+        "langues"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1952",
+        "lieu": "Ouani (Ndzuwani)"
+      },
+      "sources": [
+        "S48",
+        "S17",
+        "S80"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né à Ouani en 1952 : confirmé par S48."
+      },
+      "id": "KM-personnalite-ahmed-chamanga",
+      "statut": "en_revue"
+    }
+  ],
+  "evenements": [
+    {
+      "titre": "Premiers peuplements de l'archipel",
+      "date": "0601-01-01",
+      "date_affichee": "VIIe siècle (probable)",
+      "precision": "siecle",
+      "description": "D'après l'Université Laval, le premier peuplement de l'archipel s'est produit dans la seconde moitié du premier millénaire, probablement vers le VIIe siècle, à partir de l'Afrique bantoue et de la civilisation swahilie. Des Austronésiens qui ont contribué au peuplement de Madagascar auraient aussi traversé les Comores sans s'y établir, selon cette source.",
+      "sources": [
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les datations varient selon les sources (Wikipédia évoque aussi un peuplement austronésien du VIIIe au XIIIe siècle) ; archéologie en débat."
+      },
+      "id": "KM-evenement-premiers-habitants",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ],
+      "acteurs": [
+        "populations bantoues et swahilies"
+      ]
+    },
+    {
+      "titre": "Naissance des noyaux urbains des futures médinas",
+      "date": "1001-01-01",
+      "date_affichee": "XIe siècle",
+      "precision": "siecle",
+      "description": "Les six villes historiques inscrites en 2026 se développent à partir de noyaux urbains apparus au moins vers le XIe siècle. Ils évolueront en cités-États aux XIVe et XVe siècles.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Datation indiquée par l'UNESCO (« au moins vers le XIe siècle »)."
+      },
+      "id": "KM-evenement-noyaux-urbains",
+      "statut": "en_revue",
+      "regions": [
+        "Ngazidja",
+        "Ndzuwani"
+      ]
+    },
+    {
+      "titre": "Arrivée des Arabo-Shirazi et islamisation",
+      "date": "1101-01-01",
+      "date_affichee": "XIIe siècle",
+      "precision": "siecle",
+      "description": "Selon l'Université Laval, des groupes arabo-shirazi arrivent au XIIe siècle avec leurs esclaves et introduisent l'islam ; des alliances avec les chefs locaux conduisent à la création de sultanats. Wikipédia nuance en décrivant une islamisation plus ancienne et progressive dans les élites.",
+      "sources": [
+        "S16",
+        "S31"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Débat scientifique sur les dates de l'islamisation (VIIe siècle selon certains travaux, XIIe siècle selon d'autres)."
+      },
+      "id": "KM-evenement-islamisation-chirazienne",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Les villes deviennent des cités-États",
+      "date": "1301-01-01",
+      "date_affichee": "XIVe-XVe siècle",
+      "precision": "siecle",
+      "description": "Aux XIVe et XVe siècles, les noyaux urbains évoluent en cités-États, qui deviennent les principaux centres des sultanats de l'archipel, dans le contexte d'une élite musulmane liée au monde swahili.",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Formulation reprise du texte de valeur universelle exceptionnelle ; fin en 1500."
+      },
+      "id": "KM-evenement-cites-etats",
+      "statut": "en_revue",
+      "fin": "1500-12-31",
+      "regions": [
+        "Ngazidja",
+        "Ndzuwani"
+      ]
+    },
+    {
+      "titre": "Inscription de la mosquée du Vendredi de Moroni",
+      "date": "1427-01-01",
+      "date_affichee": "1427",
+      "precision": "annee",
+      "description": "Une inscription de la mosquée du Vendredi de Moroni date sa construction de 1427, d'après l'article de Wikipédia sur l'histoire de l'archipel. La mosquée se situe dans l'une des médinas aujourd'hui inscrites.",
+      "sources": [
+        "S31",
+        "S5"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S31 : inscription datant la mosquée de 1427."
+      },
+      "id": "KM-evenement-mosquee-moroni-1427",
+      "statut": "en_revue",
+      "regions": [
+        "Moroni"
+      ]
+    },
+    {
+      "titre": "Premiers contacts avec les Portugais",
+      "date": "1505-01-01",
+      "date_affichee": "1505",
+      "precision": "annee",
+      "description": "Les navigateurs portugais abordent les îles en 1505 d'après Wikipédia. Au début du XVIe siècle, l'archipel entre en contact direct avec les puissances européennes, ainsi qu'avec des navigateurs ottomans comme Piri Reis (1521).",
+      "sources": [
+        "S31"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S31 : Portugais en 1505."
+      },
+      "id": "KM-evenement-portugais-1505",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ],
+      "acteurs": [
+        "navigateurs portugais"
+      ]
+    },
+    {
+      "titre": "Installation de Sakalava dans l'archipel",
+      "date": "1501-01-01",
+      "date_affichee": "XVIe siècle",
+      "precision": "siecle",
+      "description": "Au XVIe siècle, de nombreux Malgaches sakalava s'établissent dans le sud de Mayotte et dans d'autres îles. Cela explique que des villages comoriens parlent encore une langue malgache.",
+      "sources": [
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Université Laval ; fait partie d'un panorama historique général."
+      },
+      "id": "KM-evenement-sakalava-xvie",
+      "statut": "en_revue",
+      "regions": [
+        "Mayotte",
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Razzias malgaches et rivalités des sultans",
+      "date": "1701-01-01",
+      "date_affichee": "milieu du XVIIIe siècle",
+      "precision": "siecle",
+      "description": "À partir du milieu du XVIIIe siècle, les îles subissent des razzias de pirates malgaches. Ces incursions affaiblissent les sultanats rivaux et poussent des sultans à chercher la protection de grandes puissances.",
+      "sources": [
+        "S16",
+        "S31"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates précises variables selon les sources."
+      },
+      "id": "KM-evenement-razzias-malgaches",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Établissement du sultanat de Mohéli",
+      "date": "1830-01-01",
+      "date_affichee": "1830",
+      "precision": "annee",
+      "description": "En 1830, des migrants de Madagascar menés par Ramanetaka, qui prendra le nom d'Abderemane, envahissent Mohéli et y établissent un sultanat. Il est le père de Djoumbé Fatima, d'après la biographie de celle-ci.",
+      "sources": [
+        "S31",
+        "S39",
+        "S59"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Lien de filiation à confirmer par une source primaire ; Wikidata nomme Abderremane le père de Fatima."
+      },
+      "id": "KM-evenement-moheli-1830",
+      "statut": "en_revue",
+      "regions": [
+        "Mwali"
+      ]
+    },
+    {
+      "titre": "Cession de Mayotte à la France",
+      "date": "1841-04-25",
+      "date_affichee": "25 avril 1841",
+      "precision": "jour",
+      "description": "Le sultan Adrian Tsouli cède Mayotte à la France par traité, en échange d'une aide militaire et d'une rente. L'Université Laval qualifie ce traité de vente forcée, dans un contexte de rivalité franco-britannique. Cet épisode est au cœur du différend ultérieur sur le statut de l'île.",
+      "sources": [
+        "S16",
+        "S31"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "25 avril 1841 : confirmé par S31 (protectorat) ; S16 parle de cession par le sultan Adrian Tsouli."
+      },
+      "id": "KM-evenement-mayotte-1841",
+      "statut": "en_revue",
+      "regions": [
+        "Mayotte"
+      ],
+      "acteurs": [
+        "sultan Adrian Tsouli",
+        "France"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Territoire dont le statut est contesté."
+    },
+    {
+      "titre": "Bombardement de Fomboni",
+      "date": "1871-06-03",
+      "date_affichee": "3 juin 1871",
+      "precision": "jour",
+      "description": "Après des tensions entre la reine Djoumbé Fatima, son fils et le marchand français Joseph Lambert, la marine française rase presque entièrement Fomboni le 3 juin 1871, d'après Wikipédia.",
+      "sources": [
+        "S39"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "3 juin 1871 : confirmé par S39."
+      },
+      "id": "KM-evenement-fomboni-1871",
+      "statut": "en_revue",
+      "regions": [
+        "Mwali",
+        "Fomboni"
+      ]
+    },
+    {
+      "titre": "Protectorat français sur Ngazidja, Ndzuwani et Mwali",
+      "date": "1886-01-01",
+      "date_affichee": "1886",
+      "precision": "annee",
+      "description": "En 1886, les trois îles de Grande Comore, Mohéli et Anjouan passent sous protectorat français, à l'issue de traités imposés aux sultans selon l'Université Laval. Le protectorat dure jusqu'en 1892.",
+      "sources": [
+        "S16"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S16 : protectorat en 1886, jusqu'en 1892."
+      },
+      "id": "KM-evenement-protectorat-1886",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ],
+      "acteurs": [
+        "France",
+        "sultans"
+      ]
+    },
+    {
+      "titre": "Rattachement de l'archipel à Madagascar",
+      "date": "1912-07-25",
+      "date_affichee": "25 juillet 1912",
+      "precision": "jour",
+      "description": "Une loi du 25 juillet 1912 rattache à Madagascar la colonie de « Mayotte et dépendances ». L'archipel est administré depuis Madagascar jusqu'en 1946.",
+      "sources": [
+        "S16",
+        "S31"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "25 juillet 1912 : confirmé par S31 et S16."
+      },
+      "id": "KM-evenement-rattachement-madagascar-1912",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Autonomie administrative vis-à-vis de Madagascar",
+      "date": "1946-01-01",
+      "date_affichee": "1946",
+      "precision": "annee",
+      "description": "En 1946, les Comores obtiennent une autonomie administrative vis-à-vis de Madagascar et sont représentées au Parlement français, notamment par Saïd Mohamed Cheikh.",
+      "sources": [
+        "S31",
+        "S50"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique pour le détail ; à croiser avec les textes législatifs."
+      },
+      "id": "KM-evenement-autonomie-1946",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Autonomie interne",
+      "date": "1961-12-22",
+      "date_affichee": "22 décembre 1961",
+      "precision": "jour",
+      "description": "La loi du 22 décembre 1961 donne aux Comores un statut d'autonomie interne, avec un gouvernement comorien élu par l'Assemblée territoriale.",
+      "sources": [
+        "S31"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "22 décembre 1961 (loi n° 1412) : confirmé par S31."
+      },
+      "id": "KM-evenement-autonomie-interne-1961",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Les Comores inscrites sur la liste de décolonisation de l'ONU",
+      "date": "1972-08-25",
+      "date_affichee": "25 août 1972",
+      "precision": "jour",
+      "description": "Le 25 août 1972, le Comité spécial de la décolonisation des Nations unies inscrit l'archipel des Comores sur sa liste des territoires devant accéder à l'autodétermination.",
+      "sources": [
+        "S31"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "25 août 1972 : confirmé par S31."
+      },
+      "id": "KM-evenement-onu-decolonisation-1972",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Accords sur l'indépendance",
+      "date": "1973-06-15",
+      "date_affichee": "15 juin 1973",
+      "precision": "jour",
+      "description": "Le 15 juin 1973, la France et les Comores signent des accords sur l'accession à l'indépendance, qui prévoient un référendum d'autodétermination.",
+      "sources": [
+        "S31"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "15 juin 1973 : confirmé par S31."
+      },
+      "id": "KM-evenement-accords-1973",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Référendum d'autodétermination",
+      "date": "1974-12-22",
+      "date_affichee": "22 décembre 1974",
+      "precision": "jour",
+      "description": "Le 22 décembre 1974, la France organise aux Comores une consultation référendaire d'autodétermination par laquelle les Comoriens revendiquent l'indépendance. La loi prévoit que la constitution soit adoptée île par île, ce qui permet de fait à Mayotte de rester française. Le référendum précède la proclamation d'indépendance de juillet 1975.",
+      "sources": [
+        "S19",
+        "S31"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Date confirmée (S19, S31). Chiffres « plus de 90 % » et « 65 % » à Mayotte retirés : absents des sources citées ; résultats par île à documenter."
+      },
+      "id": "KM-evenement-referendum-1974",
+      "statut": "en_revue",
+      "regions": [
+        "archipel",
+        "Mayotte"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Résultat différencié selon les îles, au cœur du différend sur Mayotte."
+    },
+    {
+      "titre": "Proclamation de l'indépendance",
+      "date": "1975-07-06",
+      "date_affichee": "6 juillet 1975",
+      "precision": "jour",
+      "description": "Le 6 juillet 1975, Ahmed Abdallah proclame unilatéralement l'indépendance des Comores, à l'exception de Mayotte que les dirigeants du nouvel État revendiqueront ensuite. La fête nationale commémore cette date.",
+      "sources": [
+        "S19",
+        "S33"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "6 juillet 1975 : confirmé par S19 et S33."
+      },
+      "id": "KM-evenement-independance-1975",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ],
+      "acteurs": [
+        "Ahmed Abdallah"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Lien avec le différend sur Mayotte."
+    },
+    {
+      "titre": "Renversement d'Ahmed Abdallah",
+      "date": "1975-08-03",
+      "date_affichee": "3 août 1975",
+      "precision": "jour",
+      "description": "Quatre semaines après la proclamation de l'indépendance, Ahmed Abdallah est renversé par une coalition associant Ali Soilih et le prince Saïd Mohamed Jaffar. Le pays entre dans une période d'instabilité marquée par plusieurs coups de force.",
+      "sources": [
+        "S19",
+        "S41"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "3 août 1975, quatre semaines après : confirmé par S19."
+      },
+      "id": "KM-evenement-coup-1975",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Coups d'État et ingérences étrangères : présentation neutre."
+    },
+    {
+      "titre": "Admission des Comores à l'ONU",
+      "date": "1975-01-01",
+      "date_affichee": "1975",
+      "precision": "annee",
+      "description": "Les Comores sont admises à l'Organisation des Nations unies en 1975, d'après l'encadré de Wikipédia sur le pays.",
+      "sources": [
+        "S33"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année seulement ; la date exacte de l'admission n'a pas été relue dans une source de l'ONU."
+      },
+      "id": "KM-evenement-onu-admission-1975",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Ali Soilih chef de l'État",
+      "date": "1976-01-03",
+      "date_affichee": "3 janvier 1976",
+      "precision": "jour",
+      "description": "Le 3 janvier 1976, Ali Soilih devient chef de l'État. Il mène une politique de modernisation inspirée de la Révolution culturelle chinoise, avec des comités villageois, des milices de jeunes, l'alphabétisation en comorien et l'émancipation des femmes.",
+      "sources": [
+        "S41"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique ; lecture de ce régime débattue."
+      },
+      "id": "KM-evenement-soilih-1976",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ],
+      "acteurs": [
+        "Ali Soilih"
+      ]
+    },
+    {
+      "titre": "Référendum à Mayotte",
+      "date": "1976-02-08",
+      "date_affichee": "8 février 1976",
+      "precision": "jour",
+      "description": "Le 8 février 1976, un référendum organisé par la France à Mayotte aboutit à un vote massif pour le maintien dans la République française, d'après Wikipédia. L'Assemblée générale de l'ONU le condamnera en octobre 1976.",
+      "sources": [
+        "S31",
+        "S20"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "8 février 1976 : confirmé par S31."
+      },
+      "id": "KM-evenement-mayotte-referendum-1976",
+      "statut": "en_revue",
+      "regions": [
+        "Mayotte"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Territoire dont le statut est contesté."
+    },
+    {
+      "titre": "Résolution 31/4 de l'Assemblée générale de l'ONU sur Mayotte",
+      "date": "1976-10-21",
+      "date_affichee": "21 octobre 1976",
+      "precision": "jour",
+      "description": "Le 21 octobre 1976, l'Assemblée générale des Nations unies adopte la résolution 31/4 par 102 voix contre 1 (France) et 28 abstentions. Elle condamne les référendums de février et avril 1976, affirme que Mayotte appartient à l'État comorien et demande à la France de se retirer. La France a voté contre ; les consultations organisées à Mayotte ont, de leur côté, donné une majorité pour le maintien dans la République française (Wikipédia).",
+      "sources": [
+        "S20",
+        "S31"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Résolution 31/4 : 102 pour, 1 contre, 28 abstentions ; adoptée le 21 octobre 1976 : confirmé par S20."
+      },
+      "id": "KM-evenement-onu-31-4",
+      "statut": "en_revue",
+      "regions": [
+        "Mayotte"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Territoire dont le statut est contesté : positions des deux parties à citer avec leurs sources avant publication."
+    },
+    {
+      "titre": "Coup de Bob Denard et retour d'Ahmed Abdallah",
+      "date": "1978-05-13",
+      "date_affichee": "13 mai 1978",
+      "precision": "jour",
+      "description": "Le 13 mai 1978, le mercenaire Bob Denard dépose Ali Soilih et replace Ahmed Abdallah à la présidence. Denard commande ensuite la garde présidentielle, jusqu'à la fin des années 1980.",
+      "sources": [
+        "S19"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "13 mai 1978 : confirmé par S19."
+      },
+      "id": "KM-evenement-denard-1978",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ],
+      "acteurs": [
+        "Bob Denard",
+        "Ahmed Abdallah",
+        "Ali Soilih"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Coups d'État et mercenariat : présentation neutre."
+    },
+    {
+      "titre": "Assassinat d'Ahmed Abdallah",
+      "date": "1989-11-01",
+      "date_affichee": "novembre 1989",
+      "precision": "mois",
+      "description": "Le président Ahmed Abdallah est assassiné fin novembre 1989 sous les yeux de Bob Denard, qui est soupçonné de complicité selon Herodote.net. Le pays organise ensuite l'année suivante une élection jugée régulière.",
+      "sources": [
+        "S19"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date exacte non établie entre 26 novembre (Wikipédia, Wikidata) et 27 novembre (Herodote.net)."
+      },
+      "id": "KM-evenement-abdallah-1989",
+      "statut": "en_revue",
+      "regions": [
+        "Moroni"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Assassinat politique : faits à sourcer précisément."
+    },
+    {
+      "titre": "Instauration du « visa Balladur »",
+      "date": "1995-01-18",
+      "date_affichee": "18 janvier 1995",
+      "precision": "jour",
+      "description": "Le 18 janvier 1995, la France instaure un visa territorialisé pour les Comoriens souhaitant se rendre à Mayotte. Herodote.net rapporte que cette frontière administrative a poussé des milliers de personnes à tenter la traversée clandestine ; le chiffre de 7 000 à 10 000 morts est attribué à un rapport du Sénat de 2012.",
+      "sources": [
+        "S19"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "18 janvier 1995 ; 7 000 à 10 000 morts selon rapport du Sénat 2012 : confirmé par S19."
+      },
+      "id": "KM-evenement-visa-balladur-1995",
+      "statut": "en_revue",
+      "regions": [
+        "Mayotte",
+        "Ndzuwani"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Migrations et décès : sujet sensible, chiffres à sourcer."
+    },
+    {
+      "titre": "Coup de Denard contre Djohar et opération Azalée",
+      "date": "1995-09-27",
+      "date_affichee": "27 septembre 1995",
+      "precision": "jour",
+      "description": "Le 27 septembre 1995, Bob Denard revient aux Comores avec une trentaine d'hommes et renverse le président Djohar. La France envoie alors environ 600 militaires (opération Azalée) pour déloger les mercenaires.",
+      "sources": [
+        "S19"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "27 septembre 1995 ; six cents militaires : confirmé par S19."
+      },
+      "id": "KM-evenement-denard-1995",
+      "statut": "en_revue",
+      "regions": [
+        "Moroni"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Coup d'État ; présentation neutre."
+    },
+    {
+      "titre": "Coup d'État du colonel Azali Assoumani",
+      "date": "1999-04-30",
+      "date_affichee": "30 avril 1999",
+      "precision": "jour",
+      "description": "Le 30 avril 1999, le colonel Azali Assoumani prend le pouvoir par un coup d'État. Il promet une présidence tournante entre les trois îles et est réélu en 2016 et 2019 dans des conditions contestées selon Herodote.net.",
+      "sources": [
+        "S19"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "30 avril 1999 : confirmé par S19."
+      },
+      "id": "KM-evenement-azali-1999",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ],
+      "acteurs": [
+        "Azali Assoumani"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Politique contemporaine ; présentation neutre."
+    },
+    {
+      "titre": "Ratification de la Convention du patrimoine mondial",
+      "date": "2000-09-27",
+      "date_affichee": "27 septembre 2000",
+      "precision": "jour",
+      "description": "Les Comores ratifient la Convention du patrimoine mondial le 27 septembre 2000.",
+      "sources": [
+        "S8"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "27 septembre 2000 : confirmé par S8."
+      },
+      "id": "KM-evenement-wh-ratification-2000",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Constitution de l'Union des Comores",
+      "date": "2001-12-23",
+      "date_affichee": "23 décembre 2001",
+      "precision": "jour",
+      "description": "La Constitution du 23 décembre 2001 organise le pays en une république fédérale à régime présidentiel de trois îles. Le shikomori y est reconnu aux côtés du français et de l'arabe, selon l'Université Laval.",
+      "sources": [
+        "S16",
+        "S38"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date citée dans la page de l'Université Laval (« Constitution du 23 décembre 2001 »)."
+      },
+      "id": "KM-evenement-constitution-2001",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Création du Parc marin de Mohéli",
+      "date": "2001-01-01",
+      "date_affichee": "2001",
+      "precision": "annee",
+      "description": "Le Parc marin de Mohéli est créé en 2001, avec une gestion associant habitants, pêcheurs et autorités locales.",
+      "sources": [
+        "S10"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année du dossier de l'État partie."
+      },
+      "id": "KM-evenement-parc-marin-2001",
+      "statut": "en_revue",
+      "regions": [
+        "Mwali"
+      ]
+    },
+    {
+      "titre": "Ratification de la Convention de 2003 sur le patrimoine immatériel",
+      "date": "2013-11-20",
+      "date_affichee": "20 novembre 2013",
+      "precision": "jour",
+      "description": "Les Comores ratifient la Convention pour la sauvegarde du patrimoine culturel immatériel le 20 novembre 2013.",
+      "sources": [
+        "S7"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "20 novembre 2013 : confirmé par S7."
+      },
+      "id": "KM-evenement-ich-ratification-2013",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Inscription de la zaffa sur la Liste représentative",
+      "date": "2025-01-01",
+      "date_affichee": "2025",
+      "precision": "annee",
+      "description": "En 2025, la zaffa dans le mariage traditionnel, élément partagé entre sept États dont les Comores, est inscrite sur la Liste représentative du patrimoine culturel immatériel de l'humanité.",
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2025 : confirmée par S6 et S7."
+      },
+      "id": "KM-evenement-zaffa-2025",
+      "statut": "en_revue",
+      "regions": [
+        "archipel"
+      ]
+    },
+    {
+      "titre": "Inscription des médinas au patrimoine mondial",
+      "date": "2026-07-25",
+      "date_affichee": "25 juillet 2026",
+      "precision": "jour",
+      "description": "Le 25 juillet 2026, le Comité du patrimoine mondial inscrit les médinas des sultanats historiques des Comores, premier bien comorien sur la liste. Le certificat a été remis au président lors d'une cérémonie à Ikoni le 29 août 2026.",
+      "sources": [
+        "S4",
+        "S5"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "25 juillet 2026 et cérémonie du 29 août à Ikoni : confirmés par S5 (RFI) ; décision 48 COM 8B.13 (S4)."
+      },
+      "id": "KM-evenement-medinas-2026",
+      "statut": "en_revue",
+      "regions": [
+        "Ngazidja",
+        "Ndzuwani"
+      ]
+    }
+  ],
+  "oeuvres": [
+    {
+      "titre": "La République des Imberbes",
+      "type": "livre",
+      "description": "Premier roman de Mohamed Toihiri, publié en 1985, c'est une critique romancée de la période et du régime d'Ali Soilih. Il a obtenu le prix des Mascareignes et des Comores et est présenté comme le premier roman comorien d'expression française. Il est paru chez L'Harmattan dans la collection Encres noires.",
+      "institution": "Éditions L'Harmattan",
+      "url_notice": "https://ile-en-ile.org/toihiri/",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S55",
+        "S54",
+        "S41"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1985, L'Harmattan : confirmé par S54."
+      },
+      "id": "KM-oeuvre-republique-des-imberbes",
+      "statut": "en_revue",
+      "createur": "Mohamed Toihiri",
+      "periode": "1985"
+    },
+    {
+      "titre": "Le Kafir du Karthala",
+      "type": "livre",
+      "description": "Deuxième roman de Mohamed Toihiri, publié par L'Harmattan en 1992 (255 pages). Il est cité dans les notices consacrées à l'auteur ; aucune description du contenu n'a été relue.",
+      "institution": "Éditions L'Harmattan",
+      "url_notice": "https://ile-en-ile.org/toihiri/",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S55",
+        "S54"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1992, L'Harmattan, 255 p. : confirmé par S54."
+      },
+      "id": "KM-oeuvre-kafir-du-karthala",
+      "statut": "en_revue",
+      "createur": "Mohamed Toihiri",
+      "periode": "1992"
+    },
+    {
+      "titre": "Âmes suspendues",
+      "type": "livre",
+      "description": "Recueil de nouvelles de Touhfat Mouhtare publié en 2011 aux éditions Coelacanthe. Il traite, selon Wikipédia, de la transmission et de la condition des femmes aux Comores.",
+      "institution": "Éditions Coelacanthe",
+      "url_notice": "https://fr.wikipedia.org/wiki/Touhfat_Mouhtare",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Recueil de nouvelles, 2011, éditions Coelacanthe : confirmé par S44."
+      },
+      "id": "KM-oeuvre-ames-suspendues",
+      "statut": "en_revue",
+      "createur": "Touhfat Mouhtare",
+      "periode": "2011"
+    },
+    {
+      "titre": "Vert cru",
+      "type": "livre",
+      "description": "Premier roman de Touhfat Mouhtare, publié en 2018 par KomEdit. Il aborde la transmission douloureuse de la mémoire, le conflit des générations et la volonté de sortir du silence, d'après Wikipédia.",
+      "institution": "KomEdit",
+      "url_notice": "https://fr.wikipedia.org/wiki/Touhfat_Mouhtare",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S44"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Roman, KomEdit, 2018 : confirmé par S44."
+      },
+      "id": "KM-oeuvre-vert-cru",
+      "statut": "en_revue",
+      "createur": "Touhfat Mouhtare",
+      "periode": "2018"
+    },
+    {
+      "titre": "Ylang Ylang Résidence",
+      "type": "film",
+      "description": "Court métrage de fiction réalisé par Hachimiya Ahamada en 2008, tourné aux Comores. Il a été présenté à la Semaine de la critique du Festival de Cannes 2008 et dans plusieurs autres festivals internationaux.",
+      "institution": "Production du film (festival IFFR : fiche de la réalisatrice)",
+      "url_notice": "https://iffr.com/en/person/hachimiya-ahamada",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S58"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Court métrage 2008 : confirmé par IFFR (S58)."
+      },
+      "id": "KM-oeuvre-ylang-ylang-residence",
+      "statut": "en_revue",
+      "createur": "Hachimiya Ahamada",
+      "periode": "2008"
+    },
+    {
+      "titre": "Zanatany, l'empreinte des linceuls esseulés",
+      "type": "film",
+      "description": "Court métrage de 27 minutes réalisé par Hachimiya Ahamada en 2024. Il est présenté comme son second court métrage ; le sujet n'est pas détaillé sur la fiche relue.",
+      "institution": "Production du film (festival IFFR : fiche du film)",
+      "url_notice": "https://iffr.com/en/person/hachimiya-ahamada",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S58"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Court métrage 2024 : confirmé par IFFR (S58)."
+      },
+      "id": "KM-oeuvre-zanatany",
+      "statut": "en_revue",
+      "createur": "Hachimiya Ahamada",
+      "periode": "2024"
+    },
+    {
+      "titre": "Kweli (album de Nawal)",
+      "type": "musique",
+      "description": "Premier album de la chanteuse Nawal, sorti en 2001 chez Mélodie (réf. 79629-2) selon la discographie de Musiques d'Afrique. Il a été suivi d'Aman (2007) puis de Caresse de l'âme (2011, Jade Music/Universal).",
+      "institution": "Label Mélodie",
+      "url_notice": "https://www.musiques-afrique.net/restofafrica/art-nawal.html",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S56"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Album 2001, label Mélodie : confirmé par S56."
+      },
+      "id": "KM-oeuvre-kweli",
+      "statut": "en_revue",
+      "createur": "Nawal",
+      "periode": "2001"
+    },
+    {
+      "titre": "Wassi Wassi (album de Maalesh)",
+      "type": "musique",
+      "description": "Premier album de Maalesh, enregistré à Djibouti en 1998 (coproduction AFC / CCFAR) puis distribué sous le label Mélodie ; le CD est sorti dans l'océan Indien et en France en avril 2001, d'après Wikipédia.",
+      "institution": "Label Mélodie",
+      "url_notice": "https://fr.wikipedia.org/wiki/Maalesh",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S46"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Enregistré en 1998, distribué sous label Mélodie, CD sorti en avril 2001 : confirmé par S46."
+      },
+      "id": "KM-oeuvre-wassi-wassi",
+      "statut": "en_revue",
+      "createur": "Maalesh",
+      "periode": "1998 ; sortie 2001"
+    },
+    {
+      "titre": "La Fanfare des fous",
+      "type": "livre",
+      "description": "La Fanfare des fous est d'abord un spectacle de la compagnie BillKiss I O Mcezo, dirigée par Soeuf Elbadawi, créé en 2009 et présenté comme un spectacle sur la dépossession. Un livre du même titre a paru en 2022 chez Komedit. Les sources lues n'en donnent pas le texte.",
+      "institution": "Komedit",
+      "url_notice": "https://fr.wikipedia.org/wiki/Soeuf_Elbadawi",
+      "droits": "Notice descriptive ; œuvre non reproduite ici.",
+      "sources": [
+        "S47"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "S47 : le spectacle date de 2009, mais l'ouvrage (type livre) est de 2022 chez Komedit (et non la compagnie en 2009) ; institution corrigée."
+      },
+      "id": "KM-oeuvre-fanfare-des-fous",
+      "statut": "en_revue",
+      "createur": "Soeuf Elbadawi",
+      "periode": "2022 (livre) ; spectacle créé en 2009"
+    }
+  ],
+  "proverbes": [
+    {
+      "langue": "comorien (variété non précisée)",
+      "traduction": "Qui mange seul meurt seul.",
+      "sens": "Invite à respecter la cohésion du groupe ; le compte rendu range ce proverbe parmi ceux qui rappellent la solidarité. (sens proposé par MonBaobab, à confirmer par un locuteur.)",
+      "publication": "Mohamed Bachirou, Du côté des proverbes comoriens, Levallois-Perret, Éditions de la Lune, 2006, 196 p., cité (en traduction française) dans Vincent Hecquet, compte rendu, Cahiers d'études africaines, 192, 2008, p. 865-866.",
+      "note": "Texte original en comorien non reproduit dans le compte rendu ; la citation française est celle de Vincent Hecquet. ",
+      "sources": [
+        "S18"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Citation et référence (Bachirou, Du côté des proverbes comoriens, Éditions de la Lune, 2006, 196 p. ; Hecquet, CEA 192, 2008, p. 865-866) confirmées dans S18."
+      },
+      "id": "KM-proverbe-qui-mange-seul",
+      "statut": "en_revue"
+    },
+    {
+      "langue": "comorien (variété non précisée)",
+      "traduction": "Le chemin se trouve dans la vague.",
+      "sens": "Valorise le risque et l'effort, image inspirée du travail des pêcheurs d'après Hecquet. (sens proposé par MonBaobab, à confirmer par un locuteur.)",
+      "publication": "Mohamed Bachirou, Du côté des proverbes comoriens, Levallois-Perret, Éditions de la Lune, 2006, 196 p., cité (en traduction française) dans Vincent Hecquet, compte rendu, Cahiers d'études africaines, 192, 2008, p. 865-866.",
+      "note": "Texte original en comorien non reproduit dans le compte rendu ; la citation française est celle de Vincent Hecquet. ",
+      "sources": [
+        "S18"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Citation et référence (Bachirou, Du côté des proverbes comoriens, Éditions de la Lune, 2006, 196 p. ; Hecquet, CEA 192, 2008, p. 865-866) confirmées dans S18."
+      },
+      "id": "KM-proverbe-chemin-vague",
+      "statut": "en_revue"
+    },
+    {
+      "langue": "comorien (variété non précisée)",
+      "traduction": "Si les paroles tombent, elles ne se glanent pas.",
+      "sens": "Rappelle que la parole est nécessaire mais ne peut être reprise une fois dite. (sens proposé par MonBaobab, à confirmer par un locuteur.)",
+      "publication": "Mohamed Bachirou, Du côté des proverbes comoriens, Levallois-Perret, Éditions de la Lune, 2006, 196 p., cité (en traduction française) dans Vincent Hecquet, compte rendu, Cahiers d'études africaines, 192, 2008, p. 865-866.",
+      "note": "Texte original en comorien non reproduit dans le compte rendu ; la citation française est celle de Vincent Hecquet. ",
+      "sources": [
+        "S18"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Citation et référence (Bachirou, Du côté des proverbes comoriens, Éditions de la Lune, 2006, 196 p. ; Hecquet, CEA 192, 2008, p. 865-866) confirmées dans S18."
+      },
+      "id": "KM-proverbe-paroles-tombent",
+      "statut": "en_revue"
+    },
+    {
+      "langue": "comorien (variété non précisée)",
+      "traduction": "Le fossé que la langue a creusé, la main n'arrive jamais à le combler.",
+      "sens": "Souligne les dangers de la parole ; les mots blessants ne se réparent pas par des gestes. (sens proposé par MonBaobab, à confirmer par un locuteur.)",
+      "publication": "Mohamed Bachirou, Du côté des proverbes comoriens, Levallois-Perret, Éditions de la Lune, 2006, 196 p., cité (en traduction française) dans Vincent Hecquet, compte rendu, Cahiers d'études africaines, 192, 2008, p. 865-866.",
+      "note": "Texte original en comorien non reproduit dans le compte rendu ; la citation française est celle de Vincent Hecquet. ",
+      "sources": [
+        "S18"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Citation et référence (Bachirou, Du côté des proverbes comoriens, Éditions de la Lune, 2006, 196 p. ; Hecquet, CEA 192, 2008, p. 865-866) confirmées dans S18."
+      },
+      "id": "KM-proverbe-fosse-langue",
+      "statut": "en_revue"
+    },
+    {
+      "langue": "comorien (variété non précisée)",
+      "traduction": "Pleure le présent et attend le futur.",
+      "sens": "Invite à accepter son sort présent en gardant espoir ; le compte rendu cite ce proverbe parmi ceux sur l'acceptation du destin. (sens proposé par MonBaobab, à confirmer par un locuteur.)",
+      "publication": "Mohamed Bachirou, Du côté des proverbes comoriens, Levallois-Perret, Éditions de la Lune, 2006, 196 p., cité (en traduction française) dans Vincent Hecquet, compte rendu, Cahiers d'études africaines, 192, 2008, p. 865-866.",
+      "note": "Texte original en comorien non reproduit dans le compte rendu ; la citation française est celle de Vincent Hecquet. ",
+      "sources": [
+        "S18"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Citation de Hecquet (S18) : « Pleure le présent et attend le futur » ; accord verbal rétabli comme dans la source. Référence du recueil (Bachirou, Éditions de la Lune, 2006, 196 p.) confirmée."
+      },
+      "id": "KM-proverbe-pleure-present",
+      "statut": "en_revue"
+    },
+    {
+      "langue": "comorien (variété non précisée)",
+      "traduction": "Tes parents, c'est de la colle.",
+      "sens": "Parmi les proverbes sur la cohésion du groupe ; l'image évoque ce qui lie une personne à sa famille. (sens proposé par MonBaobab, à confirmer par un locuteur.)",
+      "publication": "Mohamed Bachirou, Du côté des proverbes comoriens, Levallois-Perret, Éditions de la Lune, 2006, 196 p., cité (en traduction française) dans Vincent Hecquet, compte rendu, Cahiers d'études africaines, 192, 2008, p. 865-866.",
+      "note": "Texte original en comorien non reproduit dans le compte rendu ; la citation française est celle de Vincent Hecquet. ",
+      "sources": [
+        "S18"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Citation et référence (Bachirou, Du côté des proverbes comoriens, Éditions de la Lune, 2006, 196 p. ; Hecquet, CEA 192, 2008, p. 865-866) confirmées dans S18."
+      },
+      "id": "KM-proverbe-parents-colle",
+      "statut": "en_revue"
+    },
+    {
+      "langue": "comorien (variété non précisée)",
+      "traduction": "Ceux qui te punissent sont ceux qui t'aiment.",
+      "sens": "Parmi les proverbes qui appellent à se plier au groupe et à ses règles. (sens proposé par MonBaobab, à confirmer par un locuteur.)",
+      "publication": "Mohamed Bachirou, Du côté des proverbes comoriens, Levallois-Perret, Éditions de la Lune, 2006, 196 p., cité (en traduction française) dans Vincent Hecquet, compte rendu, Cahiers d'études africaines, 192, 2008, p. 865-866.",
+      "note": "Texte original en comorien non reproduit dans le compte rendu ; la citation française est celle de Vincent Hecquet. ",
+      "sources": [
+        "S18"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Citation et référence (Bachirou, Du côté des proverbes comoriens, Éditions de la Lune, 2006, 196 p. ; Hecquet, CEA 192, 2008, p. 865-866) confirmées dans S18."
+      },
+      "id": "KM-proverbe-ceux-qui-punissent",
+      "statut": "en_revue"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Banque mondiale, Population totale (SP.POP.TOTL), Comores",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/KM/indicator/SP.POP.TOTL?format=json&mrv=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2025
+    },
+    {
+      "id": "S2",
+      "titre": "Banque mondiale, Superficie (AG.SRF.TOTL.K2), Comores",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/KM/indicator/AG.SRF.TOTL.K2?format=json&mrv=2",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2024
+    },
+    {
+      "id": "S3",
+      "titre": "Les médinas des Sultanats historiques des Comores (bien n° 1768)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1768",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S4",
+      "titre": "Décision 48 COM 8B.13 : Les médinas des Sultanats historiques des Comores",
+      "institution": "UNESCO, Comité du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/decisions/9166/",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S5",
+      "titre": "Comores : six médinas classées au patrimoine mondial de l'Unesco, des cités toujours habitées (30 août 2026)",
+      "institution": "Radio France Internationale (via allAfrica)",
+      "url": "https://fr.allafrica.com/stories/202608310165.html",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2026,
+      "auteur": "Abdallah Mzembaba"
+    },
+    {
+      "id": "S6",
+      "titre": "The zaffa in the traditional wedding (élément n° 02283)",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/the-zaffa-in-the-traditional-wedding-02283",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2025
+    },
+    {
+      "id": "S7",
+      "titre": "Comores, page pays de la Convention pour la sauvegarde du patrimoine culturel immatériel",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/comoros-KM",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Comores, État partie à la Convention du patrimoine mondial (liste indicative, ratification)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/etatsparties/km",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S9",
+      "titre": "Liste indicative : Site royal et paysage historique de Nyumbadju - Chongoduda",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6972/",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S10",
+      "titre": "Liste indicative : Parc Marin de Mohéli (PMM)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6974/",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S11",
+      "titre": "Liste indicative : Parc national du Cœlacanthe",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6975/",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S12",
+      "titre": "Liste indicative : Site royal et politique de Mbaé Trambwé",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6980/",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S13",
+      "titre": "Liste indicative : Paysage culturel sacré du Lac Salé et de la Mosquée Chiouda de Bangoi Kouni",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6981/",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S14",
+      "titre": "Liste indicative : Paysage culturel des plantations à parfums des Iles de la Lune",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/5110/",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2007
+    },
+    {
+      "id": "S15",
+      "titre": "Liste indicative : Parc national du Karthala",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6979/",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S16",
+      "titre": "Union des Comores, L'aménagement linguistique dans le monde",
+      "institution": "Université Laval (CEFAN)",
+      "url": "https://www.axl.cefan.ulaval.ca/afrique/comores.htm",
+      "type": "universite",
+      "licence": "CC BY-NC-ND (site universitaire)",
+      "consulte_le": "2026-12-05",
+      "auteur": "Jacques Leclerc"
+    },
+    {
+      "id": "S17",
+      "titre": "La langue comorienne : unité et diversité, dans Plurilinguisme, politique linguistique et éducation",
+      "institution": "Presses universitaires de Rouen et du Havre (OpenEdition Books)",
+      "url": "https://books.openedition.org/purh/5186",
+      "type": "article_scientifique",
+      "licence": "OpenEdition Books (accès libre)",
+      "consulte_le": "2026-12-05",
+      "auteur": "Mohamed Ahmed-Chamanga"
+    },
+    {
+      "id": "S18",
+      "titre": "Compte rendu de Mohamed Bachirou, Du côté des proverbes comoriens, Cahiers d'études africaines, 192, p. 865-866",
+      "institution": "Cahiers d'études africaines (OpenEdition Journals)",
+      "url": "https://journals.openedition.org/etudesafricaines/13632",
+      "type": "article_scientifique",
+      "licence": "OpenEdition Journals (accès libre)",
+      "consulte_le": "2026-12-05",
+      "annee": 2008,
+      "auteur": "Vincent Hecquet"
+    },
+    {
+      "id": "S19",
+      "titre": "Mayotte et les Comores : l'Union des Comores, paradis des mercenaires et des coups tordus",
+      "institution": "Herodote.net",
+      "url": "https://www.herodote.net/Mayotte_et_les_Comores-synthese-3532.php",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2025,
+      "auteur": "André Larané"
+    },
+    {
+      "id": "S20",
+      "titre": "Résolution A/RES/31/4 de l'Assemblée générale de l'ONU, « Question de l'île comorienne de Mayotte » : fiche de vote",
+      "institution": "UN Project (données de vote de l'ONU)",
+      "url": "https://un-project.org/votes/resolution/A-RES-31-4/",
+      "type": "base_de_donnees",
+      "licence": "données publiques",
+      "consulte_le": "2026-12-05",
+      "annee": 1976
+    },
+    {
+      "id": "S21",
+      "titre": "Glottolog : comorien (shikomori) (como1260)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/como1260",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Glottolog : grand comorien (ngaz1238)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/ngaz1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Glottolog : anjouanais (ndzw1235)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/ndzw1235",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Glottolog : mohélien (mwal1237)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/mwal1237",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Glottolog : mahorais (shimaore) (maor1244)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/maor1244",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Glottolog : kibushi (bush1250)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/bush1250",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Glottolog : français (stan1290)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1290",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Glottolog : arabe standard (stan1318)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1318",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Glottolog : swahili (swah1253)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/swah1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Glottolog : gujarati (guja1252)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/guja1252",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Histoire de l'archipel des Comores (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Histoire_des_Comores",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Culture des Comores (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Culture_des_Comores",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Comores (pays) (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Comores_(pays)",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Karthala (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Karthala",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Twarab (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Twarab",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Kofia (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Kofia",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "Msindzano (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Msindzano",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Langues aux Comores (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Langues_aux_Comores",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Fatima Soudi bint Abderremane (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Fatima_Soudi_bint_Abderremane",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Salima Machamba (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Salima_Machamba",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Ali Soilih (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ali_Soilih",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Chamsia Sagaf (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Chamsia_Sagaf",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Zaïnaba Ahmed (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Za%C3%AFnaba_Ahmed",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Touhfat Mouhtare (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Touhfat_Mouhtare",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Sittou Raghadat Mohamed (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sittou_Raghadat_Mohamed",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Maalesh (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Maalesh",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Soeuf Elbadawi (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Soeuf_Elbadawi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Mohamed Ahmed-Chamanga (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mohamed_Ahmed-Chamanga",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Saïd Mohamed Jaffar (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sa%C3%AFd_Mohamed_Jaffar",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Saïd Mohamed Cheikh (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sa%C3%AFd_Mohamed_Cheikh",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Ahmed Abdallah (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ahmed_Abdallah",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Mohamed Taki Abdoulkarim (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mohamed_Taki_Abdoulkarim",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Saïd Mohamed Djohar (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Sa%C3%AFd_Mohamed_Djohar",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Mohamed Toihiri (Wikipédia en français)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mohamed_Toihiri",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Mohamed Toihiri, notice biographique (Île en île)",
+      "institution": "Île en île (Thomas C. Spear)",
+      "url": "https://ile-en-ile.org/toihiri/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Nawal (Comores), biographie et discographie",
+      "institution": "Musiques d'Afrique (Frank Bessem)",
+      "url": "https://www.musiques-afrique.net/restofafrica/art-nawal.html",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Feta Ahamada, fiche Olympedia",
+      "institution": "Olympedia",
+      "url": "https://www.olympedia.org/athletes/114750",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Hachimiya Ahamada (cinéaste)",
+      "institution": "International Film Festival Rotterdam",
+      "url": "https://iffr.com/en/person/hachimiya-ahamada",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Fatima Djoumbe (1836-1878), Biografias de Mulheres Africanas",
+      "institution": "Universidade Federal do Rio Grande do Sul",
+      "url": "https://www.ufrgs.br/africanas/fatima-djoumbe-1836-1878/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Wikidata Q65724639 (Les médinas des Sultanats historiques des Comores)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q65724639",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Wikidata Q970 (Comores)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q970",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Wikidata Q912157 (Fatima Soudi bint Abderremane)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q912157",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Wikidata Q933224 (Salima Machamba)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q933224",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Wikidata Q2955934 (Chamsia Sagaf)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2955934",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Wikidata Q3574983 (Zaïnaba Ahmed)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3574983",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Wikidata Q3025370 (Nawal)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3025370",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S67",
+      "titre": "Wikidata Q369779 (Feta Ahamada)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q369779",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "Wikidata Q58544579 (Hachimiya Ahamada)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q58544579",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Wikidata Q27924764 (Touhfat Mouhtare)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q27924764",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Wikidata Q3485519 (Sittou Raghadat Mohamed)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3485519",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "Wikidata Q2688080 (Saïd Mohamed Cheikh)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2688080",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Wikidata Q401076 (Ahmed Abdallah)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q401076",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Wikidata Q878868 (Ali Soilih)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q878868",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Wikidata Q3173401 (Saïd Mohamed Jaffar)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3173401",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S75",
+      "titre": "Wikidata Q888837 (Mohamed Taki Abdoulkarim)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q888837",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S76",
+      "titre": "Wikidata Q888465 (Saïd Mohamed Djohar)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q888465",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S77",
+      "titre": "Wikidata Q3318862 (Mohamed Toihiri)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3318862",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S78",
+      "titre": "Wikidata Q3488805 (Soeuf Elbadawi)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3488805",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S79",
+      "titre": "Wikidata Q3273674 (Maalesh)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3273674",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S80",
+      "titre": "Wikidata Q3318321 (Mohamed Ahmed-Chamanga)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3318321",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

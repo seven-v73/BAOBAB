@@ -1,0 +1,3770 @@
+{
+  "code": "UG",
+  "nom": "Ouganda",
+  "region": "est",
+  "wikidata": "Q1036",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République d'Ouganda",
+    "capitale": "Kampala",
+    "langues_officielles": [
+      "anglais",
+      "swahili"
+    ],
+    "langues_nationales": [],
+    "population": {
+      "valeur": 45905417,
+      "annee": 2024,
+      "source": "S1",
+      "note": "Total du recensement 2024 cité par Wikipédia ; le portail du recensement de l'UBOS affiche 45,9 millions (chiffre provisoire 45 935 046). La graine Wikidata donne 47 123 531 (2021, estimation)."
+    },
+    "superficie_km2": 241550,
+    "monnaie": "Shilling ougandais (UGX)",
+    "resume": "L'Ouganda est un pays enclavé d'Afrique de l'Est, dans la région des Grands Lacs, dont la capitale est Kampala et dont le sud borde une large part du lac Victoria. Le lac Kyoga sert de repère approximatif entre les langues bantoues du sud et les langues nilotiques du nord, et le pays compte aussi des langues soudaniques centrales et kuliak. Son nom vient du royaume du Buganda, l'un des grands royaumes précoloniaux avec le Bunyoro, le Tooro, l'Ankole ou le Busoga, dont plusieurs ont été rétablis en 1993 comme monarchies sans pouvoir politique. Placé sous protectorat britannique en 1894, le pays est devenu indépendant le 9 octobre 1962. Il compte trois biens du patrimoine mondial (les tombes royales de Kasubi, la forêt de Bwindi et les monts Rwenzori) et six éléments du patrimoine culturel immatériel reconnus par l'UNESCO, dont cinq sont inscrits sur la liste de sauvegarde urgente. Le recensement de 2024 a dénombré environ 45,9 millions d'habitants.",
+    "sources": [
+      "S1",
+      "S16",
+      "S12",
+      "S11",
+      "S13",
+      "S14",
+      "S15"
+    ],
+    "superficie_note": "241 550 km² selon Wikipédia ; la graine Wikidata indique 241 038 km²."
+  },
+  "langues": [
+    {
+      "id": "UG-langue-luganda",
+      "nom": "Luganda",
+      "nom_local": "Luganda",
+      "description": "Le luganda, langue des Baganda, est la langue la plus parlée en Ouganda, surtout à Kampala. Selon Glottolog, il joue un rôle de langue de communication élargie et de marqueur d'identité nationale, et il est utilisé dans la religion et la littérature. Il reste proche du lusoga, avec lequel l'intercompréhension est large.",
+      "famille": "Niger-Congo, Atlantic-Congo, Benue-Congo, bantou, bantou des Grands Lacs (Great Lakes Bantu), West Nyanza, North Nyanza",
+      "glottocode": "gand1255",
+      "statut_linguistique": [
+        "véhiculaire",
+        "régionale"
+      ],
+      "regions": [
+        "Buganda",
+        "Kampala"
+      ],
+      "langues_proches": [
+        "lusoga"
+      ],
+      "sources": [
+        "S19",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode gand1255 et rôle de langue de communication élargie confirmés sur Glottolog 5.4 ; famille bantoue des Grands Lacs cohérente."
+      }
+    },
+    {
+      "id": "UG-langue-runyoro",
+      "nom": "Runyoro (nyoro)",
+      "nom_local": "Runyoro",
+      "description": "Le runyoro est la langue du royaume du Bunyoro, au nord-ouest du lac Victoria. Il forme avec le rutooro un ensemble proche que Glottolog classe dans le groupe Nyoro-Tooro. Il fait partie du faisceau dit Runyakitara, rassemblé depuis les années 1990 sous le nom de l'ancien empire du Kitara.",
+      "famille": "Niger-Congo, Atlantic-Congo, Benue-Congo, bantou, bantou des Grands Lacs (Great Lakes Bantu), West Nyanza, Rutara",
+      "glottocode": "nyor1246",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Bunyoro",
+        "Hoima"
+      ],
+      "sources": [
+        "S20",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-rutooro",
+      "nom": "Rutooro (tooro)",
+      "nom_local": "Rutooro",
+      "description": "Le rutooro est parlé dans le royaume du Tooro, à l'ouest de l'Ouganda. Glottolog le range avec le runyoro dans le sous-groupe Nyoro-Tooro. La population du Tooro et celle des régions voisines emploient souvent des variétés intermédiaires entre rutooro et runyankore.",
+      "famille": "Niger-Congo, Atlantic-Congo, Benue-Congo, bantou, bantou des Grands Lacs (Great Lakes Bantu), West Nyanza, Rutara",
+      "glottocode": "toor1238",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Tooro"
+      ],
+      "sources": [
+        "S21",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-lusoga",
+      "nom": "Lusoga (soga)",
+      "nom_local": "Lusoga",
+      "description": "Le lusoga est la langue du Busoga, à l'est du Nil, et il est cité parmi les langues reconnues de l'Ouganda. Il est en grande partie intercompréhensible avec le luganda. Glottolog le rattache à la famille Soga-Kenyi.",
+      "famille": "Niger-Congo, Atlantic-Congo, Benue-Congo, bantou, bantou des Grands Lacs (Great Lakes Bantu), West Nyanza, North Nyanza, South Kyoga",
+      "glottocode": "soga1242",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Busoga"
+      ],
+      "sources": [
+        "S22",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-rukiga",
+      "nom": "Rukiga (chiga)",
+      "nom_local": "Rukiga",
+      "description": "Le rukiga est la langue des Bakiga, dans le sud-ouest de l'Ouganda. Il est très proche du runyankore, avec lequel il partage une orthographe fixée en 1952 (le runyoro et le rutooro en ont reçu une autre). Glottolog les range dans le groupe Nkore-Kiga.",
+      "famille": "Niger-Congo, Atlantic-Congo, Benue-Congo, bantou, bantou des Grands Lacs (Great Lakes Bantu), West Nyanza, Rutara",
+      "glottocode": "chig1238",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Kigezi"
+      ],
+      "sources": [
+        "S30",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-gwere",
+      "nom": "Lugwere (gwere)",
+      "nom_local": "Lugwere",
+      "description": "Le lugwere est parlé dans l'est de l'Ouganda par les Bagwere. Il appartient à la sous-branche Kyoga orientale de la famille bantoue du nord de Nyanza, selon Glottolog. La Wikipédia des langues de l'Ouganda le cite parmi les langues bantoues indigènes du pays.",
+      "famille": "Niger-Congo, Atlantic-Congo, Benue-Congo, bantou, bantou des Grands Lacs (Great Lakes Bantu), West Nyanza, North Nyanza, South Kyoga",
+      "glottocode": "gwer1238",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Est de l'Ouganda"
+      ],
+      "sources": [
+        "S33",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-samia",
+      "nom": "Lusamia (saamia)",
+      "nom_local": "Lusamia",
+      "description": "Le lusamia est une langue luyia occidentale. Glottolog le place dans l'ensemble des langues luyia. Les langues luyia sont citées parmi les langues bantoues indigènes de l'Ouganda.",
+      "famille": "Niger-Congo, Atlantic-Congo, Benue-Congo, bantou, bantou des Grands Lacs (Great Lakes Bantu), Greater Luyia, Luyia",
+      "glottocode": "saam1283",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Est de l'Ouganda"
+      ],
+      "sources": [
+        "S32",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-acholi",
+      "nom": "Acholi (lëblaŋo)",
+      "nom_local": "Acoli",
+      "description": "L'acholi est la langue des Acholi du nord de l'Ouganda. C'est une langue nilotique de l'ouest, du groupe luo méridional. Le poète Okot p'Bitek a écrit en acholi avant de traduire lui-même en anglais son poème Song of Lawino, publié en 1966.",
+      "famille": "Nilotique, nilotique occidental, luo, luo méridional",
+      "glottocode": "acol1236",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Gulu",
+        "Kitgum",
+        "Acholiland"
+      ],
+      "sources": [
+        "S23",
+        "S16",
+        "S68",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode acol1236 confirmé ; classification Nilotic > Western Nilotic > Lwoo > Southern Lwoo (Glottolog) ; Song of Lawino écrit d'abord en acholi (Wikipédia, encyclopedia.com)."
+      }
+    },
+    {
+      "id": "UG-langue-lango",
+      "nom": "Lango (Ouganda)",
+      "nom_local": "Leb Lango",
+      "description": "Le lango est parlé au centre-nord de l'Ouganda. Glottolog le classe dans le groupe luo méridional, avec le kumam. La cérémonie de nettoyage de l'enfant garçon des Lango est inscrite par l'UNESCO.",
+      "famille": "Nilotique, nilotique occidental, luo, luo méridional",
+      "glottocode": "lang1324",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Lango",
+        "Lira"
+      ],
+      "sources": [
+        "S24",
+        "S16",
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-alur",
+      "nom": "Alur",
+      "nom_local": "Alur",
+      "description": "L'alur est une langue luo parlée dans le nord-ouest de l'Ouganda. Glottolog le range dans le groupe Adhola-Alur-Luo. Il est proche de l'adhola, parlé à l'est.",
+      "famille": "Nilotique, nilotique occidental, luo, luo méridional",
+      "glottocode": "alur1250",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Nord-Ouest (Nebbi, Arua)"
+      ],
+      "sources": [
+        "S29",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-adhola",
+      "nom": "Adhola (dhopadhola)",
+      "nom_local": "Dhopadhola",
+      "description": "L'adhola est la langue des Jopadhola, à l'est de l'Ouganda. Elle appartient au groupe luo méridional, comme l'acholi et l'alur. Glottolog la rattache à la même branche que l'alur.",
+      "famille": "Nilotique, nilotique occidental, luo, luo méridional",
+      "glottocode": "adho1243",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Tororo"
+      ],
+      "sources": [
+        "S31",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-ateso",
+      "nom": "Ateso (teso)",
+      "nom_local": "Ateso",
+      "description": "L'ateso est la langue des Iteso, à l'est de l'Ouganda. Cité parmi les langues reconnues du pays, il fait partie des langues nilotiques orientales du groupe Teso-Turkana. Il est proche du karimojong, parlé plus au nord-est.",
+      "famille": "Nilotique, nilotique oriental, Teso-Lotuxo-Maa, Teso-Turkana",
+      "glottocode": "teso1249",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Teso",
+        "Soroti",
+        "Kumi"
+      ],
+      "sources": [
+        "S25",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-karimojong",
+      "nom": "Karimojong (ngakarimojong)",
+      "nom_local": "Ngakarimojong",
+      "description": "Le karimojong est la langue des Karimojong de la région de Karamoja, au nord-est de l'Ouganda. Glottolog le classe dans la branche turkanique des langues nilotiques orientales. La région où il est parlé vit largement de l'élevage bovin.",
+      "famille": "Nilotique, nilotique oriental, Teso-Lotuxo-Maa, Teso-Turkana, turkanique",
+      "glottocode": "kara1483",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Karamoja"
+      ],
+      "sources": [
+        "S26",
+        "S16",
+        "S65"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode kara1483 confirmé ; classification Eastern Nilotic > Teso-Lotuxo-Maa > Teso-Turkana > Turkanic (Glottolog)."
+      }
+    },
+    {
+      "id": "UG-langue-kupsabiny",
+      "nom": "Kupsabiny (sebei)",
+      "nom_local": "Kupsabiny",
+      "description": "Le kupsabiny est une langue kalenjin du sud-est de l'Ouganda, parlée près du mont Elgon et de la frontière kényane. Glottolog le place dans le sous-groupe Elgon-Mau des langues kalenjin. Il est cité par la Wikipédia des langues de l'Ouganda avec le pökoot.",
+      "famille": "Nilotique, nilotique méridional, kalenjin, Elgon-Mau",
+      "glottocode": "kups1238",
+      "statut_linguistique": [
+        "minoritaire",
+        "régionale"
+      ],
+      "regions": [
+        "Kapchorwa",
+        "mont Elgon"
+      ],
+      "sources": [
+        "S34",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode kups1238 confirmé ; classification Southern Nilotic > Kalenjin > Elgon-Mau Kalenjin (Glottolog)."
+      }
+    },
+    {
+      "id": "UG-langue-lugbara",
+      "nom": "Lugbara",
+      "nom_local": "Lugbara",
+      "description": "Le lugbara est parlé dans le nord-ouest de l'Ouganda. Il est cité parmi les langues reconnues du pays et fait partie des langues soudaniques centrales, comme l'aringa, le ma'di et le ndo. Glottolog le décrit comme non menacé et utilisé dans l'enseignement.",
+      "famille": "Soudanique central, Moru-Madi, Moru-Madi central",
+      "glottocode": "lugb1240",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Arua",
+        "Nord-Ouest"
+      ],
+      "sources": [
+        "S27",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode lugb1240 confirmé ; Central Sudanic > Moru-Madi > Lugbaric (Glottolog)."
+      }
+    },
+    {
+      "id": "UG-langue-madi",
+      "nom": "Ma'di",
+      "nom_local": "Ma'di",
+      "description": "Le ma'di est une langue soudanique centrale du nord de l'Ouganda, parlée par les Madi. La musique et la danse de la lyre en bol des Ma'di sont inscrites par l'UNESCO sur la liste de sauvegarde urgente.",
+      "famille": "Soudanique central, Moru-Madi, Moru-Madi méridional",
+      "glottocode": "madi1260",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "regions": [
+        "Adjumani",
+        "Moyo"
+      ],
+      "sources": [
+        "S28",
+        "S16",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode madi1260 confirmé ; Central Sudanic > Moru-Madi > Southern Moru-Madi (Glottolog)."
+      }
+    },
+    {
+      "id": "UG-langue-anglais",
+      "nom": "Anglais",
+      "nom_local": "English",
+      "description": "L'anglais est la langue officielle de l'Ouganda depuis l'indépendance, d'après Wikipédia. Il sert dans l'enseignement, les affaires et le droit. Il en existe une variété locale, l'anglais ougandais, influencée par les langues du pays.",
+      "famille": "Indo-européen, germanique",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "regions": [
+        "Tout le pays"
+      ],
+      "sources": [
+        "S37",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-swahili",
+      "nom": "Swahili (kiswahili)",
+      "nom_local": "Kiswahili",
+      "description": "Le swahili est devenu seconde langue officielle de l'Ouganda en 2005. Il s'est d'abord diffusé dans l'armée et la police au début du XXe siècle, puis à l'école. Un Conseil national du kiswahili a été créé par le gouvernement en 2019.",
+      "famille": "Niger-Congo, bantou, bantou côtier du nord-est, Sabaki-swahili",
+      "glottocode": "swah1254",
+      "statut_linguistique": [
+        "officielle",
+        "véhiculaire"
+      ],
+      "regions": [
+        "Tout le pays"
+      ],
+      "sources": [
+        "S36",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-langue-lsou",
+      "nom": "Langue des signes ougandaise",
+      "nom_local": "Ugandan Sign Language",
+      "description": "La langue des signes ougandaise est la langue des communautés sourdes du pays, citée par la Wikipédia des langues de l'Ouganda. Glottolog la classe parmi les langues des signes à part entière. Elle forme avec les langues parlées la diversité linguistique ougandaise.",
+      "famille": "Langue des signes",
+      "glottocode": "ugan1238",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "regions": [
+        "Tout le pays"
+      ],
+      "sources": [
+        "S35",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    }
+  ],
+  "peuples": [
+    {
+      "id": "UG-peuple-baganda",
+      "nom": "Baganda",
+      "description": "Les Baganda forment le groupe le plus nombreux de l'Ouganda et occupent la région centrale, l'ancienne province du Buganda, autour de Kampala. Leur langue est le luganda, et leur royaume, dirigé par un kabaka, a donné son nom au pays. Le savoir-faire du tissu d'écorce, inscrit par l'UNESCO, est un art ancien des Baganda, et l'ancien palais royal de Kasubi, devenu cimetière royal, est inscrit au patrimoine mondial.",
+      "langues": [
+        "luganda"
+      ],
+      "regions": [
+        "Buganda",
+        "Kampala"
+      ],
+      "pays_partages": [],
+      "organisation": "Royaume du Buganda (kabaka), rétabli en 1993 sans pouvoir politique",
+      "activites": [
+        "tissage et battage de l'écorce de mutuba",
+        "musique et danses royales"
+      ],
+      "sources": [
+        "S17",
+        "S10",
+        "S2",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-basoga",
+      "nom": "Basoga",
+      "description": "Les Basoga vivent au Busoga, à l'est du Nil, et parlent le lusoga. Leur musique royale de trompes en calebasse, le bigwala, est inscrite par l'UNESCO sur la liste de sauvegarde urgente. Elle accompagne les couronnements, les funérailles royales et d'autres rassemblements.",
+      "langues": [
+        "lusoga"
+      ],
+      "regions": [
+        "Busoga"
+      ],
+      "pays_partages": [],
+      "organisation": "Royaume du Busoga (kyabazinga)",
+      "activites": [
+        "musique et danse bigwala"
+      ],
+      "sources": [
+        "S9",
+        "S16",
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-banyoro",
+      "nom": "Banyoro",
+      "description": "Les Banyoro sont le peuple du royaume du Bunyoro, au nord-ouest du lac Victoria, dont la dynastie bito aurait été fondée vers 1500 selon la chronologie de la BBC. Le royaume a longtemps résisté à la colonisation britannique sous l'omukama Kabalega. Les Banyoro partagent avec leurs voisins le système de noms empaako, inscrit par l'UNESCO.",
+      "langues": [
+        "runyoro"
+      ],
+      "regions": [
+        "Bunyoro",
+        "Hoima"
+      ],
+      "pays_partages": [],
+      "organisation": "Royaume du Bunyoro-Kitara (omukama)",
+      "sources": [
+        "S13",
+        "S8",
+        "S76"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-batooro",
+      "nom": "Batooro",
+      "description": "Les Batooro vivent dans le royaume du Tooro, à l'ouest de l'Ouganda, et parlent le rutooro. Ils partagent le système de noms empaako avec les Banyoro et d'autres communautés voisines. Ils sont aussi cités par l'UNESCO parmi les détenteurs de la tradition orale koogere.",
+      "langues": [
+        "rutooro"
+      ],
+      "regions": [
+        "Tooro"
+      ],
+      "pays_partages": [],
+      "organisation": "Royaume du Tooro (omukama)",
+      "sources": [
+        "S8",
+        "S6",
+        "S72"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-basongora-banyabindi",
+      "nom": "Basongora et Banyabindi",
+      "description": "Les Basongora et les Banyabindi sont des communautés du district de Kasese, dans l'ouest de l'Ouganda. Avec les Batooro, ils conservent les récits de la tradition orale koogere, centrée sur une cheffe du Busongora réputée pour sa sagesse. L'UNESCO a inscrit cette tradition en 2015 sur la liste de sauvegarde urgente.",
+      "langues": [
+        "rutooro"
+      ],
+      "regions": [
+        "Kasese"
+      ],
+      "pays_partages": [],
+      "sources": [
+        "S6",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-acholi",
+      "nom": "Acholi",
+      "description": "Les Acholi vivent dans le nord de l'Ouganda et parlent l'acholi, langue nilotique du groupe luo. Leur tradition de chants et de danses a nourri l'œuvre du poète Okot p'Bitek, qui a aussi fondé le festival des arts de Gulu. Les Acholi et les Langi ont été particulièrement visés par les atrocités du régime d'Idi Amin, rappelle l'abbaye de Westminster.",
+      "langues": [
+        "acholi"
+      ],
+      "regions": [
+        "Acholiland",
+        "Gulu",
+        "Kitgum"
+      ],
+      "pays_partages": [],
+      "activites": [
+        "chants et danses bwola",
+        "poésie orale"
+      ],
+      "sources": [
+        "S68",
+        "S67",
+        "S23"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-langi",
+      "nom": "Langi (Lango)",
+      "description": "Les Langi, ou Lango, vivent dans le centre-nord de l'Ouganda. Leur cérémonie de nettoyage de l'enfant garçon, un rite de guérison et de réconciliation, est inscrite par l'UNESCO sur la liste de sauvegarde urgente. Leur langue, le lango, appartient au groupe luo.",
+      "langues": [
+        "lango"
+      ],
+      "regions": [
+        "Lango"
+      ],
+      "pays_partages": [],
+      "sources": [
+        "S7",
+        "S24"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-madi",
+      "nom": "Madi (Ma'di)",
+      "description": "Les Madi sont un peuple du nord de l'Ouganda, de langue soudanique centrale. Leur musique et leur danse de la lyre en bol sont jouées pour des mariages, des fêtes de récolte ou des deuils, et servent à transmettre l'histoire et les valeurs du groupe. L'UNESCO les a inscrites en 2016 sur la liste de sauvegarde urgente.",
+      "langues": [
+        "ma'di"
+      ],
+      "regions": [
+        "Adjumani",
+        "Moyo"
+      ],
+      "pays_partages": [],
+      "sources": [
+        "S5",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-bamasaaba",
+      "nom": "Bamasaaba (Bagisu)",
+      "description": "Les Bamasaaba, aussi appelés Bagisu, vivent sur les pentes du mont Elgon, dans l'est de l'Ouganda, autour de Mbale. Ils sont connus pour la cérémonie publique d'initiation imbalu, accompagnée de la danse kadodi. L'UNESCO mentionne un dossier de sauvegarde en cours sur les danses d'initiation associées à l'imbalu.",
+      "langues": [
+        "lumasaba"
+      ],
+      "regions": [
+        "Mbale",
+        "mont Elgon"
+      ],
+      "pays_partages": [],
+      "sensible": true,
+      "note_sensibilite": "Le rite d'initiation implique une circoncision publique : à présenter avec l'accord et l'éclairage de la communauté.",
+      "sources": [
+        "S59",
+        "S17",
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-banyankole",
+      "nom": "Banyankole",
+      "description": "Les Banyankole sont les habitants de l'ancien royaume d'Ankole (Nkore), dans le sud-ouest de l'Ouganda. Leur culture accorde une grande place au bétail, comme le montre la danse ekitaguriro, ou danse de la vache. Ils parlent le runyankore, proche du rukiga.",
+      "langues": [
+        "runyankore",
+        "rukiga"
+      ],
+      "regions": [
+        "Ankole",
+        "Mbarara"
+      ],
+      "pays_partages": [],
+      "sources": [
+        "S61",
+        "S16",
+        "S30"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-peuple-iteso-karimojong",
+      "nom": "Iteso et Karimojong",
+      "description": "Les Iteso et les Karimojong parlent des langues nilotiques orientales du groupe Teso-Turkana. Les Iteso sont installés dans l'est de l'Ouganda, les Karimojong dans la région de Karamoja, au nord-est, où l'élevage de bovins est la base de l'économie. Les deux groupes appartiennent à l'ensemble ateker.",
+      "langues": [
+        "ateso",
+        "karimojong"
+      ],
+      "regions": [
+        "Teso",
+        "Karamoja"
+      ],
+      "pays_partages": [],
+      "sources": [
+        "S17",
+        "S1",
+        "S65",
+        "S25",
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    }
+  ],
+  "sites": [
+    {
+      "id": "UG-site-kasubi",
+      "nom": "Tombes des rois du Buganda à Kasubi",
+      "type": "patrimoine_mondial",
+      "description": "Le site occupe environ 30 hectares sur une colline de Kampala. Son cœur est l'ancien palais des kabakas, bâti en 1882 puis transformé en cimetière royal en 1884, où quatre tombes royales se trouvent dans le bâtiment circulaire à dôme appelé Muzibu Azaala Mpanga. Fait de bois, de chaume, de roseaux et d'enduit, l'ensemble est un exemple majeur d'architecture en matériaux organiques. L'UNESCO souligne surtout sa valeur immatérielle de croyance, de spiritualité et d'identité.",
+      "wikidata": "Q309426",
+      "unesco_id": "1022",
+      "inscription": 2001,
+      "coordonnees": {
+        "lat": 0.329166666,
+        "lng": 32.553333333
+      },
+      "regions": [
+        "Kampala",
+        "Buganda"
+      ],
+      "periode": "depuis 1882",
+      "sensible": true,
+      "note_sensibilite": "Lieu de sépulture royale et site spirituel du Buganda : toute présentation doit être relue avec le royaume du Buganda. Les bâtiments principaux ont été presque détruits par un incendie en mars 2010.",
+      "sources": [
+        "S2",
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO whc 1022 : palais bâti en 1882, cimetière royal en 1884, quatre tombes dans le Muzibu Azaala Mpanga, près de 30 ha ; inscription 2001 ; QID Q309426 = Kasubi Tombs."
+      }
+    },
+    {
+      "id": "UG-site-bwindi",
+      "nom": "Forêt impénétrable de Bwindi",
+      "type": "patrimoine_mondial",
+      "description": "Le parc de Bwindi couvre 32 000 hectares dans le sud-ouest de l'Ouganda, à la jonction entre forêts de plaine et de montagne. Il est connu pour une biodiversité exceptionnelle, avec plus de 160 espèces d'arbres, plus de 100 espèces de fougères, de nombreux oiseaux et papillons. Il abrite de nombreuses espèces menacées, dont le gorille de montagne.",
+      "wikidata": "Q500397",
+      "unesco_id": "682",
+      "inscription": 1994,
+      "coordonnees": {
+        "lat": -1.05,
+        "lng": 29.71666667
+      },
+      "regions": [
+        "Sud-Ouest"
+      ],
+      "periode": "inscrit en 1994",
+      "sources": [
+        "S3",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO whc 682 : 32 000 ha, plus de 160 espèces d'arbres, plus de 100 de fougères ; inscription 1994 ; QID Q500397 = Bwindi."
+      }
+    },
+    {
+      "id": "UG-site-rwenzori",
+      "nom": "Monts Rwenzori",
+      "type": "patrimoine_mondial",
+      "description": "Le parc national couvre près de 100 000 hectares dans l'ouest de l'Ouganda et comprend l'essentiel de la chaîne des Rwenzori, dont le mont Margherita, à 5 109 m, est le troisième sommet d'Afrique. Glaciers, cascades et lacs y forment un paysage alpin, avec des bruyères géantes et une flore particulière. L'UNESCO rappelle aussi que ces montagnes sont les mythiques « Monts de la Lune » et qu'elles fournissent des ressources et un patrimoine culturel aux communautés locales.",
+      "wikidata": "Q838928",
+      "unesco_id": "684",
+      "inscription": 1994,
+      "coordonnees": {
+        "lat": 0.4,
+        "lng": 29.95
+      },
+      "regions": [
+        "Ouest"
+      ],
+      "periode": "inscrit en 1994",
+      "sources": [
+        "S4",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO whc 684 : près de 100 000 ha, mont Margherita 5 109 m, troisième sommet d'Afrique ; QID Q838928 = Rwenzori Mountains NP."
+      }
+    },
+    {
+      "id": "UG-site-bigo",
+      "nom": "Bigo bya Mugenyi",
+      "type": "liste_indicative",
+      "description": "Bigo est un grand ensemble de fossés et de talus en terre, dans le sud-ouest de l'Ouganda, sur la rive sud de la rivière Katonga. Il a été construit entre 1300 et 1500 environ, à l'âge du fer tardif. Il est inscrit sur la liste indicative de l'Ouganda auprès de l'UNESCO depuis 1997.",
+      "regions": [
+        "Sud-Ouest"
+      ],
+      "periode": "vers 1300-1500",
+      "sources": [
+        "S49",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Bigo bya Mugenyi : construit vers 1300-1500, rive sud de la Katonga, plus de 10 km ; UNESCO (État partie) liste Bigo en liste indicative en 1997."
+      }
+    },
+    {
+      "id": "UG-site-ntusi",
+      "nom": "Ntusi",
+      "type": "liste_indicative",
+      "description": "Ntusi est un site archéologique de l'âge du fer tardif, dans le sud-ouest de l'Ouganda, occupé du Xe au XVe siècle. Il est dominé par deux grands monticules et par des bassins creusés par l'homme. Les fouilles ont livré des meules, de la poterie, des os de bovins et des perles, signes d'élevage, de culture et d'échanges.",
+      "regions": [
+        "Sud-Ouest"
+      ],
+      "periode": "Xe-XVe siècle",
+      "sources": [
+        "S50",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Ntusi : Xe au XVe siècle ; liste indicative UNESCO 1997."
+      }
+    },
+    {
+      "id": "UG-site-nyero",
+      "nom": "Peintures rupestres de Nyero",
+      "type": "liste_indicative",
+      "description": "Les peintures de Nyero se trouvent dans le district de Kumi, à l'est de l'Ouganda, à environ 8 km à l'ouest de la ville de Kumi. Elles comptent parmi les plus importantes de l'art rupestre du pays, avec notamment des cercles blancs concentriques. L'UNESCO a inscrit sur la liste indicative un ensemble de sites d'art rupestre géométrique de chasseurs-cueilleurs de l'est de l'Ouganda.",
+      "coordonnees": {
+        "lat": 1.471528,
+        "lng": 33.846222
+      },
+      "regions": [
+        "Kumi",
+        "Teso"
+      ],
+      "periode": "avant 1250 de notre ère selon Wikipédia",
+      "sources": [
+        "S51",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Nyero : district de Kumi, 8 km à l'ouest de Kumi, cercles blancs concentriques, avant 1250 ; liste indicative UNESCO 1997 (sites d'art rupestre de l'est de l'Ouganda)."
+      }
+    },
+    {
+      "id": "UG-site-kibiro",
+      "nom": "Kibiro",
+      "type": "liste_indicative",
+      "description": "Kibiro est un village de pêcheurs sur la rive sud-est du lac Albert, dont les habitants vivent surtout de la production et du commerce du sel. Ils doivent échanger pour obtenir la plupart des produits agricoles. Le site figure sur la liste indicative du patrimoine mondial de l'Ouganda (inscription de 2025).",
+      "coordonnees": {
+        "lat": 1.67417,
+        "lng": 31.2525
+      },
+      "regions": [
+        "Hoima",
+        "lac Albert"
+      ],
+      "sources": [
+        "S52",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO (État partie) : « Kibiro Salt Producing Village » listé en 2025 ; la page Wikipédia Kibiro indique 1997 pour une inscription antérieure, la date UNESCO officielle (2025) est retenue."
+      }
+    },
+    {
+      "id": "UG-site-musee-ouganda",
+      "nom": "Musée de l'Ouganda (Kampala)",
+      "type": "musee",
+      "description": "Le Musée de l'Ouganda, fondé en 1908, est situé à Kitante Hill, au nord de Kampala. En juin 2024, le Museum of Archaeology and Anthropology de Cambridge y a rapporté 32 objets issus de communautés et royaumes ougandais, dans le cadre du projet « Repositioning the Uganda Museum ». Sept balongo, restes sacrés d'ancêtres royaux du Buganda, faisaient partie du voyage : le musée a soutenu leur transfert aux gardiens des tombes de Wamala.",
+      "coordonnees": {
+        "lat": 0.3359694,
+        "lng": 32.5825111
+      },
+      "regions": [
+        "Kampala"
+      ],
+      "periode": "depuis 1908",
+      "sensible": true,
+      "note_sensibilite": "Les balongo, restes sacrés d'ancêtres royaux du Buganda, ont été remis aux gardiens des tombes de Wamala : ne pas les présenter comme des objets de collection.",
+      "sources": [
+        "S53",
+        "S83"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-site-mparo",
+      "nom": "Tombes royales de Mparo",
+      "type": "lieu_de_memoire",
+      "description": "Les tombes de Mparo sont un site de sépulture royale du Bunyoro-Kitara, où repose notamment l'omukama Kabalega. Le site couvre environ six acres de terrain.",
+      "regions": [
+        "Bunyoro",
+        "Hoima"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Lieu de sépulture royale : à relire avec le royaume du Bunyoro-Kitara.",
+      "sources": [
+        "S54",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Mparo Tombs : sépulture royale du Bunyoro-Kitara, six acres ; Kabalega enterré à Mparo (Wikipédia Kabalega)."
+      }
+    },
+    {
+      "id": "UG-site-lubiri",
+      "nom": "Lubiri (palais du Kabaka, colline de Mengo)",
+      "type": "monument",
+      "description": "Le Lubiri, aussi appelé palais de Mengo ou Twekobe, est le complexe royal officiel du kabaka du Buganda, sur la colline de Mengo à Kampala, face au siège administratif du royaume, le Bulange. Le palais d'origine a été détruit par l'armée ougandaise en mai 1966, lors de la bataille de Mengo Hill, au moment de l'affrontement entre Mutesa II et Milton Obote. Il a été rénové en 1999.",
+      "regions": [
+        "Kampala",
+        "Mengo"
+      ],
+      "periode": "détruit en 1966, rénové en 1999",
+      "sources": [
+        "S55",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Lubiri : palais d'origine détruit en mai 1966 (bataille de Mengo Hill), rénové en 1999."
+      }
+    },
+    {
+      "id": "UG-site-namugongo",
+      "nom": "Sanctuaire des martyrs de l'Ouganda (Namugongo)",
+      "type": "lieu_de_memoire",
+      "description": "Namugongo est un lieu de mémoire des martyrs de l'Ouganda, des chrétiens catholiques et anglicans du Buganda exécutés entre 1885 et 1887 sur ordre du kabaka Mwanga II. La fête des martyrs est célébrée le 3 juin. Une basilique y est dédiée aux martyrs.",
+      "regions": [
+        "Kampala"
+      ],
+      "periode": "martyres de 1885-1887",
+      "sensible": true,
+      "note_sensibilite": "Mémoire religieuse de violences et de persécutions : récit à équilibrer entre les perspectives chrétiennes, royales et historiques.",
+      "sources": [
+        "S56",
+        "S84"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-site-uncc",
+      "nom": "Centre culturel national de l'Ouganda (Théâtre national, Kampala)",
+      "type": "musee",
+      "description": "Le Centre culturel national de l'Ouganda, à Kampala, a été formé en 1991 et abrite le Théâtre national. Le poète Okot p'Bitek en a dirigé le Théâtre national et centre culturel à partir de 1966, selon Encyclopedia.com.",
+      "coordonnees": {
+        "lat": 0.31583,
+        "lng": 32.58917
+      },
+      "regions": [
+        "Kampala"
+      ],
+      "periode": "depuis 1991",
+      "sources": [
+        "S57",
+        "S68"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    }
+  ],
+  "traditions": [
+    {
+      "id": "UG-tradition-madi-lyre",
+      "nom": "Musique et danse de la lyre en bol des Ma'di",
+      "categorie": "musique",
+      "description": "Cette pratique des Madi accompagne mariages, fêtes de récolte, éducation des enfants, règlement de conflits ou deuils. La fabrication de la lyre s'entoure de rites : repas de bénédiction, prières aux ancêtres, dénomination de l'instrument. La transmission est menacée, car la pratique paraît démodée aux jeunes et les matériaux (plantes et animaux) sont aujourd'hui protégés.",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "01187",
+        "annee": 2016,
+        "url": "https://ich.unesco.org/en/USL/ma-di-bowl-lyre-music-and-dance-01187"
+      },
+      "communautes": [
+        "Madi"
+      ],
+      "regions": [
+        "Nord (Adjumani, Moyo)"
+      ],
+      "langues": [
+        "ma'di"
+      ],
+      "transmission": "menacée",
+      "sensible": true,
+      "note_sensibilite": "Des rites accompagnent la fabrication de l'instrument : à relire avec la communauté madi.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO : inscrit en 2016 (11.COM) sur la liste de sauvegarde urgente ; usages (mariages, récoltes, deuil), rites de fabrication et menaces confirmés."
+      }
+    },
+    {
+      "id": "UG-tradition-koogere",
+      "nom": "Tradition orale koogere des Basongora, Banyabindi et Batooro",
+      "categorie": "oralite",
+      "description": "La tradition koogere rassemble des récits sur Koogere, cheffe du Busongora il y a environ 1 500 ans, célèbre pour sa sagesse et la prospérité de sa chefferie. Anciens, conteurs et poètes la racontent et la chantent près du feu, pendant l'artisanat, le pastoralisme ou les longs voyages. L'enseignement scolaire formel concurrence cette transmission informelle.",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "00911",
+        "annee": 2015,
+        "url": "https://ich.unesco.org/en/USL/koogere-oral-tradition-of-the-basongora-banyabindi-and-batooro-peoples-00911"
+      },
+      "communautes": [
+        "Basongora",
+        "Banyabindi",
+        "Batooro"
+      ],
+      "regions": [
+        "Kasese"
+      ],
+      "langues": [
+        "rutooro"
+      ],
+      "transmission": "fragile",
+      "sources": [
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO : inscrit en 2015 ; Koogere, cheffe du Busongora il y a environ 1 500 ans, confirmé."
+      }
+    },
+    {
+      "id": "UG-tradition-lango-nettoyage",
+      "nom": "Cérémonie de nettoyage de l'enfant garçon des Lango",
+      "categorie": "rite",
+      "description": "Ce rite de guérison est destiné à un garçon dont on pense qu'il a perdu sa virilité. La mère et l'enfant restent trois jours dans la maison, puis sortent, avec un cousin paternel, pour la coupe des cheveux et un repas partagé. Les chants, danses et youyous confirment que l'enfant a retrouvé son statut. La pratique, souvent discrète, est menacée par le vieillissement de ses détenteurs.",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "00982",
+        "annee": 2014,
+        "url": "https://ich.unesco.org/en/USL/male-child-cleansing-ceremony-of-the-lango-of-central-northern-uganda-00982"
+      },
+      "communautes": [
+        "Lango"
+      ],
+      "regions": [
+        "Lango",
+        "centre-nord"
+      ],
+      "langues": [
+        "lango"
+      ],
+      "transmission": "menacée",
+      "sensible": true,
+      "note_sensibilite": "Rite de guérison lié à la virilité et à la filiation : à présenter avec l'accord des détenteurs lango.",
+      "sources": [
+        "S7",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO : inscrit en 2014 ; trois jours dans la maison, cousin paternel, coupe des cheveux, youyous confirmés."
+      }
+    },
+    {
+      "id": "UG-tradition-empaako",
+      "nom": "Empaako, système de noms des communautés de l'ouest",
+      "categorie": "savoir",
+      "description": "L'empaako est un système où l'enfant reçoit, en plus de ses noms, l'un des douze noms partagés entre plusieurs communautés. S'adresser à quelqu'un par son empaako exprime respect, affection ou apaisement. Le nom est donné lors d'une cérémonie dans le foyer, présidée par le chef de clan, avec un repas, des cadeaux et un arbre planté. Le recul de la langue concernée a fait chuter cette transmission.",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "00904",
+        "annee": 2013,
+        "url": "https://ich.unesco.org/en/USL/empaako-tradition-of-the-batooro-banyoro-batuku-batagwenda-and-banyabindi-of-western-uganda-00904"
+      },
+      "communautes": [
+        "Batooro",
+        "Banyoro",
+        "Batuku",
+        "Batagwenda",
+        "Banyabindi"
+      ],
+      "regions": [
+        "Ouest"
+      ],
+      "langues": [
+        "runyoro",
+        "rutooro"
+      ],
+      "transmission": "menacée",
+      "sources": [
+        "S8",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO : inscrit en 2013 (8.COM) ; un des douze noms empaako confirmé."
+      }
+    },
+    {
+      "id": "UG-tradition-bigwala",
+      "nom": "Bigwala, musique et danse de trompes en calebasse du Busoga",
+      "categorie": "musique",
+      "description": "Le bigwala réunit au moins cinq trompes en calebasse jouées en relais pour produire une mélodie, avec tambours, chanteurs et danseurs en cercle. Il accompagne couronnements et funérailles royales et, plus récemment, des fêtes sociales. Les paroles racontent l'histoire des Basoga et de leur roi. Il ne reste que quatre grands maîtres, ce qui menace la pratique.",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "00749",
+        "annee": 2012,
+        "url": "https://ich.unesco.org/en/USL/bigwala-gourd-trumpet-music-and-dance-of-the-busoga-kingdom-in-uganda-00749"
+      },
+      "communautes": [
+        "Basoga"
+      ],
+      "regions": [
+        "Busoga"
+      ],
+      "langues": [
+        "lusoga"
+      ],
+      "transmission": "menacée",
+      "sources": [
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO : inscrit en 2012 (7.COM) ; au moins cinq trompes, quatre maîtres restants confirmés."
+      }
+    },
+    {
+      "id": "UG-tradition-barkcloth",
+      "nom": "Fabrication du tissu d'écorce en Ouganda",
+      "categorie": "artisanat",
+      "description": "Le tissu d'écorce est un savoir-faire ancien des Baganda, traditionnellement assuré par des artisans du clan Ngonge dirigés par un chef héréditaire, le kaboggoza. L'écorce interne du mutuba (Ficus natalensis) est récoltée en saison des pluies puis battue à l'aide de maillets pour obtenir une étoffe souple et de couleur terre cuite. Il se porte lors de couronnements, de cérémonies de guérison, de funérailles, et sert aussi de rideaux ou de literie. Les rois et chefs portent un tissu blanc ou noir.",
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "00139",
+        "annee": 2008,
+        "url": "https://ich.unesco.org/en/RL/barkcloth-making-in-uganda-00139"
+      },
+      "communautes": [
+        "Baganda",
+        "clan Ngonge"
+      ],
+      "regions": [
+        "Buganda"
+      ],
+      "langues": [
+        "luganda"
+      ],
+      "transmission": "vivante",
+      "sources": [
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO : inscrit en 2008 (3.COM, proclamé 2005) ; clan Ngonge, kaboggoza, Ficus natalensis confirmés."
+      }
+    },
+    {
+      "id": "UG-tradition-imbalu",
+      "nom": "Imbalu, initiation et danse kadodi des Bamasaaba",
+      "categorie": "rite",
+      "description": "L'imbalu est une cérémonie publique d'initiation des garçons des Bamasaaba, qui se tient près de Mbale, surtout pendant le huitième mois des années paires. Elle comprend préparation culturelle, chants, danses, brassage de bière et visites familiales avant et après l'acte rituel. Elle est associée à la musique et à la danse kadodi. L'UNESCO mentionne un dossier de sauvegarde sur les danses d'initiation liées à l'imbalu.",
+      "unesco": null,
+      "communautes": [
+        "Bamasaaba"
+      ],
+      "regions": [
+        "Mbale",
+        "mont Elgon"
+      ],
+      "langues": [
+        "lumasaba"
+      ],
+      "transmission": "vivante",
+      "sensible": true,
+      "note_sensibilite": "Rite d'initiation impliquant une circoncision publique : à présenter avec l'accord et l'éclairage de la communauté bamasaaba.",
+      "sources": [
+        "S59",
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Imbalu : près de Mbale, huitième mois des années paires ; page UNESCO Ouganda : six éléments, aucune inscription imbalu (unesco: null cohérent)."
+      }
+    },
+    {
+      "id": "UG-tradition-bwola",
+      "nom": "Danse royale bwola des Acholi",
+      "categorie": "danse",
+      "description": "Le bwola est la danse royale des Acholi, exécutée devant des chefs et des rois, notamment lors de l'installation de nouveaux chefs. Ses éléments sont une calebasse nommée larakaraka, un tambour cylindrique, des parures de plumes d'autruche, un pagne blanc et des clochettes aux chevilles. Wikipédia signale que la restriction sur certaines parties d'animaux nécessaires à la danse menace sa conservation.",
+      "unesco": null,
+      "communautes": [
+        "Acholi"
+      ],
+      "regions": [
+        "Acholiland"
+      ],
+      "langues": [
+        "acholi"
+      ],
+      "transmission": "fragile",
+      "sources": [
+        "S60",
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-tradition-ekitaguriro",
+      "nom": "Ekitaguriro, danse de la vache du Nkore",
+      "categorie": "danse",
+      "description": "L'ekitaguriro est une danse de fête du sud-ouest de l'Ouganda, exécutée par des hommes et des femmes en remerciement pour leur bétail. Elle célèbre aussi naissances, mariages et bonnes récoltes. Elle exprime la place du bétail dans la culture de l'ancien royaume d'Ankole.",
+      "unesco": null,
+      "communautes": [
+        "Banyankole"
+      ],
+      "regions": [
+        "Ankole",
+        "Sud-Ouest"
+      ],
+      "langues": [
+        "runyankore"
+      ],
+      "transmission": "vivante",
+      "sources": [
+        "S61",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-tradition-luwombo",
+      "nom": "Luwombo, ragoût cuit en feuilles de bananier",
+      "categorie": "cuisine",
+      "description": "Le luwombo est un plat du Buganda, mijoté dans des feuilles de bananier fumées. Selon Wikipédia, il aurait été créé en 1887 par Kawula, cuisinier en chef du kabaka Mwanga. Il se sert avec la banane matoke, l'igname, le riz ou la patate douce.",
+      "unesco": null,
+      "communautes": [
+        "Baganda"
+      ],
+      "regions": [
+        "Buganda"
+      ],
+      "langues": [
+        "luganda"
+      ],
+      "transmission": "vivante",
+      "sources": [
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-tradition-matoke",
+      "nom": "Matoke, bananes plantains des hautes terres",
+      "categorie": "cuisine",
+      "description": "Le matoke désigne un groupe de bananes d'origine des Grands Lacs, récoltées vertes, pelées et cuites. C'est un aliment de base en Ouganda et dans les pays voisins. Le nom varie selon les langues, par exemple amatooke au Buganda ou ekitooke dans l'ouest.",
+      "unesco": null,
+      "regions": [
+        "Buganda",
+        "Ouest",
+        "Tout le pays"
+      ],
+      "langues": [
+        "luganda"
+      ],
+      "transmission": "vivante",
+      "sources": [
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-tradition-gomesi",
+      "nom": "Gomesi (busuuti), robe traditionnelle",
+      "categorie": "textile",
+      "description": "Le gomesi, ou busuuti, est une robe longue colorée, la tenue la plus courante des femmes du Buganda et du Busoga. D'après Wikipédia, sa forme actuelle remonte à 1905 et au créateur goanais Caetano Gomes, puis il s'est répandu après le couronnement de Daudi Cwa II en 1914. Il s'est décliné en écorce, coton, khadi puis kikooyi.",
+      "unesco": null,
+      "communautes": [
+        "Baganda",
+        "Basoga"
+      ],
+      "regions": [
+        "Buganda",
+        "Busoga"
+      ],
+      "transmission": "vivante",
+      "sources": [
+        "S63"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-tradition-kadongo-kamu",
+      "nom": "Kadongo kamu, chanson populaire du Buganda",
+      "categorie": "musique",
+      "description": "Le kadongo kamu est la première forme de musique populaire née de la musique traditionnelle kiganda. Il a été marqué dans les années 1980 et au début des années 1990 par des artistes comme Fred Masagazi, Paulo Kafeero ou Sauda Nakakaawa. Il a ouvert la voie à d'autres genres, dont le kidandali, mélange de ragga né au début des années 1990.",
+      "unesco": null,
+      "communautes": [
+        "Baganda"
+      ],
+      "regions": [
+        "Buganda"
+      ],
+      "langues": [
+        "luganda"
+      ],
+      "transmission": "vivante",
+      "sources": [
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-tradition-tambours-royaux",
+      "nom": "Tambours royaux et ensembles de tambours du Buganda",
+      "categorie": "musique",
+      "description": "Le kabaka a toujours été le principal mécène de la musique du Buganda, dont les ensembles de tambours sont l'élément central. Parmi eux se trouvent les grands tambours royaux, considérés comme sacrés, et l'engalabi, tambour long et arrondi. Ils jouent avec la harpe ennanga, la lyre entongoli ou le violon kadingidi.",
+      "unesco": null,
+      "communautes": [
+        "Baganda"
+      ],
+      "regions": [
+        "Buganda"
+      ],
+      "langues": [
+        "luganda"
+      ],
+      "transmission": "vivante",
+      "sensible": true,
+      "note_sensibilite": "Les tambours royaux sont décrits comme sacrés : présentation à relire avec le royaume du Buganda.",
+      "sources": [
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "UG-personnalite-mutesa-i",
+      "nom": "Mutesa I (Muteesa I)",
+      "wikidata": "Q889311",
+      "description": "Mutesa I fut kabaka du Buganda, de 1856 à sa mort en 1884. Son règne vit l'arrivée des commerçants musulmans de la côte, puis des explorateurs et des missionnaires. Il autorisa l'entrée de missionnaires chrétiens dans son royaume en 1875. Il fit construire en 1882 le palais de Kasubi, devenu après sa mort un cimetière royal.",
+      "roles": [
+        "kabaka du Buganda"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "1837",
+        "lieu": "Mulago (palais de Batandabezaala)"
+      },
+      "deces": {
+        "date": "1884-10"
+      },
+      "sources": [
+        "S38",
+        "S13",
+        "S2",
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né vers 1837 au palais Batandabezaala (Mulago), règne 1856-1884, mort en octobre 1884 ; QID Q889311 = Muteesa I."
+      }
+    },
+    {
+      "id": "UG-personnalite-mwanga-ii",
+      "nom": "Mwanga II",
+      "wikidata": "Q707775",
+      "description": "Mwanga II fut kabaka du Buganda de 1884 à 1888, puis de 1889 à 1897. Il est connu pour sa résistance à l'influence britannique et aux missions chrétiennes, et pour avoir ordonné l'exécution de convertis, les martyrs de l'Ouganda. Capturé en 1899 avec Kabalega, il fut exilé en Somalie puis aux Seychelles, où il mourut en 1903.",
+      "roles": [
+        "kabaka du Buganda",
+        "résistant"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "1868-06-03",
+        "lieu": "Nakawa"
+      },
+      "deces": {
+        "date": "1903-05-08",
+        "lieu": "Seychelles"
+      },
+      "sensible": true,
+      "note_sensibilite": "Figure controversée : résistant à la colonisation pour certains, responsable de l'exécution des martyrs pour d'autres ; présentation équilibrée requise.",
+      "sources": [
+        "S39",
+        "S77",
+        "S78",
+        "S56"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né le 3 juin 1868 à Nakawa, mort le 8 mai 1903 aux Seychelles, règnes 1884-1888 et 1889-1897 ; QID Q707775 = Mwanga II."
+      }
+    },
+    {
+      "id": "UG-personnalite-kabalega",
+      "nom": "Kabalega (Chwa II Kabalega)",
+      "wikidata": "Q889688",
+      "description": "Kabalega fut omukama du Bunyoro de 1870 à 1899. Il créa une armée permanente, les Abarusura, et mena une longue guerre défensive contre la colonisation britannique, surtout par la guérilla. Il fut capturé en 1899 et exilé aux Seychelles, d'où il ne revint pas vivant en Ouganda ; il mourut en 1923.",
+      "roles": [
+        "omukama du Bunyoro",
+        "résistant"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "1853-06-18"
+      },
+      "deces": {
+        "date": "1923-04-06"
+      },
+      "sources": [
+        "S40",
+        "S76",
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia et Kabalega Foundation : 18 juin 1853 - 6 avril 1923, omukama 1870-1899, Abarusura, exil aux Seychelles ; QID Q889688 = Kabarega."
+      }
+    },
+    {
+      "id": "UG-personnalite-luwum",
+      "nom": "Janani Luwum",
+      "wikidata": "Q1395043",
+      "description": "Janani Luwum, d'origine acholi, devint prêtre anglican, évêque du nord de l'Ouganda en 1969, puis archevêque en 1974. Il protesta auprès d'Idi Amin contre les violences des services de sécurité. Il fut tué en 1977 ; sa statue figure parmi les martyrs modernes au-dessus de la porte ouest de l'abbaye de Westminster.",
+      "roles": [
+        "archevêque anglican",
+        "défenseur des droits"
+      ],
+      "domaines": [
+        "religion",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1922",
+        "lieu": "Mucwini (district de Kitgum)"
+      },
+      "deces": {
+        "date": "1977-02-16"
+      },
+      "sensible": true,
+      "note_sensibilite": "Assassinat politique sous le régime d'Idi Amin ; sujet douloureux pour les familles et les communautés acholi.",
+      "sources": [
+        "S67",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia et abbaye de Westminster : né vers 1922 à Mucwini (Kitgum), évêque du Nord de l'Ouganda le 25 janvier 1969, archevêque 1974, mort le 16 février 1977, statue à Westminster ; QID Q1395043 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-okot",
+      "nom": "Okot p'Bitek",
+      "wikidata": "Q1113362",
+      "description": "Poète et anthropologue acholi, Okot p'Bitek est l'auteur de Song of Lawino (1966), long poème sur une épouse rurale face à un mari tourné vers la modernité occidentale. Il y reprend la forme des chants acholi. Directeur du Théâtre national et du centre culturel de l'Ouganda en 1966, il fonda le festival des arts de Gulu, puis s'installa au Kenya après avoir quitté son poste en 1968.",
+      "roles": [
+        "poète",
+        "anthropologue",
+        "directeur culturel"
+      ],
+      "domaines": [
+        "littérature",
+        "savoirs"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1931",
+        "lieu": "Gulu"
+      },
+      "deces": {
+        "date": "1982",
+        "lieu": "Kampala"
+      },
+      "sources": [
+        "S68",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia et encyclopedia.com : né le 7 juin 1931 à Gulu, mort le 20 juillet 1982 à Kampala ; directeur du Théâtre national 1966-68, festival de Gulu ; QID Q1113362 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-mutesa-ii",
+      "nom": "Mutesa II (Edward Mutesa)",
+      "wikidata": "Q356026",
+      "description": "Mutesa II fut kabaka du Buganda de 1939 à 1969 et premier président de l'Ouganda, de 1963 à 1966. Il fut renversé en 1966 par Milton Obote, après l'attaque de son palais de Mengo. Il mourut en 1969.",
+      "roles": [
+        "kabaka du Buganda",
+        "président"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1924-11-19",
+        "lieu": "Makindye (Kampala)"
+      },
+      "deces": {
+        "date": "1969-11-21"
+      },
+      "sensible": true,
+      "note_sensibilite": "Conflit politique entre le Buganda et le pouvoir central en 1966 : présentation neutre.",
+      "sources": [
+        "S43",
+        "S13",
+        "S55"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né le 19 novembre 1924 à Makindye, kabaka 1939-1969, premier président 1963-1966, mort le 21 novembre 1969 ; QID Q356026 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-bagaya",
+      "nom": "Elizabeth Bagaaya (princesse Elizabeth de Toro)",
+      "wikidata": "Q1331145",
+      "description": "Fille du roi Rukidi III du Tooro, Elizabeth Bagaaya fit ses études à Cambridge (droit) et devint en 1965 avocate au barreau anglais, première femme d'Afrique de l'Est à y être admise selon New Vision. Mannequin international, elle fut ambassadrice itinérante (1971-1973), ministre des Affaires étrangères en 1974 et ambassadrice à l'ONU (1986-1988).",
+      "roles": [
+        "avocate",
+        "diplomate",
+        "princesse (Batebe du Tooro)"
+      ],
+      "domaines": [
+        "droit",
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1936",
+        "lieu": "Tooro"
+      },
+      "sources": [
+        "S71",
+        "S72",
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "New Vision : née en 1936, barreau anglais en 1965, ambassadrice 1971 ; encyclopedia.com : ambassadrice itinérante 1971-73, ministre des Affaires étrangères 1974, ONU 1986-88. Date de naissance imprécise selon encyclopedia.com (fin des années 1930 - début des années 1940) ; 1936 selon New Vision et Wikidata."
+      }
+    },
+    {
+      "id": "UG-personnalite-ntiro",
+      "nom": "Sarah Nyendwoha Ntiro",
+      "wikidata": "Q50379531",
+      "description": "Éducatrice et militante, Sarah Ntiro fut la première femme diplômée d'université d'Afrique de l'Est et centrale : elle obtint en 1954 une licence d'histoire à Oxford, à une époque où aucun établissement de la région ne délivrait de diplômes. Elle a enseigné à Hoima et Gayaza et vécu en exil au Kenya de 1978 à 1986.",
+      "roles": [
+        "éducatrice",
+        "universitaire",
+        "militante"
+      ],
+      "domaines": [
+        "éducation",
+        "droits des femmes"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1926",
+        "lieu": "Hoima"
+      },
+      "deces": {
+        "date": "2018-10-22",
+        "lieu": "Kampala"
+      },
+      "sources": [
+        "S73",
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia et New Vision : née à Hoima le 21 mars 1926, morte le 22 octobre 2018, licence d'histoire à Oxford en 1954, exil au Kenya 1978-1986 ; QID Q50379531 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-kimenye",
+      "nom": "Barbara Kimenye",
+      "wikidata": "Q16855989",
+      "description": "Née à Halifax au Royaume-Uni, Barbara Kimenye s'est installée en Afrique de l'Est dans les années 1950. Journaliste et auteure, elle a publié Kalasanda (1965) et la série pour enfants « Moses », très lue dans les écoles. Elle est décrite comme l'une des écrivaines pour enfants les plus prolifiques d'Afrique de l'Est ; elle est morte en 2012.",
+      "roles": [
+        "écrivaine",
+        "journaliste"
+      ],
+      "domaines": [
+        "littérature jeunesse"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1929-12-19",
+        "lieu": "Halifax (Royaume-Uni)"
+      },
+      "deces": {
+        "date": "2012-08-12"
+      },
+      "sources": [
+        "S74",
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : née le 19 décembre 1929 à Halifax, morte le 12 août 2012 ; Kalasanda (OUP, 1965) et Kalasanda Revisited (1966) confirmés ; QID Q16855989 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-makumbi",
+      "nom": "Jennifer Nansubuga Makumbi",
+      "wikidata": "Q16876017",
+      "description": "Romancière née et élevée à Kampala, installée à Manchester, Jennifer Makumbi a vu son roman Kintu remporter le prix Kwani? Manuscript Project en 2013. Le livre entremêle la chute d'un clan maudit et la montée de l'Ouganda moderne, avec des éléments de conte oral et de mythologie. Elle est lauréate du prix Windham-Campbell.",
+      "roles": [
+        "romancière",
+        "nouvelliste"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "années 1960",
+        "lieu": "Kampala"
+      },
+      "sources": [
+        "S69",
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia et Windham-Campbell : née à Kampala (années 1960), Kintu primé Kwani? Manuscript Project 2013, éditeurs Transit Books et Oneworld ; QID Q16876017 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-kazibwe",
+      "nom": "Specioza Kazibwe",
+      "wikidata": "Q544606",
+      "description": "Femme politique, Specioza Kazibwe fut vice-présidente de l'Ouganda de 1994 à 2003, première femme vice-présidente en Afrique selon New Vision. Elle fut aussi ministre de l'Agriculture, et avait été ministre du Genre et du Développement communautaire de 1991 à 1994.",
+      "roles": [
+        "vice-présidente",
+        "ministre"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "sources": [
+        "S70"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "New Vision : vice-présidente de 1994 à 2003, ministre du Genre et du Développement communautaire 1991-1994, première vice-présidente d'Afrique ; QID Q544606 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-sebutinde",
+      "nom": "Julia Sebutinde",
+      "wikidata": "Q1711917",
+      "description": "Juriste ougandaise, Julia Sebutinde a été élue à la Cour internationale de justice le 13 décembre 2011 par l'Assemblée générale et le Conseil de sécurité, pour un mandat de neuf ans à compter de février 2012. Elle a été réélue en 2020.",
+      "roles": [
+        "juge à la Cour internationale de justice"
+      ],
+      "domaines": [
+        "droit"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1954-02-28"
+      },
+      "sources": [
+        "S66",
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "ONU (13 décembre 2011) : 97 voix contre 93 à l'Assemblée, mandat de neuf ans à partir de février 2012 ; Wikipédia : née le 28 février 1954, réélue le 12 novembre 2020 ; QID Q1711917 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-tamale",
+      "nom": "Sylvia Tamale",
+      "wikidata": "Q7661016",
+      "description": "Juriste, féministe et universitaire basée à Kampala, Sylvia Tamale est titulaire d'une licence de droit de Makerere, d'un master de Harvard et d'un doctorat en sociologie et études féministes de l'Université du Minnesota. Elle a été doyenne de la faculté de droit de Makerere et a reçu plusieurs prix pour la défense des droits de groupes marginalisés.",
+      "roles": [
+        "juriste",
+        "universitaire",
+        "militante féministe"
+      ],
+      "domaines": [
+        "droit",
+        "sciences sociales"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S75"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Centre for Human Rights (Pretoria) : LLB Makerere, master Harvard, doctorat Minnesota, ancienne doyenne de droit de Makerere ; QID Q7661016 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-akii-bua",
+      "nom": "John Akii-Bua",
+      "wikidata": "Q372259",
+      "description": "Coureur originaire du pays lango, John Akii-Bua devint en 1972 le premier champion olympique de l'Ouganda, sur 400 mètres haies. L'Ouganda boycotta les Jeux de 1976 et il vécut en Allemagne de l'Ouest après la chute d'Idi Amin, avant de revenir en 1983.",
+      "roles": [
+        "athlète"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1949-12-03",
+        "lieu": "Abako (Lango)"
+      },
+      "deces": {
+        "date": "1997-06-20",
+        "lieu": "Kampala"
+      },
+      "sources": [
+        "S79"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Olympedia : né le 3 décembre 1949 à Abako (Lango), mort le 20 juin 1997 à Kampala, or 1972, boycott 1976, Allemagne de l'Ouest, retour en 1983."
+      }
+    },
+    {
+      "id": "UG-personnalite-kiprotich",
+      "nom": "Stephen Kiprotich",
+      "wikidata": "Q1702",
+      "description": "Marathonien de la région de Kapchorwa, Stephen Kiprotich a remporté le marathon des Jeux olympiques de 2012. Il a aussi gagné le titre mondial en 2013 (Moscou).",
+      "roles": [
+        "athlète"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1989-02-27",
+        "lieu": "Kapchorwa"
+      },
+      "sources": [
+        "S80"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Olympedia : né le 27 février 1989 à Kapchorwa, or olympique 2012 au marathon, titre mondial 2013 à Moscou ; QID Q1702 = Stephen Kiprotich (contrôlé)."
+      }
+    },
+    {
+      "id": "UG-personnalite-cheptegei",
+      "nom": "Joshua Cheptegei",
+      "wikidata": "Q17403005",
+      "description": "Coureur de fond de Kapchorwa, Joshua Cheptegei a remporté le 5 000 mètres et pris l'argent sur le 10 000 mètres aux Jeux de 2020, puis l'or sur 10 000 mètres en 2024.",
+      "roles": [
+        "athlète"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1996-09-12",
+        "lieu": "Kapchorwa"
+      },
+      "sources": [
+        "S81"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Olympedia : né le 12 septembre 1996 à Kapchorwa, 2 or et 1 argent olympiques ; QID Q17403005 confirmé."
+      }
+    },
+    {
+      "id": "UG-personnalite-chemutai",
+      "nom": "Peruth Chemutai",
+      "wikidata": "Q26838082",
+      "description": "Spécialiste du 3 000 mètres steeple née à Kapchorwa, Peruth Chemutai a remporté l'or aux Jeux de 2020, puis l'argent en 2024. Elle fut porte-drapeau de l'Ouganda à la cérémonie de clôture de 2020.",
+      "roles": [
+        "athlète"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1999-07-10",
+        "lieu": "Kapchorwa"
+      },
+      "sources": [
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Olympedia : née le 10 juillet 1999 à Kapchorwa, 1 or et 1 argent, porte-drapeau de clôture ; QID Q26838082 confirmé."
+      }
+    }
+  ],
+  "evenements": [
+    {
+      "id": "UG-evenement-ntusi",
+      "titre": "Occupation du site de Ntusi",
+      "date": "0950-01-01",
+      "date_affichee": "Xe-XVe siècle",
+      "precision": "siecle",
+      "description": "Le site de Ntusi, dans le sud-ouest de l'Ouganda, est occupé du Xe au XVe siècle. Ses monticules et bassins creusés en font un témoin des sociétés d'éleveurs et d'agriculteurs de l'âge du fer tardif des Grands Lacs.",
+      "fin": "1499-12-31",
+      "regions": [
+        "Sud-Ouest"
+      ],
+      "sources": [
+        "S50",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Ntusi : Xe au XVe siècle."
+      }
+    },
+    {
+      "id": "UG-evenement-bigo",
+      "titre": "Construction des terrassements de Bigo bya Mugenyi",
+      "date": "1300-01-01",
+      "date_affichee": "vers 1300-1500",
+      "precision": "siecle",
+      "description": "Entre 1300 et 1500 environ sont édifiés les fossés et talus de Bigo, dans le sud-ouest de l'Ouganda, sur plus de dix kilomètres de long. Leur fonction exacte et les liens avec les traditions des Bachwezi ont fait l'objet de fouilles dans les années 1950 et 1960.",
+      "fin": "1500-12-31",
+      "regions": [
+        "Sud-Ouest"
+      ],
+      "sources": [
+        "S49",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Bigo : vers 1300-1500, plus de 10 km."
+      }
+    },
+    {
+      "id": "UG-evenement-dynasties-bito",
+      "titre": "Fondation des dynasties bito",
+      "date": "1500-01-01",
+      "date_affichee": "vers 1500",
+      "precision": "siecle",
+      "description": "La chronologie de la BBC place vers 1500 la fondation des dynasties bito du Buganda, du Bunyoro et de l'Ankole par des migrants nilotiques venus du sud-est du Soudan actuel. La date est indicative.",
+      "regions": [
+        "Buganda",
+        "Bunyoro",
+        "Ankole"
+      ],
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-expansion-buganda",
+      "titre": "Expansion du Buganda aux dépens du Bunyoro",
+      "date": "1700-01-01",
+      "date_affichee": "vers 1700",
+      "precision": "siecle",
+      "description": "Vers 1700, selon la BBC, le Buganda commence à s'étendre aux dépens du Bunyoro. Vers 1800, il contrôle le territoire entre le Nil Victoria et la rivière Kagera, le long du lac Victoria.",
+      "regions": [
+        "Buganda",
+        "Bunyoro"
+      ],
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-missions",
+      "titre": "Arrivée des missionnaires chrétiens au Buganda",
+      "date": "1875-01-01",
+      "date_affichee": "1875-1879",
+      "precision": "annee",
+      "description": "En 1875 le kabaka Mutesa I autorise des missionnaires chrétiens à entrer dans son royaume. Les membres de la Church Missionary Society arrivent en 1877, les Pères blancs catholiques en 1879. Une rivalité à trois (protestants, catholiques, musulmans) marque ensuite la cour.",
+      "fin": "1879-12-31",
+      "regions": [
+        "Buganda"
+      ],
+      "sources": [
+        "S13",
+        "S56"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BBC : 1875 autorisation de Mutesa I, 1877 CMS, 1879 Pères blancs."
+      }
+    },
+    {
+      "id": "UG-evenement-kasubi-1882",
+      "titre": "Palais de Kasubi, puis nécropole royale",
+      "date": "1882-01-01",
+      "date_affichee": "1882-1884",
+      "precision": "annee",
+      "description": "Le palais des kabakas est construit en 1882 sur la colline de Kasubi puis transformé en cimetière royal en 1884. Il devient le principal lieu de sépulture des rois du Buganda.",
+      "fin": "1884-12-31",
+      "regions": [
+        "Kampala"
+      ],
+      "sources": [
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO whc 1022 et Wikipédia Kasubi : palais de 1882, cimetière royal en 1884."
+      }
+    },
+    {
+      "id": "UG-evenement-martyrs",
+      "titre": "Exécution des martyrs de l'Ouganda",
+      "date": "1885-01-31",
+      "date_affichee": "31 janvier 1885 - 27 janvier 1887",
+      "precision": "jour",
+      "description": "Entre janvier 1885 et janvier 1887, 22 catholiques et 23 anglicans convertis du Buganda sont exécutés sur ordre du kabaka Mwanga II, dans un contexte de lutte d'influence à la cour. La fête du 3 juin les commémore.",
+      "fin": "1887-01-27",
+      "acteurs": [
+        "Mwanga II",
+        "convertis catholiques et anglicans"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Violences religieuses et politiques : récit à équilibrer entre points de vue.",
+      "sources": [
+        "S56",
+        "S84"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Uganda Martyrs : 22 catholiques et 23 anglicans, 31 janvier 1885 - 27 janvier 1887, ordre de Mwanga II, fête du 3 juin."
+      }
+    },
+    {
+      "id": "UG-evenement-protectorat",
+      "titre": "Protectorat britannique sur l'Ouganda",
+      "date": "1894-01-01",
+      "date_affichee": "1894",
+      "precision": "annee",
+      "description": "En 1894, la Grande-Bretagne fait de l'Ouganda un protectorat. La BBC rappelle aussi le traité anglo-allemand de 1890 et l'action de Frederick Lugard en 1892.",
+      "acteurs": [
+        "Royaume-Uni"
+      ],
+      "sources": [
+        "S13",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-capture-1899",
+      "titre": "Capture de Kabalega et de Mwanga",
+      "date": "1899-01-01",
+      "date_affichee": "1899",
+      "precision": "annee",
+      "description": "En 1899, Kabalega du Bunyoro et Mwanga du Buganda sont capturés après leur résistance. Ils sont d'abord exilés en Somalie, puis aux Seychelles vers 1901 ; Mwanga y meurt en 1903 et Kabalega en 1923, sans revenir vivant en Ouganda.",
+      "acteurs": [
+        "Kabalega",
+        "Mwanga II"
+      ],
+      "regions": [
+        "Bunyoro",
+        "Buganda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conquête coloniale et exil de souverains : à relire avec les royaumes concernés.",
+      "sources": [
+        "S76",
+        "S77",
+        "S78"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-accord-buganda",
+      "titre": "Accord de 1900 avec le Buganda",
+      "date": "1900-01-01",
+      "date_affichee": "1900",
+      "precision": "annee",
+      "description": "En 1900, le Royaume-Uni signe avec le Buganda un accord qui lui donne une large autonomie et en fait une monarchie constitutionnelle contrôlée surtout par des chefs protestants.",
+      "regions": [
+        "Buganda"
+      ],
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-ntiro-oxford",
+      "titre": "Première Est-Africaine diplômée d'université",
+      "date": "1954-01-01",
+      "date_affichee": "1954",
+      "precision": "annee",
+      "description": "En 1954, Sarah Nyendwoha Ntiro obtient une licence d'histoire à Oxford, première femme diplômée d'université d'Afrique de l'Est et centrale.",
+      "acteurs": [
+        "Sarah Ntiro"
+      ],
+      "sources": [
+        "S73",
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia et New Vision : licence d'histoire à Oxford en 1954, première femme diplômée d'Afrique de l'Est et centrale."
+      }
+    },
+    {
+      "id": "UG-evenement-autonomie-1958",
+      "titre": "Autonomie interne",
+      "date": "1958-01-01",
+      "date_affichee": "1958",
+      "precision": "annee",
+      "description": "En 1958, l'Ouganda reçoit l'autonomie interne, étape avant l'indépendance.",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-independance",
+      "titre": "Indépendance de l'Ouganda",
+      "date": "1962-10-09",
+      "date_affichee": "9 octobre 1962",
+      "precision": "jour",
+      "description": "L'Ouganda devient indépendant le 9 octobre 1962, avec Milton Obote comme Premier ministre et une large autonomie pour le Buganda. Le pays devient une république en 1963, avec le kabaka Mutesa II comme président.",
+      "acteurs": [
+        "Milton Obote",
+        "Mutesa II"
+      ],
+      "sources": [
+        "S13",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BBC et Wikipédia fr : indépendance d'octobre 1962 ; 9 octobre 1962 confirmé par Wikipédia fr."
+      }
+    },
+    {
+      "id": "UG-evenement-crise-1966",
+      "titre": "Fin de l'autonomie du Buganda",
+      "date": "1966-05-01",
+      "date_affichee": "mai 1966",
+      "precision": "mois",
+      "description": "En 1966, Milton Obote met fin à l'autonomie du Buganda et se proclame président. L'armée détruit le palais du Lubiri à Mengo en mai 1966, lors de la bataille de Mengo Hill.",
+      "acteurs": [
+        "Milton Obote",
+        "Mutesa II"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit politique : présentation neutre.",
+      "sources": [
+        "S13",
+        "S55"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-republique-1967",
+      "titre": "Constitution de 1967 abolissant les royaumes",
+      "date": "1967-01-01",
+      "date_affichee": "1967",
+      "precision": "annee",
+      "description": "En 1967, une nouvelle constitution fait de l'Ouganda une république présidentielle et supprime les monarchies précoloniales, rétablies dans les années 1990.",
+      "sources": [
+        "S1",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia fr : en 1967 le pays devient une république et abolit les monarchies précoloniales."
+      }
+    },
+    {
+      "id": "UG-evenement-coup-amin",
+      "titre": "Coup d'État d'Idi Amin",
+      "date": "1971-01-25",
+      "date_affichee": "25 janvier 1971",
+      "precision": "jour",
+      "description": "Le 25 janvier 1971, Idi Amin renverse Milton Obote. Le régime qui suit est accusé de la mort ou de la disparition de près de 300 000 personnes, selon Wikipédia.",
+      "acteurs": [
+        "Idi Amin",
+        "Milton Obote"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Régime meurtrier, bilan chiffré discuté : présentation prudente.",
+      "sources": [
+        "S1",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia fr : coup d'État du 25 janvier 1971 ; près de 300 000 morts ou disparus attribués au régime (formulation « accusé de »)."
+      }
+    },
+    {
+      "id": "UG-evenement-expulsion-asiatiques",
+      "titre": "Expulsion des Asiatiques",
+      "date": "1972-01-01",
+      "date_affichee": "1972",
+      "precision": "annee",
+      "description": "En 1972, Idi Amin ordonne aux Asiatiques non citoyens, environ 60 000 personnes selon la BBC, de quitter le pays.",
+      "acteurs": [
+        "Idi Amin"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Expulsion de masse : présentation prudente.",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-or-akii-bua",
+      "titre": "Premier titre olympique de l'Ouganda",
+      "date": "1972-01-01",
+      "date_affichee": "1972",
+      "precision": "annee",
+      "description": "Aux Jeux olympiques d'été de 1972, John Akii-Bua remporte le 400 mètres haies, première médaille d'or olympique de l'Ouganda.",
+      "acteurs": [
+        "John Akii-Bua"
+      ],
+      "sources": [
+        "S79"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Olympedia : or 1972 au 400 m haies."
+      }
+    },
+    {
+      "id": "UG-evenement-luwum-1977",
+      "titre": "Mort de l'archevêque Janani Luwum",
+      "date": "1977-02-16",
+      "date_affichee": "16 février 1977",
+      "precision": "jour",
+      "description": "Après avoir remis le 12 février 1977 une protestation contre les violences des services de sécurité, l'archevêque Janani Luwum est emmené puis tué. Il est aujourd'hui l'un des dix martyrs modernes de l'abbaye de Westminster.",
+      "acteurs": [
+        "Janani Luwum",
+        "Idi Amin"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Assassinat sous le régime d'Idi Amin : présentation prudente.",
+      "sources": [
+        "S67",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-chute-amin",
+      "titre": "Chute d'Idi Amin",
+      "date": "1979-01-01",
+      "date_affichee": "1979",
+      "precision": "annee",
+      "description": "En 1979, l'armée tanzanienne envahit l'Ouganda et, avec les forces anti-Amin, chasse Idi Amin du pouvoir. Yusufu Lule puis Godfrey Binaisa lui succèdent brièvement.",
+      "acteurs": [
+        "Idi Amin",
+        "Tanzanie"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit récent : présentation neutre.",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-nra-1986",
+      "titre": "Prise de Kampala par l'Armée de résistance nationale",
+      "date": "1986-01-01",
+      "date_affichee": "1986",
+      "precision": "annee",
+      "description": "En 1986, l'Armée de résistance nationale prend Kampala et installe Yoweri Museveni à la présidence.",
+      "acteurs": [
+        "Yoweri Museveni"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique récent : présentation neutre.",
+      "sources": [
+        "S13",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-rois-1993",
+      "titre": "Rétablissement des rois traditionnels",
+      "date": "1993-01-01",
+      "date_affichee": "1993",
+      "precision": "annee",
+      "description": "En 1993, Yoweri Museveni rétablit les rois traditionnels, dont celui du Buganda, sans pouvoir politique.",
+      "regions": [
+        "Buganda",
+        "Bunyoro",
+        "Tooro",
+        "Busoga"
+      ],
+      "sources": [
+        "S13",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-kazibwe-1994",
+      "titre": "Une femme vice-présidente",
+      "date": "1994-01-01",
+      "date_affichee": "1994",
+      "precision": "annee",
+      "description": "En 1994, Specioza Kazibwe est nommée vice-présidente de l'Ouganda ; elle le reste jusqu'en 2003.",
+      "acteurs": [
+        "Specioza Kazibwe"
+      ],
+      "sources": [
+        "S70"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-wh-1994",
+      "titre": "Bwindi et Rwenzori inscrits au patrimoine mondial",
+      "date": "1994-01-01",
+      "date_affichee": "1994",
+      "precision": "annee",
+      "description": "En 1994, la forêt impénétrable de Bwindi et le parc des monts Rwenzori sont inscrits sur la liste du patrimoine mondial de l'UNESCO.",
+      "sources": [
+        "S3",
+        "S4",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-constitution-1995",
+      "titre": "Constitution de 1995",
+      "date": "1995-01-01",
+      "date_affichee": "1995",
+      "precision": "annee",
+      "description": "La constitution de 1995 légalise les partis politiques mais maintient l'interdiction de leur activité politique, selon la BBC.",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-wh-kasubi",
+      "titre": "Kasubi inscrit au patrimoine mondial",
+      "date": "2001-12-01",
+      "date_affichee": "décembre 2001",
+      "precision": "mois",
+      "description": "En décembre 2001, les tombes des rois du Buganda à Kasubi sont inscrites au patrimoine mondial.",
+      "sources": [
+        "S2",
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO whc 1022 : inscription 2001."
+      }
+    },
+    {
+      "id": "UG-evenement-cpi-2005",
+      "titre": "Mandats d'arrêt de la CPI contre des chefs de l'Armée de résistance du Seigneur",
+      "date": "2005-10-01",
+      "date_affichee": "octobre 2005",
+      "precision": "mois",
+      "description": "En octobre 2005, la Cour pénale internationale émet des mandats d'arrêt contre cinq commandants de l'Armée de résistance du Seigneur, dont Joseph Kony, après des années de violences dans le nord du pays.",
+      "sensible": true,
+      "note_sensibilite": "Conflit récent et poursuites internationales : présentation neutre.",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BBC : mandats d'arrêt de la CPI contre cinq commandants de la LRA dont Joseph Kony, octobre 2005."
+      }
+    },
+    {
+      "id": "UG-evenement-ich-2008",
+      "titre": "Tissu d'écorce inscrit au patrimoine immatériel",
+      "date": "2008-01-01",
+      "date_affichee": "2008",
+      "precision": "annee",
+      "description": "En 2008, la fabrication du tissu d'écorce est inscrite sur la liste représentative du patrimoine culturel immatériel de l'humanité (proclamée à l'origine en 2005).",
+      "sources": [
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-kasubi-incendie",
+      "titre": "Incendie des tombes de Kasubi",
+      "date": "2010-03-01",
+      "date_affichee": "mars 2010",
+      "precision": "mois",
+      "description": "En mars 2010, un incendie détruit presque complètement des bâtiments majeurs du site de Kasubi. Le site est inscrit sur la liste du patrimoine mondial en péril en juillet 2010, et la reconstruction commence en 2014.",
+      "sensible": true,
+      "note_sensibilite": "Événement douloureux pour le Buganda : relecture par le royaume recommandée.",
+      "sources": [
+        "S58",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia Kasubi : incendie en mars 2010, liste du patrimoine en péril en juillet 2010, reconstruction à partir de 2014."
+      }
+    },
+    {
+      "id": "UG-evenement-sebutinde-2011",
+      "titre": "Élection de Julia Sebutinde à la CIJ",
+      "date": "2011-12-13",
+      "date_affichee": "13 décembre 2011",
+      "precision": "jour",
+      "description": "Le 13 décembre 2011, Julia Sebutinde est élue juge à la Cour internationale de justice, par 97 voix à l'Assemblée générale contre 93 pour son rival.",
+      "acteurs": [
+        "Julia Sebutinde"
+      ],
+      "sources": [
+        "S66"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "ONU : 13 décembre 2011, 97 voix contre 93 (Koroma)."
+      }
+    },
+    {
+      "id": "UG-evenement-kiprotich-2012",
+      "titre": "Or olympique de Stephen Kiprotich",
+      "date": "2012-01-01",
+      "date_affichee": "2012",
+      "precision": "annee",
+      "description": "Stephen Kiprotich remporte le marathon des Jeux olympiques de 2012.",
+      "acteurs": [
+        "Stephen Kiprotich"
+      ],
+      "sources": [
+        "S80"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-census-2024",
+      "titre": "Recensement national de 2024",
+      "date": "2024-01-01",
+      "date_affichee": "2024",
+      "precision": "annee",
+      "description": "Le recensement de 2024 enregistre environ 45,9 millions d'habitants. L'Uganda Bureau of Statistics en publie le rapport final en décembre 2024.",
+      "sources": [
+        "S14",
+        "S15",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "UG-evenement-maa-2024",
+      "titre": "Retour de 32 objets du musée de Cambridge à Kampala",
+      "date": "2024-06-08",
+      "date_affichee": "8 juin 2024",
+      "precision": "jour",
+      "description": "Le 8 juin 2024, le Museum of Archaeology and Anthropology de Cambridge arrive à Entebbe avec 32 objets de communautés et royaumes ougandais, en vue d'un programme de recherche et d'une exposition au Musée de l'Ouganda.",
+      "sensible": true,
+      "note_sensibilite": "Les convois comprenaient des restes sacrés d'ancêtres royaux du Buganda.",
+      "sources": [
+        "S83"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "MAA Cambridge : arrivée à Entebbe le samedi 8 juin 2024 avec 32 objets."
+      }
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "UG-oeuvre-ennanga",
+      "titre": "Ennanga (harpe ganda)",
+      "type": "instrument",
+      "description": "Cette harpe ennanga est attribuée au peuple ganda et datée du XIXe siècle. Elle est faite de bois, de fibre végétale, de peau de serpent et de peau. Elle mesure 76 cm de haut ; la harpe ennanga figure parmi les instruments de la musique du Buganda.",
+      "communaute": "Baganda",
+      "periode": "XIXe siècle",
+      "materiaux": [
+        "bois",
+        "fibre végétale",
+        "peau de serpent",
+        "peau"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "89.4.926",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/501536",
+      "droits": "Notice et données du Metropolitan Museum of Art (Open Access, CC0) ; image non reproduite ici.",
+      "sources": [
+        "S85",
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met, objet 501536 : Ennanga, Ganda, XIXe siècle, 76 cm, inv. 89.4.926, matériaux confirmés."
+      }
+    },
+    {
+      "id": "UG-oeuvre-endongo",
+      "titre": "Endongo (lyre ganda)",
+      "type": "instrument",
+      "description": "Cette lyre pincée endongo est attribuée au peuple ganda et datée du XIXe siècle, faite de bois, de peau de varan et de tissu. Elle mesure environ 58 cm de haut. Elle fait partie de la collection d'instruments de la Crosby Brown au Met.",
+      "communaute": "Baganda",
+      "periode": "XIXe siècle",
+      "materiaux": [
+        "bois",
+        "peau de varan",
+        "tissu"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "89.4.2863",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/502827",
+      "droits": "Notice et données du Metropolitan Museum of Art (Open Access, CC0) ; image non reproduite ici.",
+      "sources": [
+        "S86"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met, objet 502827 : Endongo, Ganda, 58,1 cm, inv. 89.4.2863, Crosby Brown 1889."
+      }
+    },
+    {
+      "id": "UG-oeuvre-embuutu",
+      "titre": "Embuutu (tambour)",
+      "type": "instrument",
+      "description": "L'embuutu est un tambour à une peau, de forme cylindro-conique, daté du XIXe siècle et rattaché à l'Ouganda. Il est fait de bois et de peau, et mesure environ 35 cm de haut. Il est conservé dans la collection de la Crosby Brown du Met.",
+      "periode": "XIXe siècle",
+      "materiaux": [
+        "bois",
+        "peau"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "89.4.1272",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/501838",
+      "droits": "Notice et données du Metropolitan Museum of Art (Open Access, CC0) ; image non reproduite ici.",
+      "sources": [
+        "S87"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met, objet 501838 : Embuutu, maker Ganda, culture Uganda, 35 cm, inv. 89.4.1272."
+      }
+    },
+    {
+      "id": "UG-oeuvre-tambour-soga",
+      "titre": "Tambour soga",
+      "type": "instrument",
+      "description": "Ce tambour en forme de calice, à une peau, est attribué au peuple soga et daté du XIXe siècle. Il est fait de bois et de peau de reptile, et mesure 44 cm de haut. Le Met l'attribue au peuple « Sogo », c'est-à-dire soga.",
+      "communaute": "Basoga",
+      "periode": "XIXe siècle",
+      "materiaux": [
+        "bois",
+        "peau de reptile"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "89.4.511",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/501128",
+      "droits": "Notice et données du Metropolitan Museum of Art (Open Access, CC0) ; image non reproduite ici.",
+      "sources": [
+        "S88"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met, objet 501128 : drum, culture « Sogo », Soga people, 44 cm, inv. 89.4.511."
+      }
+    },
+    {
+      "id": "UG-oeuvre-vase-nyoro",
+      "titre": "Vase nyoro en terre cuite",
+      "type": "sculpture",
+      "description": "Ce vase en terre cuite, d'environ 26 cm de haut, est attribué aux Nyoro et daté du début ou du milieu du XXe siècle. Il a été donné au Met en 2013.",
+      "communaute": "Banyoro",
+      "periode": "début-milieu du XXe siècle",
+      "materiaux": [
+        "terre cuite"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "2013.1140.7",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/636839",
+      "droits": "Notice du Metropolitan Museum of Art ; objet hors domaine public d'après l'API : image non reproduite.",
+      "sources": [
+        "S89"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met, objet 636839 : vase nyoro, 26 cm, 2013.1140.7, don 2013, non domaine public."
+      }
+    },
+    {
+      "id": "UG-oeuvre-song-of-lawino",
+      "titre": "Song of Lawino (Okot p'Bitek)",
+      "type": "livre",
+      "description": "Song of Lawino: A Lament (1966) est un long poème d'Okot p'Bitek, d'abord écrit en acholi puis traduit par l'auteur en anglais. Une épouse rurale y répond à son mari tourné vers un mode de vie occidental. L'œuvre est considérée comme un jalon de la poésie est-africaine en anglais.",
+      "createur": "Okot p'Bitek",
+      "communaute": "Acholi",
+      "periode": "1966",
+      "institution": "Publication littéraire : pas d'institution détentrice",
+      "url_notice": "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/pbitek-okot",
+      "droits": "Œuvre sous droits : seule la notice est référencée.",
+      "sources": [
+        "S68",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia et encyclopedia.com : Song of Lawino (1966), écrit en acholi puis traduit par l'auteur."
+      }
+    },
+    {
+      "id": "UG-oeuvre-kintu",
+      "titre": "Kintu (Jennifer Nansubuga Makumbi)",
+      "type": "livre",
+      "description": "Premier roman de Jennifer Makumbi, Kintu a remporté le prix Kwani? Manuscript Project en 2013 avant d'être publié par Transit Books (États-Unis) et Oneworld (Royaume-Uni et Commonwealth). Il suit à travers les générations la chute d'un clan maudit, tout en racontant la montée de l'Ouganda moderne.",
+      "createur": "Jennifer Nansubuga Makumbi",
+      "periode": "roman primé en 2013",
+      "institution": "Publication littéraire : pas d'institution détentrice",
+      "url_notice": "https://windhamcampbell.org/recipients/makumbi-jennifer-nansubuga",
+      "droits": "Œuvre sous droits : seule la notice est référencée.",
+      "sources": [
+        "S69",
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Windham-Campbell et Wikipédia : Kwani? Manuscript Project 2013, Transit Books et Oneworld ; publié d'abord par Kwani Trust en 2014 (non mentionné dans la fiche)."
+      }
+    },
+    {
+      "id": "UG-oeuvre-kalasanda",
+      "titre": "Kalasanda (Barbara Kimenye)",
+      "type": "livre",
+      "description": "Kalasanda est un recueil de nouvelles de Barbara Kimenye, situé dans un village imaginaire du Buganda, publié en 1965 par Oxford University Press. L'autrice y décrit la vie d'un village et ses liens avec le monde extérieur. Elle a donné une suite, Kalasanda Revisited, en 1966.",
+      "createur": "Barbara Kimenye",
+      "periode": "1965",
+      "institution": "Publication littéraire : pas d'institution détentrice",
+      "url_notice": "https://globaleastafrica.org/node/26",
+      "droits": "Œuvre sous droits : seule la notice est référencée.",
+      "sources": [
+        "S74",
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "globaleastafrica.org et Wikipédia : recueil de nouvelles publié par Oxford University Press en 1965, suite en 1966."
+      }
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "UG-proverbe-matin-soir",
+      "traduction": "Celui qui te dépasse le matin, tu le dépasseras le soir.",
+      "langue": "luganda",
+      "sens": "Roscoe donne seulement la traduction anglaise : la situation change et ceux qui sont en avance aujourd'hui peuvent être rattrapés.",
+      "publication": "John Roscoe, The Baganda: an account of their native customs and beliefs, Londres, Macmillan, 1911, chap. XVII « Folklore », section « Proverbs », p. 485-486",
+      "note": "Graphie de Roscoe (1911), relevée sur un texte numérisé par reconnaissance optique (compilation de L. Gibbs, 2022) : des erreurs de lecture sont possibles. À contrôler par un locuteur et à moderniser selon l'orthographe actuelle ; traduction française de la version anglaise de Roscoe.",
+      "texte_original": "Akutse enkya, omutse egulo.",
+      "sources": [
+        "S90"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte numérisé de Roscoe (1911), page indiquée cohérente avec les en-têtes de page du texte ; graphie OCR à contrôler par un locuteur."
+      }
+    },
+    {
+      "id": "UG-proverbe-bien-aimes",
+      "traduction": "Tu as de nombreux amis tant que tu es prospère (tant que tu n'es pas tombé en disgrâce).",
+      "langue": "luganda",
+      "sens": "Les amitiés nombreuses tiennent souvent à la prospérité de la personne.",
+      "publication": "John Roscoe, The Baganda: an account of their native customs and beliefs, Londres, Macmillan, 1911, chap. XVII « Folklore », section « Proverbs », p. 486",
+      "note": "Graphie de Roscoe (1911), relevée sur un texte numérisé par reconnaissance optique (compilation de L. Gibbs, 2022) : des erreurs de lecture sont possibles. À contrôler par un locuteur et à moderniser selon l'orthographe actuelle ; traduction française de la version anglaise de Roscoe.",
+      "texte_original": "Banange bangt nga tonagiwa wabt.",
+      "sources": [
+        "S90"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte numérisé de Roscoe (1911), page indiquée cohérente avec les en-têtes de page du texte ; graphie OCR à contrôler par un locuteur."
+      }
+    },
+    {
+      "id": "UG-proverbe-kisaka",
+      "traduction": "La maison kisaka.",
+      "langue": "luganda",
+      "sens": "Le kisaka est un fourré de forêt qui cache ce qu'il contient : on ne sait pas qu'un animal s'y dissimule avant d'être dépassé et attaqué. Certaines personnes paraissent aimables mais guettent l'occasion de piéger les imprudents.",
+      "publication": "John Roscoe, The Baganda: an account of their native customs and beliefs, Londres, Macmillan, 1911, chap. XVII « Folklore », section « Proverbs », p. 487",
+      "note": "Graphie de Roscoe (1911), relevée sur un texte numérisé par reconnaissance optique (compilation de L. Gibbs, 2022) : des erreurs de lecture sont possibles. À contrôler par un locuteur et à moderniser selon l'orthographe actuelle ; traduction française de la version anglaise de Roscoe.",
+      "texte_original": "Enyumba kisaka.",
+      "sources": [
+        "S90"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte numérisé de Roscoe (1911), page indiquée cohérente avec les en-têtes de page du texte ; graphie OCR à contrôler par un locuteur."
+      }
+    },
+    {
+      "id": "UG-proverbe-lumbe-musolo",
+      "traduction": "La mort est comme une bête sauvage.",
+      "langue": "luganda",
+      "sens": "Quand la mort trouve quelqu'un, elle le tue.",
+      "publication": "John Roscoe, The Baganda: an account of their native customs and beliefs, Londres, Macmillan, 1911, chap. XVII « Folklore », section « Proverbs », p. 488",
+      "note": "Graphie de Roscoe (1911), relevée sur un texte numérisé par reconnaissance optique (compilation de L. Gibbs, 2022) : des erreurs de lecture sont possibles. À contrôler par un locuteur et à moderniser selon l'orthographe actuelle ; traduction française de la version anglaise de Roscoe.",
+      "texte_original": "Lumbe musolo.",
+      "sources": [
+        "S90"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte numérisé de Roscoe (1911), page indiquée cohérente avec les en-têtes de page du texte ; graphie OCR à contrôler par un locuteur."
+      }
+    },
+    {
+      "id": "UG-proverbe-mais-loin",
+      "traduction": "Le champ de maïs est loin.",
+      "langue": "luganda",
+      "sens": "Le maïs est un aliment rapide à cuire pour un visiteur inattendu, d'où l'intérêt d'avoir le champ près de la maison : celui qui dit vouloir aider mais dont les biens sont ailleurs ne peut rien faire dans l'urgence.",
+      "publication": "John Roscoe, The Baganda: an account of their native customs and beliefs, Londres, Macmillan, 1911, chap. XVII « Folklore », section « Proverbs », p. 488",
+      "note": "Graphie de Roscoe (1911), relevée sur un texte numérisé par reconnaissance optique (compilation de L. Gibbs, 2022) : des erreurs de lecture sont possibles. À contrôler par un locuteur et à moderniser selon l'orthographe actuelle ; traduction française de la version anglaise de Roscoe. Le texte numérisé donne « yewatla » : lecture probablement fautive.",
+      "texte_original": "Nsambu yewatla.",
+      "sources": [
+        "S90"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte numérisé de Roscoe (1911), page indiquée cohérente avec les en-têtes de page du texte ; graphie OCR à contrôler par un locuteur."
+      }
+    },
+    {
+      "id": "UG-proverbe-batonnet",
+      "traduction": "Le bâton qui est chez ton ami ne chassera pas le léopard.",
+      "langue": "luganda",
+      "sens": "Un bâton éloigné est inutile en cas d'urgence : l'aide qui n'est pas à portée de main ne sert pas dans le danger.",
+      "publication": "John Roscoe, The Baganda: an account of their native customs and beliefs, Londres, Macmillan, 1911, chap. XVII « Folklore », section « Proverbs », p. 485",
+      "note": "Graphie de Roscoe (1911), relevée sur un texte numérisé par reconnaissance optique (compilation de L. Gibbs, 2022) : des erreurs de lecture sont possibles. À contrôler par un locuteur et à moderniser selon l'orthographe actuelle ; traduction française de la version anglaise de Roscoe. « Ogult » est probablement une erreur de lecture automatique pour « Ogulu ».",
+      "texte_original": "Ogult omwa muno tegugoba ngo.",
+      "sources": [
+        "S90"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte numérisé de Roscoe (1911), page indiquée cohérente avec les en-têtes de page du texte ; graphie OCR à contrôler par un locuteur."
+      }
+    },
+    {
+      "id": "UG-proverbe-deux-rats",
+      "traduction": "Celui qui chasse deux (rats) se retrouve laissé de côté.",
+      "langue": "runyoro",
+      "sens": "Kitching y voit l'équivalent d'un conseil à celui qui hésite entre deux options (« être assis entre deux chaises »).",
+      "publication": "A. L. Kitching, On the Backwaters of the Nile, Londres, T. Fisher Unwin, 1912, chap. « Language », env. p. 135-136 (proverbes banyoro cités en traduction anglaise).",
+      "note": "Kitching ne donne ici que la traduction anglaise, sans texte runyoro : le texte original manque. Traduction française à partir de l'anglais.",
+      "sources": [
+        "S91"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Retrouvé mot pour mot (traduction anglaise) dans Kitching 1912, chapitre « Language » : « He who hunts two (rats) gets left » et « When the master is absent, the frogs climb up the house » ; page non vérifiée (env.)."
+      }
+    },
+    {
+      "id": "UG-proverbe-maitre-absent",
+      "traduction": "Quand le maître est absent, les grenouilles grimpent sur la maison.",
+      "langue": "runyoro",
+      "sens": "L'absence de l'autorité laisse place au désordre ; Kitching note que cela est aisé pour les huttes en forme de ruche du Bunyoro.",
+      "publication": "A. L. Kitching, On the Backwaters of the Nile, Londres, T. Fisher Unwin, 1912, chap. « Language », env. p. 135-136 (proverbes banyoro cités en traduction anglaise).",
+      "note": "Kitching ne donne ici que la traduction anglaise, sans texte runyoro : le texte original manque. Traduction française à partir de l'anglais.",
+      "sources": [
+        "S91"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Retrouvé mot pour mot (traduction anglaise) dans Kitching 1912, chapitre « Language » : « He who hunts two (rats) gets left » et « When the master is absent, the frogs climb up the house » ; page non vérifiée (env.)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Ouganda — Wikipédia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://fr.wikipedia.org/wiki/Ouganda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Tombes des rois du Buganda à Kasubi — UNESCO, Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1022",
+      "type": "unesco",
+      "licence": "Description : CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "Forêt impénétrable de Bwindi — UNESCO, Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/682",
+      "type": "unesco",
+      "licence": "Description : CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Monts Rwenzori — UNESCO, Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/684",
+      "type": "unesco",
+      "licence": "Description : CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Ma'di bowl lyre music and dance — UNESCO, patrimoine culturel immatériel",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/ma-di-bowl-lyre-music-and-dance-01187",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation du site de l'UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Koogere oral tradition — UNESCO, patrimoine culturel immatériel",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/koogere-oral-tradition-of-the-basongora-banyabindi-and-batooro-peoples-00911",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation du site de l'UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "Male-child cleansing ceremony of the Lango — UNESCO, patrimoine culturel immatériel",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/male-child-cleansing-ceremony-of-the-lango-of-central-northern-uganda-00982",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation du site de l'UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Empaako tradition — UNESCO, patrimoine culturel immatériel",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/empaako-tradition-of-the-batooro-banyoro-batuku-batagwenda-and-banyabindi-of-western-uganda-00904",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation du site de l'UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "Bigwala — UNESCO, patrimoine culturel immatériel",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/bigwala-gourd-trumpet-music-and-dance-of-the-busoga-kingdom-in-uganda-00749",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation du site de l'UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Barkcloth making in Uganda — UNESCO, patrimoine culturel immatériel",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/barkcloth-making-in-uganda-00139",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation du site de l'UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Ouganda — éléments inscrits (page État)",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/uganda-UG",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation du site de l'UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Ouganda — État partie (biens inscrits et liste indicative)",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/etatsparties/ug",
+      "type": "unesco",
+      "licence": "Conditions d'utilisation du site de l'UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Uganda profile - Timeline",
+      "institution": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-14112446",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Uganda Census 2024 (portail du recensement)",
+      "institution": "Uganda Bureau of Statistics (UBOS)",
+      "url": "https://statistics.ubos.org/nphc/about",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "The National Population and Housing Census 2024 – Final Report Volume I (annonce de publication)",
+      "institution": "Uganda Bureau of Statistics (UBOS)",
+      "url": "https://www.ubos.org/uganda-bureau-of-statistics-2024-the-national-population-and-housing-census-2024-final-report-volume-i-main/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Languages of Uganda — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Uganda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Culture of Uganda — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Culture_of_Uganda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Music of Uganda — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Music_of_Uganda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Ganda (gand1255) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/gand1255",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Nyoro (nyor1246) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/nyor1246",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Tooro (toor1238) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/toor1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Soga (soga1242) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/soga1242",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Acoli (acol1236) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/acol1236",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Lango (Uganda) (lang1324) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/lang1324",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Teso (teso1249) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/teso1249",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Karamojong (kara1483) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/kara1483",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Lugbara (lugb1240) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/lugb1240",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Ma'di (madi1260) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/madi1260",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Alur (alur1250) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/alur1250",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Chiga (chig1238) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/chig1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Adhola (adho1243) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/adho1243",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Saamia (saam1283) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/saam1283",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Gwere (gwer1238) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/gwer1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Kupsabiny (kups1238) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/kups1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Ugandan Sign Language (ugan1238) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/ugan1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Swahili (swah1254) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/swah1254",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "English (stan1293) — Glottolog 5.4",
+      "institution": "Glottolog (Institut Max-Planck pour l'évolution anthropologique)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Mutesa I of Buganda — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Mutesa_I_of_Buganda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Mwanga II of Buganda — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Mwanga_II_of_Buganda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Kabalega — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Kabalega",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Janani Luwum — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Janani_Luwum",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Okot p'Bitek — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Okot_p%27Bitek",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Mutesa II of Buganda — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Mutesa_II_of_Buganda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Elizabeth of Toro — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Elizabeth_of_Toro",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Sarah Ntiro — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Ntiro",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Barbara Kimenye — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Barbara_Kimenye",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Jennifer Nansubuga Makumbi — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Jennifer_Nansubuga_Makumbi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Julia Sebutinde — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Julia_Sebutinde",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Bigo bya Mugenyi — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Bigo_bya_Mugenyi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Ntusi — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Ntusi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Nyero rock paintings — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Nyero_rock_paintings",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Kibiro — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Kibiro",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Uganda Museum — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Uganda_Museum",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Mparo Royal Tombs — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Mparo_Tombs",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Lubiri — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Lubiri",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Uganda Martyrs — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Uganda_Martyrs",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Uganda National Cultural Centre — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Uganda_National_Cultural_Centre",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Kasubi Tombs — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Kasubi_Tombs",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Imbalu — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Imbalu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Bwola — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Bwola",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Ekitaguriro — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Ekitaguriro",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Luwombo — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Luwombo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Gomesi — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Gomesi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Matoke — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Matoke",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Karamoja — Wikipedia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Karamoja",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Ugandan judge elected to serve on UN World Court (13 décembre 2011)",
+      "institution": "UN News (Nations unies)",
+      "url": "https://news.un.org/en/story/2011/12/398202",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S67",
+      "titre": "Janani Luwum",
+      "institution": "Westminster Abbey",
+      "url": "https://www.westminster-abbey.org/abbey-commemorations/commemorations/janani-luwum",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "p'Bitek, Okot",
+      "institution": "Encyclopedia.com (Gale)",
+      "url": "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/pbitek-okot",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Jennifer Nansubuga Makumbi — lauréate",
+      "institution": "Windham-Campbell Prizes (Université Yale)",
+      "url": "https://windhamcampbell.org/recipients/makumbi-jennifer-nansubuga",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Kazibwe the first African female vice-president",
+      "institution": "New Vision (Kampala)",
+      "url": "https://www.newvision.co.ug/news/1510893/kazibwe-african-female-vice-president",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "LEGEND: Princess Elizabeth Bagaya",
+      "institution": "New Vision (Kampala)",
+      "url": "https://www.newvision.co.ug/news/1511331/legend-princess-elizabeth-bagaya",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Elizabeth Bagaaya Nyabongo of Toro",
+      "institution": "Encyclopedia.com (Gale)",
+      "url": "https://encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/elizabeth-bagaaya-nyabongo-toro",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "East and Central Africa's first woman graduate dies",
+      "institution": "New Vision (Kampala)",
+      "url": "https://www.newvision.co.ug/news/1488187/east-central-africas-woman-graduate-dies",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Barbara Kimenye (1929-2012)",
+      "institution": "Global East Africa (projet de recherche)",
+      "url": "https://globaleastafrica.org/node/26",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S75",
+      "titre": "Sylvia Tamale",
+      "institution": "Centre for Human Rights, Université de Pretoria",
+      "url": "https://www.chr.up.ac.za/news-wru/15-about/830-sylvia-tamale",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S76",
+      "titre": "The Unrelenting Spirit of Kabalega",
+      "institution": "Kabalega Foundation",
+      "url": "https://kabalegafoundation.org/?p=4912",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S77",
+      "titre": "Mwanga, Kabalega Traced In Seychelles",
+      "institution": "New Vision (Kampala)",
+      "url": "https://www.newvision.co.ug/news/1035453/mwanga-kabalega-traced-seychelles",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S78",
+      "titre": "Mwanga and Kabalega arrested, deported to Somalia",
+      "institution": "Nile Post (Kampala)",
+      "url": "https://nilepost.co.ug/2019/10/20/mwanga-and-kabalega-arrested-deported-to-somalia/",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S79",
+      "titre": "John Akii-Bua — Olympedia",
+      "institution": "Olympedia (OlyMADMen)",
+      "url": "https://www.olympedia.org/athletes/77062",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S80",
+      "titre": "Stephen Kiprotich — Olympedia",
+      "institution": "Olympedia (OlyMADMen)",
+      "url": "https://www.olympedia.org/athletes/121155",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S81",
+      "titre": "Joshua Cheptegei — Olympedia",
+      "institution": "Olympedia (OlyMADMen)",
+      "url": "https://www.olympedia.org/athletes/136165",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S82",
+      "titre": "Peruth Chemutai — Olympedia",
+      "institution": "Olympedia (OlyMADMen)",
+      "url": "https://www.olympedia.org/athletes/131926",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S83",
+      "titre": "Repositioning the Uganda Museum",
+      "institution": "Museum of Archaeology and Anthropology, Université de Cambridge",
+      "url": "https://maa.cam.ac.uk/repositioning-uganda-museum",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S84",
+      "titre": "Martyrs' Day",
+      "institution": "Uganda Christian University",
+      "url": "https://ucu.ac.ug/martyrs-day",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S85",
+      "titre": "Ennanga — The Metropolitan Museum of Art (API des collections, objet 501536)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/501536",
+      "type": "musee",
+      "licence": "CC0 (données Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S86",
+      "titre": "Endongo (Lyre) — The Metropolitan Museum of Art (API des collections, objet 502827)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/502827",
+      "type": "musee",
+      "licence": "CC0 (données Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S87",
+      "titre": "Embuutu — The Metropolitan Museum of Art (API des collections, objet 501838)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/501838",
+      "type": "musee",
+      "licence": "CC0 (données Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S88",
+      "titre": "Drum (Soga) — The Metropolitan Museum of Art (API des collections, objet 501128)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/501128",
+      "type": "musee",
+      "licence": "CC0 (données Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S89",
+      "titre": "Vessel (Nyoro) — The Metropolitan Museum of Art (API des collections, objet 636839)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/636839",
+      "type": "musee",
+      "licence": "CC0 (données Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S90",
+      "titre": "The Baganda: an account of their native customs and beliefs (Londres, Macmillan, 1911), chap. XVII « Folklore », « Proverbs » — texte numérisé reproduit dans « Texts of African proverbs and riddles in the public domain » (L. Gibbs, 2022)",
+      "institution": "Internet Archive",
+      "url": "https://archive.org/download/pub-domain-african-proverbs/PubDomainAfricanProverbs_djvu.txt",
+      "type": "livre",
+      "licence": "domaine public (texte de 1911)",
+      "consulte_le": "2026-12-05",
+      "auteur": "John Roscoe",
+      "annee": 1911
+    },
+    {
+      "id": "S91",
+      "titre": "On the Backwaters of the Nile (Londres, T. Fisher Unwin, 1912), chapitre « Language » — texte numérisé reproduit dans « Texts of African proverbs and riddles in the public domain » (L. Gibbs, 2022)",
+      "institution": "Internet Archive",
+      "url": "https://archive.org/download/pub-domain-african-proverbs/PubDomainAfricanProverbs_djvu.txt",
+      "type": "livre",
+      "licence": "domaine public (texte de 1912)",
+      "consulte_le": "2026-12-05",
+      "auteur": "A. L. Kitching",
+      "annee": 1912
+    }
+  ]
+}

@@ -1,0 +1,4394 @@
+{
+  "code": "ZA",
+  "nom": "Afrique du Sud",
+  "region": "australe",
+  "wikidata": "Q258",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République d'Afrique du Sud (en anglais : Republic of South Africa)",
+    "capitale": "Pretoria (siège de l'exécutif), Le Cap (législatif), Bloemfontein (judiciaire)",
+    "langues_officielles": [
+      "anglais",
+      "afrikaans",
+      "isiZulu",
+      "isiXhosa",
+      "isiNdebele",
+      "siSwati",
+      "sepedi",
+      "sesotho",
+      "setswana",
+      "tshivenda",
+      "xitsonga",
+      "langue des signes sud-africaine"
+    ],
+    "langues_nationales": [],
+    "population": {
+      "valeur": 63020000,
+      "annee": 2024,
+      "source": "S1"
+    },
+    "superficie_km2": 1220813,
+    "monnaie": "Rand (ZAR), divisé en 100 cents",
+    "resume": "L'Afrique du Sud occupe l'extrémité australe du continent, sur 1 220 813 km², et compte neuf provinces. Le gouvernement évalue sa population à environ 63 millions d'habitants (estimation de mi-2024) ; elle partage ses institutions entre trois capitales, Pretoria, Le Cap et Bloemfontein. Les sites des hominidés fossiles et du Pléistocène y documentent des millions d'années d'évolution humaine, et le paysage de Mapungubwe porte la trace du grand royaume de l'intérieur entre 900 et 1300 environ. À partir de 1652, l'installation néerlandaise au Cap ouvre l'histoire coloniale, puis celle de l'apartheid, qui prend fin avec les premières élections démocratiques de 1994. Le pays reconnaît douze langues officielles, dont la langue des signes, et douze biens figurent au patrimoine mondial, de Robben Island aux sites de mémoire de Nelson Mandela.",
+    "note": "Capitales : le gouvernement distingue trois capitales ; Wikidata (graine) ne retient que Bloemfontein. Population : 63,02 millions (estimation de mi-2024 de Stats SA, reprise par gov.za) ; la graine donnait 62 027 503 pour 2022, non vérifié. Patrimoine immatériel : la page UNESCO PCI indique une ratification de la Convention le 24 janvier 2025 ; aucun élément du pays n'y est inscrit (graine vide), la liste est donc composée de pratiques non inscrites. Langues officielles : le texte de l'article 6 cité sur gov.za énumère onze langues ; la langue des signes figure parmi les douze du gouvernement. Les langues « nationales » ne sont pas distinguées des officielles dans les sources lues : champ laissé vide.",
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+    ]
+  },
+  "langues": [
+    {
+      "id": "ZA-langue-zoulou",
+      "nom": "Zoulou (isiZulu)",
+      "wikidata": "Q10179",
+      "description": "L'isiZulu est la langue du foyer la plus répandue du pays. Selon SAHO, c'est la langue officielle la plus parlée, une langue tonale à clics, et sa forme écrite doit beaucoup au travail de missionnaires dans le Natal au XIXe siècle. La tradition orale zouloue (chants, danses, éloges poétiques) reste très vivante.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "zulu1248",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "KwaZulu-Natal"
+      ],
+      "nom_local": "isiZulu",
+      "locuteurs": {
+        "valeur": "24,4 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S8",
+        "S9",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode zulu1248 et QID Q10179 confirmés (Wikidata, Glottolog) ; 24,4 % (recensement 2022) lu dans le tableau Wikipédia S10."
+      }
+    },
+    {
+      "id": "ZA-langue-xhosa",
+      "nom": "Xhosa (isiXhosa)",
+      "wikidata": "Q13218",
+      "description": "L'isiXhosa est la deuxième langue du foyer du pays. Elle comporte des clics ; SAHO rappelle que le gouvernement a réservé en 1953 les régions du Transkei et du Ciskei aux Xhosa dans le cadre des « homelands ». SAHO indique que l'on comptait environ 9 millions de locuteurs comme langue du foyer lors du recensement de 2006.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "xhos1239",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Transkei",
+        "Ciskei"
+      ],
+      "nom_local": "isiXhosa",
+      "locuteurs": {
+        "valeur": "16,3 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S11",
+        "S12",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode xhos1239 et QID Q13218 confirmés ; 16,3 % lu dans S10."
+      }
+    },
+    {
+      "id": "ZA-langue-afrikaans",
+      "nom": "Afrikaans",
+      "wikidata": "Q14196",
+      "description": "L'afrikaans est la langue qu'une communauté née de la colonisation néerlandaise du Cap a développée sur place, avec sa propre identité et sa propre histoire, selon SAHO. Le recensement de 2006 comptait un peu plus de 5 millions de locuteurs du foyer. Il est langue officielle et reste l'une des langues du foyer les plus répandues.",
+      "famille": "Indo-européenne (selon Glottolog)",
+      "glottocode": "afri1274",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [],
+      "nom_local": "Afrikaans",
+      "locuteurs": {
+        "valeur": "10,6 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S13",
+        "S14",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode afri1274 et QID Q14196 confirmés ; 10,6 % lu dans S10."
+      }
+    },
+    {
+      "id": "ZA-langue-anglais",
+      "nom": "Anglais",
+      "wikidata": "Q1860",
+      "description": "L'anglais est langue officielle et, selon Wikipédia, la principale langue des débats parlementaires et de l'administration d'État. Il sert de langue commune entre les communautés, même s'il n'est la langue du foyer que d'une minorité d'habitants.",
+      "famille": "Indo-européenne (selon Glottolog)",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle",
+        "nationale",
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "nom_local": "English",
+      "locuteurs": {
+        "valeur": "8,7 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S15",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode stan1293 et QID Q1860 confirmés ; 8,7 % lu dans S10."
+      }
+    },
+    {
+      "id": "ZA-langue-sepedi",
+      "nom": "Sepedi (sotho du Nord)",
+      "wikidata": "Q33890",
+      "description": "Le sepedi est la langue des Bapedi. SAHO précise que le terme « sotho du Nord » désigne un ensemble de dialectes plus large dont le pedi n'est qu'une variété, une distinction souvent brouillée. La langue est parlée dans le nord du pays, dans les provinces du Limpopo, du Mpumalanga, du Gauteng et du North West.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "pedi1238",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Limpopo",
+        "Mpumalanga",
+        "Gauteng",
+        "North West"
+      ],
+      "nom_local": "Sepedi / Sesotho sa Leboa",
+      "locuteurs": {
+        "valeur": "10,0 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S16",
+        "S17",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Q33890 = Northern Sotho ; Glottolog pedi1238 = Pedi (langue L1) confirmé, Wikidata cite d'autres codes (nort2794, nort3233)."
+      }
+    },
+    {
+      "id": "ZA-langue-sesotho",
+      "nom": "Sesotho (sotho du Sud)",
+      "wikidata": "Q34340",
+      "description": "Le sesotho est la langue des Basotho, peuple dont le royaume est né au XIXe siècle autour de Moshoeshoe, dans l'actuel Lesotho. En Afrique du Sud, il est langue officielle.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "sout2807",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [],
+      "nom_local": "Sesotho",
+      "locuteurs": {
+        "valeur": "7,8 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S18",
+        "S19",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pourcentage de langue du foyer (recensement 2022) repris du tableau de Wikipédia (en) « Languages of South Africa » ; la source primaire (Stats SA) n'a pas pu être ouverte depuis ce serveur. Répartition régionale non documentée dans les sources ouvertes : à compléter."
+      }
+    },
+    {
+      "id": "ZA-langue-setswana",
+      "nom": "Setswana (tswana)",
+      "wikidata": "Q34137",
+      "description": "Le setswana est la langue des Batswana. SAHO rappelle que la culture tswana est connue pour son système juridique à plusieurs niveaux de tribunaux et de médiateurs, et que la langue est proche du sesotho et du sepedi.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "tswa1253",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [],
+      "nom_local": "Setswana",
+      "locuteurs": {
+        "valeur": "8,3 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S20",
+        "S21",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pourcentage de langue du foyer (recensement 2022) repris du tableau de Wikipédia (en) « Languages of South Africa » ; la source primaire (Stats SA) n'a pas pu être ouverte depuis ce serveur. Répartition régionale non documentée dans les sources ouvertes : à compléter."
+      }
+    },
+    {
+      "id": "ZA-langue-xitsonga",
+      "nom": "Xitsonga (tsonga)",
+      "wikidata": "Q34327",
+      "description": "Le xitsonga est la langue des communautés tsonga. D'après SAHO, elles vivent du nord de la côte du KwaZulu-Natal jusqu'à la rivière Sabie, ainsi que dans les districts de Lydenburg, du Soutpansberg et du Waterberg, et au sud du Mozambique (baie de Delagoa, Inhambane). Il est langue officielle en Afrique du Sud.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "tson1249",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Lydenburg",
+        "Soutpansberg",
+        "Waterberg",
+        "nord du KwaZulu-Natal"
+      ],
+      "nom_local": "Xitsonga",
+      "locuteurs": {
+        "valeur": "4,7 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S22",
+        "S23",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pourcentage de langue du foyer (recensement 2022) repris du tableau de Wikipédia (en) « Languages of South Africa » ; la source primaire (Stats SA) n'a pas pu être ouverte depuis ce serveur."
+      }
+    },
+    {
+      "id": "ZA-langue-siswati",
+      "nom": "SiSwati (swati)",
+      "wikidata": "Q34014",
+      "description": "Le siSwati est une langue officielle d'Afrique du Sud, langue des Swazis. Le recensement de 2022 lui attribue environ 2,8 % des foyers.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "swat1243",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [],
+      "nom_local": "siSwati",
+      "locuteurs": {
+        "valeur": "2,8 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S24",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pourcentage de langue du foyer (recensement 2022) repris du tableau de Wikipédia (en) « Languages of South Africa » ; la source primaire (Stats SA) n'a pas pu être ouverte depuis ce serveur. Répartition régionale non documentée dans les sources ouvertes : à compléter."
+      }
+    },
+    {
+      "id": "ZA-langue-tshivenda",
+      "nom": "Tshivenda (venda)",
+      "wikidata": "Q32704",
+      "description": "Le tshivenda est une langue officielle d'Afrique du Sud, langue des Vendas. Le recensement de 2022 lui attribue environ 2,5 % des foyers, d'après Wikipédia.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "vend1245",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [],
+      "nom_local": "Tshivenḓa",
+      "locuteurs": {
+        "valeur": "2,5 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S25",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pourcentage de langue du foyer (recensement 2022) repris du tableau de Wikipédia (en) « Languages of South Africa » ; la source primaire (Stats SA) n'a pas pu être ouverte depuis ce serveur. Répartition régionale non documentée dans les sources ouvertes : à compléter."
+      }
+    },
+    {
+      "id": "ZA-langue-ndebele-sud",
+      "nom": "IsiNdebele (ndébélé du Sud)",
+      "wikidata": "Q36785",
+      "description": "L'isiNdebele sud-africain est la langue des Ndebele du Transvaal, dont les maisons peintes et la perlerie sont célèbres. SAHO indique que la forme écrite de la langue est celle des Ndebele du sud, proche du zoulou.",
+      "famille": "Atlantic-Congo (selon Glottolog)",
+      "glottocode": "sout3270",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Mpumalanga",
+        "Gauteng",
+        "Limpopo"
+      ],
+      "nom_local": "isiNdebele",
+      "locuteurs": {
+        "valeur": "1,7 % de la population (langue du foyer, recensement 2022)",
+        "annee": 2022,
+        "source": "S10"
+      },
+      "sources": [
+        "S26",
+        "S27",
+        "S10",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Q36785 confirmé. Glottolog : sout3270 est un dialecte (South Transvaal Ndebele) ; sout2808, indiqué par Wikidata, désigne en réalité le sumayela : le choix de l'auteur est justifié."
+      }
+    },
+    {
+      "id": "ZA-langue-lssa",
+      "nom": "Langue des signes sud-africaine (SASL)",
+      "wikidata": "Q3322093",
+      "description": "La langue des signes sud-africaine est la langue des communautés sourdes du pays. Elle figure parmi les douze langues officielles listées par le gouvernement.",
+      "famille": "Langue des signes (selon Glottolog)",
+      "glottocode": "sout1404",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [],
+      "regions": [
+        "tout le pays"
+      ],
+      "nom_local": "South African Sign Language",
+      "sources": [
+        "S28",
+        "S1",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode sout1404 (Sign Language) et QID Q3322093 confirmés."
+      }
+    },
+    {
+      "id": "ZA-langue-nama",
+      "nom": "Nama (khoekhoegowab)",
+      "wikidata": "Q13301",
+      "description": "Le nama, ou khoekhoegowab, est une langue khoe parlée dans le nord-ouest du pays, notamment dans le Richtersveld où le peuple nama maintient un mode de vie pastoral semi-nomade. La Constitution demande à l'État de promouvoir les langues khoi, nama et san.",
+      "famille": "Khoe-Kwadi (selon Glottolog)",
+      "glottocode": "nama1264",
+      "statut_linguistique": [
+        "minoritaire",
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Northern Cape (Richtersveld)"
+      ],
+      "nom_local": "Khoekhoegowab",
+      "sources": [
+        "S29",
+        "S30",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottolog décrit le code nama1264 comme « Nama (Namibia) » : la variété sud-africaine est à documenter séparément."
+      }
+    },
+    {
+      "id": "ZA-langue-nuu",
+      "nom": "N|uu (ǂKhomani)",
+      "wikidata": "Q2618974",
+      "description": "Le N|uu (ou N||ng) est une langue de la famille tuu, liée aux communautés ǂKhomani San. Glottolog la classe comme presque éteinte. L'UNESCO relève que les langues parlées par les ǂKhomani sont les éléments les plus vulnérables du paysage culturel et sont promues par la communauté avec des ONG.",
+      "famille": "Tuu (selon Glottolog)",
+      "glottocode": "nngg1234",
+      "statut_linguistique": [
+        "menacée"
+      ],
+      "ecritures": [],
+      "regions": [
+        "Northern Cape (Kalahari)"
+      ],
+      "nom_local": "N||ng",
+      "sources": [
+        "S31",
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Statut « presque éteint » lu sur Glottolog (source d'Ethnologue/ELP) ; nombre de locuteurs non retenu faute de source datée."
+      }
+    },
+    {
+      "id": "ZA-langue-xam",
+      "nom": "ǀXam",
+      "wikidata": "Q2086145",
+      "description": "Le ǀxam était la langue de San de l'ouest de l'Afrique du Sud. Elle n'est plus parlée, mais survit grâce à environ 12 000 pages de témoignages notés mot à mot dans les années 1860-1870 pour le linguiste Wilhelm Bleek, qui consignent aussi mythes, croyances et rites.",
+      "famille": "Tuu (selon Glottolog)",
+      "glottocode": "xamm1241",
+      "statut_linguistique": [
+        "éteinte"
+      ],
+      "ecritures": [],
+      "regions": [
+        "Northern Cape"
+      ],
+      "nom_local": "ǀXam",
+      "sources": [
+        "S33",
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode xamm1241, QID Q2086145 confirmés ; 12 000 pages de témoignages des années 1860-1870 confirmées par SAHO (S34)."
+      }
+    },
+    {
+      "id": "ZA-langue-korana",
+      "nom": "Korana",
+      "wikidata": "Q2756709",
+      "description": "Le korana est la langue des Korana, groupe khoekhoe établi le long du fleuve Orange. Glottolog le classe comme éteint (dormant selon Ethnologue).",
+      "famille": "Khoe-Kwadi (selon Glottolog)",
+      "glottocode": "kora1292",
+      "statut_linguistique": [
+        "éteinte"
+      ],
+      "ecritures": [],
+      "regions": [
+        "Northern Cape",
+        "Free State"
+      ],
+      "nom_local": "Korana",
+      "sources": [
+        "S35",
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    }
+  ],
+  "peuples": [
+    {
+      "id": "ZA-peuple-khoikhoi",
+      "nom": "Khoikhoi (Khoekhoe)",
+      "wikidata": "Q219252",
+      "description": "Les Khoikhoi sont des éleveurs de bétail et de moutons qui se déplaçaient au rythme des saisons ; leurs maisons de nattes de roseau sur perches, légères, se démontaient pour être chargées sur les bêtes. Ce sont des populations que les navigateurs portugais, puis les Néerlandais, ont rencontrées au Cap. Plusieurs communautés actuelles en descendent, comme les Korana de la vallée de l'Orange et les Griqua, issus de métissages. SAHO les associe aux San sous le terme composé « Khoisan ».",
+      "langues": [
+        "nama",
+        "korana"
+      ],
+      "regions": [
+        "Cap",
+        "vallée du fleuve Orange"
+      ],
+      "activites": [
+        "élevage"
+      ],
+      "organisation": "clans (d'après SAHO)",
+      "sources": [
+        "S37",
+        "S36",
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pas de source non-Wikipédia ouverte sur les effectifs actuels."
+      }
+    },
+    {
+      "id": "ZA-peuple-san",
+      "nom": "San",
+      "wikidata": "Q172365",
+      "description": "Les San, chasseurs-cueilleurs, ont vécu pendant plus de quatre millénaires dans le Drakensberg, où ils ont laissé le plus grand ensemble de peintures rupestres d'Afrique au sud du Sahara. Les ǂKhomani, dans le Kalahari, ont développé des savoirs ethnobotaniques et une vision du monde liés aux dunes. Leurs langues, comme le ǀxam, ont été largement perdues ; le ǀxam nous est connu par 12 000 pages de témoignages recueillis au XIXe siècle.",
+      "langues": [
+        "ǀxam",
+        "N|uu"
+      ],
+      "regions": [
+        "Drakensberg",
+        "Kalahari (Northern Cape)",
+        "Cap-Nord"
+      ],
+      "activites": [
+        "chasse",
+        "cueillette",
+        "art rupestre"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Peuple dont les langues et savoirs sont menacés ; les contenus doivent être validés avec les communautés ǂKhomani et d'autres communautés San avant publication.",
+      "sources": [
+        "S34",
+        "S39",
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Peintures rupestres du Drakensberg sur 4 000 ans et plus important ensemble d'Afrique au sud du Sahara confirmés par UNESCO S39 ; 12 000 pages de ǀxam confirmées par S34 ; QID Q172365 = San people."
+      }
+    },
+    {
+      "id": "ZA-peuple-zoulou",
+      "nom": "Zoulous (amaZulu)",
+      "wikidata": "Q129962",
+      "description": "Les Zoulous forment, selon SAHO, environ 22 % de la population sud-africaine, avec la plus forte concentration rurale au KwaZulu-Natal. Leur royaume est lié à une lignée royale remontant, selon SAHO, à 1670 environ ; Shaka y a réuni au XIXe siècle plus d'une centaine de chefferies. Leur tradition orale comprend récits, éloges poétiques et chants-danses accompagnés de tambours à toutes les étapes de la vie.",
+      "langues": [
+        "isiZulu"
+      ],
+      "regions": [
+        "KwaZulu-Natal"
+      ],
+      "organisation": "royauté (royaume zoulou)",
+      "activites": [
+        "élevage",
+        "agriculture"
+      ],
+      "sources": [
+        "S9",
+        "S40",
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Environ 22 % de la population et lignée royale vers 1670 confirmés par SAHO S9 ; QID Q129962 = Zulu people."
+      }
+    },
+    {
+      "id": "ZA-peuple-xhosa",
+      "nom": "Xhosa (amaXhosa)",
+      "wikidata": "Q207996",
+      "description": "Les Xhosa forment un ensemble de sous-groupes qui se rattachent selon la tradition à un ancêtre commun nommé Tshawe. Leurs pratiques religieuses reposent sur des rites et sur le culte des ancêtres ; l'initiation, avec circoncision, concerne garçons et filles. Nelson Mandela est le fils d'un chef et conseiller du chef suprême des Thembu.",
+      "langues": [
+        "isiXhosa"
+      ],
+      "regions": [
+        "Transkei",
+        "Ciskei"
+      ],
+      "activites": [
+        "élevage",
+        "agriculture"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Mentionne l'initiation (rites réservés) : formulation à valider avec des gardiens de la tradition.",
+      "sources": [
+        "S12",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-bapedi",
+      "nom": "Bapedi (Pedi)",
+      "wikidata": "Q1265850",
+      "description": "Les Bapedi parlent le sepedi, variété du groupe sotho du Nord, et vivent surtout dans le nord du pays. SAHO cite parmi leurs arts le travail du métal, la perlerie, la poterie, la construction et la peinture de maisons, le travail du bois et la fabrication de tambours. Leur musique traditionnelle (mmino wa setso) repose sur une gamme de six notes.",
+      "langues": [
+        "sepedi"
+      ],
+      "regions": [
+        "Limpopo",
+        "Mpumalanga",
+        "Gauteng",
+        "North West"
+      ],
+      "activites": [
+        "métallurgie",
+        "perlerie",
+        "poterie"
+      ],
+      "sources": [
+        "S17",
+        "S27"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-batswana",
+      "nom": "Batswana (Tswana)",
+      "wikidata": "Q810917",
+      "description": "Les Tswana sont l'un des trois groupes sotho, avec les Pedi (nord) et les Basotho (sud). SAHO les décrit comme éleveurs et cultivateurs, forgerons, travailleurs du cuir, sculpteurs sur bois et ivoire. Leur culture est réputée pour un système juridique complexe, avec une hiérarchie de tribunaux et de médiateurs.",
+      "langues": [
+        "setswana"
+      ],
+      "activites": [
+        "élevage",
+        "métallurgie",
+        "sculpture"
+      ],
+      "sources": [
+        "S21",
+        "S19"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-basotho",
+      "nom": "Basotho (Sotho du Sud)",
+      "wikidata": "Q577576",
+      "description": "Les Basotho se sont rassemblés au XIXe siècle autour de Moshoeshoe, chef de Thaba Bosiu, qui a offert protection à de nombreuses personnes fuyant les guerres de l'époque. Le royaume du Lesotho est né de cette histoire ; il est devenu indépendant en 1966.",
+      "langues": [
+        "sesotho"
+      ],
+      "pays_partages": [
+        "LS"
+      ],
+      "organisation": "royauté (Lesotho)",
+      "sources": [
+        "S19"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-tsonga",
+      "nom": "Tsonga (Vatsonga, Shangaan)",
+      "wikidata": "Q902325",
+      "description": "Les communautés tsonga, selon SAHO, vivent au nord de la côte du KwaZulu-Natal jusqu'à la rivière Sabie, dans plusieurs districts du Limpopo, et au Mozambique autour de la baie de Delagoa. Leur organisation en chefferies est moins formalisée que celle des Nguni ou des Sotho. Leur histoire du XIXe siècle est marquée par les migrations nées de l'époque de Shaka.",
+      "langues": [
+        "xitsonga"
+      ],
+      "regions": [
+        "Soutpansberg",
+        "Waterberg",
+        "Lydenburg"
+      ],
+      "pays_partages": [
+        "MZ"
+      ],
+      "organisation": "chefferies",
+      "sources": [
+        "S23"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-ndebele",
+      "nom": "Ndebele du Transvaal (amaNdebele)",
+      "wikidata": "Q1972827",
+      "description": "SAHO distingue deux groupes ndebele sud-africains, séparés par la géographie, la langue et la culture : les Ndebele du sud, dans l'actuel Gauteng et Mpumalanga, et ceux du nord, dans le Limpopo. La peinture murale géométrique, la perlerie et les ornements célèbres sont surtout l'œuvre des Ndzundza du sud. L'artiste Esther Mahlangu, née en 1935 près de Middelburg, en est une figure internationale.",
+      "langues": [
+        "isiNdebele"
+      ],
+      "regions": [
+        "Gauteng",
+        "Mpumalanga",
+        "Limpopo"
+      ],
+      "activites": [
+        "peinture murale",
+        "perlerie"
+      ],
+      "sources": [
+        "S27",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-griqua",
+      "nom": "Griqua",
+      "wikidata": "Q1547060",
+      "description": "Les Griqua sont issus de communautés dites « Baster », métisses, apparues au XVIIIe siècle sur les marges de la colonie du Cap, qui parlaient afrikaans et se voyaient refuser des terres. Un esclave affranchi, Adam Kok, en fonde une des plus dynamiques ; elle migre vers le fleuve Orange, où naissent Klaarwater (Griquatown), Philippolis et d'autres établissements.",
+      "langues": [
+        "afrikaans"
+      ],
+      "regions": [
+        "Griquatown",
+        "Philippolis",
+        "vallée de l'Orange"
+      ],
+      "sources": [
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-afrikaners",
+      "nom": "Afrikaners",
+      "wikidata": "Q385799",
+      "description": "Les Afrikaners sont une communauté née de la colonisation néerlandaise du Cap, qui a développé sur place sa propre langue, son identité et son histoire. En 1707, un habitant, Hendrik Biebouw, se désignait déjà comme « Africaander ». Ils s'opposent aux Khoi et aux San comme aux peuples bantouphones rencontrés plus tard dans l'intérieur.",
+      "langues": [
+        "afrikaans"
+      ],
+      "regions": [
+        "Cap"
+      ],
+      "sources": [
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-indiens",
+      "nom": "Sud-Africains d'origine indienne",
+      "wikidata": "Q4120990",
+      "description": "Entre novembre 1860 et 1911, près de 152 000 travailleurs engagés venus de toute l'Inde sont arrivés au Natal pour les plantations de canne à sucre ; d'autres Indiens sont venus comme commerçants « libres ». Après leur contrat, la plupart sont restés et sont les ancêtres de la majorité des Sud-Africains indiens d'aujourd'hui.",
+      "langues": [
+        "tamoul",
+        "anglais"
+      ],
+      "regions": [
+        "Natal",
+        "Durban"
+      ],
+      "pays_partages": [
+        "IN"
+      ],
+      "activites": [
+        "agriculture",
+        "commerce"
+      ],
+      "sources": [
+        "S43",
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-peuple-malais-du-cap",
+      "nom": "Malais du Cap",
+      "wikidata": "Q1276753",
+      "description": "Le nom désigne des descendants de personnes amenées au Cap sous la Compagnie néerlandaise des Indes orientales (VOC), comme esclaves ou comme prisonniers politiques exilés depuis, entre autres, l'Indonésie actuelle, l'Inde, Ceylan et Madagascar. SAHO relie notamment cette histoire à la répression, par les Néerlandais, de la résistance de souverains musulmans en Asie du Sud-Est.",
+      "langues": [
+        "afrikaans"
+      ],
+      "regions": [
+        "Le Cap"
+      ],
+      "sources": [
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    }
+  ],
+  "sites": [
+    {
+      "id": "ZA-site-robben-island",
+      "nom": "Robben Island",
+      "wikidata": "Q192493",
+      "description": "Île au large du Cap utilisée entre le XVIIe et le XXe siècle comme prison, hôpital pour personnes jugées indésirables et base militaire. Ses bâtiments du XXe siècle, notamment la prison de haute sécurité pour prisonniers politiques, témoignent de l'oppression et du racisme qui ont précédé le triomphe de la démocratie. Nelson Mandela y a été détenu.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "916",
+      "inscription": 1999,
+      "coordonnees": {
+        "lat": -33.8,
+        "lng": 18.3667
+      },
+      "regions": [
+        "Western Cape"
+      ],
+      "periode": "XVIIe-XXe siècle",
+      "sources": [
+        "S4",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 916, inscription 1999 confirmés (S4) ; QID Q192493 porte P757 = 916."
+      }
+    },
+    {
+      "id": "ZA-site-isimangaliso",
+      "nom": "Parc de la zone humide d'iSimangaliso",
+      "wikidata": "Q310719",
+      "description": "Vaste ensemble côtier du KwaZulu-Natal qui réunit récifs coralliens, plages, dunes, lacs d'eau douce, marais, mangroves et savanes. Il offre des habitats essentiels aux tortues marines en période de ponte, aux dauphins, aux baleines et à de grandes populations d'oiseaux aquatiques. L'UNESCO le désigne aujourd'hui comme un bien transfrontalier avec le parc national de Maputo, au Mozambique.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "914",
+      "inscription": 1999,
+      "coordonnees": {
+        "lat": -27.8389,
+        "lng": 32.55
+      },
+      "regions": [
+        "côte est, frontière du Mozambique"
+      ],
+      "sources": [
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 914, 1999 ; QID Q310719 porte P757 = 914."
+      }
+    },
+    {
+      "id": "ZA-site-vredefort",
+      "nom": "Dôme de Vredefort",
+      "wikidata": "Q330095",
+      "description": "Reste d'un astroblème, structure laissée par l'impact d'un très grand météorite, à environ 120 km au sud-ouest de Johannesburg. Il date de 2 023 millions d'années et est le plus ancien, le plus grand et le plus profondément érodé connu sur Terre. Il fournit le seul profil géologique complet d'un astroblème sous le fond du cratère.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "1162",
+      "inscription": 2005,
+      "coordonnees": {
+        "lat": -27.0,
+        "lng": 27.5
+      },
+      "regions": [
+        "environ 120 km au sud-ouest de Johannesburg"
+      ],
+      "sources": [
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 1162 ; inscription 2005 confirmée par Wikidata (P1435, P580) ; QID Q330095 cohérent."
+      }
+    },
+    {
+      "id": "ZA-site-hominides-fossiles",
+      "nom": "Sites des hominidés fossiles d'Afrique du Sud",
+      "wikidata": "Q1130112",
+      "description": "Ensemble de sites de grottes et d'affleurements, dont Sterkfontein, Swartkrans, Kromdraai, la vallée de Makapan et le site du crâne de Taung, découvert en 1924. Les fossiles de ces lieux ont permis d'identifier plusieurs premiers hominidés, notamment le Paranthropus, et des témoignages de maîtrise du feu. La vallée de Makapan conserve des traces d'occupation humaine remontant à quelque 3,3 millions d'années.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "915",
+      "inscription": 1999,
+      "coordonnees": {
+        "lat": -25.967231,
+        "lng": 27.66244
+      },
+      "regions": [
+        "plusieurs provinces"
+      ],
+      "periode": "depuis environ 3,3 millions d'années",
+      "sensible": true,
+      "note_sensibilite": "Le site contient des restes humains fossiles : consultation recommandée des institutions scientifiques et des communautés locales.",
+      "sources": [
+        "S48",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 915, 1999, 3,3 millions d'années confirmés (S48) ; QID Q1130112 porte P757 = 915."
+      }
+    },
+    {
+      "id": "ZA-site-mapungubwe",
+      "nom": "Paysage culturel de Mapungubwe",
+      "wikidata": "Q1136251",
+      "description": "Paysage de savane au confluent du Limpopo et de la Shashe, à la frontière du Zimbabwe et du Botswana. Mapungubwe fut le plus grand royaume du sous-continent avant son abandon au XIVe siècle ; il en reste des vestiges presque intacts de palais, de zones d'habitat et de deux capitales antérieures. Le site illustre quelque 400 ans de développement de structures sociales et politiques.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "1099",
+      "inscription": 2003,
+      "coordonnees": {
+        "lat": -22.1925,
+        "lng": 29.2389
+      },
+      "regions": [
+        "Limpopo"
+      ],
+      "periode": "vers 900-1300",
+      "sensible": true,
+      "note_sensibilite": "Sépultures royales et objets funéraires : toute présentation doit respecter les communautés descendantes.",
+      "sources": [
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 1099, 2003, période 900-1300 confirmés (S50) ; QID Q1136251 cohérent."
+      }
+    },
+    {
+      "id": "ZA-site-richtersveld",
+      "nom": "Paysage culturel et botanique du Richtersveld",
+      "wikidata": "Q1353565",
+      "description": "Zone de 160 000 hectares de déserts montagneux au nord-ouest du pays, dont la propriété et la gestion sont communales. Le peuple nama y mène un mode de vie pastoral semi-nomade, avec des migrations saisonnières qui perdurent depuis peut-être deux millénaires, et y construit encore ses maisons portables couvertes de jonc (haru oms). L'UNESCO relève aussi une forte tradition orale attachée aux lieux.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "1265",
+      "inscription": 2007,
+      "coordonnees": {
+        "lat": -28.6,
+        "lng": 17.2039
+      },
+      "regions": [
+        "nord-ouest du pays"
+      ],
+      "sources": [
+        "S30"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-site-region-florale-du-cap",
+      "nom": "Aires protégées de la région florale du Cap",
+      "wikidata": "Q1974274",
+      "description": "Ensemble de parcs nationaux, réserves naturelles et forêts d'État, à l'extrémité sud-ouest du pays, reconnu pour la diversité, la densité et le nombre d'espèces végétales endémiques, notamment le fynbos. Il forme une série de 13 groupes d'aires protégées sur plus d'un million d'hectares. C'est l'un des six royaumes floristiques du monde et le plus petit.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "1007",
+      "inscription": 2004,
+      "coordonnees": {
+        "lat": -34.166667,
+        "lng": 18.375
+      },
+      "regions": [
+        "sud-ouest du pays"
+      ],
+      "sources": [
+        "S51"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées reprises de Wikidata (graine de collecte), non relues sur la page UNESCO. La graine listait deux entrées (1007 et 1007bis) : une seule inscription UNESCO."
+      }
+    },
+    {
+      "id": "ZA-site-maloti-drakensberg",
+      "nom": "Parc Maloti-Drakensberg",
+      "wikidata": "Q6744547",
+      "description": "Bien transnational entre l'Afrique du Sud (parc uKhahlamba-Drakensberg) et le Lesotho (parc de Sehlabathebe), avec de grands contreforts de basalte et des remparts de grès doré. Ses grottes et abris sous roche abritent le plus important et le plus dense ensemble de peintures rupestres d'Afrique au sud du Sahara, réalisées par les San pendant 4 000 ans. Le parc protège aussi de nombreuses plantes endémiques.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "985",
+      "inscription": 2000,
+      "coordonnees": {
+        "lat": -29.4665,
+        "lng": 29.3939
+      },
+      "regions": [
+        "Drakensberg, frontière du Lesotho"
+      ],
+      "sources": [
+        "S39",
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées reprises de Wikidata (graine de collecte), non relues sur la page UNESCO. La graine listait deux entrées (985 et 985bis) : une seule inscription UNESCO."
+      }
+    },
+    {
+      "id": "ZA-site-barberton-makhonjwa",
+      "nom": "Montagnes de Barberton Makhonjwa",
+      "wikidata": "Q19605615",
+      "description": "Massif du nord-est du pays qui englobe 40 % de la ceinture de roches vertes de Barberton, l'une des plus anciennes structures géologiques de la planète. Il conserve la succession de roches volcaniques et sédimentaires la mieux préservée, âgée de 3,6 à 3,25 milliards d'années. Elle documente l'environnement du début de la vie, les impacts de météorites et la formation des continents.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "1575",
+      "inscription": 2018,
+      "coordonnees": {
+        "lat": -25.9739,
+        "lng": 31.0139
+      },
+      "regions": [
+        "nord-est du pays"
+      ],
+      "sources": [
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées prises sur la page UNESCO (S25°58'26\" E31°0'50\") : celles de la graine (-33,4 ; 22) étaient erronées."
+      }
+    },
+    {
+      "id": "ZA-site-khomani",
+      "nom": "Paysage culturel des ǂKhomani",
+      "wikidata": "Q33800328",
+      "description": "Vaste étendue de sable à la frontière du Botswana et de la Namibie, dans le Kalahari, qui coïncide avec le parc national Kalahari Gemsbok. Elle conserve des traces d'occupation humaine de l'âge de pierre à nos jours et reste associée aux ǂKhomani San, anciens nomades. Ces derniers ont développé des savoirs ethnobotaniques, des pratiques culturelles et une vision du monde liés à leur environnement.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "1545",
+      "inscription": 2017,
+      "coordonnees": {
+        "lat": -25.687611,
+        "lng": 20.374583
+      },
+      "regions": [
+        "Kalahari, frontière du Botswana et de la Namibie"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Savoirs et langues d'une communauté vivante : la présentation doit être validée avec les ǂKhomani San.",
+      "sources": [
+        "S32",
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 1545 ; inscription 2017 confirmée par Wikidata ; QID Q33800328 porte P757 = 1545."
+      }
+    },
+    {
+      "id": "ZA-site-comportement-humain-moderne",
+      "nom": "L'émergence du comportement humain moderne : les sites d'occupation du Pléistocène",
+      "wikidata": "Q65936860",
+      "description": "Bien en série de trois sites : l'abri-sous-roche de Diepkloof, l'ensemble de Pinnacle Point et la grotte de Sibhudu, dans le Cap-Occidental et le KwaZulu-Natal. Leurs longues séquences d'occupation couvrent environ 124 000 ans, de 162 000 à 38 000 ans. Elles montrent des traces de pensée symbolique : ocre, motifs gravés, perles, coquilles d'œufs décorées, armes à projectiles perfectionnées.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "1723",
+      "inscription": 2024,
+      "coordonnees": {
+        "lat": -32.386389,
+        "lng": 18.4525
+      },
+      "regions": [
+        "Western Cape",
+        "KwaZulu-Natal"
+      ],
+      "periode": "de 162 000 à 38 000 ans",
+      "sensible": true,
+      "note_sensibilite": "Sites archéologiques pouvant livrer des restes humains.",
+      "sources": [
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 1723, trois sites (Diepkloof, Pinnacle Point, Sibhudu), 162 000 ans confirmés (S6) ; inscription 2024 confirmée par Wikidata (26 juillet 2024) ; QID Q65936860 porte P757 = 1723."
+      }
+    },
+    {
+      "id": "ZA-site-sites-memoire-mandela",
+      "nom": "Droits de l'homme, libération et réconciliation : les sites de mémoire de Nelson Mandela",
+      "wikidata": "Q65936861",
+      "description": "Bien en série de quatorze éléments répartis dans le pays, tous liés à l'histoire politique du XXe siècle. Il comprend les Union Buildings de Pretoria, siège du gouvernement, les sites de Sharpeville où 69 personnes ont été tuées en protestant contre les lois sur les laissez-passer, et la Grande Place de Mqhekezweni, où Mandela a vécu dans sa jeunesse. Il illustre la lutte contre l'apartheid et les philosophies du non-racialisme, du panafricanisme et de l'ubuntu.",
+      "type": "patrimoine_mondial",
+      "unesco_id": "1676",
+      "inscription": 2024,
+      "regions": [
+        "Gauteng",
+        "Eastern Cape"
+      ],
+      "periode": "XXe siècle",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 1676, quatorze éléments confirmés (S5) ; inscription 2024 confirmée par Wikidata ; QID Q65936861 porte P757 = 1676."
+      }
+    },
+    {
+      "id": "ZA-site-soweto",
+      "nom": "Soweto",
+      "wikidata": "Q217426",
+      "description": "Grand ensemble de townships de la région de Johannesburg, devenu un symbole de la résistance à l'apartheid. C'est là qu'a éclaté le soulèvement des écoliers du 16 juin 1976. SAHO tient un article sur son histoire et sur ses lieux clés.",
+      "type": "ville_historique",
+      "coordonnees": {
+        "lat": -26.222,
+        "lng": 27.89
+      },
+      "regions": [
+        "Gauteng"
+      ],
+      "periode": "XXe siècle",
+      "sources": [
+        "S53",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-site-hector-pieterson",
+      "nom": "Mémorial et musée Hector Pieterson",
+      "description": "Mémorial et musée de Soweto consacrés au soulèvement des écoliers de 1976 et à Hector Pieterson, né en 1963, devenu l'image emblématique de cette révolte.",
+      "type": "lieu_de_memoire",
+      "coordonnees": {
+        "lat": -26.14,
+        "lng": 27.54
+      },
+      "regions": [
+        "Gauteng"
+      ],
+      "periode": "depuis 1976",
+      "sources": [
+        "S55",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées de SAHO (-26,14 ; 27,54) qui semblent approximatives par rapport au quartier d'Orlando West : à contrôler."
+      }
+    },
+    {
+      "id": "ZA-site-sharpeville",
+      "nom": "Sharpeville",
+      "description": "Township du Gauteng où, le 21 mars 1960, la police a tiré sur une manifestation pacifique contre les laissez-passer organisée par le PAC, faisant 69 morts et 186 blessés selon la chronologie SAHO (la fiche de lieu SAHO parle de 180 blessés). Les sites de Sharpeville font partie du bien UNESCO consacré à l'héritage de Mandela.",
+      "type": "lieu_de_memoire",
+      "coordonnees": {
+        "lat": -26.6855,
+        "lng": 27.8682
+      },
+      "regions": [
+        "Gauteng"
+      ],
+      "periode": "1960",
+      "sources": [
+        "S56",
+        "S57",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Le QID Q518753 désigne le massacre de Sharpeville et non le township : retiré de ce lieu. 69 morts confirmés (S5, S56) ; 186 blessés d'après la chronologie SAHO S57, alors que la fiche S56 dit 180 : divergence signalée dans la description."
+      }
+    },
+    {
+      "id": "ZA-site-district-six-museum",
+      "nom": "Musée du District Six",
+      "wikidata": "Q2616757",
+      "description": "Musée du Cap créé en 1994 pour commémorer la communauté du District Six, dispersée après que le gouvernement d'apartheid a déclaré le quartier réservé aux Blancs. Il sert de lieu de rencontre aux anciens habitants.",
+      "type": "musee",
+      "coordonnees": {
+        "lat": -33.927,
+        "lng": 18.423
+      },
+      "regions": [
+        "Western Cape"
+      ],
+      "periode": "depuis 1994",
+      "sources": [
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "SAHO mentionne aussi une fondation de 1989 et une célébration de 33 ans d'existence en 2024 : année de création à confirmer."
+      }
+    },
+    {
+      "id": "ZA-site-qunu",
+      "nom": "Qunu",
+      "wikidata": "Q1856170",
+      "description": "Village de la côte sauvage de l'Eastern Cape où Nelson Mandela a passé son enfance, au sud de Mthatha. SAHO y consacre une notice avec ses coordonnées.",
+      "type": "lieu_de_memoire",
+      "coordonnees": {
+        "lat": -31.787,
+        "lng": 28.614
+      },
+      "regions": [
+        "Eastern Cape"
+      ],
+      "sources": [
+        "S59",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description limitée : la page SAHO ouverte donnait surtout des liens ; faits complétés par la notice biographique de Mandela."
+      }
+    },
+    {
+      "id": "ZA-site-mqhekezweni",
+      "nom": "Mqhekezweni (Grande Place)",
+      "description": "Résidence de la chefferie traditionnelle, dans le district d'OR Tambo, où Nelson Mandela a vécu une partie de sa jeunesse. L'UNESCO la désigne comme site symbolique de la chefferie traditionnelle, au sein du bien en série dédié à Mandela.",
+      "type": "lieu_de_memoire",
+      "coordonnees": {
+        "lat": -31.8146,
+        "lng": 28.5551
+      },
+      "regions": [
+        "Eastern Cape"
+      ],
+      "sources": [
+        "S60",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-site-victor-verster",
+      "nom": "Prison de Victor Verster",
+      "description": "Prison (aussi nommée Groot Drakenstein Prison) d'où Nelson Mandela a été libéré le 11 février 1990 avant de s'adresser à une foule d'environ 50 000 personnes depuis l'hôtel de ville du Cap.",
+      "type": "lieu_de_memoire",
+      "coordonnees": {
+        "lat": -33.8066,
+        "lng": 18.944
+      },
+      "regions": [
+        "Western Cape"
+      ],
+      "periode": "1990",
+      "sources": [
+        "S61",
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-site-union-buildings",
+      "nom": "Union Buildings (Pretoria)",
+      "wikidata": "Q2264091",
+      "description": "Bâtiments qui abritent aujourd'hui le siège officiel du gouvernement, à Pretoria. Ils figurent parmi les quatorze éléments du bien UNESCO consacré aux sites de mémoire de Mandela, et c'est là qu'a eu lieu l'investiture de Nelson Mandela comme président le 10 mai 1994, devant environ 100 000 personnes.",
+      "type": "monument",
+      "regions": [
+        "Gauteng"
+      ],
+      "sources": [
+        "S5",
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-site-iziko-musee-sud-africain",
+      "nom": "Musée sud-africain Iziko (Le Cap)",
+      "description": "Fondé en 1825 dans les jardins de la Compagnie, au Cap, le musée conserve plus d'un million et demi de spécimens d'intérêt scientifique, des fossiles aux insectes anciens et aux outils historiques.",
+      "type": "musee",
+      "regions": [
+        "Western Cape"
+      ],
+      "periode": "depuis 1825",
+      "sources": [
+        "S63"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Fondation en 1825 et plus d'un million et demi de spécimens confirmés par la page Iziko (S63)."
+      }
+    }
+  ],
+  "traditions": [
+    {
+      "id": "ZA-tradition-peinture-murale-ndebele",
+      "nom": "Peinture murale et perlerie ndebele",
+      "nom_local": "Peinture murale ndebele",
+      "categorie": "artisanat",
+      "description": "Les Ndebele du Transvaal décorent leurs maisons de motifs géométriques colorés et portent des ornements de perles. D'après SAHO, cette peinture et cette perlerie sont surtout le fait des Ndzundza du sud, dans le Mpumalanga et le Gauteng. L'artiste Esther Mahlangu a appris cet art de sa mère et de sa grand-mère, puis l'a porté sur toile et jusque sur une voiture BMW en 1991.",
+      "communautes": [
+        "Ndebele du sud (Ndzundza)"
+      ],
+      "regions": [
+        "Mpumalanga",
+        "Gauteng"
+      ],
+      "langues": [
+        "isiNdebele"
+      ],
+      "unesco": null,
+      "sources": [
+        "S27",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Esther Mahlangu a vécu entre 1980 et 1991 au village historique de Botshabelo, musée de plein air de la culture ndebele (SAHO)."
+      }
+    },
+    {
+      "id": "ZA-tradition-maison-haru-oms",
+      "nom": "Maison portable nama (haru oms)",
+      "nom_local": "haru oms",
+      "categorie": "architecture",
+      "description": "Dans le Richtersveld, les Nama vivent encore dans des maisons portables couvertes de jonc, appelées haru oms, démontées et déplacées au fil des migrations saisonnières entre pâturages. L'UNESCO précise que c'est le seul endroit où les Nama les construisent encore, et que le paysage est associé à une forte tradition orale.",
+      "communautes": [
+        "Nama du Richtersveld"
+      ],
+      "regions": [
+        "nord-ouest du pays"
+      ],
+      "langues": [
+        "nama"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S30"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Maisons à perches et nattes de jonc des Nama du Richtersveld confirmées par UNESCO S30."
+      }
+    },
+    {
+      "id": "ZA-tradition-savoirs-khomani",
+      "nom": "Savoirs ethnobotaniques et vision du monde des ǂKhomani San",
+      "categorie": "savoir",
+      "description": "Les ǂKhomani San, anciens nomades du Kalahari, ont développé des connaissances précises des plantes et des pratiques culturelles liées aux dunes et aux lieux du désert. Les noms de lieux importants ont été recensés et cartographiés. Les langues des ǂKhomani, éléments les plus vulnérables, sont soutenues par la communauté et des ONG.",
+      "communautes": [
+        "ǂKhomani San"
+      ],
+      "regions": [
+        "Kalahari"
+      ],
+      "langues": [
+        "nuu"
+      ],
+      "transmission": "fragile",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Savoirs de communauté : à valider avec les ǂKhomani San avant toute publication.",
+      "sources": [
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Savoirs d'une communauté vivante."
+      }
+    },
+    {
+      "id": "ZA-tradition-chants-danses-zoulous",
+      "nom": "Chants, danses et éloges poétiques zoulous",
+      "nom_local": "izibongo (éloges)",
+      "categorie": "danse",
+      "description": "SAHO souligne que chants et danses accompagnent toutes les étapes de la vie zouloue (naissances, mariages, funérailles) et favorisent l'unité du groupe. Les danses sont accompagnées de tambours ; les hommes y portent la tenue de guerrier. Le folklore zoulou se transmet aussi par des récits et des éloges poétiques.",
+      "communautes": [
+        "Zoulous"
+      ],
+      "regions": [
+        "KwaZulu-Natal"
+      ],
+      "langues": [
+        "zoulou"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-tradition-isicathamiya",
+      "nom": "Isicathamiya",
+      "wikidata": "Q1673922",
+      "categorie": "musique",
+      "description": "Style de chant choral a cappella né chez les Zoulous au XXe siècle, à Johannesburg et Durban, fondé sur des voix mêlées en douceur et des pas de danse très chorégraphiés. Ladysmith Black Mambazo en est l'ensemble le plus connu. Wikipédia rapporte que le fondateur du groupe, Joseph Shabalala, disait avoir été inspiré par des voix d'anciens entendues en rêve dans les années 1960.",
+      "communautes": [
+        "Zoulous"
+      ],
+      "regions": [
+        "Johannesburg",
+        "Durban",
+        "Ladysmith"
+      ],
+      "langues": [
+        "zoulou"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Q1673922 = isicathamiya confirmé ; description fidèle à Wikipédia S64."
+      }
+    },
+    {
+      "id": "ZA-tradition-musique-pedi",
+      "nom": "Musique traditionnelle pedi (mmino wa setso)",
+      "nom_local": "mmino wa setso",
+      "categorie": "musique",
+      "description": "Les Bapedi appellent leur musique traditionnelle mmino wa setso, « musique d'origine ». Elle repose sur une gamme de six notes et accompagne un artisanat riche de tambours, de perlerie et de peinture de maisons. SAHO la présente comme un trait de l'identité pedi.",
+      "communautes": [
+        "Bapedi"
+      ],
+      "regions": [
+        "Limpopo",
+        "Mpumalanga"
+      ],
+      "langues": [
+        "sepedi"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-tradition-poesie-de-louange",
+      "nom": "Poésie de louange (izibongo)",
+      "categorie": "oralite",
+      "description": "Les poètes de louange célèbrent chefs, reines et dirigeants lors des cérémonies officielles. En 2015, Kgato Masemola, poétesse pedi de 74 ans, a ouvert en sepedi un discours sur l'état de la nation au Parlement. Selon le protocole, elle voyage avec la reine et la célèbre partout ; quiconque veut lui parler doit d'abord s'adresser à elle. Le Mail & Guardian s'interroge sur la survie d'une tradition devenue surtout cérémonielle.",
+      "communautes": [
+        "Pedi",
+        "Zoulous"
+      ],
+      "langues": [
+        "sepedi",
+        "zoulou"
+      ],
+      "transmission": "fragile",
+      "unesco": null,
+      "sources": [
+        "S65",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-tradition-pantsula",
+      "nom": "Pantsula",
+      "wikidata": "Q13035732",
+      "categorie": "danse",
+      "description": "Le pantsula est à la fois une danse et une culture de township née au début des années 1950 à Sophiatown, à Johannesburg. Ses pratiquants, vêtus avec élégance malgré des moyens modestes, dansaient en petits pas rapides, sous l'influence du jazz américain, pour ne pas abîmer leurs chaussures. Il se danse toujours dans les townships et entre aujourd'hui dans les scènes internationales.",
+      "communautes": [
+        "townships de Johannesburg"
+      ],
+      "regions": [
+        "Gauteng"
+      ],
+      "periode": "depuis les années 1950",
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S66"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-tradition-carnaval-minstrel-kaapse-klopse",
+      "nom": "Carnaval des Minstrels du Cap (Kaapse Klopse)",
+      "nom_local": "Kaapse Klopse / Tweede Nuwe Jaar",
+      "categorie": "fete",
+      "description": "Chaque début janvier, des milliers de participants en costumes scintillants, maquillage, chapeaux et ombrelles défilent dans les rues du Cap en jouant de la musique « ghoema » au banjo, à la trompette et au tambour. Le défilé, aujourd'hui appelé Cape Town Street Parade, est décrit comme le plus ancien carnaval de la ville. SAHO consacre une étude à l'origine et à l'évolution du Tweede Nuwe Jaar (Second Nouvel An) au Cap.",
+      "communautes": [
+        "Le Cap"
+      ],
+      "regions": [
+        "Western Cape"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sources": [
+        "S67",
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "L'histoire du carnaval (liens avec l'esclavage, souvent évoquée) n'a pas été vérifiée dans une source ouverte : non reprise ici."
+      }
+    },
+    {
+      "id": "ZA-tradition-initiation-xhosa-ulwaluko",
+      "nom": "Initiation masculine xhosa (ulwaluko)",
+      "nom_local": "ulwaluko",
+      "categorie": "rite",
+      "description": "L'ulwaluko est le rite d'initiation masculine xhosa, qui inclut la circoncision ; selon SAHO, les initiés vivent isolés dans des huttes spéciales. Une étude de 2016, menée à l'université de Fort Hare auprès de neuf hommes gays de 18 à 26 ans dans l'Eastern Cape, explore comment des jeunes hommes gays vivent ce rite et pourquoi ils s'y soumettent, notamment pour une validation personnelle.",
+      "communautes": [
+        "Xhosa"
+      ],
+      "regions": [
+        "Eastern Cape"
+      ],
+      "langues": [
+        "xhosa"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Rite initiatique : seules des informations générales sont données. À valider avec des gardiens de la tradition xhosa.",
+      "sources": [
+        "S12",
+        "S68"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Étude citée à titre de contexte ; description volontairement générale."
+      }
+    },
+    {
+      "id": "ZA-tradition-initiation-tswana",
+      "nom": "Initiations tswana (mémoire historique)",
+      "categorie": "rite",
+      "description": "SAHO indique que, dans le passé, l'initiation à l'âge adulte chez les Tswana était un cérémonial de plusieurs mois, pendant lequel filles et garçons étaient conduits séparément dans la brousse en hiver. Le contenu des rites n'est pas décrit ici.",
+      "communautes": [
+        "Batswana"
+      ],
+      "langues": [
+        "setswana"
+      ],
+      "periode": "dans le passé (selon SAHO)",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Rite initiatique : seules des informations générales sont données ; à valider avec la communauté.",
+      "sources": [
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "ZA-personne-nelson-mandela",
+      "nom": "Nelson Mandela",
+      "wikidata": "Q8023",
+      "naissance": {
+        "date": "1918-07-18",
+        "lieu": "Mvezo"
+      },
+      "deces": {
+        "date": "2013-12-05",
+        "lieu": "Johannesburg"
+      },
+      "roles": [
+        "avocat",
+        "chef de l'ANC",
+        "prisonnier politique",
+        "président"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Fils d'un chef thembu, Nelson Mandela devient l'un des premiers avocats noirs du pays et un dirigeant de la Ligue de jeunesse de l'ANC. Emprisonné dans les années 1960 et détenu notamment à Robben Island, il est libéré en 1990. Prix Nobel de la paix en 1993, il est le premier président élu du pays démocratique.",
+      "sources": [
+        "S69",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 18 juillet 1918 à Mvezo, décès 5 décembre 2013 à Johannesburg (Houghton) confirmés par SAHO S41."
+      }
+    },
+    {
+      "id": "ZA-personne-albert-luthuli",
+      "nom": "Albert Luthuli",
+      "wikidata": "Q212955",
+      "naissance": {
+        "date": "1898",
+        "lieu": "Bulawayo (Rhodésie du Sud, actuel Zimbabwe)"
+      },
+      "deces": {
+        "date": "1967-07-21",
+        "lieu": "Stanger"
+      },
+      "roles": [
+        "président de l'ANC"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Président de l'ANC, Albert Luthuli reçoit en 1960 le prix Nobel de la paix « pour sa lutte non violente contre l'apartheid ». Le 28 mars 1960, il brûle publiquement son laissez-passer pour protester contre le massacre de Sharpeville.",
+      "sources": [
+        "S70",
+        "S57"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né en 1898 à Bulawayo (Rhodésie du Sud), mort le 21 juillet 1967 à Stanger : confirmé par Nobel S70."
+      }
+    },
+    {
+      "id": "ZA-personne-desmond-tutu",
+      "nom": "Desmond Tutu",
+      "wikidata": "Q43033",
+      "naissance": {
+        "date": "1931-10-07",
+        "lieu": "Klerksdorp"
+      },
+      "deces": {
+        "date": "2021-12-26",
+        "lieu": "Le Cap"
+      },
+      "roles": [
+        "évêque",
+        "secrétaire général du Conseil des Églises",
+        "président de la TRC"
+      ],
+      "domaines": [
+        "religion",
+        "résistance"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Évêque de Johannesburg et ancien secrétaire général du Conseil sud-africain des Églises, Desmond Tutu reçoit le prix Nobel de la paix en 1984 pour son rôle fédérateur dans la campagne non violente contre l'apartheid. Il préside ensuite la Commission Vérité et Réconciliation, fondée en 1996.",
+      "sources": [
+        "S71",
+        "S72"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "7 octobre 1931 Klerksdorp, 26 décembre 2021 Le Cap : confirmé par Nobel S71 ; présidence de la TRC confirmée par S72."
+      }
+    },
+    {
+      "id": "ZA-personne-steve-biko",
+      "nom": "Steve Biko",
+      "wikidata": "Q214473",
+      "naissance": {
+        "date": "1946-12-18",
+        "lieu": "Tarkastad"
+      },
+      "deces": {
+        "date": "1977-09-12",
+        "lieu": null
+      },
+      "roles": [
+        "premier président de la SASO",
+        "figure du Mouvement de la conscience noire"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Steve Biko est une voix majeure de la libération des Noirs sud-africains entre le milieu des années 1960 et sa mort en détention policière, en 1977. Il a été le premier président de la South African Students' Organisation (SASO) et une figure du Mouvement de la conscience noire.",
+      "sources": [
+        "S73"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né à Tarkastad le 18 décembre 1946, premier président de la SASO, mort dans la nuit du 12 septembre 1977 : confirmé par SAHO S73."
+      }
+    },
+    {
+      "id": "ZA-personne-sol-plaatje",
+      "nom": "Sol Plaatje",
+      "wikidata": "Q2143151",
+      "naissance": {
+        "date": "1876-10-09",
+        "lieu": "district de Boshof (État libre d'Orange)"
+      },
+      "deces": {
+        "date": "1932-06-19",
+        "lieu": "Johannesburg"
+      },
+      "roles": [
+        "premier secrétaire général du SANNC",
+        "journaliste",
+        "romancier",
+        "linguiste"
+      ],
+      "domaines": [
+        "littérature",
+        "politique"
+      ],
+      "epoque": "XIXe-XXe siècle",
+      "description": "Enseignant, interprète, journaliste et linguiste maîtrisant au moins huit langues, Solomon Plaatje a été le premier secrétaire général du Congrès national des Natifs (futur ANC). Il a écrit le roman Mhudi, publié en 1930, et participé à la délégation envoyée à Londres pour protester contre les lois discriminatoires.",
+      "sources": [
+        "S74"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "9 octobre 1876 (district de Boshof), 19 juin 1932, premier secrétaire général du SANNC, roman Mhudi : confirmés par SAHO S74."
+      }
+    },
+    {
+      "id": "ZA-personne-shaka",
+      "nom": "Shaka",
+      "wikidata": "Q27695",
+      "naissance": {
+        "date": "1787",
+        "lieu": null
+      },
+      "deces": {
+        "date": "1828-09",
+        "lieu": "Stanger (Natal)"
+      },
+      "roles": [
+        "roi des Zoulous"
+      ],
+      "domaines": [
+        "politique",
+        "guerre"
+      ],
+      "epoque": "XIXe siècle",
+      "description": "Fils de Senzangakhona, chef d'une petite chefferie zouloue, Shaka rassemble sous son autorité plus d'une centaine de chefferies pour former le royaume zoulou. Les guerres de la période 1818-1828 se rattachent au Mfecane, vaste mouvement de migrations forcées. Il est assassiné en septembre 1828 par des proches.",
+      "sources": [
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né vers 1787, mort le 22 septembre 1828 (la fiche donne le 24), assassiné par Mbopha, Dingane et Mhlangana à Dukuza (Stanger) : confirmé par SAHO S40 ; seul le mois est retenu."
+      }
+    },
+    {
+      "id": "ZA-personne-gerard-sekoto",
+      "nom": "Gerard Sekoto",
+      "wikidata": "Q3103960",
+      "naissance": {
+        "date": "1913-09-09",
+        "lieu": "Botshabelo"
+      },
+      "deces": {
+        "date": "1993-03-20",
+        "lieu": null
+      },
+      "roles": [
+        "peintre",
+        "musicien"
+      ],
+      "domaines": [
+        "arts"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Né sur une station missionnaire chez les Pedi, Jan Gerard Sekoto est peintre et musicien. SAHO le présente comme artiste et musicien et sa fiche biographique indique un décès en 1993.",
+      "sources": [
+        "S75"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "9 septembre 1913 à Botshabelo, mort le 20 mars 1993 : confirmé par SAHO S75 (lieu de décès non retenu)."
+      }
+    },
+    {
+      "id": "ZA-personne-hugh-masekela",
+      "nom": "Hugh Masekela",
+      "wikidata": "Q246594",
+      "naissance": {
+        "date": "1939-04-04",
+        "lieu": "Witbank"
+      },
+      "deces": {
+        "date": "2018-01-23",
+        "lieu": null
+      },
+      "roles": [
+        "trompettiste",
+        "compositeur",
+        "chanteur"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Trompettiste, chanteur et compositeur, Hugh Masekela a commencé le piano enfant, puis la trompette, encouragé par le père Trevor Huddleston. Il enregistre à New York et signe en 1968 un succès numéro un, « Grazing in the Grass », tout en jouant dans des ensembles de jazz comme les Jazz Epistles.",
+      "sources": [
+        "S76"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "4 avril 1939 à Witbank, mort le 23 janvier 2018, « Grazing in the Grass » n° 1 en 1968 : confirmés par SAHO S76."
+      }
+    },
+    {
+      "id": "ZA-personne-jm-coetzee",
+      "nom": "J. M. Coetzee",
+      "wikidata": "Q43293",
+      "naissance": {
+        "date": "1940-02-09",
+        "lieu": "Le Cap"
+      },
+      "roles": [
+        "romancier",
+        "universitaire"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Né au Cap, J. M. Coetzee a enseigné la littérature à l'université du Cap. Il est le seul auteur à avoir remporté deux fois le prix Booker, notamment pour Life and Times of Michael K, et reçoit le prix Nobel de littérature en 2003. Son roman Disgrace propose un regard sans complaisance sur l'ordre social post-apartheid.",
+      "sources": [
+        "S77",
+        "S78"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "9 février 1940 au Cap confirmé par SAHO S78 ; QID Q43293 cohérent."
+      }
+    },
+    {
+      "id": "ZA-personne-miriam-makeba",
+      "nom": "Miriam Makeba",
+      "wikidata": "Q146256",
+      "naissance": {
+        "date": "1932-03-04",
+        "lieu": "Johannesburg"
+      },
+      "deces": {
+        "date": "2008-11-09",
+        "lieu": "Castel Volturno (Italie)"
+      },
+      "roles": [
+        "chanteuse",
+        "militante des droits humains"
+      ],
+      "domaines": [
+        "musique",
+        "résistance"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Surnommée « Mama Africa », Miriam Makeba est la première vocaliste à avoir fait connaître la musique africaine au monde dans les années 1960. Elle a reçu un Grammy en 1965 pour un album avec Harry Belafonte, et enregistré le tube Pata Pata en 1967. Elle a mené aussi un travail humanitaire, dont un centre pour jeunes filles maltraitées.",
+      "sources": [
+        "S79"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "4 mars 1932 Johannesburg, 9 novembre 2008 Castel Volturno : confirmés par SAHO S79."
+      }
+    },
+    {
+      "id": "ZA-personne-charlotte-maxeke",
+      "nom": "Charlotte Maxeke",
+      "wikidata": "Q5086065",
+      "naissance": {
+        "date": "1874-04-07",
+        "lieu": "Ramokgopa, Polokwane (Limpopo) ; Fort Beaufort selon d'autres sources"
+      },
+      "deces": {
+        "date": "1939-10-16",
+        "lieu": "Johannesburg"
+      },
+      "roles": [
+        "militante",
+        "pionnière de l'enseignement supérieur des femmes noires"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XIXe-XXe siècle",
+      "description": "Charlotte Maxeke (née Mannya) est l'une des premières femmes noires diplômées du pays et l'une des premières Sud-Africaines noires à combattre l'exploitation sociale des femmes africaines. SAHO relève que son lieu de naissance est débattu : la région de Polokwane ou Fort Beaufort.",
+      "sources": [
+        "S80"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "7 avril 1874 à Ramokgopa (Polokwane), 16 octobre 1939 à Johannesburg ; débat sur le lieu de naissance (Fort Beaufort) confirmé par SAHO S80."
+      }
+    },
+    {
+      "id": "ZA-personne-lilian-ngoyi",
+      "nom": "Lilian Ngoyi",
+      "wikidata": "Q512234",
+      "naissance": {
+        "date": "1911-09-25",
+        "lieu": "Pretoria"
+      },
+      "deces": {
+        "date": "1980-03-13",
+        "lieu": "Orlando (Soweto)"
+      },
+      "roles": [
+        "présidente de la Ligue des femmes de l'ANC",
+        "syndicaliste"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Ouvrière dans une usine de vêtements, Lilian Ngoyi s'engage au syndicat des ouvrières de l'habillement, puis devient présidente de la Ligue des femmes de l'ANC. Accusée dans le procès pour trahison, elle a connu la prison et les mesures d'interdiction.",
+      "sources": [
+        "S81"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "25 septembre 1911 à Pretoria, 13 mars 1980 à Orlando Township : confirmés par la fiche SAHO S81."
+      }
+    },
+    {
+      "id": "ZA-personne-albertina-sisulu",
+      "nom": "Albertina Sisulu",
+      "wikidata": "Q467744",
+      "naissance": {
+        "date": "1918-10-21",
+        "lieu": "Tsomo (Transkei)"
+      },
+      "deces": {
+        "date": "2011-06-02",
+        "lieu": null
+      },
+      "roles": [
+        "militante",
+        "co-présidente fondatrice du Front démocratique uni"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Surnommée « Ma Sisulu » et souvent appelée « mère de la nation », Albertina Sisulu, née Thethiwe, a été une militante de l'ANC et la co-présidente fondatrice du Front démocratique uni (UDF). Elle était l'épouse de Walter Sisulu et vivait à Orlando, dans le township de Soweto.",
+      "sources": [
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Naissance 21 octobre 1918 (district de Tsomo) et décès 2 juin 2011 confirmés ; le lieu de décès « Linden, Johannesburg » n'est dans aucune des sources citées : retiré."
+      }
+    },
+    {
+      "id": "ZA-personne-winnie-madikizela-mandela",
+      "nom": "Winnie Madikizela-Mandela",
+      "wikidata": "Q239062",
+      "naissance": {
+        "date": "1936-09-26",
+        "lieu": "Mbongweni, Bizana (Transkei)"
+      },
+      "deces": {
+        "date": "2018-04-02",
+        "lieu": "Johannesburg"
+      },
+      "roles": [
+        "militante",
+        "présidente de la Ligue des femmes de l'ANC",
+        "vice-ministre des Arts et de la Culture"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Née dans un village du Transkei, Winnie Madikizela-Mandela est une figure de la lutte anti-apartheid et ex-épouse de Nelson Mandela. Elle a présidé la Ligue des femmes de l'ANC et été vice-ministre. Sa convocation devant la Commission Vérité et Réconciliation, au sujet de la mort de Stompie Seipei, reste discutée.",
+      "sources": [
+        "S83",
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "26 septembre 1936 à Mbongweni (Bizana), 2 avril 2018 : confirmés par SAHO S83."
+      }
+    },
+    {
+      "id": "ZA-personne-krotoa",
+      "nom": "Krotoa (Eva)",
+      "wikidata": "Q6439076",
+      "naissance": {
+        "date": "1643",
+        "lieu": "Western Cape"
+      },
+      "deces": {
+        "date": "1674-07-29",
+        "lieu": "Robben Island"
+      },
+      "roles": [
+        "interprète",
+        "domestique chez Van Riebeeck"
+      ],
+      "domaines": [
+        "savoirs",
+        "langues"
+      ],
+      "epoque": "XVIIe siècle",
+      "description": "Nièce d'Autshumao, interprète khoi pour les Néerlandais, Krotoa, appelée Eva par les colons, travaille chez Jan van Riebeeck et sert de traductrice. Son mariage avec le Néerlandais Pieter van Meerhof est considéré comme la première union enregistrée entre une indigène et un colon. Elle est ensuite bannie à Robben Island, où elle meurt en 1674.",
+      "sources": [
+        "S84"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Née vers 1643, morte le 29 juillet 1674 à Robben Island : confirmé par SAHO S84."
+      }
+    },
+    {
+      "id": "ZA-personne-sarah-baartman",
+      "nom": "Sarah (Saartjie) Baartman",
+      "wikidata": "Q232041",
+      "naissance": {
+        "date": "1789",
+        "lieu": "rivière Gamtoos (Eastern Cape)"
+      },
+      "deces": {
+        "date": "1815-12-29",
+        "lieu": "Paris"
+      },
+      "roles": [
+        "femme khoikhoi exposée en Europe"
+      ],
+      "domaines": [
+        "histoire"
+      ],
+      "epoque": "XIXe siècle",
+      "description": "Née vers 1789 près de la rivière Gamtoos, Sara Baartman, du groupe khoikhoi des Gonaqua, part pour l'Angleterre et l'Irlande dans le cadre d'un « contrat » dont SAHO juge les termes douteux, et est exhibée à des fins de divertissement ; elle meurt à Paris en 1815. Ses restes, restés en France, sont rapatriés en mars 2002 ; elle est inhumée à Hankey, dans l'Eastern Cape, le 9 août 2002, jour de la fête nationale des femmes.",
+      "sensible": true,
+      "note_sensibilite": "Restes humains et histoire coloniale : fiche à valider par des représentants khoikhoi et par une institution partenaire.",
+      "sources": [
+        "S85",
+        "S102"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né en 1789 près de la Gamtoos (SAHO S85, date incertaine) ; décès le 29 décembre 1815 confirmé par Wikipédia (S102, ajoutée) ; inhumation à Hankey le 9 août 2002 confirmée par S85."
+      }
+    },
+    {
+      "id": "ZA-personne-esther-mahlangu",
+      "nom": "Esther Mahlangu",
+      "wikidata": "Q3733455",
+      "naissance": {
+        "date": "1935-11-11",
+        "lieu": "près de Middelburg (Mpumalanga)"
+      },
+      "roles": [
+        "artiste",
+        "enseignante"
+      ],
+      "domaines": [
+        "arts"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Née en 1935 près de Middelburg, Esther Mahlangu apprend de sa mère et de sa grand-mère la peinture murale et la perlerie ndebele. Invitée à Paris dès 1986 pour une exposition, elle est la première à transposer le style ndebele sur toile, et la première femme à participer au projet BMW Art Car, en 1991.",
+      "sources": [
+        "S42",
+        "S103"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né en 1935 à la ferme près de Middelburg et BMW Art Car 1991 (douzième artiste, première femme) confirmés par SAHO S42 ; le 11 novembre 1935 confirmé par Wikipédia (S103, ajoutée)."
+      }
+    },
+    {
+      "id": "ZA-personne-mamphela-ramphele",
+      "nom": "Mamphela Ramphele",
+      "wikidata": "Q2637050",
+      "naissance": {
+        "date": "1947-12-28",
+        "lieu": "district de Bochum (Limpopo)"
+      },
+      "roles": [
+        "médecin",
+        "universitaire",
+        "anthropologue",
+        "ancienne vice-chancelière de l'université du Cap"
+      ],
+      "domaines": [
+        "sciences",
+        "politique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Née dans le district de Bochum, Mamphela Ramphele est médecin, universitaire et anthropologue, et a été interdite d'activité politique sous l'apartheid. Membre de la SASO, elle a ensuite été vice-chancelière de l'université du Cap et directrice à la Banque mondiale.",
+      "sources": [
+        "S86"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "28 décembre 1947, district de Bochum : confirmé par SAHO S86."
+      }
+    },
+    {
+      "id": "ZA-personne-nadine-gordimer",
+      "nom": "Nadine Gordimer",
+      "wikidata": "Q47619",
+      "naissance": {
+        "date": "1923-11-20",
+        "lieu": "Springs"
+      },
+      "deces": {
+        "date": "2014-07-13",
+        "lieu": "Johannesburg"
+      },
+      "roles": [
+        "romancière",
+        "militante"
+      ],
+      "domaines": [
+        "littérature",
+        "politique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Née à Springs, ville minière de l'est de Johannesburg, Nadine Gordimer est romancière, membre de l'ANC et fondatrice du Congrès des écrivains sud-africains (COSAW). Elle reçoit le prix Nobel de littérature en 1991. Parmi ses romans figurent The Conservationist (1974) et July's People (1981).",
+      "sources": [
+        "S87",
+        "S88"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "20 novembre 1923 à Springs, 13 juillet 2014 à Johannesburg, Nobel 1991 : confirmés par Nobel S87 et SAHO S88."
+      }
+    },
+    {
+      "id": "ZA-personne-zanele-muholi",
+      "nom": "Zanele Muholi",
+      "wikidata": "Q146776",
+      "naissance": {
+        "date": "1972",
+        "lieu": "Umlazi, Durban"
+      },
+      "roles": [
+        "photographe",
+        "artiste visuelle activiste"
+      ],
+      "domaines": [
+        "arts"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "description": "Photographe et activiste visuelle basée à Johannesburg, Zanele Muholi documente les communautés marginalisées, notamment queer. Sa série Faces and Phases (2006-2014) a été présentée à Documenta 13 et à la Biennale de Venise ; elle a été retenue pour le prix Deutsche Börse en 2015.",
+      "sources": [
+        "S89"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "SAHO S89 ne donne que l'année 1972 et un séjour à Umlazi : la date du 19 juillet n'est dans aucune source et a été ramenée à l'année ; Umlazi (Durban) confirmé comme lieu de naissance par Wikipédia."
+      }
+    },
+    {
+      "id": "ZA-personne-caster-semenya",
+      "nom": "Caster Semenya",
+      "wikidata": "Q5834",
+      "naissance": {
+        "date": "1991-01-07",
+        "lieu": "Ga-Masehlong (près de Polokwane, Limpopo)"
+      },
+      "roles": [
+        "athlète (800 m)"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "description": "Née à Ga-Masehlong, près de Polokwane, Caster Semenya est une coureuse de demi-fond, titulaire de deux médailles d'or olympiques sur 800 mètres selon Olympedia (2012 et 2016 d'après Wikipédia). Son parcours est aussi marqué par des débats sur les règles de la catégorie féminine, que Wikipédia mentionne.",
+      "sensible": true,
+      "note_sensibilite": "Sujet de débat public sur l'éligibilité sportive : présentation à valider.",
+      "sources": [
+        "S90",
+        "S91"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "7 janvier 1991 à Ga-Masehlong (Limpopo) confirmé par Olympedia S90."
+      }
+    }
+  ],
+  "evenements": [
+    {
+      "id": "ZA-evenement-pleistocene-comportement-moderne",
+      "titre": "Traces de comportement humain moderne dans les sites du Pléistocène",
+      "date": "-159999-01-01",
+      "date_affichee": "il y a environ 162 000 ans",
+      "precision": "siecle",
+      "fin": "-036000-01-01",
+      "description": "Les sites de Diepkloof, Pinnacle Point et Sibhudu conservent des séquences d'occupation humaine qui remontent jusqu'à 162 000 ans. On y trouve des traces de traitement de l'ocre, des motifs gravés, des perles et des coquilles d'œufs décorées, signes de pensée symbolique. L'UNESCO les a inscrits en 2024.",
+      "acteurs": [
+        "populations humaines du Pléistocène"
+      ],
+      "regions": [
+        "Western Cape",
+        "KwaZulu-Natal"
+      ],
+      "sources": [
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates exprimées en années avant le présent par l'UNESCO ; conversion approximative en année calendaire."
+      }
+    },
+    {
+      "id": "ZA-evenement-mapungubwe",
+      "titre": "Royaume de Mapungubwe",
+      "date": "0900-01-01",
+      "date_affichee": "vers 900-1300",
+      "precision": "siecle",
+      "fin": "1300-12-31",
+      "description": "Au confluent du Limpopo et de la Shashe, Mapungubwe devient le plus grand royaume du sous-continent et le plus important peuplement de l'intérieur. Selon l'UNESCO, il prospère entre 900 et 1300 environ grâce à un commerce international, avant d'être abandonné au XIVe siècle.",
+      "acteurs": [
+        "royaume de Mapungubwe"
+      ],
+      "regions": [
+        "Limpopo"
+      ],
+      "sources": [
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates arrondies reprises de l'UNESCO ; chronologie à préciser par des archéologues."
+      }
+    },
+    {
+      "id": "ZA-evenement-van-riebeeck-cap",
+      "titre": "Arrivée de Jan van Riebeeck au Cap",
+      "date": "1652-01-01",
+      "date_affichee": "1652",
+      "precision": "annee",
+      "description": "En 1652, Jan van Riebeeck arrive au Cap pour établir un comptoir et un fort de ravitaillement de la Compagnie néerlandaise des Indes orientales sur la route entre l'Europe et l'Asie. Les colons reçoivent des terres et exigent une main-d'œuvre bon marché, ce qui conduit à l'introduction de l'esclavage.",
+      "acteurs": [
+        "Jan van Riebeeck",
+        "Compagnie néerlandaise des Indes orientales"
+      ],
+      "regions": [
+        "Western Cape"
+      ],
+      "sources": [
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1652, poste de ravitaillement de la VOC confirmé par SAHO S45."
+      }
+    },
+    {
+      "id": "ZA-evenement-mfecane",
+      "titre": "Guerres de Shaka et Mfecane",
+      "date": "1818-01-01",
+      "date_affichee": "1818-1828",
+      "precision": "annee",
+      "fin": "1828-12-31",
+      "description": "SAHO relie les guerres que Shaka mène entre 1818 et 1828 à une série de migrations forcées connues dans diverses langues sous les noms de Mfecane ou Difaqane. Le royaume zoulou naît de la réunion de plus d'une centaine de chefferies.",
+      "acteurs": [
+        "Shaka",
+        "royaume zoulou"
+      ],
+      "regions": [
+        "KwaZulu-Natal"
+      ],
+      "sources": [
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-evenement-mort-de-shaka",
+      "titre": "Assassinat de Shaka",
+      "date": "1828-09-22",
+      "date_affichee": "septembre 1828",
+      "precision": "mois",
+      "description": "En septembre 1828, Shaka est poignardé près de son campement militaire par son garde du corps Mbopha et par ses demi-frères Dingane et Mhlangana, alors que ses armées sont absentes.",
+      "acteurs": [
+        "Dingane",
+        "Mhlangana",
+        "Mbopha"
+      ],
+      "regions": [
+        "KwaZulu-Natal"
+      ],
+      "sources": [
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "SAHO donne le 22 septembre dans le texte et le 24 septembre dans la fiche : la précision retenue est le mois."
+      }
+    },
+    {
+      "id": "ZA-evenement-travailleurs-indiens-natal",
+      "titre": "Arrivée des travailleurs engagés indiens au Natal",
+      "date": "1860-11-01",
+      "date_affichee": "novembre 1860",
+      "precision": "mois",
+      "description": "Dès novembre 1860, des travailleurs engagés venus d'Inde sont acheminés au Natal pour les plantations de canne à sucre, dans le cadre d'un accord entre trois gouvernements. Jusqu'en 1911, près de 152 000 personnes arrivent ; la plupart restent après leur contrat.",
+      "acteurs": [
+        "travailleurs indiens",
+        "gouvernement du Natal"
+      ],
+      "regions": [
+        "Natal"
+      ],
+      "sources": [
+        "S43",
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Novembre 1860, accord entre trois gouvernements, environ 152 000 personnes jusqu'en 1911 confirmés par SAHO S43."
+      }
+    },
+    {
+      "id": "ZA-evenement-guerre-anglo-zouloue",
+      "titre": "Guerre anglo-zouloue",
+      "date": "1879-01-11",
+      "date_affichee": "11 janvier - 4 juillet 1879",
+      "precision": "jour",
+      "fin": "1879-07-04",
+      "description": "La guerre oppose le Royaume-Uni au royaume zoulou, de janvier à juillet 1879, avec notamment les batailles d'Isandlwana et d'Ulundi. Elle s'inscrit dans l'expansion coloniale britannique en Afrique australe.",
+      "acteurs": [
+        "Royaume-Uni",
+        "royaume zoulou"
+      ],
+      "regions": [
+        "KwaZulu-Natal"
+      ],
+      "sources": [
+        "S92"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates lues dans Wikipédia ; source non-Wikipédia à ajouter."
+      }
+    },
+    {
+      "id": "ZA-evenement-guerre-sud-africaine",
+      "titre": "Guerre sud-africaine (guerre des Boers)",
+      "date": "1899-01-01",
+      "date_affichee": "1899-1902",
+      "precision": "annee",
+      "fin": "1902-05-31",
+      "description": "La guerre oppose les Britanniques aux républiques boers. Elle se termine par l'accord signé à Pretoria le 31 mai 1902, après des pourparlers à Vereeniging à partir du 15 mai.",
+      "acteurs": [
+        "Britanniques",
+        "Boers"
+      ],
+      "sources": [
+        "S93"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Accord du 31 mai 1902 signé à Pretoria après Vereeniging confirmé par SAHO S93."
+      }
+    },
+    {
+      "id": "ZA-evenement-union-1910",
+      "titre": "Création de l'Union d'Afrique du Sud",
+      "date": "1910-05-31",
+      "date_affichee": "31 mai 1910",
+      "precision": "jour",
+      "description": "L'Union d'Afrique du Sud est fondée le 31 mai 1910. Wikipédia date la transformation en république du 31 mai 1961.",
+      "sources": [
+        "S94"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "31 mai 1910 et 31 mai 1961 confirmés par l'infobox Wikipédia S94."
+      }
+    },
+    {
+      "id": "ZA-evenement-fondation-anc",
+      "titre": "Fondation du Congrès national des Natifs sud-africains (ANC)",
+      "date": "1912-01-08",
+      "date_affichee": "8 janvier 1912",
+      "precision": "jour",
+      "description": "Le 8 janvier 1912, à Bloemfontein, naît le South African Native National Congress, renommé ANC en 1923, pour défendre les droits des Noirs sud-africains. Sol Plaatje en est le premier secrétaire général.",
+      "acteurs": [
+        "Sol Plaatje",
+        "SANNC"
+      ],
+      "regions": [
+        "Free State"
+      ],
+      "sources": [
+        "S95",
+        "S74"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "8 janvier 1912 à Bloemfontein (SANNC), renommé ANC en 1923 confirmé par SAHO S95."
+      }
+    },
+    {
+      "id": "ZA-evenement-loi-fonciere-1913",
+      "titre": "Loi sur les terres des Natifs",
+      "date": "1913-01-01",
+      "date_affichee": "1913",
+      "precision": "annee",
+      "description": "La loi de 1913 interdit aux Africains l'accès à des terres qu'ils possédaient ou louaient auprès de fermiers blancs, et les confine dans des réserves. Ces réserves ont ensuite été étendues pour former les bantoustans.",
+      "acteurs": [
+        "État sud-africain"
+      ],
+      "sources": [
+        "S96"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour non précisé dans l'extrait lu."
+      }
+    },
+    {
+      "id": "ZA-evenement-taung-1924",
+      "titre": "Découverte du crâne de Taung",
+      "date": "1924-01-01",
+      "date_affichee": "1924",
+      "precision": "annee",
+      "description": "Le crâne fossile d'un jeune Australopithecus africanus est découvert en 1924 à Taung, puis décrit comme espèce nouvelle par Raymond Dart en 1925. C'est l'un des premiers fossiles d'hominines trouvés en Afrique.",
+      "acteurs": [
+        "Raymond Dart"
+      ],
+      "regions": [
+        "North West"
+      ],
+      "sources": [
+        "S48",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour non précisé."
+      }
+    },
+    {
+      "id": "ZA-evenement-apartheid-1948",
+      "titre": "Arrivée au pouvoir du Parti national et début de l'apartheid",
+      "date": "1948-01-01",
+      "date_affichee": "1948",
+      "precision": "annee",
+      "description": "Le Parti national arrive au pouvoir en 1948 et institue l'apartheid, ce qui change la nature de la ségrégation, désormais inscrite dans la loi. Parmi les lois fondatrices, SAHO cite la loi de 1950 sur l'enregistrement de la population et la loi de 1950 sur les zones de résidence par groupe.",
+      "acteurs": [
+        "Parti national"
+      ],
+      "sources": [
+        "S97"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-evenement-defiance-freedom-charter",
+      "titre": "Adoption de la Charte de la liberté",
+      "date": "1955-06-26",
+      "date_affichee": "26 juin 1955",
+      "precision": "jour",
+      "description": "Le 26 juin 1955, le Congrès du Peuple réuni à Kliptown, près de Soweto, adopte la Charte de la liberté devant 3 000 délégués, dont des Indiens, des métis et des Blancs. Dans la foulée, le gouvernement multiplie les interdictions visant les dirigeants de l'ANC.",
+      "acteurs": [
+        "Congrès du Peuple"
+      ],
+      "regions": [
+        "Gauteng"
+      ],
+      "sources": [
+        "S98"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "26 juin 1955, Kliptown, 3 000 délégués confirmés par S98."
+      }
+    },
+    {
+      "id": "ZA-evenement-marche-femmes-1955",
+      "titre": "Marche des femmes sur Pretoria contre les laissez-passer",
+      "date": "1955-10-27",
+      "date_affichee": "27 octobre 1955",
+      "precision": "jour",
+      "description": "Deux mille femmes de toutes origines, rassemblées par la Fédération des femmes sud-africaines (FEDSAW), marchent sur les Union Buildings pour protester contre l'extension du laissez-passer aux femmes.",
+      "acteurs": [
+        "FEDSAW"
+      ],
+      "regions": [
+        "Gauteng"
+      ],
+      "sources": [
+        "S98"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "27 octobre 1955, 2 000 femmes, FEDSAW, Union Buildings confirmés par S98."
+      }
+    },
+    {
+      "id": "ZA-evenement-republique-1961",
+      "titre": "Proclamation de la République",
+      "date": "1961-05-31",
+      "date_affichee": "31 mai 1961",
+      "precision": "jour",
+      "description": "Le 31 mai 1961, l'Union devient une république, selon Wikipédia.",
+      "sources": [
+        "S94"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule."
+      }
+    },
+    {
+      "id": "ZA-evenement-sharpeville",
+      "titre": "Massacre de Sharpeville",
+      "date": "1960-03-21",
+      "date_affichee": "21 mars 1960",
+      "precision": "jour",
+      "description": "Lors d'une manifestation pacifique contre les laissez-passer menée par le PAC, la police ouvre le feu sur la foule, faisant 69 morts et 186 blessés selon SAHO. Deux personnes sont aussi tuées et 49 blessées à Langa, au Cap. La grève nationale et l'incendie des livrets de passes suivent.",
+      "acteurs": [
+        "PAC",
+        "police sud-africaine"
+      ],
+      "regions": [
+        "Gauteng"
+      ],
+      "sources": [
+        "S57",
+        "S56",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "21 mars 1960, PAC, 69 morts, 186 blessés, Langa (2 morts, 49 blessés) confirmés par la chronologie SAHO S57."
+      }
+    },
+    {
+      "id": "ZA-evenement-discours-du-box-1964",
+      "titre": "Discours de Mandela au procès de Rivonia",
+      "date": "1964-04-20",
+      "date_affichee": "20 avril 1964",
+      "precision": "jour",
+      "description": "Le 20 avril 1964, Nelson Mandela prononce depuis le box des accusés un célèbre discours où il se dit « prêt à mourir » pour une Afrique du Sud libre et démocratique. Le procès de Rivonia visait la direction d'Umkhonto we Sizwe.",
+      "acteurs": [
+        "Nelson Mandela"
+      ],
+      "regions": [
+        "Gauteng"
+      ],
+      "sources": [
+        "S57"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "20 avril 1964 : confirmé par la chronologie SAHO S57."
+      }
+    },
+    {
+      "id": "ZA-evenement-soweto-1976",
+      "titre": "Soulèvement de Soweto",
+      "date": "1976-06-16",
+      "date_affichee": "16 juin 1976",
+      "precision": "jour",
+      "description": "Le 16 juin 1976, des élèves de Soweto manifestent contre l'introduction de l'afrikaans comme langue d'enseignement. Le mouvement s'étend et reste un jalon de la lutte contre l'apartheid ; Hector Pieterson, né en 1963, en est devenu l'image emblématique.",
+      "acteurs": [
+        "élèves de Soweto"
+      ],
+      "regions": [
+        "Gauteng"
+      ],
+      "sources": [
+        "S54",
+        "S55",
+        "S53"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-evenement-mort-de-biko",
+      "titre": "Mort de Steve Biko en détention",
+      "date": "1977-09-12",
+      "date_affichee": "12 septembre 1977",
+      "precision": "jour",
+      "description": "Steve Biko meurt seul dans sa cellule dans la nuit du 12 septembre 1977, après son arrestation. L'annonce de sa mort suscite l'indignation dans de nombreux milieux.",
+      "acteurs": [
+        "Steve Biko",
+        "police de sécurité"
+      ],
+      "sources": [
+        "S73"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-evenement-liberation-mandela",
+      "titre": "Libération de Nelson Mandela",
+      "date": "1990-02-11",
+      "date_affichee": "11 février 1990",
+      "precision": "jour",
+      "description": "Le 11 février 1990, Nelson Mandela est libéré de la prison de Victor Verster, puis s'adresse à environ 50 000 personnes depuis les marches de l'hôtel de ville du Cap.",
+      "acteurs": [
+        "Nelson Mandela"
+      ],
+      "regions": [
+        "Western Cape"
+      ],
+      "sources": [
+        "S62",
+        "S61"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "11 février 1990, Victor Verster, environ 50 000 personnes devant l'hôtel de ville du Cap : confirmés par S61 et S62."
+      }
+    },
+    {
+      "id": "ZA-evenement-nobel-gordimer-1991",
+      "titre": "Prix Nobel de littérature à Nadine Gordimer",
+      "date": "1991-01-01",
+      "date_affichee": "1991",
+      "precision": "annee",
+      "description": "Nadine Gordimer reçoit le prix Nobel de littérature, pour son « magnifique écriture épique ».",
+      "acteurs": [
+        "Nadine Gordimer"
+      ],
+      "sources": [
+        "S87"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Prix 1991 et motivation « magnifique écriture épique » confirmés par Nobel S87."
+      }
+    },
+    {
+      "id": "ZA-evenement-nobel-paix-1993",
+      "titre": "Prix Nobel de la paix à Nelson Mandela",
+      "date": "1993-01-01",
+      "date_affichee": "1993",
+      "precision": "annee",
+      "description": "En 1993, le prix Nobel de la paix est attribué à Nelson Mandela.",
+      "acteurs": [
+        "Nelson Mandela"
+      ],
+      "sources": [
+        "S69"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Mois et jour non lus : 1er janvier par convention. La distinction a été partagée : co-lauréat à vérifier."
+      }
+    },
+    {
+      "id": "ZA-evenement-elections-1994",
+      "titre": "Premières élections démocratiques et investiture de Mandela",
+      "date": "1994-04-27",
+      "date_affichee": "27 avril 1994",
+      "precision": "jour",
+      "fin": "1994-05-10",
+      "description": "Le 27 avril 1994, Nelson Mandela vote pour la première fois de sa vie lors d'élections générales, à Inanda près de Durban. Mandela est ensuite désigné président par la première session de l'Assemblée nationale, puis investi le 10 mai 1994 aux Union Buildings de Pretoria, devant environ 100 000 personnes.",
+      "acteurs": [
+        "Nelson Mandela",
+        "ANC"
+      ],
+      "regions": [
+        "Gauteng",
+        "KwaZulu-Natal"
+      ],
+      "sources": [
+        "S62",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "27 avril 1994 (vote à Inanda), investiture du 10 mai aux Union Buildings, environ 100 000 personnes : confirmés par S62."
+      }
+    },
+    {
+      "id": "ZA-evenement-trc-1996",
+      "titre": "Création de la Commission Vérité et Réconciliation",
+      "date": "1996-01-01",
+      "date_affichee": "1996",
+      "precision": "annee",
+      "description": "La Commission Vérité et Réconciliation, organe de justice réparatrice présidé par Desmond Tutu, est mise en place en 1996 pour entendre victimes et auteurs de violations des droits humains de l'apartheid.",
+      "acteurs": [
+        "Desmond Tutu",
+        "Nelson Mandela"
+      ],
+      "regions": [
+        "Western Cape"
+      ],
+      "sources": [
+        "S72",
+        "S71"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia place la création en 1996 ; l'année exacte de la loi d'origine n'a pas été vérifiée."
+      }
+    },
+    {
+      "id": "ZA-evenement-constitution-1996",
+      "titre": "Constitution de 1996",
+      "date": "1996-01-01",
+      "date_affichee": "1996",
+      "precision": "annee",
+      "description": "La Constitution de 1996 énumère les langues officielles et demande à l'État de promouvoir les langues khoi, nama et san et la langue des signes.",
+      "sources": [
+        "S3",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour d'adoption non relevé dans le texte lu."
+      }
+    },
+    {
+      "id": "ZA-evenement-robben-island-patrimoine-1999",
+      "titre": "Inscription de Robben Island au patrimoine mondial",
+      "date": "1999-01-01",
+      "date_affichee": "1999",
+      "precision": "annee",
+      "description": "Robben Island est inscrite en 1999 à la Liste du patrimoine mondial, comme témoin du triomphe de la démocratie sur l'oppression et le racisme. La même année, plusieurs autres sites du pays sont inscrits (iSimangaliso, hominidés fossiles).",
+      "acteurs": [
+        "UNESCO"
+      ],
+      "regions": [
+        "Western Cape"
+      ],
+      "sources": [
+        "S4",
+        "S46",
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-evenement-retour-sarah-baartman",
+      "titre": "Inhumation de Sarah Baartman",
+      "date": "2002-08-09",
+      "date_affichee": "9 août 2002",
+      "precision": "jour",
+      "description": "Les restes de Sara Baartman, rapatriés de France en mars 2002, sont inhumés à Hankey, dans l'Eastern Cape, le 9 août 2002, jour de la fête nationale des femmes.",
+      "acteurs": [
+        "Sarah Baartman"
+      ],
+      "regions": [
+        "Eastern Cape"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Restes humains : voir la fiche de la personne.",
+      "sources": [
+        "S85"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-evenement-mort-de-mandela",
+      "titre": "Décès de Nelson Mandela",
+      "date": "2013-12-05",
+      "date_affichee": "5 décembre 2013",
+      "precision": "jour",
+      "description": "Nelson Mandela meurt à Johannesburg le 5 décembre 2013.",
+      "acteurs": [
+        "Nelson Mandela"
+      ],
+      "regions": [
+        "Gauteng"
+      ],
+      "sources": [
+        "S69",
+        "S83"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-evenement-unesco-sites-mandela-2024",
+      "titre": "Inscription des sites de mémoire de Mandela et des sites du Pléistocène",
+      "date": "2024-01-01",
+      "date_affichee": "2024",
+      "precision": "annee",
+      "description": "En 2024, l'UNESCO inscrit deux nouveaux biens sud-africains : l'ensemble de quatorze sites liés à l'héritage de Mandela et trois sites archéologiques du Pléistocène.",
+      "acteurs": [
+        "UNESCO"
+      ],
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Mois non lu."
+      }
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "ZA-oeuvre-crane-de-taung",
+      "titre": "Crâne de Taung (Taung Child)",
+      "type": "fossile",
+      "description": "Crâne fossilisé d'un jeune Australopithecus africanus découvert en 1924 dans une carrière de calcaire de Taung. Il a été décrit en 1925 par Raymond Dart et reste l'un des fossiles d'hominines les plus importants du XXe siècle selon Wikipédia. Il est conservé à l'université du Witwatersrand.",
+      "institution": "Université du Witwatersrand",
+      "periode": "découvert en 1924",
+      "url_notice": "https://en.wikipedia.org/wiki/Taung_Child",
+      "sensible": true,
+      "note_sensibilite": "Restes humains fossiles : voir les recommandations des institutions scientifiques.",
+      "sources": [
+        "S49",
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Découverte en 1924 à Taung, Australopithecus africanus, dépôt à l'université du Witwatersrand confirmés par Wikipédia S49."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-rhinoceros-d-or-mapungubwe",
+      "titre": "Rhinocéros d'or de Mapungubwe",
+      "type": "sculpture",
+      "description": "Petite figurine d'un rhinocéros, en bois recouvert de fines feuilles d'or, trouvée en 1932 dans une tombe royale de la colline de Mapungubwe par des archéologues de l'université de Pretoria. Le Guardian la décrit comme le symbole de la civilisation précoloniale sud-africaine, l'équivalent du masque de Toutânkhamon ; elle n'avait jamais quitté le pays en 2015.",
+      "communaute": "royaume de Mapungubwe",
+      "materiaux": [
+        "bois",
+        "feuille d'or"
+      ],
+      "institution": "Collection Mapungubwe, University of Pretoria Museums",
+      "periode": "vers 1220-1300 (selon Wikipédia)",
+      "url_notice": "https://en.wikipedia.org/wiki/Golden_rhinoceros_of_Mapungubwe",
+      "sensible": true,
+      "note_sensibilite": "Objet issu d'une sépulture royale : respect des communautés descendantes.",
+      "sources": [
+        "S99",
+        "S100",
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Découverte en 1932, bois et feuilles d'or, vers 1220-1300, localisation Mapungubwe Collection (University of Pretoria Museums) confirmés par S99 et S100."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-mhudi",
+      "titre": "Mhudi",
+      "type": "livre",
+      "description": "Roman de Sol Plaatje, publié en 1930, sous-titré « An Epic of South African Native Life a Hundred Years Ago ». SAHO le cite parmi les principales œuvres de cet écrivain tswana, journaliste et linguiste.",
+      "createur": "Sol Plaatje",
+      "periode": "1930",
+      "url_notice": "https://www.sahistory.org.za/people/solomon-tshekisho-plaatje",
+      "sources": [
+        "S74"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Roman de Sol Plaatje (1930), cité par SAHO S74."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-julys-people",
+      "titre": "July's People",
+      "type": "livre",
+      "description": "Roman de Nadine Gordimer paru en 1981 chez Viking Press à New York, selon la bibliographie de SAHO. L'autrice a reçu le prix Nobel de littérature en 1991.",
+      "createur": "Nadine Gordimer",
+      "periode": "1981",
+      "url_notice": "https://www.sahistory.org.za/people/nadine-gordimer",
+      "sources": [
+        "S88",
+        "S87"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-oeuvre-disgrace",
+      "titre": "Disgrace",
+      "type": "livre",
+      "description": "Roman de J. M. Coetzee que SAHO décrit comme un regard très franc sur l'ordre social post-apartheid, au style plus sobre et plus simple que les précédents. Coetzee, prix Nobel de littérature 2003, est le seul auteur à avoir remporté deux fois le Booker.",
+      "createur": "J. M. Coetzee",
+      "url_notice": "https://www.sahistory.org.za/people/john-maxwell-coetzee",
+      "sources": [
+        "S78",
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année de publication non lue dans les pages ouvertes."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-pata-pata",
+      "titre": "Pata Pata",
+      "type": "musique",
+      "description": "Chanson de Miriam Makeba, devenue en 1967 un succès parmi les dix premiers des classements mondiaux ; SAHO précise qu'elle était la première femme noire à y parvenir. Makeba a aussi enregistré aux États-Unis le chant « Qongqothwane ».",
+      "createur": "Miriam Makeba",
+      "periode": "1967",
+      "url_notice": "https://www.sahistory.org.za/people/miriam-makeba",
+      "sources": [
+        "S79"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Succès de 1967, première femme noire dans le Top 10 mondial : confirmé par SAHO S79."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-grazing-in-the-grass",
+      "titre": "Grazing in the Grass",
+      "type": "musique",
+      "description": "Titre instrumental de Hugh Masekela, numéro un en 1968 d'après SAHO, enregistré à New York après son départ d'Afrique du Sud.",
+      "createur": "Hugh Masekela",
+      "periode": "1968",
+      "url_notice": "https://www.sahistory.org.za/people/hugh-masekela",
+      "sources": [
+        "S76"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Numéro un en 1968 : confirmé par SAHO S76."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-faces-and-phases",
+      "titre": "Faces and Phases",
+      "type": "photographie",
+      "description": "Série photographique de Zanele Muholi réalisée entre 2006 et 2014 et publiée par Steidl avec The Walther Collection. La biographie de SAHO présente l'ensemble de son travail comme centré sur des communautés marginalisées, autour de la queerness, de la négritude et de la féminité. Elle a été montrée à Documenta 13, à la Biennale de Venise (pavillon sud-africain) et à celle de São Paulo.",
+      "createur": "Zanele Muholi",
+      "periode": "2006-2014",
+      "url_notice": "https://www.sahistory.org.za/people/zanele-muholi",
+      "sources": [
+        "S89"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Contenu précis de la série non décrit dans la page lue : à documenter."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-bmw-art-car",
+      "titre": "BMW Art Car d'Esther Mahlangu",
+      "type": "peinture",
+      "description": "Voiture BMW 525i peinte en 1991 de motifs géométriques ndebele par Esther Mahlangu, douzième artiste et première femme du projet BMW Art Car, après notamment Andy Warhol et Roy Lichtenstein.",
+      "createur": "Esther Mahlangu",
+      "communaute": "Ndebele du Transvaal",
+      "materiaux": [
+        "peinture sur carrosserie"
+      ],
+      "periode": "1991",
+      "url_notice": "https://www.sahistory.org.za/people/esther-mahlangu",
+      "sources": [
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BMW 525i peinte en 1991, douzième artiste du projet et première femme : confirmé par SAHO S42."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-charte-de-la-liberte",
+      "titre": "Charte de la liberté",
+      "type": "document",
+      "description": "Texte adopté le 26 juin 1955 à Kliptown, près de Soweto, par le Congrès du Peuple, qui réunissait 3 000 délégués dont des Indiens, des métis et des Blancs. SAHO le situe dans une année marquée par de nouvelles interdictions visant les dirigeants de l'ANC.",
+      "createur": "Congrès du Peuple",
+      "periode": "1955",
+      "url_notice": "https://www.sahistory.org.za/article/nelson-mandela-timeline-1950-1959",
+      "sources": [
+        "S98"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Contenu du texte non ouvert ici."
+      }
+    },
+    {
+      "id": "ZA-oeuvre-constitution-1996",
+      "titre": "Constitution de la République d'Afrique du Sud (1996)",
+      "type": "document",
+      "description": "Texte fondamental du pays, avec une déclaration des droits (chapitre 2), onze langues officielles dans sa rédaction citée, et la promotion des langues khoi, nama et san et de la langue des signes. Le gouvernement en publie le texte avec les amendements jusqu'au 17e.",
+      "institution": "Gouvernement d'Afrique du Sud (GCIS)",
+      "periode": "1996",
+      "url_notice": "https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-04-feb-1997",
+      "droits": "Texte officiel",
+      "sources": [
+        "S3",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "ZA-oeuvre-discours-rivonia",
+      "titre": "Discours de Nelson Mandela au box des accusés (1964)",
+      "type": "document",
+      "description": "Discours prononcé le 20 avril 1964 au procès de Rivonia, où Mandela se déclare « prêt à mourir » pour une Afrique du Sud libre et démocratique.",
+      "createur": "Nelson Mandela",
+      "periode": "1964",
+      "url_notice": "https://www.sahistory.org.za/article/nelson-mandela-timeline-1960-1969",
+      "sources": [
+        "S57"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte intégral non ouvert ici."
+      }
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "ZA-proverbe-choene",
+      "texte_original": "Choene mopalami ga lebale go oa.",
+      "langue": "setswana",
+      "traduction": "Le babouin grimpe, mais n'oublie pas qu'il peut tomber.",
+      "publication": "« Liane tsa Sichuana » / « Setshuana Proverbs » (collectés par S. H. Edwards), Folk-Lore Journal (South African Folk-Lore Society), vol. I, partie V, Le Cap, Darter Brothers and Walton, septembre 1879, p. 116 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral (Internet Archive, Folk-Lore Journal vol. I, partie V, septembre 1879, « Liane tsa Sichuana » d'Edwards et « Setshuana Proverbs », p. 116) ; appariement dans l'ordre alphabétique cohérent."
+      }
+    },
+    {
+      "id": "ZA-proverbe-masa-mantsi",
+      "texte_original": "Masa mantsi.",
+      "langue": "setswana",
+      "traduction": "Il y a de nombreuses aubes.",
+      "publication": "« Liane tsa Sichuana » / « Setshuana Proverbs » (collectés par S. H. Edwards), Folk-Lore Journal (South African Folk-Lore Society), vol. I, partie V, Le Cap, Darter Brothers and Walton, septembre 1879, p. 116 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral (Internet Archive, Folk-Lore Journal vol. I, partie V, septembre 1879, « Liane tsa Sichuana » d'Edwards et « Setshuana Proverbs », p. 116) ; appariement dans l'ordre alphabétique cohérent."
+      }
+    },
+    {
+      "id": "ZA-proverbe-mokala",
+      "texte_original": "Mokala o palangoa ka lephotho.",
+      "langue": "setswana",
+      "traduction": "On grimpe à l'épineux « kameel » (acacia camelthorn) par ses nœuds.",
+      "publication": "« Liane tsa Sichuana » / « Setshuana Proverbs » (collectés par S. H. Edwards), Folk-Lore Journal (South African Folk-Lore Society), vol. I, partie V, Le Cap, Darter Brothers and Walton, septembre 1879, p. 116 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral (Internet Archive, Folk-Lore Journal vol. I, partie V, septembre 1879, « Liane tsa Sichuana » d'Edwards et « Setshuana Proverbs », p. 116) ; appariement dans l'ordre alphabétique cohérent."
+      }
+    },
+    {
+      "id": "ZA-proverbe-ngoana-moloki",
+      "texte_original": "Ngoane moloki ga bolokoe.",
+      "langue": "setswana",
+      "traduction": "L'enfant du sauveur n'est pas sauvé.",
+      "publication": "« Liane tsa Sichuana » / « Setshuana Proverbs » (collectés par S. H. Edwards), Folk-Lore Journal (South African Folk-Lore Society), vol. I, partie V, Le Cap, Darter Brothers and Walton, septembre 1879, p. 116 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral (Internet Archive, Folk-Lore Journal vol. I, partie V, septembre 1879, « Liane tsa Sichuana » d'Edwards et « Setshuana Proverbs », p. 116) ; appariement dans l'ordre alphabétique cohérent."
+      }
+    },
+    {
+      "id": "ZA-proverbe-sedibana",
+      "texte_original": "Sedibana se pele ga se ikangoe.",
+      "langue": "setswana",
+      "traduction": "On ne doit pas compter sur le puits qui est devant.",
+      "publication": "« Liane tsa Sichuana » / « Setshuana Proverbs » (collectés par S. H. Edwards), Folk-Lore Journal (South African Folk-Lore Society), vol. I, partie V, Le Cap, Darter Brothers and Walton, septembre 1879, p. 116 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral (Internet Archive, Folk-Lore Journal vol. I, partie V, septembre 1879, « Liane tsa Sichuana » d'Edwards et « Setshuana Proverbs », p. 116) ; appariement dans l'ordre alphabétique cohérent."
+      }
+    },
+    {
+      "id": "ZA-proverbe-potier-nguni",
+      "langue": "langues nguni (non précisées par l'ouvrage)",
+      "traduction": "Les pots se font tant que l'argile est en bon état.",
+      "sens": "Équivalent donné par l'auteur : « Il faut battre le fer tant qu'il est chaud » (« Make hay while the sun shines »).",
+      "publication": "Dudley Kidd, The Essential Kafir, Londres, A. & C. Black, 1904, chap. « Sententious wisdom » (vers p. 294-295) ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Traduction anglaise retrouvée dans Kidd, The Essential Kafir (1904), chapitre « Sententious wisdom », texte reproduit par l'Internet Archive ; l'auteur dit tirer ses proverbes de sources variées dont Casalis (sotho) : la langue exacte reste non précisée."
+      }
+    },
+    {
+      "id": "ZA-proverbe-vieux-mais",
+      "langue": "langues nguni (non précisées par l'ouvrage)",
+      "traduction": "Le vieux maïs germe de nouveau.",
+      "sens": "Se dit, selon l'auteur, quand un homme ruiné reprend un nouveau départ.",
+      "publication": "Dudley Kidd, The Essential Kafir, Londres, A. & C. Black, 1904, chap. « Sententious wisdom » (vers p. 294-295) ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Traduction anglaise retrouvée dans Kidd, The Essential Kafir (1904), chapitre « Sententious wisdom », texte reproduit par l'Internet Archive ; l'auteur dit tirer ses proverbes de sources variées dont Casalis (sotho) : la langue exacte reste non précisée."
+      }
+    },
+    {
+      "id": "ZA-proverbe-grandeur",
+      "langue": "langues nguni (non précisées par l'ouvrage)",
+      "traduction": "On ne devient pas grand en proclamant sa grandeur.",
+      "publication": "Dudley Kidd, The Essential Kafir, Londres, A. & C. Black, 1904, chap. « Sententious wisdom » (vers p. 294-295) ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Traduction anglaise retrouvée dans Kidd, The Essential Kafir (1904), chapitre « Sententious wisdom », texte reproduit par l'Internet Archive ; l'auteur dit tirer ses proverbes de sources variées dont Casalis (sotho) : la langue exacte reste non précisée."
+      }
+    },
+    {
+      "id": "ZA-proverbe-ronga-pierre",
+      "texte_original": "Mumiti wa nhengele a dumba nkolo wa kwe.",
+      "langue": "ronga (groupe tsonga)",
+      "traduction": "Celui qui avale une grosse pierre a confiance dans la taille de sa gorge.",
+      "sens": "Selon Junod, il s'applique aux gens présomptueux et prétentieux.",
+      "publication": "Henri-A. Junod, The Life of a South African Tribe, vol. II : Mental Life, Neuchâtel, Imprimerie Attinger Frères, 1913, p. 158-159 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "regions": [
+        "sud du Mozambique"
+      ],
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans Junod, The Life of a South African Tribe, vol. II (1913), proverbes ronga ; la provenance sud-africaine précise n'est pas établie (voir note de région)."
+      }
+    },
+    {
+      "id": "ZA-proverbe-ronga-crocodile",
+      "texte_original": "Matimba ya ngwenya i mati.",
+      "langue": "ronga (groupe tsonga)",
+      "traduction": "La force du crocodile, c'est l'eau.",
+      "sens": "Selon Junod : sur son propre terrain on peut réussir, mais il ne faut pas se battre en dehors ; on serait comme « un poisson hors de l'eau ».",
+      "publication": "Henri-A. Junod, The Life of a South African Tribe, vol. II : Mental Life, Neuchâtel, Imprimerie Attinger Frères, 1913, p. 158-159 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "regions": [
+        "sud du Mozambique"
+      ],
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans Junod, The Life of a South African Tribe, vol. II (1913), proverbes ronga ; la provenance sud-africaine précise n'est pas établie (voir note de région)."
+      }
+    },
+    {
+      "id": "ZA-proverbe-ronga-puits",
+      "texte_original": "U nga nwe mati, u seletela nhlobo ; mundjuku u ta nwa kwini ?",
+      "langue": "ronga (groupe tsonga)",
+      "traduction": "Ne ferme pas le puits après avoir bu : où boiras-tu demain ?",
+      "sens": "Junod juge le sens évident : ne pas détruire ce dont on aura encore besoin.",
+      "publication": "Henri-A. Junod, The Life of a South African Tribe, vol. II : Mental Life, Neuchâtel, Imprimerie Attinger Frères, 1913, p. 158-159 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "regions": [
+        "sud du Mozambique"
+      ],
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans Junod, The Life of a South African Tribe, vol. II (1913), proverbes ronga ; la provenance sud-africaine précise n'est pas établie (voir note de région)."
+      }
+    },
+    {
+      "id": "ZA-proverbe-ronga-pintade",
+      "texte_original": "U nga hlaule matjhuna ya mhangela.",
+      "langue": "ronga (groupe tsonga)",
+      "traduction": "Il ne faut pas choisir le mâle de la pintade.",
+      "sens": "Selon Junod, on le dit à un jeune mari tenté de préparer la naissance de son enfant avant terme ; Junod en rapproche l'adage européen « Ne compte pas tes poulets avant qu'ils soient éclos ».",
+      "publication": "Henri-A. Junod, The Life of a South African Tribe, vol. II : Mental Life, Neuchâtel, Imprimerie Attinger Frères, 1913, p. 158-159 ; texte reproduit dans Laura Gibbs (éd.), African Proverbs and Riddles, Internet Archive, 2022.",
+      "regions": [
+        "sud du Mozambique"
+      ],
+      "sources": [
+        "S101"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans Junod, The Life of a South African Tribe, vol. II (1913), proverbes ronga ; la provenance sud-africaine précise n'est pas établie (voir note de région)."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "South Africa at a glance",
+      "institution": "Gouvernement d'Afrique du Sud (gov.za)",
+      "url": "https://www.gov.za/about-sa/south-africa-glance",
+      "type": "institution",
+      "licence": "Non précisée sur la page lue",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Constitution of the Republic of South Africa, 1996 – Chapter 1: Founding Provisions",
+      "institution": "Gouvernement d'Afrique du Sud (gov.za)",
+      "url": "https://www.gov.za/documents/constitution/chapter-1-founding-provisions",
+      "type": "institution",
+      "licence": "Texte officiel",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "Constitution of the Republic of South Africa, 1996 (texte avec amendements jusqu'au 17e)",
+      "institution": "Gouvernement d'Afrique du Sud (gov.za)",
+      "url": "https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-04-feb-1997",
+      "type": "institution",
+      "licence": "Texte officiel",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Robben Island – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/916",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Human Rights, Liberation and Reconciliation: Nelson Mandela Legacy Sites – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1676",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "The Emergence of Modern Human Behaviour: Pleistocene Occupation Sites of South Africa – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1723",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "South Africa – UNESCO Intangible Cultural Heritage (page État partie)",
+      "institution": "UNESCO – Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/south-africa-ZA",
+      "type": "unesco",
+      "licence": "Non précisée",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Glottolog 5.4 – Zulu (zulu1248)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/zulu1248",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "Zulu – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/zulu",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Languages of South Africa",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_South_Africa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Glottolog 5.4 – Xhosa (xhos1239)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/xhos1239",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Xhosa – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/xhosa",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Glottolog 5.4 – Afrikaans (afri1274)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/afri1274",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Afrikaner – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/afrikaner",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Glottolog 5.4 – English (stan1293)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Glottolog 5.4 – Pedi (pedi1238)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/pedi1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Pedi – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/pedi",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Glottolog 5.4 – Southern Sotho (sout2807)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/sout2807",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "The Basotho – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/basotho",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Glottolog 5.4 – Tswana (tswa1253)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/tswa1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Tswana – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/tswana",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Glottolog 5.4 – Tsonga (tson1249)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/tson1249",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Tsonga – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/tsonga",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Glottolog 5.4 – Swati (swat1243)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/swat1243",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Glottolog 5.4 – Venda (vend1245)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/vend1245",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Glottolog 5.4 – South Transvaal Ndebele (sout3270)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/sout3270",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Ndebele – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/ndebele",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Glottolog 5.4 – South African Sign Language (sout1404)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/sout1404",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Glottolog 5.4 – Nama (Namibia) (nama1264)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/nama1264",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Richtersveld Cultural and Botanical Landscape – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1265",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Glottolog 5.4 – N||ng (nngg1234)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/nngg1234",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "ǂKhomani Cultural Landscape – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1545",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Glottolog 5.4 – /Xam (xamm1241)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/xamm1241",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "The San – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/san",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Glottolog 5.4 – Korana (kora1292)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/kora1292",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Kora – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/kora",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "The Khoisan – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/khoisan",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Griqua – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/griqua",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Maloti-Drakensberg Park – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/985",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Shaka Zulu – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/shaka-zulu",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Nelson Rolihlahla Mandela – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/nelson-rolihlahla-mandela",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Esther Mahlangu – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/esther-mahlangu",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Indian South Africans – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/indian-south-africans",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "History of Indians in South Africa timeline 1654-2008 – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/history-indians-south-africa-timeline-1654-2008",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "The Cape Malay – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/cape-malay",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "iSimangaliso Wetland Park – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/914",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Vredefort Dome – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1162",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Fossil Hominid Sites of South Africa – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/915",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Taung Child",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Taung_Child",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Mapungubwe Cultural Landscape – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1099",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Cape Floral Region Protected Areas – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1007",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Barberton Makhonjwa Mountains – UNESCO World Heritage Centre",
+      "institution": "UNESCO – Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1575",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0 (description)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Soweto, Johannesburg – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/place/soweto",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Soweto uprising",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Soweto_uprising",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Hector Pieterson Memorial and Museum, Soweto – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/place/hector-pieterson-memorial-and-museum-soweto",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Sharpeville, Gauteng – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/place/sharpeville",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Nelson Mandela timeline 1960-1969 – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/nelson-mandela-timeline-1960-1969",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "District Six Museum – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/place/district-six-museum",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Qunu, Wild Coast of Eastern Cape – Where Mandela Spent His Childhood – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/place/qunu-wild-coast-eastern-cape-where-mandela-spent-his-childhood",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Mqhekezweni – Mandela's Ancestral Home, OR Tambo District, Eastern Cape – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/place/mqhekezweni-mandelas-ancestral-home-or-tambo-district-eastern-cape",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Victor Verster Prison – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/place/victor-verster-prison",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Nelson Mandela timeline 1990-1999 – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/nelson-mandela-timeline-1990-1999",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "The Iziko South African Museum",
+      "institution": "Iziko Museums of South Africa",
+      "url": "https://www.iziko.org.za/museums/south-african-museum/",
+      "type": "musee",
+      "licence": "Non précisée",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Isicathamiya",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Isicathamiya",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Career or calling? The changing face of praise poets",
+      "institution": "Mail & Guardian",
+      "annee": 2015,
+      "url": "https://mg.co.za/article/2015-02-19-career-or-calling-the-changing-face-of-praise-poets/",
+      "type": "presse",
+      "licence": "Tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Pantsula revolution! How South Africa's townships dance got political",
+      "institution": "The Guardian",
+      "annee": 2018,
+      "url": "https://www.theguardian.com/stage/2018/oct/08/pantsula-dance-south-africa-via-kanana",
+      "type": "presse",
+      "licence": "Tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S67",
+      "titre": "Cape Town Minstrels Carnival – All You Need Know!",
+      "institution": "Cape Town Tourism",
+      "annee": 2024,
+      "url": "https://www.capetown.travel/heres-what-to-expect-at-the-cape-towns-minstrel-carnival-2025/",
+      "type": "institution",
+      "licence": "Non précisée",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "Gay Xhosa men's experiences of ulwaluko (traditional male initiation)",
+      "institution": "Culture, Health & Sexuality (via PubMed Central) – University of Fort Hare",
+      "auteur": "Anathi Ntozini, Hlonelwa Ngqangweni",
+      "annee": 2016,
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5062045/",
+      "type": "article_scientifique",
+      "licence": "Voir PMC",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Nelson Mandela – Facts",
+      "institution": "Nobel Prize Outreach (NobelPrize.org)",
+      "url": "https://www.nobelprize.org/prizes/peace/1993/mandela/facts/",
+      "type": "institution",
+      "licence": "Tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Albert Lutuli – Facts",
+      "institution": "Nobel Prize Outreach (NobelPrize.org)",
+      "url": "https://www.nobelprize.org/prizes/peace/1960/lutuli/facts/",
+      "type": "institution",
+      "licence": "Tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "Desmond Tutu – Facts",
+      "institution": "Nobel Prize Outreach (NobelPrize.org)",
+      "url": "https://www.nobelprize.org/prizes/peace/1984/tutu/facts/",
+      "type": "institution",
+      "licence": "Tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Truth and Reconciliation Commission (South Africa)",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Truth_and_Reconciliation_Commission_(South_Africa)",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Stephen Bantu Biko – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/stephen-bantu-biko",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Solomon Tshekisho Plaatje – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/solomon-tshekisho-plaatje",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S75",
+      "titre": "Jan Gerard Sekoto – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/gerard-sekoto",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S76",
+      "titre": "Hugh Masekela – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/hugh-masekela",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S77",
+      "titre": "J. M. Coetzee – Facts",
+      "institution": "Nobel Prize Outreach (NobelPrize.org)",
+      "url": "https://www.nobelprize.org/prizes/literature/2003/coetzee/facts/",
+      "type": "institution",
+      "licence": "Tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S78",
+      "titre": "John Maxwell Coetzee – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/john-maxwell-coetzee",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S79",
+      "titre": "Miriam Makeba – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/miriam-makeba",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S80",
+      "titre": "Charlotte Maxeke – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/charlotte-maxeke",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S81",
+      "titre": "Lillian Masediba Ngoyi – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/lilian-masediba-ngoyi",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S82",
+      "titre": "Albertina Nontsikelelo Sisulu – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/albertina-nontsikelelo-sisulu",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S83",
+      "titre": "Winnie Madikizela-Mandela – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/winnie-madikizela-mandela",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S84",
+      "titre": "Krotoa (Eva) – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/krotoa-eva",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S85",
+      "titre": "Sara « Saartjie » Baartman – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/sara-saartjie-baartman",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S86",
+      "titre": "Dr Mamphela Aletta Ramphele – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/mamphela-ramphele",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S87",
+      "titre": "Nadine Gordimer – Facts",
+      "institution": "Nobel Prize Outreach (NobelPrize.org)",
+      "url": "https://www.nobelprize.org/prizes/literature/1991/gordimer/facts/",
+      "type": "institution",
+      "licence": "Tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S88",
+      "titre": "Nadine Gordimer – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/nadine-gordimer",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S89",
+      "titre": "Zanele Muholi – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/people/zanele-muholi",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S90",
+      "titre": "Olympedia – Caster Semenya",
+      "institution": "Olympedia (OlyMADMen)",
+      "url": "https://www.olympedia.org/athletes/123859",
+      "type": "base_de_donnees",
+      "licence": "Non précisée sur la page lue",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S91",
+      "titre": "Caster Semenya",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Caster_Semenya",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S92",
+      "titre": "Anglo-Zulu War",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Anglo-Zulu_War",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S93",
+      "titre": "The South African War 1899-1902 – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/south-african-war-1899-1902",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S94",
+      "titre": "Union of South Africa",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Union_of_South_Africa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S95",
+      "titre": "African National Congress (ANC) – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/african-national-congress-anc",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S96",
+      "titre": "Land dispossession, resistance and restitution – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/land-dispossession-resistance-and-restitution",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S97",
+      "titre": "History of apartheid in South Africa – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/history-apartheid-south-africa",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S98",
+      "titre": "Nelson Mandela timeline 1950-1959 – South African History Online",
+      "institution": "South African History Online (SAHO)",
+      "url": "https://www.sahistory.org.za/article/nelson-mandela-timeline-1950-1959",
+      "type": "institution",
+      "licence": "Licence non précisée sur la page lue (consulter le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S99",
+      "titre": "Golden rhinoceros of Mapungubwe",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Golden_rhinoceros_of_Mapungubwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S100",
+      "titre": "British Museum may seek loan of the golden rhinoceros of Mapungubwe",
+      "institution": "The Guardian",
+      "auteur": "David Smith",
+      "annee": 2015,
+      "url": "https://www.theguardian.com/world/2015/aug/17/british-museum-may-seek-loan-of-the-golden-rhinoceros-of-mapungubwe",
+      "type": "presse",
+      "licence": "Tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S101",
+      "titre": "African Proverbs and Riddles (compilation de textes du domaine public, dont Folk-Lore Journal 1879, Kidd 1904, Junod 1913)",
+      "institution": "Internet Archive",
+      "auteur": "Laura Gibbs (compilatrice)",
+      "annee": 2022,
+      "url": "https://archive.org/details/pub-domain-african-proverbs",
+      "type": "livre",
+      "licence": "Domaine public (textes sources) ; compilation de Laura Gibbs",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S102",
+      "titre": "Sarah Baartman",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Baartman",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S103",
+      "titre": "Esther Mahlangu",
+      "institution": "Wikipédia (en)",
+      "url": "https://en.wikipedia.org/wiki/Esther_Mahlangu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

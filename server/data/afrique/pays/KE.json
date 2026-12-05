@@ -1,0 +1,4011 @@
+{
+  "code": "KE",
+  "nom": "Kenya",
+  "region": "est",
+  "wikidata": "Q114",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République du Kenya",
+    "capitale": "Nairobi",
+    "langues_officielles": [
+      "swahili",
+      "anglais"
+    ],
+    "langues_nationales": [
+      "swahili"
+    ],
+    "population": {
+      "valeur": 57532493,
+      "annee": 2025,
+      "source": "S1"
+    },
+    "superficie_km2": 580367,
+    "monnaie": "Shilling kényan (KES)",
+    "resume": "Le Kenya est un pays d'Afrique de l'Est, situé sur l'équateur, dont la capitale est Nairobi. La Constitution de 2010 fait du kiswahili la langue nationale et du kiswahili et de l'anglais les langues officielles, tout en demandant à l'État de promouvoir les langues autochtones et la langue des signes kényane. Les populations de langues bantoues, nilotiques et couchitiques y sont établies depuis longtemps, du littoral swahili aux hautes terres du mont Kenya et au bassin du lac Turkana. Les rives du lac Turkana comptent parmi les gisements les plus importants pour l'étude de l'évolution humaine, et huit biens du pays figurent sur la Liste du patrimoine mondial. Protectorat britannique en 1895, puis colonie de la Couronne en 1920, le pays devient indépendant le 12 décembre 1963 et se proclame république un an plus tard. Son patrimoine immatériel, reconnu par l'UNESCO à travers six éléments, va des rites de passage maasaï aux forêts sacrées des Mijikenda et aux danses isukuti de l'ouest.",
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6",
+      "S7"
+    ],
+    "note_superficie": "Superficie de 580 367 km² d'après le profil BBC ; la Banque mondiale indique une superficie totale de 591 970 km² pour 2024 (eaux comprises, non vérifié ligne à ligne)."
+  },
+  "langues": [
+    {
+      "id": "KE-langue-swahili",
+      "nom": "Swahili",
+      "nom_local": "Kiswahili",
+      "description": "Le swahili (kiswahili) est une langue bantoue d'Afrique de l'Est. La Constitution de 2010 le désigne comme langue nationale du Kenya et, avec l'anglais, comme langue officielle. Il sert de langue de communication entre des communautés qui parlent chacune leur langue maternelle, et il est plus répandu que l'anglais si l'on compte les locuteurs de seconde langue, selon Wikipédia. Glottolog ne le classe pas parmi les langues menacées.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "swah1253",
+      "statut_linguistique": [
+        "nationale",
+        "officielle",
+        "véhiculaire"
+      ],
+      "sources": [
+        "S3",
+        "S8",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode swah1253 (Swahili, langue, non menacée) lu sur Glottolog ; art. 7 de la Constitution 2010 : kiswahili langue nationale, kiswahili et anglais officielles ; Q7838 = Swahili."
+      },
+      "wikidata": "Q7838",
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le Kenya",
+        "côte"
+      ]
+    },
+    {
+      "id": "KE-langue-anglais",
+      "nom": "Anglais",
+      "nom_local": "English",
+      "description": "L'anglais est l'une des deux langues officielles du Kenya, héritée de la période coloniale britannique. Il est très employé dans le commerce, l'école et l'administration, surtout dans les villes. Une variété locale, l'anglais kényan, s'est formée au contact du swahili, du kikuyu et du dholuo.",
+      "famille": "Indo-européen (germanique)",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "sources": [
+        "S3",
+        "S8",
+        "S10",
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode stan1293 (English) lu sur Glottolog ; la variété « Kenyan English » a son propre glottocode (keny1281)."
+      },
+      "wikidata": "Q1860",
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le Kenya"
+      ]
+    },
+    {
+      "id": "KE-langue-kikuyu",
+      "nom": "Kikuyu (gikuyu)",
+      "nom_local": "Gĩkũyũ",
+      "description": "Le gikuyu est la langue des Agĩkũyũ, établis autour du mont Kenya. C'est une langue bantoue qui a très tôt servi à la presse écrite : en 1928, Jomo Kenyatta lance un mensuel en kikuyu, Mwigwithania. Glottolog y distingue cinq variétés (gichugu, mathira, ndia, gikuyu du nord et gikuyu du sud) et ne la classe pas parmi les langues menacées.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "kiku1240",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S12",
+        "S13",
+        "S8",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "wikidata": "Q33587",
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "autour du mont Kenya"
+      ]
+    },
+    {
+      "id": "KE-langue-dholuo",
+      "nom": "Dholuo (luo)",
+      "nom_local": "Dholuo",
+      "description": "Le dholuo est la langue nilotique des Luo, parlée dans l'ouest du Kenya, autour du lac Victoria, et aussi en Tanzanie d'après l'intitulé de Glottolog. Sa tradition orale est riche en proverbes et expressions imagées, les ngeche, que la chercheuse Asenath Bole Odaga a rassemblés à Kisumu. Elle ne figure pas parmi les langues menacées selon Glottolog.",
+      "famille": "Nilo-saharien (nilotique)",
+      "glottocode": "luok1236",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S15",
+        "S16",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "wikidata": "Q5414796",
+      "regions": [
+        "Nyanza",
+        "Kisumu",
+        "Siaya"
+      ]
+    },
+    {
+      "id": "KE-langue-luyia",
+      "nom": "Luyia (luhya)",
+      "nom_local": "Luluyia",
+      "description": "Le luyia désigne un ensemble de parlers bantous de l'ouest du Kenya, que Glottolog traite comme une famille. Il rassemble des communautés aux noms distincts, par exemple les Bukusu, Wanga, Maragoli (Logoli), Tiriki, Isukha ou Idakho. Dans cet ensemble, les communautés isukha et idakho sont les porteuses de la danse isukuti, inscrite par l'UNESCO.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "luyi1234",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S17",
+        "S14",
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Entrée de niveau « famille » dans Glottolog (luyi1234)."
+      },
+      "wikidata": "Q35893",
+      "regions": [
+        "ouest du Kenya",
+        "Kakamega"
+      ]
+    },
+    {
+      "id": "KE-langue-kalenjin",
+      "nom": "Kalenjin",
+      "nom_local": "Kalenjin",
+      "description": "Le kalenjin est un ensemble de langues nilotiques des hautes terres du Rift, dont fait partie le nandi. Glottolog le traite comme une famille de langues. Les Nandi, dans le comté du même nom, sont présentés par la presse comme un sous-groupe de l'ensemble kalenjin.",
+      "famille": "Nilo-saharien (nilotique)",
+      "glottocode": "kale1246",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S19",
+        "S20",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottolog kale1246 est bien une famille (Kenya [KE]) ; Q637228 = famille de langues nilotiques du sud ; Nandi sous-groupe kalenjin d'après Al Jazeera."
+      },
+      "wikidata": "Q637228",
+      "regions": [
+        "Rift",
+        "comté de Nandi"
+      ]
+    },
+    {
+      "id": "KE-langue-kamba",
+      "nom": "Kamba",
+      "nom_local": "Kikamba",
+      "description": "Le kamba est une langue bantoue de l'est du Kenya. Selon l'étude publiée sur OpenEdition, les Kamba s'établissent volontiers sur les collines, entre les basses terres sèches où ils font paître leurs troupeaux et les hauteurs plus humides. Glottolog la classe comme non menacée.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "kamb1297",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S21",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "wikidata": "Q2574767"
+    },
+    {
+      "id": "KE-langue-maa",
+      "nom": "Maa (maasaï)",
+      "nom_local": "Maa",
+      "description": "Le maa est la langue des Maasaï, éleveurs du sud du Kenya et du nord de la Tanzanie. C'est une langue nilotique que Glottolog n'estime pas menacée. Elle est portée par des pratiques inscrites à l'UNESCO, comme les rites de passage Enkipaata, Eunoto et Olng'esherr.",
+      "famille": "Nilo-saharien (nilotique)",
+      "glottocode": "masa1300",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S22",
+        "S23",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottolog masa1300 (Masai, non menacée), Q35787 = Maasai (langue nilotique orientale) ; rites Enkipaata/Eunoto/Olng'esherr inscrits en 2018 sur la liste de sauvegarde urgente, confirmé sur ich.unesco.org."
+      },
+      "wikidata": "Q35787",
+      "regions": [
+        "Kajiado",
+        "Narok"
+      ]
+    },
+    {
+      "id": "KE-langue-turkana",
+      "nom": "Turkana",
+      "nom_local": "Ng'aturkana",
+      "description": "Le turkana est une langue nilotique parlée autour du lac Turkana, dans le nord-ouest du Kenya. Glottolog ne le classe pas parmi les langues menacées. Il est associé à une région connue dans le monde entier pour ses gisements de fossiles humains.",
+      "famille": "Nilo-saharien (nilotique)",
+      "glottocode": "turk1308",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S24",
+        "S25",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "wikidata": "Q36958",
+      "regions": [
+        "lac Turkana"
+      ]
+    },
+    {
+      "id": "KE-langue-somali",
+      "nom": "Somali",
+      "nom_local": "Af-Soomaali",
+      "description": "Le somali est une langue couchitique parlée par des communautés du Kenya, ainsi qu'en Somalie et en Éthiopie. Wikipédia l'inscrit parmi les grandes langues maternelles du pays. Glottolog ne le classe pas parmi les langues menacées.",
+      "famille": "Afro-asiatique (couchitique)",
+      "glottocode": "soma1255",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S26",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "wikidata": "Q13275"
+    },
+    {
+      "id": "KE-langue-giryama",
+      "nom": "Giryama (giriama)",
+      "nom_local": "Kigiryama",
+      "description": "Le giryama est une langue bantoue de la côte kényane, parlée par la plus connue des neuf communautés mijikenda. Glottolog ne la classe pas parmi les langues menacées. Les Giriama sont associés au kaya fungo, centre rituel évoqué dans l'histoire de la résistance de Mekatilili wa Menza.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "giry1241",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "sources": [
+        "S27",
+        "S28",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "wikidata": "Q3107606",
+      "regions": [
+        "Kilifi",
+        "côte"
+      ]
+    },
+    {
+      "id": "KE-langue-ksl",
+      "nom": "Langue des signes kényane",
+      "nom_local": "Kenyan Sign Language",
+      "description": "La Constitution de 2010 demande à l'État de promouvoir le développement et l'usage de la langue des signes kényane, du braille et d'autres formats accessibles. Dans Glottolog, l'entrée correspondante porte l'intitulé « Kenya-Somali Sign Language » et mentionne des travaux de linguistes de terrain. La langue n'est pas classée comme menacée.",
+      "famille": "Langue des signes",
+      "glottocode": "keny1241",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "sources": [
+        "S3",
+        "S30"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La Constitution demande de promouvoir cette langue (art. 7) sans la déclarer officielle ; statut « minoritaire » retenu, à arbitrer par l'équipe."
+      },
+      "wikidata": "Q6392859",
+      "regions": [
+        "tout le Kenya"
+      ]
+    },
+    {
+      "id": "KE-langue-samburu",
+      "nom": "Samburu",
+      "nom_local": "Kisamburu",
+      "description": "Le samburu est la langue des Samburu, éleveurs du nord du Kenya, qui se désignent eux-mêmes par le nom de Lokop. Glottolog ne le classe pas parmi les langues menacées.",
+      "famille": "Nilo-saharien (nilotique)",
+      "glottocode": "samb1315",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "sources": [
+        "S31",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Famille nilotique d'après Wikipédia (« Languages of Kenya ») ; à confirmer sur Glottolog."
+      },
+      "wikidata": "Q56536",
+      "regions": [
+        "nord du Kenya"
+      ]
+    },
+    {
+      "id": "KE-langue-daasanach",
+      "nom": "Daasanach",
+      "nom_local": "Dassanech",
+      "description": "Le daasanach est une langue couchitique du Kenya. Selon Glottolog, elle est classée « menacée » (statut AES, source Campbell et coll. 2022). Wikipédia la range parmi les langues couchitiques minoritaires du pays.",
+      "famille": "Afro-asiatique (couchitique)",
+      "glottocode": "daas1238",
+      "statut_linguistique": [
+        "menacée"
+      ],
+      "sources": [
+        "S32",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "wikidata": "Q56637"
+    },
+    {
+      "id": "KE-langue-rendille",
+      "nom": "Rendille",
+      "nom_local": "Rendille",
+      "description": "Le rendille est une langue couchitique du Kenya. Wikipédia, citant Ethnologue, lui attribue environ 60 000 locuteurs en 2015. Glottolog ne la classe pas parmi les langues menacées.",
+      "famille": "Afro-asiatique (couchitique)",
+      "glottocode": "rend1243",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "sources": [
+        "S33",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "wikidata": "Q3447297",
+      "locuteurs": {
+        "valeur": 60000,
+        "annee": 2015,
+        "source": "S8"
+      }
+    }
+  ],
+  "peuples": [
+    {
+      "id": "KE-peuple-kikuyu",
+      "nom": "Agĩkũyũ (Kikuyu)",
+      "description": "Les Agĩkũyũ, ou Kikuyu, forment un peuple de langue bantoue établi autour du mont Kenya. L'étude publiée sur OpenEdition montre que le nom « Kikuyu » a été étendu dans les années 1930 par l'administration coloniale à des populations voisines (Meru, Embu, Mbeere et d'autres), ce qui rappelle que les appartenances ont une histoire. Jomo Kenyatta a décrit leur société dans Facing Mount Kenya, publié en 1938, et la BBC rapporte que la guérilla des Mau Mau des années 1950 était en grande partie kikuyu.",
+      "langues": [
+        "kikuyu"
+      ],
+      "regions": [
+        "autour du mont Kenya"
+      ],
+      "sources": [
+        "S14",
+        "S13",
+        "S34",
+        "S5",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Rattachement du système de classes d'âge aux seuls Kikuyu non établi par la source (description générale des hautes terres) ; à préciser par un spécialiste."
+      },
+      "nom_local": "Agĩkũyũ",
+      "organisation": "Les hautes terres du Kenya ont connu des systèmes politiques fondés sur des classes d'âge et de génération qui exerçaient le pouvoir à tour de rôle, sans chefferie héréditaire (OpenEdition)."
+    },
+    {
+      "id": "KE-peuple-luo",
+      "nom": "Luo",
+      "description": "Les Luo sont un peuple nilotique de l'ouest du Kenya, autour du lac Victoria, qui parle le dholuo. Leur littérature orale comprend de nombreux proverbes et expressions, les ngeche, rassemblés à Kisumu par Asenath Bole Odaga. Les rituels du sanctuaire de Kit Mikayi, qui concernent les Luo de l'ouest du Kenya, sont inscrits par l'UNESCO, et l'instrument nyatiti est l'un des emblèmes de leur musique.",
+      "langues": [
+        "dholuo"
+      ],
+      "regions": [
+        "Nyanza",
+        "Kisumu",
+        "Siaya"
+      ],
+      "sources": [
+        "S35",
+        "S16",
+        "S36",
+        "S14",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Activités : la pêche est évoquée par un musicien luo cité dans l'article de Pan African Music (« nous, les Luo, sommes des pêcheurs ») ; à confirmer par une source scientifique."
+      },
+      "activites": [
+        "pêche",
+        "musique"
+      ]
+    },
+    {
+      "id": "KE-peuple-luhya",
+      "nom": "Luhya (Abaluyia)",
+      "description": "Le nom Luhya, ou Abaluyia, rassemble un ensemble de communautés bantoues de l'ouest du Kenya, entre le mont Elgon et le Nyanza. L'étude d'OpenEdition cite parmi elles les Bukusu, Wanga, Nyala, Tsotso, Marama, Isukha, Idakho, Kisa, Nyole, Logoli et Tiriki. Les Isukha et les Idakho sont les porteurs de la danse isukuti, inscrite à la liste de sauvegarde urgente de l'UNESCO. Dans le comté de Kakamega, les combats de taureaux sont décrits comme une tradition luhya.",
+      "langues": [
+        "luyia",
+        "isukha",
+        "idakho"
+      ],
+      "regions": [
+        "ouest du Kenya",
+        "mont Elgon",
+        "Kakamega"
+      ],
+      "sources": [
+        "S14",
+        "S18",
+        "S37",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "Abaluyia"
+    },
+    {
+      "id": "KE-peuple-kalenjin",
+      "nom": "Kalenjin (dont les Nandi)",
+      "description": "Les Kalenjin forment un ensemble de populations nilotiques des hautes terres du Rift ; les Nandi en sont un sous-groupe, établi dans le comté de Nandi. À la fin du XIXe siècle, les Nandi résistent pendant plus de dix ans à la construction du chemin de fer sous la direction de l'orkoiyot Koitalel Arap Samoei. Le musée de Hyrax Hill, à Nakuru, présente les foyers d'un groupe pastoral, les Sirikwa, assimilé plus tard aux Kalenjin. Plusieurs champions olympiques, comme Kip Keino et Eliud Kipchoge, sont nés dans le comté de Nandi.",
+      "langues": [
+        "kalenjin",
+        "nandi"
+      ],
+      "regions": [
+        "Rift",
+        "comté de Nandi"
+      ],
+      "sources": [
+        "S20",
+        "S38",
+        "S39",
+        "S40",
+        "S19",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Il s'agit d'un ensemble de plusieurs groupes (Nandi, Kipsigis, etc.) ; seule une partie est documentée ici."
+      },
+      "organisation": "Un chef spirituel et militaire, l'orkoiyot, dirigeait les Nandi (Al Jazeera)."
+    },
+    {
+      "id": "KE-peuple-kamba",
+      "nom": "Kamba (Akamba)",
+      "description": "Les Kamba sont un peuple bantou de l'est du Kenya. Selon l'étude publiée sur OpenEdition, ils s'installent volontiers sur les collines, tout en parcourant les basses terres sèches avec leurs troupeaux. Le nom du mont Kenya vient, d'après Wikipédia, d'un mot kamba, Kiinyaa. Le Metropolitan Museum de New York conserve plusieurs objets kamba en bois et en fer.",
+      "langues": [
+        "kamba"
+      ],
+      "regions": [
+        "collines en direction du mont Kenya"
+      ],
+      "sources": [
+        "S14",
+        "S41",
+        "S21",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Activité déduite de l'étude OpenEdition (pâturage des basses terres)."
+      },
+      "nom_local": "Akamba",
+      "activites": [
+        "élevage"
+      ]
+    },
+    {
+      "id": "KE-peuple-maasai",
+      "nom": "Maasaï",
+      "description": "Les Maasaï parlent le maa, une langue nilotique, et vivent dans le sud du Kenya (Kajiado, Narok) et en Tanzanie. Les trois rites de passage Enkipaata, Eunoto et Olng'esherr, qui accompagnent les jeunes hommes de l'initiation au statut de guerrier puis à celui d'ancien, sont inscrits à la liste de sauvegarde urgente de l'UNESCO. Le travail des perles est réservé aux femmes, qui le pratiquent en groupe. L'étude d'OpenEdition invite à nuancer l'image de pasteurs exclusifs : les Maasaï pratiquaient des activités variées.",
+      "langues": [
+        "maa"
+      ],
+      "regions": [
+        "Kajiado",
+        "Narok"
+      ],
+      "sources": [
+        "S23",
+        "S42",
+        "S14",
+        "S43",
+        "S44",
+        "S22",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les régions Kajiado (Smithsonian) et Narok (SAHO) viennent de sources secondaires."
+      },
+      "organisation": "Classes d'âge et initiation des jeunes hommes au statut de guerrier puis d'ancien.",
+      "activites": [
+        "élevage",
+        "perlage"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Les rites de passage et leurs savoirs sont sensibles : toute présentation doit être validée par la communauté maasaï ou une institution partenaire."
+    },
+    {
+      "id": "KE-peuple-samburu",
+      "nom": "Samburu",
+      "description": "Les Samburu sont des éleveurs du nord du Kenya qui se désignent eux-mêmes par le nom de Lokop, un nom que seuls eux emploient. Le terme « Samburu » est d'origine bantoue ou maasaï selon l'étude d'OpenEdition. Leur langue, le samburu, n'est pas classée comme menacée par Glottolog.",
+      "langues": [
+        "samburu"
+      ],
+      "regions": [
+        "nord du Kenya"
+      ],
+      "sources": [
+        "S14",
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Notice courte : à compléter par une source ethnographique."
+      },
+      "activites": [
+        "élevage"
+      ]
+    },
+    {
+      "id": "KE-peuple-turkana",
+      "nom": "Turkana",
+      "description": "Les Turkana sont un peuple nilotique qui vit autour du lac Turkana, dans le nord-ouest du Kenya. Les rives du lac, avec les parcs nationaux et les gisements de Koobi Fora, comptent parmi les sites les plus étudiés pour l'évolution humaine. Le Metropolitan Museum conserve un appuie-tête en bois attribué aux Turkana ou aux Pokot, objet du quotidien de ces éleveurs.",
+      "langues": [
+        "turkana"
+      ],
+      "regions": [
+        "lac Turkana"
+      ],
+      "sources": [
+        "S24",
+        "S25",
+        "S45",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Peu documenté ici : à compléter par une source ethnographique."
+      }
+    },
+    {
+      "id": "KE-peuple-mijikenda",
+      "nom": "Mijikenda",
+      "description": "Mijikenda signifie « les neuf établissements » : ce nom, forgé dans les années 1930 pour se distinguer des Swahili, regroupe neuf communautés de langue bantoue de la côte, dont les Giriama, Digo, Duruma, Chonyi et Rabai. Leurs kayas, anciens villages fortifiés créés à partir du XVIe siècle, sont aujourd'hui des forêts sacrées entretenues par des conseils d'anciens ; ils sont inscrits au patrimoine mondial et leurs traditions à la liste de sauvegarde urgente. Le Metropolitan Museum conserve des objets mijikenda, dont un gilet cérémoniel et un poteau commémoratif.",
+      "langues": [
+        "giryama",
+        "digo",
+        "duruma",
+        "chonyi",
+        "rabai"
+      ],
+      "regions": [
+        "côte",
+        "Kilifi"
+      ],
+      "sources": [
+        "S14",
+        "S29",
+        "S46",
+        "S47",
+        "S28",
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S14 : 'nine settlements', ethnonyme forgé dans les années 1930 pour se distinguer des Swahili ; S46 : kayas créées dès le XVIe s., gardées par des conseils d'anciens, inscrites en 2008 ; S47 : Kambi, liste de sauvegarde urgente ; objets Met (S48) vérifiés."
+      },
+      "organisation": "Des conseils d'anciens (kambi) gardent les kayas et les pratiques associées.",
+      "sensible": true,
+      "note_sensibilite": "Les kayas sont des lieux sacrés des ancêtres : les savoirs et rites associés relèvent des anciens des kayas."
+    },
+    {
+      "id": "KE-peuple-swahili",
+      "nom": "Swahili (Waswahili)",
+      "description": "Le terme « Swahili » désigne les habitants des cités de pierre du littoral, dans un monde tourné vers l'océan Indien et l'islam. Selon l'étude d'OpenEdition, le nom est lui-même d'origine extérieure et les frontières entre Swahili et Mijikenda sont poreuses. Entre le XVIIe et le XVIIIe siècle, des cités-États comme Pate, Siyu, Faza, Manda et Lamu se partagent l'archipel de Lamu. Gedi, Fort Jésus et la vieille ville de Lamu en conservent l'architecture.",
+      "langues": [
+        "swahili"
+      ],
+      "regions": [
+        "Lamu",
+        "Mombasa",
+        "Gedi",
+        "littoral"
+      ],
+      "sources": [
+        "S49",
+        "S29",
+        "S14",
+        "S50",
+        "S51",
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "« Commerce maritime » : sourcé par la description UNESCO de Gedi (réseau d'échanges de l'océan Indien)."
+      },
+      "nom_local": "Waswahili",
+      "organisation": "Cités-États à centre de pierre, entourées de plantations et de terres sur le continent (OpenEdition).",
+      "activites": [
+        "commerce maritime"
+      ]
+    },
+    {
+      "id": "KE-peuple-taita",
+      "nom": "Taita (communauté daida)",
+      "description": "Les Taita vivent dans les monts du même nom, situés derrière la côte swahilie. Selon l'étude d'OpenEdition, ils se sont établis sur ces hauteurs. La danse spirituelle mwazindika de la communauté daida, inscrite par l'UNESCO en 2025, est pratiquée à l'occasion des rites de passage, des récoltes ou des périodes de crise.",
+      "langues": [
+        "taita"
+      ],
+      "regions": [
+        "monts Taita"
+      ],
+      "sources": [
+        "S14",
+        "S53"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Monts Taita 'derrière la côte swahilie' confirmé par S14 ; mwazindika inscrite en 2025 confirmé par l'UNESCO. Daida = Dawida (Wadawida), sous-groupe taita selon Wikipédia (Taita people) ; à confirmer par la communauté."
+      },
+      "sensible": true,
+      "note_sensibilite": "Danse à portée rituelle et thérapeutique : validation par la communauté requise."
+    }
+  ],
+  "sites": [
+    {
+      "id": "KE-site-fort-jesus",
+      "nom": "Fort Jésus, Mombasa",
+      "type": "patrimoine_mondial",
+      "description": "Le fort a été bâti par les Portugais entre 1593 et 1596, sur les plans de Giovanni Battista Cairati, pour protéger le port de Mombasa. C'est l'un des exemples les mieux conservés de fortification militaire portugaise du XVIe siècle. Son plan applique l'idéal de la Renaissance selon lequel les proportions parfaites s'inspirent du corps humain. Le bien couvre 2,36 hectares, fossé compris.",
+      "sources": [
+        "S52",
+        "S7",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "whc.unesco.org/1295 : 1593-1596, plans de Giovanni Battista Cairati, 2,36 ha, inscrit en 2011 ; Q379080 = Fort Jesus."
+      },
+      "wikidata": "Q379080",
+      "unesco_id": "1295",
+      "inscription": 2011,
+      "coordonnees": {
+        "lat": -4.071166666,
+        "lng": 39.682055555
+      },
+      "regions": [
+        "Mombasa"
+      ],
+      "periode": "1593-1596"
+    },
+    {
+      "id": "KE-site-gedi",
+      "nom": "Ville historique et site archéologique de Gedi",
+      "type": "patrimoine_mondial",
+      "description": "Entourée d'une forêt côtière, à l'écart du rivage, Gedi fut l'une des plus importantes villes swahilies de la côte est-africaine entre le Xe et le XVIIe siècle. Elle s'inscrivait dans un réseau d'échanges commerciaux et culturels qui traversait l'océan Indien et la reliait à la Perse. Ses murs d'enceinte délimitent des vestiges d'architecture domestique, religieuse et civile, avec un système élaboré de gestion de l'eau. Les bâtisseurs ont employé le calcaire corallien, le mortier de corail et de terre, et le bois.",
+      "sources": [
+        "S50",
+        "S7",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "whc 1720 : Xe-XVIIe siècle, liaison avec la Perse, murs d'enceinte, gestion de l'eau, calcaire corallien ; liste du Kenya (S7) : inscrit en 2024 ; Q502518 = Ruins of Gedi."
+      },
+      "wikidata": "Q502518",
+      "unesco_id": "1720",
+      "inscription": 2024,
+      "coordonnees": {
+        "lat": -3.309166666,
+        "lng": 40.016666666
+      },
+      "regions": [
+        "côte"
+      ],
+      "periode": "Xe-XVIIe siècle"
+    },
+    {
+      "id": "KE-site-kayas-mijikenda",
+      "nom": "Forêts sacrées de kayas des Mijikenda",
+      "type": "patrimoine_mondial",
+      "description": "Dix forêts distinctes, réparties sur près de 200 km de côte, abritent les vestiges de villages fortifiés, les kayas, des Mijikenda. Créés à partir du XVIe siècle et abandonnés dans les années 1940, ils sont aujourd'hui considérés comme les demeures des ancêtres et entretenus par des conseils d'anciens. L'UNESCO les inscrit comme témoignage d'une tradition culturelle encore vivante.",
+      "sources": [
+        "S46",
+        "S7",
+        "S47",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées issues de Wikidata (graine du 2026-11-21), non revérifiées lors de cette session."
+      },
+      "wikidata": "Q1362222",
+      "unesco_id": "1231",
+      "inscription": 2008,
+      "coordonnees": {
+        "lat": -3.931944444,
+        "lng": 39.596111111
+      },
+      "regions": [
+        "côte"
+      ],
+      "periode": "depuis le XVIe siècle",
+      "sensible": true,
+      "note_sensibilite": "Lieux sacrés des ancêtres mijikenda : les usages et les savoirs associés relèvent des conseils d'anciens ; validation communautaire nécessaire avant publication."
+    },
+    {
+      "id": "KE-site-mont-kenya",
+      "nom": "Parc national et forêt naturelle du mont Kenya",
+      "type": "patrimoine_mondial",
+      "description": "Avec 5 199 m, le mont Kenya est le deuxième sommet d'Afrique. C'est un ancien volcan éteint, actif il y a 3,1 à 2,6 millions d'années, qui porte encore une douzaine de glaciers en recul rapide. Ses flancs forestiers et ses sommets glaciaires forment l'un des paysages les plus marquants d'Afrique de l'Est ; la flore afro-alpine y offre un exemple de processus écologiques. Le bien comprend aussi des collines et des habitats arides de la conservation de Lewa et de la forêt de Ngare Ndare, sur l'ancienne route de migration des éléphants.",
+      "sources": [
+        "S55",
+        "S7",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Extension en 2013 selon la page des États parties ; Coordonnées issues de Wikidata (graine du 2026-11-21), non revérifiées lors de cette session."
+      },
+      "wikidata": "Q1639468",
+      "unesco_id": "800",
+      "inscription": 1997,
+      "coordonnees": {
+        "lat": -0.123888888,
+        "lng": 37.336666666
+      },
+      "regions": [
+        "mont Kenya"
+      ]
+    },
+    {
+      "id": "KE-site-lac-turkana",
+      "nom": "Parcs nationaux du lac Turkana",
+      "type": "patrimoine_mondial",
+      "description": "Le Turkana est le plus salé des grands lacs d'Afrique, un laboratoire pour l'étude des communautés animales et végétales. Trois parcs nationaux servent d'étape aux oiseaux d'eau migrateurs et abritent des zones de reproduction du crocodile du Nil et de l'hippopotame. Les dépôts fossilifères de Koobi Fora ont, selon l'UNESCO, davantage fait progresser la connaissance des paléoenvironnements que tout autre site du continent.",
+      "sources": [
+        "S25",
+        "S7",
+        "S56",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Extension en 2001 selon la page des États parties ; Coordonnées issues de Wikidata (graine du 2026-11-21), non revérifiées lors de cette session."
+      },
+      "wikidata": "Q1647948",
+      "unesco_id": "801",
+      "inscription": 1997,
+      "coordonnees": {
+        "lat": 3.051305555,
+        "lng": 36.503666666
+      },
+      "regions": [
+        "lac Turkana"
+      ]
+    },
+    {
+      "id": "KE-site-lacs-rift",
+      "nom": "Réseau des lacs du Kenya dans la vallée du Grand Rift",
+      "type": "patrimoine_mondial",
+      "description": "Trois lacs peu profonds et reliés entre eux, Bogoria, Nakuru et Elementaita, couvrent ensemble 32 034 hectares dans la vallée du Rift. Le site héberge treize espèces d'oiseaux menacées au niveau mondial et reste le principal lieu d'alimentation des flamants nains. Il accueille aussi des pélicans blancs nicheurs et des mammifères comme le rhinocéros noir, la girafe de Rothschild, le lion et le guépard.",
+      "sources": [
+        "S57",
+        "S7",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées issues de Wikidata (graine du 2026-11-21), non revérifiées lors de cette session."
+      },
+      "wikidata": "Q2384313",
+      "unesco_id": "1060",
+      "inscription": 2011,
+      "coordonnees": {
+        "lat": 0.4425,
+        "lng": 36.24
+      },
+      "regions": [
+        "Bogoria",
+        "Nakuru",
+        "Elementaita"
+      ]
+    },
+    {
+      "id": "KE-site-thimlich-ohinga",
+      "nom": "Site archéologique de Thimlich Ohinga",
+      "type": "patrimoine_mondial",
+      "description": "Au nord-ouest de la ville de Migori, dans la région du lac Victoria, cet établissement entouré de murs en pierre sèche a probablement été construit au XVIe siècle. L'ohinga semble avoir servi de refuge aux familles et au bétail, tout en marquant des unités sociales fondées sur la lignée. C'est la plus grande et la mieux conservée de ces enceintes, tradition de bâtisseurs pasteurs du bassin du lac Victoria qui a duré du XVIe siècle au milieu du XXe.",
+      "sources": [
+        "S58",
+        "S7",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "whc 1450 : au nord-ouest de Migori, probablement XVIe siècle, plus grande et mieux préservée des enceintes, XVIe-milieu du XXe siècle ; inscrit en 2018 (S7) ; Q3524629 = Thimlich Ohinga."
+      },
+      "wikidata": "Q3524629",
+      "unesco_id": "1450",
+      "inscription": 2018,
+      "coordonnees": {
+        "lat": -0.891338055,
+        "lng": 34.326106944
+      },
+      "regions": [
+        "Migori",
+        "lac Victoria"
+      ],
+      "periode": "XVIe-milieu du XXe siècle"
+    },
+    {
+      "id": "KE-site-lamu",
+      "nom": "Vieille ville de Lamu",
+      "type": "patrimoine_mondial",
+      "description": "Lamu est le plus ancien et le mieux conservé des établissements swahilis d'Afrique de l'Est, et elle remplit encore ses fonctions traditionnelles. Bâtie en pierre de corail et en bois de palétuvier, elle se reconnaît à la simplicité de ses volumes, à ses cours intérieures, ses vérandas et ses portes de bois sculptées. Depuis le XIXe siècle, elle accueille de grandes fêtes religieuses musulmanes et elle est devenue un centre d'étude des cultures islamique et swahilie.",
+      "sources": [
+        "S51",
+        "S7",
+        "S49",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La graine Wikidata ne donne pas l'année d'inscription ; 2001 d'après la page des États parties de l'UNESCO. Coordonnées issues de Wikidata (graine du 2026-11-21), non revérifiées lors de cette session."
+      },
+      "wikidata": "Q51100199",
+      "unesco_id": "1055",
+      "inscription": 2001,
+      "coordonnees": {
+        "lat": -2.284444444,
+        "lng": 40.8525
+      },
+      "regions": [
+        "Lamu"
+      ]
+    },
+    {
+      "id": "KE-site-musee-national-nairobi",
+      "nom": "Musée national de Nairobi",
+      "type": "musee",
+      "description": "Fondé en 1910 par des naturalistes de la Société d'histoire naturelle d'Afrique orientale et de l'Ouganda, le musée s'installe sur Museum Hill en 1930 sous le nom de musée Coryndon, avant de devenir le musée national du Kenya après l'indépendance. Fermé en 2005 pour une rénovation, il rouvre en 2008. Ses galeries permanentes traitent notamment du berceau de l'humanité, des mammifères et de l'histoire du Kenya.",
+      "sources": [
+        "S59"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Nairobi"
+      ],
+      "periode": "depuis 1910"
+    },
+    {
+      "id": "KE-site-olorgesailie",
+      "nom": "Site préhistorique d'Olorgesailie",
+      "type": "site_archeologique",
+      "description": "À environ 90 km au sud-ouest de Nairobi, sur la route de Magadi, Olorgesailie est présenté par le musée national comme une « usine d'outils de pierre ». Le site acheuléen conserve en place de nombreux bifaces et des squelettes fossiles d'éléphants et d'hippopotames disparus, remontant jusqu'à 1,2 million d'années. Les cendres volcaniques des monts Suswa et Longonot ont favorisé cette bonne conservation.",
+      "sources": [
+        "S60"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Nairobi (sud-ouest)",
+        "vallée du Rift"
+      ],
+      "periode": "Pléistocène (jusqu'à 1,2 million d'années)"
+    },
+    {
+      "id": "KE-site-kariandusi",
+      "nom": "Site préhistorique de Kariandusi",
+      "type": "site_archeologique",
+      "description": "Le site de Kariandusi, découvert en 1928, est l'un des premiers sites du Paléolithique inférieur d'Afrique de l'Est. Daté de 700 000 à un million d'années, c'est peut-être le premier site acheuléen trouvé en place dans la région. Louis Leakey y voyait un atelier de taille de bifaces, installé près d'anciens grands lacs qui occupaient le bassin de Nakuru et d'Elmenteita.",
+      "sources": [
+        "S61"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "bassin de Nakuru et d'Elmenteita"
+      ],
+      "periode": "Acheuléen (700 000 à 1 million d'années)"
+    },
+    {
+      "id": "KE-site-hyrax-hill",
+      "nom": "Hyrax Hill",
+      "type": "site_archeologique",
+      "description": "Cet éperon rocheux de lave domine l'est de la ville de Nakuru. Il porte des fosses d'habitat que l'on attribue au groupe pastoral des Sirikwa, assimilé plus tard aux Kalenjin. Signalé en 1920 par une agricultrice, Mme Selfe, le site a ouvert au public en 1965 sous la tutelle des musées nationaux, et il a été classé monument national en 1995-1996. Une galerie y présente culture matérielle, archéologie et histoire naturelle.",
+      "sources": [
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Nakuru"
+      ],
+      "periode": "période sirikwa"
+    },
+    {
+      "id": "KE-site-jumba-la-mtwana",
+      "nom": "Jumba la Mtwana",
+      "type": "site_archeologique",
+      "description": "Cette ville swahilie en ruine se trouve sur la côte, à environ 15 km au nord de Mombasa. Quatre mosquées, un tombeau et quatre maisons y sont encore reconnaissables. La céramique indique qu'elle a été construite au XIVe siècle et abandonnée au début du XVe ; aucun document écrit ne la mentionne. Le site a été fouillé en 1972 par James Kirkman et classé monument national en 1982.",
+      "sources": [
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Kilifi",
+        "côte"
+      ],
+      "periode": "XIVe-début du XVe siècle"
+    },
+    {
+      "id": "KE-site-musee-kapenguria",
+      "nom": "Musée de Kapenguria",
+      "type": "lieu_de_memoire",
+      "description": "Ouvert en 1993 à Kapenguria, dans le comté de West Pokot, ce musée occupe le lieu où six figures de la lutte pour l'indépendance (Jomo Kenyatta, Bildad Kaggia, Paul Ngei, Achieng' Oneko, Fred Kubai et Kung'u Karumba) furent détenues à partir de 1952. On y voit les cellules des « Six de Kapenguria », des galeries d'ethnographie et des expositions sur la résistance à la colonisation.",
+      "sources": [
+        "S63",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "West Pokot"
+      ],
+      "periode": "depuis 1993 ; détentions de 1952"
+    },
+    {
+      "id": "KE-site-rabai-krapf",
+      "nom": "Musée commémoratif Krapf, Rabai",
+      "type": "monument",
+      "description": "Rabai, à environ 25 km au nord-ouest de Mombasa, est présenté par le musée national comme le lieu où le christianisme et l'enseignement moderne ont commencé au Kenya. La station missionnaire a été fondée par Ludwig Krapf de la Church Missionary Society, et la première église, Saint-Paul, y est construite en 1846. Le musée, créé en 1994, rappelle aussi le rôle de la mission dans l'émancipation des esclaves en Afrique de l'Est.",
+      "sources": [
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Rabai",
+        "Mombasa"
+      ],
+      "periode": "depuis 1846"
+    },
+    {
+      "id": "KE-site-kit-mikayi",
+      "nom": "Sanctuaire de Kit Mikayi",
+      "type": "monument",
+      "description": "Le sanctuaire de Kit Mikayi est un lieu sacré des Luo de l'ouest du Kenya, associé à la bonne fortune des Seme et d'autres communautés luo voisines. On y vient prier, prêter serment, accomplir des rituels ou simplement admirer le cadre. En temps de famine, les anciens y conduisaient des rites censés ramener la pluie et les bonnes récoltes. Les rituels et pratiques liés au sanctuaire sont inscrits à la liste de sauvegarde urgente de l'UNESCO.",
+      "sources": [
+        "S35"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pas de coordonnées publiées dans la source consultée."
+      },
+      "regions": [
+        "ouest du Kenya",
+        "Seme"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Lieu sacré en usage rituel : la présentation doit être validée par les anciens luo gardiens du sanctuaire."
+    }
+  ],
+  "traditions": [
+    {
+      "id": "KE-tradition-mwazindika",
+      "nom": "Danse spirituelle mwazindika des Daida",
+      "categorie": "danse",
+      "description": "Cette danse sert à favoriser le bien-être de chacun et de la communauté daida. Elle accompagne les rites de passage, les récoltes, les couronnements et les crises comme les sécheresses ou les inondations. Elle s'ouvre par le rituel préparatoire kahua : douze anciens et jeunes montent sur une colline sacrée prévenir les ancêtres. Les femmes dansent, les hommes conduisent les tambours et les rites, et la transe est possible.",
+      "sources": [
+        "S53"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "ich.unesco.org 02297 : inscrite en 2025 (20.COM) sur la liste de sauvegarde urgente ; rituel Kahua (douze anciens et jeunes, colline sacrée), femmes qui dansent, hommes aux tambours, transe : confirmé. Rattachement Daida-Taita déduit (voir fiche peuple)."
+      },
+      "communautes": [
+        "communauté daida"
+      ],
+      "langues": [
+        "swahili",
+        "taita"
+      ],
+      "transmission": "menacée",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "02297",
+        "annee": 2025,
+        "url": "https://ich.unesco.org/en/USL/mwazindika-spiritual-dance-of-the-daida-community-of-kenya-02297"
+      },
+      "sensible": true,
+      "note_sensibilite": "Danse rituelle et thérapeutique avec transe : validation par la communauté daida avant toute publication."
+    },
+    {
+      "id": "KE-tradition-aliments-traditionnels",
+      "nom": "Aliments traditionnels et savoirs alimentaires",
+      "categorie": "cuisine",
+      "description": "Au Kenya, les aliments locaux étaient dévalorisés et associés à la pauvreté, alors que leur disparition menaçait la santé et la sécurité alimentaire. À partir de 2007, le pays a inventorié environ 850 plantes indigènes portant un nom local, notamment des légumes traditionnels, puis documenté leurs usages, recettes et pratiques liées. Une promotion active de ces aliments a suivi. L'UNESCO retient cette démarche comme bonne pratique de sauvegarde.",
+      "sources": [
+        "S65"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communautes": [
+        "communautés du Kenya"
+      ],
+      "regions": [
+        "tout le Kenya"
+      ],
+      "transmission": "revitalisée",
+      "unesco": {
+        "liste": "Registre des bonnes pratiques de sauvegarde",
+        "id": "01409",
+        "annee": 2021,
+        "url": "https://ich.unesco.org/en/BSP/success-story-of-promoting-traditional-foods-and-safeguarding-traditional-foodways-in-kenya-01409"
+      }
+    },
+    {
+      "id": "KE-tradition-kit-mikayi",
+      "nom": "Rituels et pratiques du sanctuaire de Kit Mikayi",
+      "categorie": "rite",
+      "description": "Les Luo de l'ouest du Kenya se rendent au sanctuaire pour prier, prêter serment ou accomplir des rites. Lors de famines, les anciens y conduisaient des cérémonies après lesquelles pluie et récoltes seraient revenues. Des hommes et des femmes de bonne réputation guident les rituels : les hommes abattent les animaux, les femmes chantent, dansent et préparent les repas. Les menaces citées par l'UNESCO incluent le recul de l'intérêt des jeunes et la déforestation.",
+      "sources": [
+        "S35"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communautes": [
+        "Luo (communauté seme)"
+      ],
+      "regions": [
+        "ouest du Kenya"
+      ],
+      "langues": [
+        "dholuo"
+      ],
+      "transmission": "menacée",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "01489",
+        "annee": 2019,
+        "url": "https://ich.unesco.org/en/USL/rituals-and-practices-associated-with-kit-mikayi-shrine-01489"
+      },
+      "sensible": true,
+      "note_sensibilite": "Rituels et lieu sacré : validation par les gardiens luo avant publication."
+    },
+    {
+      "id": "KE-tradition-rites-maasai",
+      "nom": "Enkipaata, Eunoto et Olng'esherr, rites de passage masculins maasaï",
+      "categorie": "rite",
+      "description": "Ces trois rites forment une suite : Enkipaata introduit les garçons dans le chemin de l'initiation, Eunoto est la cérémonie du rasage des guerriers (morans) qui ouvre à l'âge adulte, et Olng'esherr, le repas de viande, marque la fin de l'état de guerrier et l'entrée dans celui d'ancien. Ils concernent surtout des hommes de quinze à trente ans, et les femmes y tiennent certaines tâches. Ils transmettent respect, responsabilité, lignage et savoirs sur l'élevage, la gestion des conflits et les légendes.",
+      "sources": [
+        "S23"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Régions Kajiado et Narok tirées de sources secondaires (Smithsonian, SAHO)."
+      },
+      "communautes": [
+        "Maasaï"
+      ],
+      "regions": [
+        "Kajiado",
+        "Narok"
+      ],
+      "langues": [
+        "maa"
+      ],
+      "transmission": "menacée",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "01390",
+        "annee": 2018,
+        "url": "https://ich.unesco.org/en/USL/enkipaata-eunoto-and-olng-esherr-three-male-rites-of-passage-of-the-maasai-community-01390"
+      },
+      "sensible": true,
+      "note_sensibilite": "Rites d'initiation : leur présentation relève de la communauté maasaï ; ne pas détailler les gestes ou les savoirs réservés."
+    },
+    {
+      "id": "KE-tradition-isukuti",
+      "nom": "Danse isukuti des Isukha et des Idakho",
+      "categorie": "danse",
+      "description": "L'isukuti est une danse de fête rapide et énergique, accompagnée de tambours et de chants, pratiquée dans l'ouest du Kenya. Son nom vient de ses tambours, joués par séries de trois (grand, moyen, petit), souvent avec une corne d'antilope et des hochets métalliques. Un soliste mène le chant, tandis que les danseurs se placent en rangées séparées. On la voit aux naissances, initiations, mariages, funérailles, fêtes religieuses et rencontres sportives.",
+      "sources": [
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communautes": [
+        "Isukha",
+        "Idakho"
+      ],
+      "regions": [
+        "ouest du Kenya"
+      ],
+      "transmission": "menacée",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "00981",
+        "annee": 2014,
+        "url": "https://ich.unesco.org/en/USL/isukuti-dance-of-isukha-and-idakho-communities-of-western-kenya-00981"
+      }
+    },
+    {
+      "id": "KE-tradition-kayas",
+      "nom": "Traditions et pratiques associées aux kayas des Mijikenda",
+      "categorie": "rite",
+      "description": "Les neuf communautés mijikenda expriment leur identité à travers des traditions orales et des arts du spectacle liés aux forêts sacrées de la côte, qui fournissent aussi des plantes médicinales. Prières, serments, rites funéraires, nominations des nouveau-nés, initiations, réconciliations, mariages et couronnements y relèvent d'un code éthique et d'une gouvernance. Les conseils d'anciens (kambi) gardent ces espaces, dont l'usage des ressources suit des règles traditionnelles. L'UNESCO alerte sur l'abandon progressif des kayas pour des quartiers informels urbains.",
+      "sources": [
+        "S47",
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "ich.unesco.org 00313 : inscrit en 2009 (4.COM) sur la liste de sauvegarde urgente, Kambi gardiens, abandon vers quartiers informels urbains : confirmé ; whc 1231 : kayas XVIe s., inscrites en 2008."
+      },
+      "communautes": [
+        "Mijikenda"
+      ],
+      "regions": [
+        "côte"
+      ],
+      "transmission": "menacée",
+      "unesco": {
+        "liste": "Sauvegarde urgente",
+        "id": "00313",
+        "annee": 2009,
+        "url": "https://ich.unesco.org/en/USL/traditions-and-practices-associated-with-the-kayas-in-the-sacred-forests-of-the-mijikenda-00313"
+      },
+      "sensible": true,
+      "note_sensibilite": "Savoirs et rites réservés aux anciens des kayas : validation communautaire nécessaire."
+    },
+    {
+      "id": "KE-tradition-kifudu",
+      "nom": "Danse funéraire kifudu des Giriama",
+      "categorie": "danse",
+      "description": "Le kifudu est une danse funéraire des Giriama, l'une des communautés mijikenda. Elle accompagne les esprits des défunts vers le monde des ancêtres, et sa seconde partie appelle chacun des présents à y participer, pour renforcer le lien de la communauté dans le deuil. En 1913, Mekatilili wa Menza s'en est servie pour appeler à la résistance contre les autorités coloniales britanniques.",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique : un article universitaire en ligne ; à compléter par un travail ethnographique."
+      },
+      "communautes": [
+        "Giriama"
+      ],
+      "regions": [
+        "Kilifi"
+      ],
+      "langues": [
+        "giryama"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Danse funéraire liée aux ancêtres : validation communautaire souhaitable."
+    },
+    {
+      "id": "KE-tradition-nyatiti",
+      "nom": "Nyatiti (lyre des Luo)",
+      "categorie": "musique",
+      "description": "Le nyatiti est un instrument à cordes pincées des Luo de l'ouest du Kenya, surtout joué dans la région de Siaya, au sud de Kisumu. Il compte généralement huit cordes accordées sur cinq notes et soutient un chant, avec un rôle très rythmique. Le musicien Ayub Ogada raconte que les Luo, pêcheurs, ont remplacé les cordes par du fil de pêche. Les sources hésitent entre « lyre » et « luth » pour le classer.",
+      "sources": [
+        "S36",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source de presse spécialisée ; à confirmer par une source ethnomusicologique."
+      },
+      "communautes": [
+        "Luo"
+      ],
+      "regions": [
+        "Siaya",
+        "Kisumu"
+      ],
+      "langues": [
+        "dholuo"
+      ],
+      "transmission": "vivante",
+      "unesco": null
+    },
+    {
+      "id": "KE-tradition-taarab",
+      "nom": "Taarab de la côte swahilie",
+      "categorie": "musique",
+      "description": "Le taarab est un genre de musique swahilie où des poèmes (mashairi) sont chantés avec accompagnement instrumental. Il se joue souvent aux mariages, mais les chansons y abordent surtout les valeurs et les préoccupations de la communauté. C'est le seul genre swahili où hommes et femmes se produisent désormais ensemble en public ; le chercheur Mwenda Ntarangwi étudie les musiciens de Mombasa, dont Zuhura Swaleh.",
+      "sources": [
+        "S66"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communautes": [
+        "Swahili"
+      ],
+      "regions": [
+        "Mombasa",
+        "côte"
+      ],
+      "langues": [
+        "swahili"
+      ],
+      "transmission": "vivante",
+      "unesco": null
+    },
+    {
+      "id": "KE-tradition-combats-taureaux-luhya",
+      "nom": "Combats de taureaux de Kakamega",
+      "categorie": "jeu_sport",
+      "description": "Dans le comté de Kakamega, des taureaux s'affrontent dans une arène devant des milliers de spectateurs. Africanews décrit cette pratique comme une tradition ancrée chez les Luhya, aux retombées économiques et sociales. Les propriétaires préparent leur animal avec des herbes traditionnelles et lui parlent avant le combat. Les matchs durent souvent moins de cinq minutes.",
+      "sources": [
+        "S37"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source journalistique unique ; histoire et dimension rituelle à documenter."
+      },
+      "communautes": [
+        "Luhya"
+      ],
+      "regions": [
+        "Kakamega"
+      ],
+      "transmission": "vivante",
+      "unesco": null
+    },
+    {
+      "id": "KE-tradition-perlage-maasai",
+      "nom": "Perlage maasaï",
+      "categorie": "artisanat",
+      "description": "Chez les Maasaï, seules les femmes font de la perle, et elles travaillent souvent en binômes pour décider des motifs. Les couleurs portent un sens : le blanc évoque le lait, le rouge le sang, le noir la peau et l'orange la générosité, selon une artisane de Kajiado citée par le Smithsonian. Le Metropolitan Museum conserve notamment une jupe de femme mariée en cuir et perles de verre.",
+      "sources": [
+        "S42",
+        "S44",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le sens des couleurs varie selon les villages et les sources ; on ne cite ici que la source consultée."
+      },
+      "communautes": [
+        "Maasaï"
+      ],
+      "regions": [
+        "Kajiado"
+      ],
+      "langues": [
+        "maa"
+      ],
+      "transmission": "vivante",
+      "unesco": null
+    },
+    {
+      "id": "KE-tradition-fetes-lamu",
+      "nom": "Grandes fêtes religieuses musulmanes de Lamu",
+      "categorie": "fete",
+      "description": "Depuis le XIXe siècle, la vieille ville de Lamu accueille de grandes célébrations religieuses musulmanes. Cette tradition a contribué à faire de Lamu un centre d'étude des cultures islamique et swahilie. La ville ancienne, construite en corail et en bois de palétuvier, en reste le cadre.",
+      "sources": [
+        "S51",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les fêtes précises (par exemple le Maulidi) ne sont pas nommées dans les sources consultées ; à compléter."
+      },
+      "communautes": [
+        "Swahili"
+      ],
+      "regions": [
+        "Lamu"
+      ],
+      "langues": [
+        "swahili"
+      ],
+      "transmission": "vivante",
+      "unesco": null
+    },
+    {
+      "id": "KE-tradition-classes-age",
+      "nom": "Classes d'âge et de génération des hautes terres",
+      "categorie": "savoir",
+      "description": "Dans les hautes terres du Kenya, de nombreuses sociétés se sont organisées en classes d'âge et de génération. Les hommes y passaient d'une classe à l'autre ; la classe des pères gouvernait en assemblée, et l'initiation faisait entrer les jeunes dans la classe des guerriers. Le pouvoir passait ensuite aux fils, sans chefferie héréditaire. Les morans maasaï, guerriers initiés, en sont l'exemple le plus connu.",
+      "sources": [
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source générale sur les hautes terres ; les peuples concernés au Kenya actuel sont à préciser."
+      },
+      "communautes": [
+        "peuples des hautes terres"
+      ],
+      "regions": [
+        "hautes terres du Kenya"
+      ],
+      "unesco": null
+    },
+    {
+      "id": "KE-tradition-jours-nationaux",
+      "nom": "Jamhuri Day et Mashujaa Day",
+      "categorie": "fete",
+      "description": "Le Jamhuri Day, le 12 décembre, marque l'indépendance de 1963 et la proclamation de la république en 1964. Le Mashujaa Day, le 20 octobre, honore les héros de l'indépendance et rappelle l'arrestation, en 1952, des six de Kapenguria. Ces deux jours fériés lient la mémoire nationale aux lieux comme le musée de Kapenguria.",
+      "sources": [
+        "S6",
+        "S63"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communautes": [
+        "Kenya"
+      ],
+      "regions": [
+        "tout le Kenya"
+      ],
+      "langues": [
+        "swahili",
+        "anglais"
+      ],
+      "transmission": "vivante",
+      "unesco": null
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "KE-personnalite-kenyatta",
+      "nom": "Jomo Kenyatta",
+      "wikidata": "Q173563",
+      "description": "Né Kamau, il adopte le nom de Jomo Kenyatta en 1922. Il dirige à partir de 1928 un mensuel en langue kikuyu, Mwigwithania, étudie l'anthropologie à Londres dans les années 1930 et publie Facing Mount Kenya en 1938. Premier ministre à l'indépendance en 1963, il devient le premier président de la République en 1964 et le reste jusqu'à sa mort en 1978.",
+      "naissance": {
+        "date": "vers 1897",
+        "lieu": "Ng'enda (district de Kiambu)"
+      },
+      "roles": [
+        "Premier ministre",
+        "président",
+        "écrivain"
+      ],
+      "domaines": [
+        "politique",
+        "anthropologie"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S13",
+        "S5",
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né vers 1897 à Ng'enda, mort le 22 août 1978 à Mombasa ; SAHO : né Kamau, nom Jomo Kenyatta en 1922, Mwigwithania en mai 1928 ; Q173563 = Jomo Kenyatta."
+      },
+      "deces": {
+        "date": "1978-08-22",
+        "lieu": "Mombasa"
+      }
+    },
+    {
+      "id": "KE-personnalite-maathai",
+      "nom": "Wangari Maathai",
+      "wikidata": "Q46795",
+      "description": "Biologiste, elle est la première femme d'Afrique de l'Est et centrale à obtenir un doctorat et la première professeure de son pays. À partir de 1976-1977, elle lance avec des groupes de femmes une action de plantation d'arbres qui devient le Green Belt Movement, à l'origine de plus de trente millions d'arbres plantés. Opposante au régime de Daniel arap Moi, elle reçoit le prix Nobel de la paix en 2004 pour sa contribution au développement durable, à la démocratie et à la paix.",
+      "naissance": {
+        "date": "1940-04-01",
+        "lieu": "Nyeri"
+      },
+      "roles": [
+        "biologiste",
+        "militante écologiste",
+        "professeure"
+      ],
+      "domaines": [
+        "sciences",
+        "environnement",
+        "politique"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S67",
+        "S68",
+        "S5",
+        "S69"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Nobel : idée de plantation en 1976, mouvement lancé en 1977 (« milieu des années 1970 » corrigé) ; né le 1er avril 1940 à Nyeri (Ihithe, Tetu selon Wikipédia), morte le 25 septembre 2011 ; plus de trente millions d'arbres ; Q46795 correct."
+      },
+      "deces": {
+        "date": "2011-09-25",
+        "lieu": "Nairobi"
+      }
+    },
+    {
+      "id": "KE-personnalite-mekatilili",
+      "nom": "Mekatilili wa Menza",
+      "wikidata": "Q6810551",
+      "description": "Cheffe de file des Giriama, elle s'oppose en 1912-1915 à l'administration britannique, qui imposait la taxe de case et cherchait à recruter des jeunes comme main-d'œuvre. Elle parcourt les villages, prononce des discours, fait prêter des serments et utilise la danse funéraire kifudu pour appeler à la résistance. Arrêtée en octobre 1913 avec Wanje wa Mwadorikola, elle est condamnée à cinq ans de prison ; la tradition orale raconte qu'ils auraient regagné Kilifi à pied.",
+      "naissance": {
+        "date": "années 1840 (incertain)",
+        "lieu": "Kilifi (comté)"
+      },
+      "roles": [
+        "cheffe de la résistance giriama"
+      ],
+      "domaines": [
+        "résistance",
+        "politique"
+      ],
+      "epoque": "XIXe-XXe siècles",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les sources divergent sur ses dates de naissance et de mort ; aucune date de décès n'est retenue ici. Article universitaire unique ; autre source non Wikipédia à ajouter."
+      }
+    },
+    {
+      "id": "KE-personnalite-kimathi",
+      "nom": "Dedan Kimathi",
+      "wikidata": "Q610057",
+      "description": "Instituteur devenu chef de la guérilla Mau Mau dans les forêts du centre du pays, il est l'une des figures majeures de la résistance armée des années 1950. Capturé en 1956, il est condamné à mort et pendu en 1957. Sa sépulture n'est pas établie de façon certaine, et sa mémoire reste vive : des rues, des bâtiments et une statue à Nairobi portent son nom.",
+      "naissance": {
+        "date": "1920-10-31",
+        "lieu": "Thenge, Tetu (district de Nyeri)"
+      },
+      "roles": [
+        "chef de la guérilla",
+        "résistant"
+      ],
+      "domaines": [
+        "résistance",
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S70",
+        "S71",
+        "S5",
+        "S72"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Lieu d'exécution : Kamiti (The Standard) ou prison de Nairobi (Encyclopedia.com).  « Forêts du centre du pays » : formulation générale, à préciser."
+      },
+      "deces": {
+        "date": "1957-02-18",
+        "lieu": "Nairobi (prison de Kamiti selon The Standard)"
+      },
+      "sensible": true,
+      "note_sensibilite": "Mémoire de la guerre des Mau Mau et sépulture disputée ; formulations à valider avec des historiens kényans."
+    },
+    {
+      "id": "KE-personnalite-koitalel",
+      "nom": "Koitalel Arap Samoei",
+      "wikidata": "Q6426365",
+      "description": "Orkoiyot, chef spirituel et militaire des Nandi, il dirige pendant plus de dix ans la résistance à la construction du chemin de fer ougandais à travers le pays nandi. Il est tué en octobre 1905 par l'officier britannique Richard Meinertzhagen lors d'une rencontre censée sceller une trêve. Selon la tradition orale nandi, sa tête aurait été emportée au Royaume-Uni, et les Nandi la recherchent encore.",
+      "naissance": {
+        "date": "vers 1860",
+        "lieu": "Samitui, Aldai (Nandi)"
+      },
+      "roles": [
+        "orkoiyot (chef nandi)"
+      ],
+      "domaines": [
+        "résistance",
+        "politique"
+      ],
+      "epoque": "XIXe-XXe siècles",
+      "sources": [
+        "S20",
+        "S73"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "L'emport de la tête au Royaume-Uni relève de la tradition orale rapportée par Al Jazeera ; non établi par une source écrite consultée."
+      },
+      "deces": {
+        "date": "1905-10-19",
+        "lieu": "Nandi Hills"
+      },
+      "sensible": true,
+      "note_sensibilite": "Restes humains et mémoire d'un assassinat colonial : présenter la tradition orale comme telle et suivre la position des descendants nandi."
+    },
+    {
+      "id": "KE-personnalite-ngugi",
+      "nom": "Ngũgĩ wa Thiong'o",
+      "wikidata": "Q302910",
+      "description": "Romancier, dramaturge et universitaire, il a traité l'histoire du Kenya de l'impérialisme britannique aux pouvoirs postcoloniaux, avec des romans comme Weep Not, Child (1964), A Grain of Wheat (1967), Petals of Blood et Wizard of the Crow. Son essai Decolonising the Mind plaide pour écrire en langues africaines, et il a lui-même écrit en gikuyu. Emprisonné puis longtemps exilé, il est mort en mai 2025.",
+      "naissance": {
+        "date": "1938-01-05",
+        "lieu": "Kamiriithu (Limuru)"
+      },
+      "roles": [
+        "romancier",
+        "dramaturge",
+        "essayiste",
+        "universitaire"
+      ],
+      "domaines": [
+        "littérature",
+        "enseignement"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S74",
+        "S75",
+        "S76"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Lieu de décès non retenu (non indiqué par la source AP/PBS consultée)."
+      },
+      "deces": {
+        "date": "2025-05-28"
+      }
+    },
+    {
+      "id": "KE-personnalite-ogot",
+      "nom": "Grace Ogot",
+      "wikidata": "Q469641",
+      "description": "Écrivaine luo, infirmière, journaliste, élue et diplomate, elle fait partie de la première génération d'auteurs d'Afrique de l'Est. Son roman The Promised Land (1966), publié à Nairobi par l'East African Publishing House, est souvent présenté comme le premier roman d'une Kényane. Sa grand-mère conteuse l'a nourrie de récits luo avant qu'elle n'écrive, après son mariage avec l'historien Bethwell Allan Ogot en 1959.",
+      "naissance": {
+        "date": "1930-05-15",
+        "lieu": "Nyanza (Asembo selon Wikipédia, Butere selon Encyclopedia.com)"
+      },
+      "roles": [
+        "écrivaine",
+        "infirmière",
+        "journaliste",
+        "diplomate",
+        "élue"
+      ],
+      "domaines": [
+        "littérature",
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S77",
+        "S78"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Lieu de naissance : sources discordantes (Asembo ou Butere) ; l'affirmation « premier roman d'une Kényane » dépend des critères retenus (Wikipédia est plus nuancé)."
+      },
+      "deces": {
+        "date": "2015-03-18",
+        "lieu": "Nairobi"
+      }
+    },
+    {
+      "id": "KE-personnalite-r-leakey",
+      "nom": "Richard Leakey",
+      "wikidata": "Q318960",
+      "description": "Paléoanthropologue et défenseur de la faune, il fait de ses fouilles de Koobi Fora, sur les rives du lac Turkana, une référence pour la diversité des ancêtres de l'humanité. Directeur des Musées nationaux du Kenya à partir de 1968, il réorganise ensuite les services de protection de la faune et dirige la fonction publique. Son équipe, dirigée sur le terrain par Kamoya Kimeu, a trouvé en 1984 le squelette du « Garçon du Turkana ».",
+      "naissance": {
+        "date": "1944-12-19",
+        "lieu": "Nairobi"
+      },
+      "roles": [
+        "directeur de musée",
+        "paléoanthropologue",
+        "conservateur"
+      ],
+      "domaines": [
+        "sciences",
+        "environnement"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S79",
+        "S80",
+        "S81"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "deces": {
+        "date": "2022-01-02",
+        "lieu": "Ngong Hills"
+      }
+    },
+    {
+      "id": "KE-personnalite-m-leakey",
+      "nom": "Meave Leakey",
+      "wikidata": "Q454139",
+      "description": "Paléoanthropologue née à Londres, elle travaille au Kenya et coordonne les recherches sur le Plio-Pléistocène à l'Institut du bassin du Turkana. Ses équipes de terrain, associées à celles de Richard Leakey et à la « Hominid Gang » de Kamoya Kimeu, ont mis au jour des dizaines de fossiles d'hominines. Elle a aussi enseigné à l'université Stony Brook.",
+      "naissance": {
+        "date": "1942-07-28",
+        "lieu": "Londres"
+      },
+      "roles": [
+        "paléoanthropologue"
+      ],
+      "domaines": [
+        "sciences"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S79",
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Née au Royaume-Uni et active au Kenya : à valider comme personnalité « kényane »."
+      }
+    },
+    {
+      "id": "KE-personnalite-kipchoge",
+      "nom": "Eliud Kipchoge",
+      "wikidata": "Q9124",
+      "description": "Coureur de fond né dans le comté de Nandi, il remporte le marathon olympique à Rio en 2016 puis à Tokyo, et il a été porte-drapeau du Kenya à la cérémonie de clôture.",
+      "naissance": {
+        "date": "1984-11-05",
+        "lieu": "Kapsisiywa (Nandi)"
+      },
+      "roles": [
+        "marathonien"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S39",
+        "S83"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Olympedia : né le 5 novembre 1984 à Kapsisiywa (Nandi), porte-drapeau à la clôture ; Wikipédia : champion olympique du marathon 2016 et 2020 ; Q9124 = Eliud Kipchoge."
+      }
+    },
+    {
+      "id": "KE-personnalite-keino",
+      "nom": "Kipchoge Keino",
+      "wikidata": "Q28947",
+      "description": "Né dans le pays nandi, Kip Keino remporte le 1 500 m aux Jeux de Mexico en 1968 et le 3 000 m steeple à Munich en 1972, avec deux médailles d'argent. Il a été porte-drapeau du Kenya et a exercé des fonctions de dirigeant sportif.",
+      "naissance": {
+        "date": "1940-01-17",
+        "lieu": "Kipsamo (Nandi)"
+      },
+      "roles": [
+        "athlète",
+        "dirigeant sportif"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S40",
+        "S84"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "KE-personnalite-kipyegon",
+      "nom": "Faith Kipyegon",
+      "wikidata": "Q3064656",
+      "description": "Spécialiste du 1 500 m, elle a décroché l'or olympique en 2016, 2020 et 2024, ainsi que l'argent sur 5 000 m à Paris. Championne du monde en 2017 et 2022, elle a été porte-drapeau du Kenya lors d'une cérémonie de clôture olympique.",
+      "naissance": {
+        "date": "1994-01-10",
+        "lieu": "Bomet"
+      },
+      "roles": [
+        "athlète"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S85",
+        "S86"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Olympedia donne Bomet ; Wikipédia donne Nakuru."
+      }
+    },
+    {
+      "id": "KE-personnalite-mboya",
+      "nom": "Tom Mboya",
+      "wikidata": "Q733180",
+      "description": "Syndicaliste et homme politique, il cofonde en 1960 l'Union nationale africaine du Kenya (KANU) avec Oginga Odinga. Ministre du Travail, de la Justice puis de la Planification économique après l'indépendance, il est assassiné à Nairobi en juillet 1969, ce qui provoque des troubles entre communautés.",
+      "naissance": {
+        "date": "1930-08-15",
+        "lieu": "Kilima Mbogo"
+      },
+      "roles": [
+        "syndicaliste",
+        "ministre"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S5",
+        "S87"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Seule source non Wikipédia : la chronologie BBC (formation de la KANU, assassinat) ; les dates de naissance et de mort viennent de Wikipédia."
+      },
+      "deces": {
+        "date": "1969-07-05",
+        "lieu": "Nairobi"
+      },
+      "sensible": true,
+      "note_sensibilite": "Assassinat politique et tensions entre communautés : formulation neutre, sans attribution de responsabilité."
+    },
+    {
+      "id": "KE-personnalite-wainaina",
+      "nom": "Binyavanga Wainaina",
+      "wikidata": "Q864094",
+      "description": "Écrivain et journaliste, il remporte en 2002 le Caine Prize pour sa nouvelle Discovering Home, puis crée en 2003 la revue littéraire Kwani? à Nairobi. Son essai satirique « How to Write About Africa » (2005) est resté célèbre. Il est mort à Nairobi en 2019, après un accident vasculaire cérébral en 2015.",
+      "naissance": {
+        "date": "1971-01-18",
+        "lieu": "Nakuru"
+      },
+      "roles": [
+        "écrivain",
+        "journaliste",
+        "éditeur"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S88",
+        "S89"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Nakuru, lieu de naissance, vient de Wikipédia seulement."
+      },
+      "deces": {
+        "date": "2019-05-21",
+        "lieu": "Nairobi"
+      }
+    },
+    {
+      "id": "KE-personnalite-nyanjiru",
+      "nom": "Muthoni Nyanjiru",
+      "wikidata": "Q40829312",
+      "description": "Activiste kikuyu, elle est morte à Nairobi le 16 mars 1922, lors de la manifestation devant le poste de police où se trouvait Harry Thuku. La mémoire populaire retient son rôle de meneuse, même si les récits varient sur les détails et sur le nombre de victimes de la journée.",
+      "naissance": {
+        "date": "date inconnue",
+        "lieu": "Weithaga (Murang'a)"
+      },
+      "roles": [
+        "activiste"
+      ],
+      "domaines": [
+        "résistance",
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S90",
+        "S91"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Lieu de naissance (Weithaga) selon Wikipédia."
+      },
+      "deces": {
+        "date": "1922-03-16",
+        "lieu": "Nairobi"
+      },
+      "sensible": true,
+      "note_sensibilite": "Répression meurtrière en contexte colonial : nombre de victimes discuté, à formuler avec prudence."
+    },
+    {
+      "id": "KE-personnalite-thuku",
+      "nom": "Harry Thuku",
+      "wikidata": "Q202077",
+      "description": "Nationaliste kikuyu, il fonde en 1921 l'East African Association, autour de laquelle se mobilisent des travailleurs africains de Nairobi. Son arrestation en mars 1922 provoque la manifestation devant le poste de police, au cours de laquelle plusieurs personnes sont tuées.",
+      "naissance": {
+        "date": "1895",
+        "lieu": "Kiambu"
+      },
+      "roles": [
+        "fondateur de mouvement politique"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S13",
+        "S90",
+        "S92"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La date de fondation (1921) vient de SAHO."
+      },
+      "deces": {
+        "date": "1970-06-14"
+      }
+    },
+    {
+      "id": "KE-personnalite-odinga",
+      "nom": "Jaramogi Oginga Odinga",
+      "wikidata": "Q645228",
+      "description": "Premier vice-président du Kenya (1964-1966), il quitte la KANU en 1966 et fonde le Kenya People's Union, parti d'opposition. Arrêté en 1969, il figure en 1991 parmi les fondateurs du Forum pour la restauration de la démocratie, avant sa mort en 1994.",
+      "naissance": {
+        "date": "1911-10",
+        "lieu": "Bondo"
+      },
+      "roles": [
+        "vice-président",
+        "opposant"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S5",
+        "S93",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de naissance : octobre 1911 selon Wikipédia ; Wikidata indique 1911."
+      },
+      "deces": {
+        "date": "1994-01-20",
+        "lieu": "Kisumu"
+      }
+    },
+    {
+      "id": "KE-personnalite-ogada",
+      "nom": "Ayub Ogada",
+      "wikidata": "Q2875035",
+      "description": "Chanteur et joueur de nyatiti, il a fait connaître cet instrument luo au-delà du Kenya, notamment avec la chanson Koth Biro, bande originale du film The Constant Gardener. Il explique que les Luo, pêcheurs, ont adopté le fil de pêche pour les cordes de l'instrument.",
+      "naissance": {
+        "date": "1956",
+        "lieu": "Mombasa"
+      },
+      "roles": [
+        "chanteur",
+        "musicien"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S36",
+        "S94"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Nom de naissance : Job Seda (Wikipédia)."
+      },
+      "deces": {
+        "date": "2019-02-01"
+      }
+    }
+  ],
+  "evenements": [
+    {
+      "id": "KE-evenement-turkana-boy",
+      "titre": "Découverte du « Garçon du Turkana »",
+      "description": "Le squelette d'un jeune Homo erectus, catalogué KNM-WT 15000, est trouvé à Nariokotome, à l'ouest du lac Turkana, par Kamoya Kimeu. Il a environ 1,6 million d'années et correspond à un garçon de huit ou neuf ans. Le squelette est reconstitué à environ 40 %, ce qui a permis d'étudier la taille, la forme du corps et la croissance d'Homo erectus.",
+      "date": "1984-01-01",
+      "date_affichee": "1984",
+      "precision": "annee",
+      "sources": [
+        "S80",
+        "S79"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Smithsonian : Nariokotome, 1984, Kamoya Kimeu, environ 1,6 million d'années, 40 % complet, 8-9 ans ; Nature : l'équipe de Leakey dirigée par Kimeu."
+      },
+      "acteurs": [
+        "Kamoya Kimeu",
+        "équipe de Richard Leakey"
+      ],
+      "regions": [
+        "lac Turkana"
+      ]
+    },
+    {
+      "id": "KE-evenement-gedi-swahili",
+      "titre": "Apogée de la ville swahilie de Gedi",
+      "description": "Entre le Xe et le XVIIe siècle, Gedi compte parmi les villes les plus importantes de la côte est-africaine. Elle participe à des échanges commerciaux et culturels qui traversent l'océan Indien jusqu'à la Perse, puis elle est abandonnée.",
+      "date": "0901-01-01",
+      "date_affichee": "Xe-XVIIe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1700-12-31",
+      "regions": [
+        "côte"
+      ]
+    },
+    {
+      "id": "KE-evenement-jumba-mtwana",
+      "titre": "Occupation de Jumba la Mtwana",
+      "description": "La céramique trouvée sur le site indique que cette ville swahilie a été construite au XIVe siècle et abandonnée tôt au XVe. Aucun texte ne la mentionne, et les causes de son abandon restent à l'état d'hypothèses.",
+      "date": "1301-01-01",
+      "date_affichee": "XIVe-début du XVe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Kilifi"
+      ]
+    },
+    {
+      "id": "KE-evenement-kayas",
+      "titre": "Création des kayas mijikenda",
+      "description": "À partir du XVIe siècle, les Mijikenda bâtissent sur la côte des villages fortifiés, les kayas. Abandonnés dans les années 1940, ils sont devenus des forêts sacrées entretenues par des conseils d'anciens.",
+      "date": "1501-01-01",
+      "date_affichee": "à partir du XVIe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S46",
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "côte"
+      ]
+    },
+    {
+      "id": "KE-evenement-thimlich",
+      "titre": "Bâtisseurs des enceintes de pierre sèche de Thimlich Ohinga",
+      "description": "Probablement à partir du XVIe siècle, des communautés pastorales du bassin du lac Victoria construisent de grandes enceintes en pierre sèche, dont Thimlich Ohinga est la plus vaste et la mieux conservée. Cette tradition se poursuit jusqu'au milieu du XXe siècle.",
+      "date": "1501-01-01",
+      "date_affichee": "XVIe-milieu du XXe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1950-12-31",
+      "regions": [
+        "Migori",
+        "lac Victoria"
+      ]
+    },
+    {
+      "id": "KE-evenement-fort-jesus",
+      "titre": "Construction de Fort Jésus à Mombasa",
+      "description": "Les Portugais élèvent entre 1593 et 1596 un fort défensif sur les plans de Giovanni Battista Cairati, pour protéger le port de Mombasa.",
+      "date": "1593-01-01",
+      "date_affichee": "1593-1596",
+      "precision": "annee",
+      "sources": [
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1596-12-31",
+      "acteurs": [
+        "Portugais",
+        "Giovanni Battista Cairati"
+      ],
+      "regions": [
+        "Mombasa"
+      ]
+    },
+    {
+      "id": "KE-evenement-cites-lamu",
+      "titre": "Cités-États swahilies de l'archipel de Lamu",
+      "description": "Aux XVIIe et XVIIIe siècles, Pate, Siyu, Faza, Manda et Lamu forment les principales cités-États de l'archipel, chacune avec une ville de pierre, des plantations et des terres sur le continent.",
+      "date": "1601-01-01",
+      "date_affichee": "XVIIe-XVIIIe siècles",
+      "precision": "siecle",
+      "sources": [
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1800-12-31",
+      "regions": [
+        "Lamu"
+      ]
+    },
+    {
+      "id": "KE-evenement-rabai-1846",
+      "titre": "Première église à Rabai",
+      "description": "Ludwig Krapf, de la Church Missionary Society, fonde la station de Rabai, où est élevée en 1846 la première église du Kenya, Saint-Paul.",
+      "date": "1846-01-01",
+      "date_affichee": "1846",
+      "precision": "annee",
+      "sources": [
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Musées nationaux du Kenya : station fondée par Ludwig Krapf (CMS), première église Saint-Paul en 1846 : confirmé."
+      },
+      "acteurs": [
+        "Ludwig Krapf"
+      ],
+      "regions": [
+        "Rabai"
+      ]
+    },
+    {
+      "id": "KE-evenement-protectorat-1895",
+      "titre": "Protectorat de l'Afrique orientale britannique",
+      "description": "Le territoire devient en 1895 le protectorat britannique d'Afrique orientale. Il est érigé en colonie de la Couronne du Kenya en 1920.",
+      "date": "1895-01-01",
+      "date_affichee": "1895",
+      "precision": "annee",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Colonie de la Couronne en 1920 mentionnée dans la description."
+      },
+      "sensible": true,
+      "note_sensibilite": "Contexte colonial : sources européennes, à croiser avec des sources kényanes."
+    },
+    {
+      "id": "KE-evenement-koitalel-1905",
+      "titre": "Mort de Koitalel Arap Samoei",
+      "description": "L'orkoiyot nandi Koitalel Arap Samoei est tué le 19 octobre 1905 par Richard Meinertzhagen, lors d'une rencontre de trêve. Cette mort met fin à une résistance de plus de dix ans contre la construction du chemin de fer.",
+      "date": "1905-10-19",
+      "date_affichee": "19 octobre 1905",
+      "precision": "jour",
+      "sources": [
+        "S20",
+        "S73"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : mort le 19 octobre 1905, truce meeting avec Meinertzhagen ; Al Jazeera : octobre 1905, résistance de plus de dix ans liée au chemin de fer : confirmé."
+      },
+      "acteurs": [
+        "Koitalel Arap Samoei",
+        "Richard Meinertzhagen"
+      ],
+      "regions": [
+        "pays nandi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Assassinat colonial et restes humains en discussion : suivre la mémoire nandi."
+    },
+    {
+      "id": "KE-evenement-coryndon-1930",
+      "titre": "Ouverture du musée Coryndon",
+      "description": "Le musée de Nairobi, fondé en 1910 par des naturalistes, est inauguré sur Museum Hill le 22 septembre 1930 sous le nom de musée Coryndon. Il devient musée national du Kenya après l'indépendance.",
+      "date": "1930-09-22",
+      "date_affichee": "22 septembre 1930",
+      "precision": "jour",
+      "sources": [
+        "S59"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Nairobi"
+      ]
+    },
+    {
+      "id": "KE-evenement-guerre-giriama",
+      "titre": "Guerre des Giriama et résistance de Mekatilili",
+      "description": "En 1913, les Giriama de la côte résistent à la taxe de case et au recrutement imposés par l'administration britannique. Mekatilili wa Menza et Wanje wa Mwadorikola sont arrêtés le 17 octobre 1913, et les hostilités ouvertes débutent le 16 août dans le nord du pays giriama. La paix est conclue en octobre, mais les combats reprennent en partie jusqu'en 1914.",
+      "date": "1913-08-16",
+      "date_affichee": "août-octobre 1913",
+      "precision": "jour",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de début retenue : 16 août 1913 (premiers affrontements). Les sources divergent sur la chronologie exacte."
+      },
+      "fin": "1914-12-31",
+      "acteurs": [
+        "Mekatilili wa Menza",
+        "Wanje wa Mwadorikola",
+        "Arthur Champion"
+      ],
+      "regions": [
+        "Kilifi",
+        "côte"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit colonial : sources surtout britanniques et universitaires ; à confronter à la mémoire giriama."
+    },
+    {
+      "id": "KE-evenement-colonie-1920",
+      "titre": "Le Kenya devient colonie de la Couronne",
+      "description": "En 1920, le protectorat devient colonie de la Couronne, administrée par un gouverneur britannique.",
+      "date": "1920-01-01",
+      "date_affichee": "1920",
+      "precision": "annee",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Kenya"
+      ]
+    },
+    {
+      "id": "KE-evenement-nairobi-1922",
+      "titre": "Manifestation de Nairobi après l'arrestation de Harry Thuku",
+      "description": "Le 16 mars 1922, des travailleurs se rassemblent devant le poste de police de Kingsway, à Nairobi, pour réclamer la libération de Harry Thuku, chef de l'East African Association. Le rassemblement se termine par des tirs et la mort de plusieurs manifestants, dont Muthoni Nyanjiru ; les estimations du nombre de victimes diffèrent selon les sources.",
+      "date": "1922-03-16",
+      "date_affichee": "16 mars 1922",
+      "precision": "jour",
+      "sources": [
+        "S90",
+        "S6",
+        "S92"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Nombre de morts : 57 selon Wikipédia (fr), 21 selon le chiffre officiel britannique cité dans la presse, autres estimations ; non retenu ici."
+      },
+      "acteurs": [
+        "Harry Thuku",
+        "Muthoni Nyanjiru"
+      ],
+      "regions": [
+        "Nairobi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Répression meurtrière en contexte colonial : nombre de victimes discuté."
+    },
+    {
+      "id": "KE-evenement-mwigwithania",
+      "titre": "Lancement du journal Mwigwithania",
+      "description": "En mai 1928, Jomo Kenyatta lance le mensuel Mwigwithania, rédigé en kikuyu, pour rassembler les Kikuyu. Le titre signifie « celui qui rassemble ».",
+      "date": "1928-05-01",
+      "date_affichee": "mai 1928",
+      "precision": "mois",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Jomo Kenyatta"
+      ],
+      "regions": [
+        "Nairobi"
+      ]
+    },
+    {
+      "id": "KE-evenement-kau-1944",
+      "titre": "Création de la Kenya African Union",
+      "description": "En 1944, la Kenya African Union est créée pour défendre l'indépendance africaine ; le premier Africain est nommé au Conseil législatif la même année. Jomo Kenyatta en prend la direction en 1947.",
+      "date": "1944-01-01",
+      "date_affichee": "1944",
+      "precision": "annee",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Kenya African Union",
+        "Jomo Kenyatta"
+      ]
+    },
+    {
+      "id": "KE-evenement-urgence-1952",
+      "titre": "État d'urgence et révolte des Mau Mau",
+      "description": "En octobre 1952, l'état d'urgence est proclamé face à la guérilla Mau Mau. Jomo Kenyatta et cinq autres dirigeants, les « Six de Kapenguria », sont arrêtés et détenus ; leur détention est commémorée à Kapenguria. L'insurrection est surtout réprimée en 1956 et l'état d'urgence est levé en 1960.",
+      "date": "1952-10-20",
+      "date_affichee": "20 octobre 1952",
+      "precision": "jour",
+      "sources": [
+        "S5",
+        "S6",
+        "S63"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BBC : état d'urgence 1952-53, Kenyatta emprisonné ; Wikipédia FR : arrestation des Six de Kapenguria le 20 octobre 1952 ; Musées nationaux du Kenya : six dirigeants détenus en 1952 ; 1956 répression, 1960 fin de l'urgence : confirmé."
+      },
+      "fin": "1960-12-31",
+      "acteurs": [
+        "Jomo Kenyatta",
+        "Dedan Kimathi"
+      ],
+      "regions": [
+        "Kenya central",
+        "Kapenguria"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Guerre coloniale et violences : bilan humain débattu ; formulation neutre."
+    },
+    {
+      "id": "KE-evenement-kimathi-1957",
+      "titre": "Exécution de Dedan Kimathi",
+      "description": "Capturé en octobre 1956, Dedan Kimathi est condamné à mort et pendu le 18 février 1957. Sa capture marque la fin de la guerre de forêt, et le lieu exact de sa sépulture reste discuté.",
+      "date": "1957-02-18",
+      "date_affichee": "18 février 1957",
+      "precision": "jour",
+      "sources": [
+        "S70",
+        "S71",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Prison de Kamiti (The Standard) ou de Nairobi (Encyclopedia.com)."
+      },
+      "acteurs": [
+        "Dedan Kimathi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Exécution coloniale et sépulture disputée : formulation prudente."
+    },
+    {
+      "id": "KE-evenement-kanu-1960",
+      "titre": "Fin de l'état d'urgence et naissance de la KANU",
+      "description": "En 1960, l'état d'urgence est levé, la Grande-Bretagne annonce la préparation d'un pouvoir africain majoritaire, et Tom Mboya et Oginga Odinga fondent la Kenya African National Union (KANU).",
+      "date": "1960-01-01",
+      "date_affichee": "1960",
+      "precision": "annee",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Tom Mboya",
+        "Oginga Odinga"
+      ]
+    },
+    {
+      "id": "KE-evenement-independance-1963",
+      "titre": "Indépendance du Kenya",
+      "description": "Le Kenya devient indépendant le 12 décembre 1963, d'abord comme monarchie constitutionnelle du Commonwealth. Jomo Kenyatta, chef de la KANU, forme le premier gouvernement comme Premier ministre.",
+      "date": "1963-12-12",
+      "date_affichee": "12 décembre 1963",
+      "precision": "jour",
+      "sources": [
+        "S6",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Jomo Kenyatta",
+        "KANU"
+      ],
+      "regions": [
+        "Kenya"
+      ]
+    },
+    {
+      "id": "KE-evenement-republique-1964",
+      "titre": "Proclamation de la République",
+      "description": "Un an après l'indépendance, le Kenya devient une république le 12 décembre 1964 ; Jomo Kenyatta en est le premier président et Oginga Odinga le vice-président.",
+      "date": "1964-12-12",
+      "date_affichee": "12 décembre 1964",
+      "precision": "jour",
+      "sources": [
+        "S5",
+        "S34",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour exact tiré de Wikipédia (mandat de Kenyatta à partir du 12 décembre 1964)."
+      },
+      "acteurs": [
+        "Jomo Kenyatta",
+        "Oginga Odinga"
+      ]
+    },
+    {
+      "id": "KE-evenement-mboya-1969",
+      "titre": "Assassinat de Tom Mboya",
+      "description": "L'assassinat du ministre Tom Mboya le 5 juillet 1969 déclenche des troubles entre communautés. Le parti de Oginga Odinga est interdit et lui-même arrêté cette année-là.",
+      "date": "1969-07-05",
+      "date_affichee": "5 juillet 1969",
+      "precision": "jour",
+      "sources": [
+        "S5",
+        "S87"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour exact tiré de Wikipédia ; la BBC indique 1969."
+      },
+      "acteurs": [
+        "Tom Mboya",
+        "Oginga Odinga"
+      ],
+      "regions": [
+        "Nairobi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Assassinat politique : ne pas attribuer de responsabilité."
+    },
+    {
+      "id": "KE-evenement-moi-1978",
+      "titre": "Mort de Kenyatta et présidence de Daniel arap Moi",
+      "description": "Jomo Kenyatta meurt le 22 août 1978, en fonctions, et le vice-président Daniel arap Moi lui succède. En 1982, l'Assemblée nationale proclame le Kenya État à parti unique.",
+      "date": "1978-08-22",
+      "date_affichee": "22 août 1978",
+      "precision": "jour",
+      "sources": [
+        "S5",
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Jomo Kenyatta",
+        "Daniel arap Moi"
+      ],
+      "regions": [
+        "Kenya"
+      ]
+    },
+    {
+      "id": "KE-evenement-multipartisme-1991",
+      "titre": "Retour au multipartisme",
+      "description": "En décembre 1991, un congrès de la KANU accepte l'introduction du multipartisme, après des mois de pressions de l'opposition et des bailleurs. Les premières élections pluralistes se tiennent en décembre 1992.",
+      "date": "1991-12-01",
+      "date_affichee": "décembre 1991",
+      "precision": "mois",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Kenya"
+      ]
+    },
+    {
+      "id": "KE-evenement-nobel-2004",
+      "titre": "Prix Nobel de la paix de Wangari Maathai",
+      "description": "Wangari Maathai reçoit en 2004 le prix Nobel de la paix, premier décerné à une Africaine, pour son action en faveur du développement durable, de la démocratie et de la paix.",
+      "date": "2004-10-01",
+      "date_affichee": "octobre 2004",
+      "precision": "mois",
+      "sources": [
+        "S67",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Wangari Maathai",
+        "Green Belt Movement"
+      ]
+    },
+    {
+      "id": "KE-evenement-violences-2007",
+      "titre": "Élection contestée et violences de 2007-2008",
+      "description": "Après l'élection présidentielle de décembre 2007, contestée, des violences font plus de 1 500 morts selon la BBC. Un accord de partage du pouvoir intervient en février 2008.",
+      "date": "2007-12-01",
+      "date_affichee": "décembre 2007",
+      "precision": "mois",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Bilan humain : « plus de 1 500 morts » selon la BBC ; d'autres chiffres circulent."
+      },
+      "fin": "2008-04-30",
+      "regions": [
+        "Kenya"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Violences politiques récentes : présentation neutre, positions des parties à documenter."
+    },
+    {
+      "id": "KE-evenement-constitution-2010",
+      "titre": "Nouvelle Constitution",
+      "description": "Le 4 août 2010, un référendum approuve une nouvelle Constitution qui limite les pouvoirs du président et décentralise le pouvoir ; elle est promulguée le 27 août. Elle fait notamment du swahili la langue nationale.",
+      "date": "2010-08-04",
+      "date_affichee": "4 août 2010",
+      "precision": "jour",
+      "sources": [
+        "S5",
+        "S6",
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Kenya"
+      ]
+    },
+    {
+      "id": "KE-evenement-mau-mau-2013",
+      "titre": "Regrets du Royaume-Uni sur la répression des Mau Mau",
+      "description": "En juin 2013, le gouvernement britannique dit regretter sincèrement la torture de milliers de Kényans lors de la répression de l'insurrection Mau Mau et promet une indemnisation de vingt millions de livres.",
+      "date": "2013-06-01",
+      "date_affichee": "juin 2013",
+      "precision": "mois",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Kenya"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Mémoire de la violence coloniale : formulation neutre, d'après la BBC."
+    },
+    {
+      "id": "KE-evenement-sgr-2017",
+      "titre": "Ouverture de la ligne ferroviaire Mombasa-Nairobi",
+      "description": "En mai 2017, une nouvelle ligne de chemin de fer relie Mombasa à Nairobi, le plus grand projet d'infrastructure depuis l'indépendance selon la BBC.",
+      "date": "2017-05-01",
+      "date_affichee": "mai 2017",
+      "precision": "mois",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "regions": [
+        "Mombasa",
+        "Nairobi"
+      ]
+    },
+    {
+      "id": "KE-evenement-gedi-2024",
+      "titre": "Gedi inscrite au patrimoine mondial",
+      "description": "En 2024, la ville historique et site archéologique de Gedi rejoint les biens kényans inscrits par l'UNESCO, après Lamu (2001), les kayas (2008), Fort Jésus (2011) et Thimlich Ohinga (2018).",
+      "date": "2024-01-01",
+      "date_affichee": "2024",
+      "precision": "annee",
+      "sources": [
+        "S7",
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste du Kenya (S7) : Lamu 2001, kayas 2008, Fort Jésus 2011, Thimlich Ohinga 2018, Gedi 2024 : confirmé."
+      },
+      "regions": [
+        "côte"
+      ]
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "KE-oeuvre-turkana-boy",
+      "titre": "Squelette « Garçon du Turkana » (KNM-WT 15000)",
+      "type": "fossile",
+      "description": "Squelette d'un jeune Homo erectus d'environ huit ou neuf ans, découvert en 1984 à Nariokotome, à l'ouest du lac Turkana, et daté d'environ 1,6 million d'années. Il mesurait environ 1,60 m et pesait 48 kg, et ses vertèbres montrent une affection qui a pu ralentir ses mouvements. Ses jambes longues et ses épaules étroites évoquent des humains adaptés aux climats chauds et secs.",
+      "sources": [
+        "S80",
+        "S79"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Smithsonian : 1,6 m, 48 kg, vertèbres malades avec mouvement ralenti, jambes longues et épaules étroites : confirmé. Lieu de conservation toujours non établi par la source, laissé à confirmer."
+      },
+      "createur": "Homo erectus (découvert par Kamoya Kimeu)",
+      "institution": "Spécimen portant le préfixe « KNM » (Kenya National Museum) ; lieu de conservation à confirmer",
+      "numero_inventaire": "KNM-WT 15000",
+      "url_notice": "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-wt-15000",
+      "droits": "Notice du Smithsonian Human Origins Program ; droits du spécimen à confirmer",
+      "periode": "environ 1,6 million d'années",
+      "regions": [
+        "lac Turkana"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Restes humains fossiles : consulter le musée national et la communauté scientifique avant toute représentation."
+    },
+    {
+      "id": "KE-oeuvre-kitiku-mijikenda",
+      "titre": "Kitiku (gilet cérémoniel) mijikenda",
+      "type": "textile",
+      "description": "Gilet cérémoniel en laine, perles, peaux de singe et cordon, d'environ 1,22 m de long avec les poils. Le Metropolitan Museum l'attribue aux Mijikenda et le date des XIXe-XXe siècles ; il est entré dans les collections par achat en 1990.",
+      "sources": [
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Kitiku, Mijikenda peoples, 19th-20th century, 1990.127.1, Purchase 1990, 121,9 cm avec les poils : confirmé."
+      },
+      "communaute": "Mijikenda",
+      "materiaux": [
+        "laine",
+        "perles",
+        "peaux de singe",
+        "cordon"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "1990.127.1",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/316363",
+      "droits": "Notice du musée consultée via l'API ; image non libre, non reproduite.",
+      "periode": "XIXe-XXe siècles"
+    },
+    {
+      "id": "KE-oeuvre-kikangu-giriama",
+      "titre": "Kikangu (poteau commémoratif) giriama-mijikenda",
+      "type": "sculpture",
+      "description": "Poteau commémoratif en bois, haut d'environ 1,71 m, attribué aux Giriama-Mijikenda et daté du début ou du milieu du XXe siècle. Il a été donné au Metropolitan Museum en 1993.",
+      "sources": [
+        "S95"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API Met : Kikangu, 1993.522, don 1993, 170,8 cm, early-mid 20th century : confirmé."
+      },
+      "communaute": "Giriama (Mijikenda)",
+      "materiaux": [
+        "bois"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "1993.522",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/316829",
+      "droits": "Notice du musée consultée via l'API ; image non libre, non reproduite.",
+      "periode": "début-milieu du XXe siècle",
+      "sensible": true,
+      "note_sensibilite": "Objet commémoratif lié aux défunts : à valider avec la communauté giriama avant toute présentation."
+    },
+    {
+      "id": "KE-oeuvre-appuie-tete-turkana",
+      "titre": "Appuie-tête turkana ou pokot",
+      "type": "sculpture",
+      "description": "Appuie-tête en bois et lanière de cuir, haut d'environ 32 cm, attribué aux Turkana ou aux Pokot et daté du XIXe à la moitié du XXe siècle. Il fait partie du legs de la collection Bryce Holcombe d'art décoratif africain au Metropolitan Museum.",
+      "sources": [
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communaute": "Turkana ou Pokot",
+      "materiaux": [
+        "bois",
+        "cuir"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "1986.478.11",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/314987",
+      "droits": "Notice du musée consultée via l'API ; image non libre, non reproduite.",
+      "periode": "XIXe-milieu du XXe siècle"
+    },
+    {
+      "id": "KE-oeuvre-bouclier-maasai",
+      "titre": "Bouclier maasaï",
+      "type": "objet",
+      "description": "Bouclier en cuir, bois, pigment et fourrure, long d'environ 84,5 cm, attribué aux Maasaï et daté des XIXe-XXe siècles. La notice du Metropolitan Museum le localise au Kenya ou en Tanzanie.",
+      "sources": [
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communaute": "Maasaï",
+      "materiaux": [
+        "cuir",
+        "bois",
+        "pigment",
+        "fourrure"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "1978.412.644",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/311103",
+      "droits": "Notice du musée consultée via l'API ; image non libre, non reproduite.",
+      "periode": "XIXe-XXe siècles"
+    },
+    {
+      "id": "KE-oeuvre-jupe-maasai",
+      "titre": "Jupe de femme mariée maasaï",
+      "type": "textile",
+      "description": "Jupe en cuir ornée de perles de verre et cordelette, haute d'environ 1,07 m, attribuée aux Maasaï et datée du milieu à la fin du XXe siècle. Don au Metropolitan Museum en 1998, elle illustre le travail des perles pratiqué par les femmes.",
+      "sources": [
+        "S44",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communaute": "Maasaï",
+      "materiaux": [
+        "cuir",
+        "perles de verre",
+        "cordelette"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "1998.364",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/317888",
+      "droits": "Notice du musée consultée via l'API ; image non libre, non reproduite.",
+      "periode": "milieu-fin du XXe siècle"
+    },
+    {
+      "id": "KE-oeuvre-facing-mount-kenya",
+      "titre": "Facing Mount Kenya",
+      "type": "livre",
+      "description": "Étude de la société kikuyu publiée en 1938 par Jomo Kenyatta, alors étudiant en anthropologie à Londres. SAHO la tient pour un ouvrage classique et accessible aux lecteurs occidentaux, tout en soulignant les controverses que suscite son plaidoyer pour des pratiques kikuyu.",
+      "sources": [
+        "S34",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "createur": "Jomo Kenyatta",
+      "url_notice": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+      "droits": "Œuvre protégée ; notice : Wikipédia (CC BY-SA)",
+      "periode": "1938",
+      "regions": [
+        "Kenya central"
+      ],
+      "langues": [
+        "anglais"
+      ]
+    },
+    {
+      "id": "KE-oeuvre-weep-not-child",
+      "titre": "Weep Not, Child (Ne pleure pas, mon enfant)",
+      "type": "livre",
+      "description": "Premier roman de Ngũgĩ wa Thiong'o, publié en 1964 sous le nom de James Ngugi chez Heinemann, premier roman en anglais publié par un auteur d'Afrique de l'Est, selon Wikipédia. La première partie suit l'éducation du jeune Njoroge, dont le frère Kamau devient apprenti charpentier ; la seconde voit monter le mouvement Mau Mau.",
+      "sources": [
+        "S76",
+        "S74"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : roman de 1964 paru sous le nom de James Ngugi, Heinemann, premier roman en anglais d'un auteur d'Afrique de l'Est, deux parties, Kamau apprenti charpentier : confirmé."
+      },
+      "createur": "Ngũgĩ wa Thiong'o",
+      "url_notice": "https://en.wikipedia.org/wiki/Weep_Not,_Child",
+      "droits": "Œuvre protégée ; notice : Wikipédia (CC BY-SA)",
+      "periode": "1964",
+      "langues": [
+        "anglais"
+      ]
+    },
+    {
+      "id": "KE-oeuvre-promised-land",
+      "titre": "The Promised Land",
+      "type": "livre",
+      "description": "Roman de Grace Ogot publié en 1966 à Nairobi par l'East African Publishing House. Souvent présenté comme le premier roman d'une Kényane, il raconte l'histoire d'émigrants luo et les difficultés de la migration.",
+      "sources": [
+        "S77",
+        "S78"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le statut de « premier roman » dépend des critères (voir fiche de Grace Ogot) ; la nouvelle « Discovering Home » est traitée à part. Résumé de l'intrigue tiré d'une recherche en ligne, à confirmer dans l'ouvrage."
+      },
+      "createur": "Grace Ogot",
+      "url_notice": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/ogot-grace-1930",
+      "droits": "Notice Encyclopedia.com (tous droits réservés)",
+      "periode": "1966",
+      "langues": [
+        "anglais"
+      ]
+    },
+    {
+      "id": "KE-oeuvre-discovering-home",
+      "titre": "Discovering Home",
+      "type": "livre",
+      "description": "Nouvelle de Binyavanga Wainaina, lauréate du Caine Prize pour la littérature africaine en 2002. Le prix a servi à lancer la revue Kwani?, fondée à Nairobi en 2003.",
+      "sources": [
+        "S88",
+        "S89"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le financement de Kwani? par le prix est un fait rapporté par la presse, non vérifié ici dans l'article d'Al Jazeera."
+      },
+      "createur": "Binyavanga Wainaina",
+      "url_notice": "https://www.aljazeera.com/news/2019/05/binyavanga-wainaina-kenyan-author-activist-dies-aged-48-190522054236969.html",
+      "droits": "Œuvre : droits de l'auteur ; notice : article d'Al Jazeera",
+      "periode": "2002",
+      "langues": [
+        "anglais"
+      ]
+    },
+    {
+      "id": "KE-oeuvre-luo-proverbs",
+      "titre": "Luo Proverbs and Sayings",
+      "type": "livre",
+      "description": "Recueil de proverbes, dictons et devinettes luo (ngeche), classés par ordre alphabétique avec traduction anglaise et explication. Asenath Bole Odaga y reprend des propos recueillis entre 1976 et 1982 auprès de personnes âgées luo, dont plusieurs aujourd'hui disparues.",
+      "sources": [
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Archive.org : Lake Publishers & Enterprises, Kisumu, 1re éd. 1995, nouvelle éd. 2005 ; entretiens entre 1976 et 1982 : confirmé."
+      },
+      "createur": "Asenath Bole Odaga",
+      "institution": "Numérisation Internet Archive de l'édition de Lake Publishers & Enterprises (Kisumu)",
+      "url_notice": "https://archive.org/details/luo-sayings",
+      "droits": "Droits de l'auteure et de l'éditeur ; numérisation en ligne",
+      "periode": "1995 (nouvelle édition 2005)",
+      "langues": [
+        "dholuo",
+        "anglais"
+      ]
+    },
+    {
+      "id": "KE-oeuvre-kikuyu-proverbs",
+      "titre": "1,000 Kikuyu Proverbs",
+      "type": "livre",
+      "description": "Recueil de proverbes kikuyu avec traduction littérale, explication et équivalent anglais, composé à partir de collectes des Pères de la Consolata et d'envois de professeurs kikuyu. Le texte numérisé porte la mention du Kenya Literature Bureau, à Nairobi.",
+      "sources": [
+        "S96"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de 1939 donnée par la notice Internet Archive ; l'exemplaire numérisé porte le nom du Kenya Literature Bureau, ce qui suggère une édition plus tardive."
+      },
+      "createur": "G. Barra",
+      "institution": "Numérisation Internet Archive",
+      "url_notice": "https://archive.org/details/1-000-kikuyu-proverbs-g.-barra",
+      "droits": "Licence non précisée par la notice Internet Archive",
+      "periode": "1939 d'après la notice Internet Archive",
+      "langues": [
+        "kikuyu",
+        "anglais"
+      ]
+    },
+    {
+      "id": "KE-oeuvre-koth-biro",
+      "titre": "Koth Biro (Ayub Ogada)",
+      "type": "musique",
+      "description": "Chanson d'Ayub Ogada, accompagnée au nyatiti, qui sert de bande originale au film The Constant Gardener. Elle a fait connaître l'instrument luo à un large public.",
+      "sources": [
+        "S36",
+        "S94"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Titre cité par l'article de Pan African Music ; date de sortie non vérifiée."
+      },
+      "createur": "Ayub Ogada",
+      "url_notice": "https://pan-african-music.com/en/a-history-of-nyatiti/",
+      "droits": "Œuvre protégée ; notice : article de Pan African Music",
+      "langues": [
+        "dholuo"
+      ]
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "KE-proverbe-luo-verite-ne-pourrit",
+      "texte_original": "Adiera ok tow",
+      "langue": "dholuo",
+      "traduction": "La vérité ne pourrit pas.",
+      "sens": "La vérité reste fraîche et finit toujours par se montrer vraie.",
+      "publication": "Asenath Bole Odaga, Luo Proverbs and Sayings, Kisumu, Lake Publishers & Enterprises, 1re éd. 1995, nouvelle éd. 2005, p. 10 (numérisation Internet Archive, pagination à contrôler).",
+      "sources": [
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte 'Adiera ok tow' et traduction 'Truth does not rot, but always stays fresh' vérifiés sur la numérisation Internet Archive (OCR, orthographe conforme). Numéro de page non établi avec certitude."
+      }
+    },
+    {
+      "id": "KE-proverbe-luo-verite-ne-se-cache",
+      "texte_original": "Adiera ok um",
+      "langue": "dholuo",
+      "traduction": "La vérité ne se couvre pas.",
+      "sens": "On ne peut pas cacher la vérité ; elle triomphe.",
+      "publication": "Asenath Bole Odaga, Luo Proverbs and Sayings, Kisumu, Lake Publishers & Enterprises, 1re éd. 1995, nouvelle éd. 2005, p. 10 (numérisation Internet Archive, pagination à contrôler).",
+      "sources": [
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte repris d'une numérisation par reconnaissance optique : orthographe (et signes diacritiques) à vérifier sur la page."
+      }
+    },
+    {
+      "id": "KE-proverbe-luo-marmite",
+      "texte_original": "Agulu mi rito ok yieny",
+      "langue": "dholuo",
+      "traduction": "La marmite qu'on guette met longtemps à bouillir.",
+      "sens": "L'impatience allonge le temps ; il faut parfois savoir attendre.",
+      "publication": "Asenath Bole Odaga, Luo Proverbs and Sayings, Kisumu, Lake Publishers & Enterprises, 1re éd. 1995, nouvelle éd. 2005, p. 10 (numérisation Internet Archive, pagination à contrôler).",
+      "sources": [
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte repris d'une numérisation par reconnaissance optique : orthographe (et signes diacritiques) à vérifier sur la page."
+      }
+    },
+    {
+      "id": "KE-proverbe-luo-mesure",
+      "texte_original": "Adita mipime ema ipimonie",
+      "langue": "dholuo",
+      "traduction": "La mesure dont tu te sers est celle avec laquelle on te mesurera.",
+      "sens": "On te rend la monnaie de ta pièce : mesure pour mesure.",
+      "publication": "Asenath Bole Odaga, Luo Proverbs and Sayings, Kisumu, Lake Publishers & Enterprises, 1re éd. 1995, nouvelle éd. 2005, p. 10 (numérisation Internet Archive, pagination à contrôler).",
+      "sources": [
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte repris d'une numérisation par reconnaissance optique : orthographe (et signes diacritiques) à vérifier sur la page."
+      }
+    },
+    {
+      "id": "KE-proverbe-kikuyu-18",
+      "texte_original": "Cia kionje itigayagwo gitanakua",
+      "langue": "kikuyu",
+      "traduction": "On ne partage pas les biens d'un homme démuni avant sa mort.",
+      "sens": "Il ne peut rien acquérir de plus que ce qu'il possède déjà.",
+      "publication": "G. Barra, 1,000 Kikuyu Proverbs, with Translations and English Equivalents, Nairobi, Kenya Literature Bureau (notice Internet Archive datée de 1939), proverbe n° 18.",
+      "sources": [
+        "S96"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte 'Cia kionje itigayagwo gitanakua' et sens vérifiés (n° 18) sur la numérisation Internet Archive ; préface datée du 9 décembre 1939, édition Kenya Literature Bureau."
+      }
+    },
+    {
+      "id": "KE-proverbe-kikuyu-20",
+      "texte_original": "Cia micii itiumaga ndira",
+      "langue": "kikuyu",
+      "traduction": "Les affaires de la maison ne sortent pas au-dehors.",
+      "sens": "Les affaires privées ne se règlent pas en public (équivalent proposé par l'auteur : ne pas laver son linge sale en public).",
+      "publication": "G. Barra, 1,000 Kikuyu Proverbs, with Translations and English Equivalents, Nairobi, Kenya Literature Bureau (notice Internet Archive datée de 1939), proverbe n° 20.",
+      "sources": [
+        "S96"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte repris d'une numérisation par reconnaissance optique : orthographe (et signes diacritiques) à vérifier sur la page."
+      }
+    },
+    {
+      "id": "KE-proverbe-kikuyu-24",
+      "texte_original": "Cia thigiri itiyiraga ikimbi",
+      "langue": "kikuyu",
+      "traduction": "Les choses achetées ne remplissent pas le grenier.",
+      "sens": "N'espère pas t'enrichir sans cultiver tes champs.",
+      "publication": "G. Barra, 1,000 Kikuyu Proverbs, with Translations and English Equivalents, Nairobi, Kenya Literature Bureau (notice Internet Archive datée de 1939), proverbe n° 24.",
+      "sources": [
+        "S96"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte repris d'une numérisation par reconnaissance optique : orthographe (et signes diacritiques) à vérifier sur la page."
+      }
+    },
+    {
+      "id": "KE-proverbe-kikuyu-28",
+      "texte_original": "Cionje ikimi irigitwo ni imwe iri na hinya",
+      "langue": "kikuyu",
+      "traduction": "Dix personnes démunies ont été dépassées par une seule personne forte.",
+      "sens": "Une personne forte vaut mieux que dix faibles.",
+      "publication": "G. Barra, 1,000 Kikuyu Proverbs, with Translations and English Equivalents, Nairobi, Kenya Literature Bureau (notice Internet Archive datée de 1939), proverbe n° 28.",
+      "sources": [
+        "S96"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte repris d'une numérisation par reconnaissance optique : orthographe (et signes diacritiques) à vérifier sur la page."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Indicateur SP.POP.TOTL, population totale, Kenya",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/KE/indicator/SP.POP.TOTL?format=json",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Fiche pays Kenya (capitale, région, groupe de revenu)",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/KE?format=json",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "Constitution du Kenya de 2010 (art. 7, langues nationale et officielles)",
+      "institution": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Kenya_2010",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Kenya country profile",
+      "institution": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13681341",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2023
+    },
+    {
+      "id": "S5",
+      "titre": "Kenya profile — Timeline",
+      "institution": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13682176",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Kenya",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Kenya",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "États parties : Kenya, biens du patrimoine mondial (années d'inscription)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/statesparties/ke",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Languages of Kenya",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Kenya",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "Glottolog — Swahili (swah1253)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/swah1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Glottolog — English (stan1293)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Glottolog — Kenyan English (keny1281)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/keny1281",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Glottolog — Kikuyu (kiku1240)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/kiku1240",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Jomo Kenyatta",
+      "institution": "South African History Online",
+      "url": "https://www.sahistory.org.za/people/jomo-kenyatta",
+      "type": "institution",
+      "licence": "CC BY-NC-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Beyond its Whitewashed Past, the Unique Peoples of Precolonial Kenya (dans Kenya in Motion 2000-2020)",
+      "institution": "OpenEdition Books — Africae",
+      "url": "https://books.openedition.org/africae/2615?lang=en",
+      "type": "livre",
+      "licence": "accès ouvert (OpenEdition)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Glottolog — Luo (Kenya and Tanzania) (luok1236)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/luok1236",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Luo Proverbs and Sayings",
+      "institution": "Internet Archive (numérisation de l'ouvrage de Lake Publishers & Enterprises, Kisumu)",
+      "url": "https://archive.org/details/luo-sayings",
+      "type": "livre",
+      "licence": "licence non précisée (numérisation Internet Archive)",
+      "consulte_le": "2026-12-05",
+      "auteur": "Asenath Bole Odaga",
+      "annee": 2005
+    },
+    {
+      "id": "S17",
+      "titre": "Glottolog — Luyia (luyi1234)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/luyi1234",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Danse isukuti des communautés isukha et idakho — patrimoine culturel immatériel",
+      "institution": "UNESCO — patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/isukuti-dance-of-isukha-and-idakho-communities-of-western-kenya-00981",
+      "type": "unesco",
+      "licence": "tous droits réservés (UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Glottolog — Kalenjin (kale1246)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/kale1246",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "A Kenyan tribe's search for its leader's stolen skull",
+      "institution": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/longform/2024/6/23/a-kenyan-tribes-search-for-its-leaders-stolen-skull",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "auteur": "Jaclynn Ashly",
+      "annee": 2024
+    },
+    {
+      "id": "S21",
+      "titre": "Glottolog — Kamba (Kenya) (kamb1297)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/kamb1297",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Glottolog — Masai (masa1300)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/masa1300",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Enkipaata, Eunoto et Olng'esherr, trois rites de passage masculins des Maasaï — patrimoine culturel immatériel",
+      "institution": "UNESCO — patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/enkipaata-eunoto-and-olng-esherr-three-male-rites-of-passage-of-the-maasai-community-01390",
+      "type": "unesco",
+      "licence": "tous droits réservés (UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Glottolog — Turkana (turk1308)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/turk1308",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Parcs nationaux du lac Turkana — Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/801",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Glottolog — Somali (soma1255)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/soma1255",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Glottolog — Giryama (giry1241)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/giry1241",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Mekatilili Wa Menza And The Giriama War",
+      "institution": "University of Sheffield — History Matters",
+      "url": "https://historymatters.sites.sheffield.ac.uk/blog-archive/2021/mekatilili-wa-menza-and-the-giriama-war",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "auteur": "Lauren Brown",
+      "annee": 2021
+    },
+    {
+      "id": "S29",
+      "titre": "Kenya's Coast: Religion, Race, Ethnicity and the Elusive Nature of Political Community (dans Kenya in Motion 2000-2020)",
+      "institution": "OpenEdition Books — Africae",
+      "url": "https://books.openedition.org/africae/2600?lang=en",
+      "type": "livre",
+      "licence": "accès ouvert (OpenEdition)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Glottolog — Kenya-Somali Sign Language (keny1241)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/keny1241",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Glottolog — Samburu (samb1315)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/samb1315",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Glottolog — Daasanach (daas1238)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/daas1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Glottolog — Rendille (rend1243)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/rend1243",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Jomo Kenyatta",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Jomo_Kenyatta",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Rituels et pratiques associés au sanctuaire de Kit Mikayi — patrimoine culturel immatériel",
+      "institution": "UNESCO — patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/rituals-and-practices-associated-with-kit-mikayi-shrine-01489",
+      "type": "unesco",
+      "licence": "tous droits réservés (UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "A brief history of the Nyatiti",
+      "institution": "Pan African Music",
+      "url": "https://pan-african-music.com/en/a-history-of-nyatiti/",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "In Kenya's Kakamega County, bullfighting boosts the economy and social unity",
+      "institution": "Africanews",
+      "url": "https://www.africanews.com/2025/12/17/in-kenyas-kakamega-county-bullfighting-boost-the-economy-and-social-unity",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2025
+    },
+    {
+      "id": "S38",
+      "titre": "Hyrax Hill Museum",
+      "institution": "National Museums of Kenya",
+      "url": "https://museums.or.ke/hyrax-hill-museum/",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Eliud Kipchoge",
+      "institution": "Olympedia",
+      "url": "https://www.olympedia.org/athletes/106584",
+      "type": "base_de_donnees",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Kip Keino",
+      "institution": "Olympedia",
+      "url": "https://www.olympedia.org/athletes/72762",
+      "type": "base_de_donnees",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Seated male figure, Kamba peoples — notice de l'API Met Museum",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/314135",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée via l'API ; image non libre)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "To the Beat of the Beads: Kenyan Beadwork Traditions",
+      "institution": "Smithsonian Folklife Festival",
+      "url": "https://festival.si.edu/blog/2014/to-the-beat-of-the-beads-kenyan-beadwork-traditions/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2014
+    },
+    {
+      "id": "S43",
+      "titre": "Shield, Maasai peoples — notice de l'API Met Museum",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/311103",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée via l'API ; image non libre)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Married Woman's Skirt, Maasai peoples — notice de l'API Met Museum",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/317888",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée via l'API ; image non libre)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Headrest, Turkana or Pokot peoples — notice de l'API Met Museum",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/314987",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée via l'API ; image non libre)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Forêts sacrées de kayas des Mijikenda — Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1231",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Traditions et pratiques associées aux kayas dans les forêts sacrées des Mijikenda — patrimoine culturel immatériel",
+      "institution": "UNESCO — patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/traditions-and-practices-associated-with-the-kayas-in-the-sacred-forests-of-the-mijikenda-00313",
+      "type": "unesco",
+      "licence": "tous droits réservés (UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Kitiku (ceremonial vest), Mijikenda peoples — notice de l'API Met Museum",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/316363",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée via l'API ; image non libre)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Porosité des frontières spatiales, ambiguïté des frontières identitaires : le cas des cités-États swahili de l'archipel de Lamu (vers 1600-1800)",
+      "institution": "OpenEdition Journals — Afriques",
+      "url": "https://journals.openedition.org/afriques/513",
+      "type": "article_scientifique",
+      "licence": "accès ouvert (OpenEdition)",
+      "consulte_le": "2026-12-05",
+      "auteur": "Thomas Vernet"
+    },
+    {
+      "id": "S50",
+      "titre": "La ville historique et site archéologique de Gedi — Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1720",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Vieille ville de Lamu — Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1055",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Fort Jésus, Mombasa — Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1295",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Danse spirituelle mwazindika de la communauté daida — patrimoine culturel immatériel",
+      "institution": "UNESCO — patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/USL/mwazindika-spiritual-dance-of-the-daida-community-of-kenya-02297",
+      "type": "unesco",
+      "licence": "tous droits réservés (UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Wikidata — Kenya (Q114), graine de collecte (identité, sites, coordonnées, langues)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q114",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-11-21"
+    },
+    {
+      "id": "S55",
+      "titre": "Parc national/Forêt naturelle du mont Kenya — Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/800",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Koobi Fora",
+      "institution": "National Museums of Kenya",
+      "url": "https://museums.or.ke/koobi-fora/",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Réseau des lacs du Kenya dans la vallée du Grand Rift — Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1060",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Site archéologique de Thimlich Ohinga — Centre du patrimoine mondial",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1450",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Nairobi National Museum",
+      "institution": "National Museums of Kenya",
+      "url": "https://museums.or.ke/nairobi-national-museum/",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Olorgesailie",
+      "institution": "National Museums of Kenya",
+      "url": "https://museums.or.ke/olorgesailie/",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Kariandusi Museum",
+      "institution": "National Museums of Kenya",
+      "url": "https://museums.or.ke/kariandusi-museum/",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Jumba la Mtwana",
+      "institution": "National Museums of Kenya",
+      "url": "https://museums.or.ke/jumba-la-mtwana/",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Kapenguria Museum",
+      "institution": "National Museums of Kenya",
+      "url": "https://museums.or.ke/kapenguria-museum/",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Rabai Museum (Krapf Memorial Museum)",
+      "institution": "National Museums of Kenya",
+      "url": "https://museums.or.ke/rabai-museum/",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Promotion des aliments traditionnels et sauvegarde des pratiques alimentaires au Kenya — patrimoine culturel immatériel",
+      "institution": "UNESCO — patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/BSP/success-story-of-promoting-traditional-foods-and-safeguarding-traditional-foodways-in-kenya-01409",
+      "type": "unesco",
+      "licence": "tous droits réservés (UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Taarab music (Swahili popular music), Cultural Analysis vol. 2",
+      "institution": "Cultural Analysis (University of California, Berkeley)",
+      "url": "https://www.ocf.berkeley.edu/~culturalanalysis/volume2/vol2_article1.html",
+      "type": "article_scientifique",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "auteur": "Mwenda Ntarangwi"
+    },
+    {
+      "id": "S67",
+      "titre": "Wangari Maathai — Facts (Nobel Peace Prize 2004)",
+      "institution": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/facts/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "Wangari Maathai — Biographical",
+      "institution": "NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/biographical/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Wangari Maathai",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Wangari_Maathai",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Dedan Kimathi Waciuri profile",
+      "institution": "The Standard (Kenya)",
+      "url": "https://standardmedia.co.ke/amp/article/2000195313/dedan-kimathi-waciuri-profile",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "Kimathi, Dedan (1920-1957)",
+      "institution": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/social-sciences/applied-and-social-sciences-magazines/kimathi-dedan",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Dedan Kimathi",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Dedan_Kimathi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Koitalel Arap Samoei",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Koitalel_Arap_Samoei",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Ngũgĩ wa Thiong'o, Kenyan dissident and author who was giant of global literature, dies at 87",
+      "institution": "PBS NewsHour (Associated Press)",
+      "url": "https://www.pbs.org/newshour/arts/ngugi-wa-thiongo-kenyan-dissident-and-author-who-was-giant-of-global-literature-dies-at-87",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2025
+    },
+    {
+      "id": "S75",
+      "titre": "Ngũgĩ wa Thiong'o",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ng%C5%A9g%C4%A9_wa_Thiong%27o",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S76",
+      "titre": "Weep Not, Child",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Weep_Not,_Child",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S77",
+      "titre": "Ogot, Grace (1930—)",
+      "institution": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/ogot-grace-1930",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S78",
+      "titre": "Grace Ogot",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Grace_Ogot",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S79",
+      "titre": "Richard Leakey (1944–2022)",
+      "institution": "Nature",
+      "url": "https://www.nature.com/articles/d41586-022-00211-6",
+      "type": "article_scientifique",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2022
+    },
+    {
+      "id": "S80",
+      "titre": "KNM-WT 15000 (Turkana Boy)",
+      "institution": "Smithsonian Institution — Human Origins Program",
+      "url": "https://humanorigins.si.edu/evidence/human-fossils/fossils/knm-wt-15000",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S81",
+      "titre": "Richard Leakey",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Richard_Leakey",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S82",
+      "titre": "Meave Leakey",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Meave_Leakey",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S83",
+      "titre": "Eliud Kipchoge",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Eliud_Kipchoge",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S84",
+      "titre": "Kipchoge Keino",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Kipchoge_Keino",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S85",
+      "titre": "Faith Kipyegon",
+      "institution": "Olympedia",
+      "url": "https://www.olympedia.org/athletes/127094",
+      "type": "base_de_donnees",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S86",
+      "titre": "Faith Kipyegon",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Faith_Kipyegon",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S87",
+      "titre": "Tom Mboya",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Tom_Mboya",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S88",
+      "titre": "Binyavanga Wainaina, Kenyan author and activist, dies aged 48",
+      "institution": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2019/05/binyavanga-wainaina-kenyan-author-activist-dies-aged-48-190522054236969.html",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2019
+    },
+    {
+      "id": "S89",
+      "titre": "Binyavanga Wainaina",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Binyavanga_Wainaina",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S90",
+      "titre": "Remembering Muthoni Nyanjiru and the women who helped fight colonialists",
+      "institution": "The Standard (Kenya)",
+      "url": "https://www.standardmedia.co.ke/article/2001441097/muthoni-nyanjiru-undressed-and-incited-men-to-fight-colonialists",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S91",
+      "titre": "Mary Muthoni Nyanjiru",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mary_Muthoni_Nyanjiru",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S92",
+      "titre": "Harry Thuku",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Harry_Thuku",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S93",
+      "titre": "Oginga Odinga",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Oginga_Odinga",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S94",
+      "titre": "Ayub Ogada",
+      "institution": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Ayub_Ogada",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S95",
+      "titre": "Kikangu (memorial post), Giriama-Mijikenda peoples — notice de l'API Met Museum",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/316829",
+      "type": "musee",
+      "licence": "tous droits réservés (notice consultée via l'API ; image non libre)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S96",
+      "titre": "1,000 Kikuyu Proverbs",
+      "institution": "Internet Archive (numérisation de l'ouvrage du Kenya Literature Bureau, Nairobi)",
+      "url": "https://archive.org/details/1-000-kikuyu-proverbs-g.-barra",
+      "type": "livre",
+      "licence": "licence non précisée (numérisation Internet Archive)",
+      "consulte_le": "2026-12-05",
+      "auteur": "G. Barra",
+      "annee": 1939
+    }
+  ]
+}

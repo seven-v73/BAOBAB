@@ -1,0 +1,3824 @@
+{
+  "code": "SO",
+  "nom": "Somalie",
+  "region": "est",
+  "wikidata": "Q1045",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République fédérale de Somalie",
+    "capitale": "Mogadiscio",
+    "langues_officielles": [
+      "somali",
+      "arabe"
+    ],
+    "langues_nationales": [
+      "somali"
+    ],
+    "population": {
+      "valeur": 19654739,
+      "annee": 2025,
+      "source": "S1"
+    },
+    "superficie_km2": 637657,
+    "monnaie": "Shilling somalien (SOS)",
+    "resume": "La Somalie occupe l'extrémité orientale de la Corne de l'Afrique, entre le golfe d'Aden et l'océan Indien, et partage ses frontières avec Djibouti, l'Éthiopie et le Kenya. Ses habitants parlent en grande majorité le somali, langue couchitique que la Constitution de 2012 reconnaît comme langue nationale, et la poésie orale y occupe une place centrale dans la vie sociale. Des ports comme Zeila, Berbera, Mogadiscio, Merca et Barawa ont relié la côte au monde de l'océan Indien, et l'intérieur a vu naître plusieurs États, dont Adal, les Ajuran et les sultanats de Hobyo et des Majeerteen. Partagé entre influences britannique, italienne, française et éthiopienne à la fin du XIXe siècle, le territoire a connu une longue résistance menée par les derviches, puis une indépendance en 1960. L'effondrement de l'État en 1991 a ouvert des décennies de guerre civile, avant la mise en place des institutions fédérales à partir de 2012 ; le Somaliland, qui a proclamé son indépendance en 1991, n'est pas reconnu internationalement.",
+    "sensible": true,
+    "note_sensibilite": "Le statut du Somaliland et les conflits armés récents sont disputés ; les formulations de cette fiche suivent les sources citées (BBC, Wikipédia) et doivent être relues avant publication.",
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5"
+    ]
+  },
+  "langues": [
+    {
+      "id": "SO-langue-somali",
+      "nom": "Somali",
+      "description": "Le somali est la langue de la grande majorité des habitants de la Somalie et la langue nationale statutaire depuis la Constitution de 2012 (article 5, d'après Glottolog). Il appartient au couchitique oriental et se parle aussi à Djibouti, en Éthiopie et au Kenya. La société somalie attache un grand prix à l'art de parler : poèmes et proverbes y servent encore dans les assemblées et les litiges. Une orthographe latine a été retenue officiellement en 1972 pour l'administration et l'école.",
+      "famille": "afro-asiatique, couchitique, couchitique oriental, groupe omo-tana (d'après la classification de Glottolog)",
+      "glottocode": "soma1255",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin",
+        "osmanya",
+        "arabe (usage ancien et religieux)"
+      ],
+      "sources": [
+        "S4",
+        "S6",
+        "S7",
+        "S8",
+        "S9",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode soma1255, statut national (2012, art. 5) et QID Q13275 confirmés sur Glottolog et Wikidata."
+      },
+      "nom_local": "Af-Soomaali",
+      "regions": [
+        "toute la Somalie"
+      ],
+      "wikidata": "Q13275",
+      "locuteurs": {
+        "valeur": 17000000,
+        "annee": 2021,
+        "source": "S9"
+      }
+    },
+    {
+      "id": "SO-langue-maay",
+      "nom": "Maay",
+      "description": "Le maay, appelé « somali central » dans la Library of Congress, se parle dans la zone entre les fleuves Jubba et Shabeelle, surtout chez les Rahanweyn. Les locuteurs du somali commun ne le comprennent qu'après plusieurs mois de contact selon cette source. Glottolog le range comme langue à part entière, présente aussi en Éthiopie et au Kenya.",
+      "famille": "afro-asiatique, couchitique, couchitique oriental, groupe omo-tana (d'après la classification de Glottolog)",
+      "glottocode": "maay1238",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S10",
+        "S6",
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode maay1238 et QID Q36221 confirmés (Glottolog : présent en Éthiopie, Kenya, Somalie)."
+      },
+      "nom_local": "Af-Maay",
+      "regions": [
+        "région interfluviale (Jubba et Shabeelle)"
+      ],
+      "wikidata": "Q36221"
+    },
+    {
+      "id": "SO-langue-arabe",
+      "nom": "Arabe",
+      "description": "L'arabe est langue officielle de la Somalie avec le somali, selon Wikipédia. Il est enseigné à l'école, a servi de langue d'écoles coraniques et de tribunaux islamiques, et des communautés côtières du sud parlent des dialectes arabes. La Library of Congress note qu'avant 1972 les partisans d'un rapprochement avec le monde arabe voulaient en faire la langue officielle.",
+      "famille": "afro-asiatique, sémitique",
+      "glottocode": "arab1395",
+      "statut_linguistique": [
+        "officielle",
+        "langue religieuse"
+      ],
+      "ecritures": [
+        "arabe"
+      ],
+      "sources": [
+        "S12",
+        "S6",
+        "S7",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le glottocode arab1395 désigne l'ensemble de la famille « Arabic » dans Glottolog."
+      },
+      "nom_local": "al-ʿarabiyya",
+      "regions": [
+        "Mogadiscio et côte du sud",
+        "écoles coraniques"
+      ],
+      "wikidata": "Q13955"
+    },
+    {
+      "id": "SO-langue-swahili",
+      "nom": "Swahili (dialectes côtiers)",
+      "description": "Sur la côte sud, quelques communautés parlent des dialectes du swahili, langue bantoue. La Library of Congress cite les Bajuni, pêcheurs et marins des îles Bajun et de la côte vers Kismayo, et les Amarani de Barawa, Mogadiscio, Merca et Afgooye, qui parlent chacun un dialecte swahili.",
+      "famille": "bantou (Niger-Congo)",
+      "glottocode": "swah1253",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S13",
+        "S6",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le glottocode swah1253 est celui du swahili en général ; les variétés locales (bajuni, bravanais) n'ont pas de code vérifié ici."
+      },
+      "nom_local": "Kiswahili",
+      "regions": [
+        "îles Bajun",
+        "Barawa",
+        "Mogadiscio"
+      ],
+      "wikidata": "Q7838"
+    },
+    {
+      "id": "SO-langue-garre",
+      "nom": "Garre",
+      "description": "Le garre est une langue couchitique parlée en Somalie ; Glottolog la classe dans le sous-groupe « Karre-Boni » de l'omo-tana et la juge menacée. Elle fait partie des langues dites « petites » du pays, à côté du somali commun.",
+      "famille": "afro-asiatique, couchitique, couchitique oriental, groupe omo-tana (d'après la classification de Glottolog) ; sous-groupe karre-boni",
+      "glottocode": "garr1259",
+      "statut_linguistique": [
+        "minoritaire",
+        "menacée"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S15"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode garr1259 confirmé sur Glottolog."
+      },
+      "nom_local": "Af-Garre",
+      "regions": [
+        "Somalie"
+      ],
+      "wikidata": "Q56618"
+    },
+    {
+      "id": "SO-langue-jiiddu",
+      "nom": "Jiiddu",
+      "description": "Le jiiddu est une langue couchitique du sous-groupe baiso-jiiddu de l'omo-tana, classée menacée par Glottolog. La Library of Congress mentionne par ailleurs des clans jiddu au sein de la famille de clans digil.",
+      "famille": "afro-asiatique, couchitique, couchitique oriental, groupe omo-tana (d'après la classification de Glottolog) ; sous-groupe baiso-jiiddu",
+      "glottocode": "jiid1238",
+      "statut_linguistique": [
+        "minoritaire",
+        "menacée"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S16",
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "Af-Jiiddu",
+      "regions": [
+        "Somalie"
+      ],
+      "wikidata": "Q56769"
+    },
+    {
+      "id": "SO-langue-dabarre",
+      "nom": "Dabarre",
+      "description": "Le dabarre est une langue couchitique du sous-groupe dabarre-tunni, que Glottolog classe parmi les langues menacées de Somalie.",
+      "famille": "afro-asiatique, couchitique, couchitique oriental, groupe omo-tana (d'après la classification de Glottolog) ; sous-groupe dabarre-tunni",
+      "glottocode": "daba1260",
+      "statut_linguistique": [
+        "minoritaire",
+        "menacée"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "Af-Dabarre",
+      "regions": [
+        "Somalie"
+      ],
+      "wikidata": "Q3447286"
+    },
+    {
+      "id": "SO-langue-tunni",
+      "nom": "Tunni",
+      "description": "Le tunni est une langue couchitique du sous-groupe dabarre-tunni, parlée en Somalie et jugée menacée par Glottolog. Selon Wikipédia, la fondation de Barawa est attribuée dans la tradition orale à Aw-Ali, de la communauté tunni.",
+      "famille": "afro-asiatique, couchitique, couchitique oriental, groupe omo-tana (d'après la classification de Glottolog) ; sous-groupe dabarre-tunni",
+      "glottocode": "tunn1238",
+      "statut_linguistique": [
+        "minoritaire",
+        "menacée"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S18",
+        "S19"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode tunn1238 confirmé sur Glottolog."
+      },
+      "nom_local": "Af-Tunni",
+      "regions": [
+        "Barawa et sa région"
+      ],
+      "wikidata": "Q3514343"
+    },
+    {
+      "id": "SO-langue-boon",
+      "nom": "Boon (aweer)",
+      "description": "Le boon, aussi appelé aweer ou boni, est une langue couchitique non classée plus précisément ; Glottolog la décrit comme moribonde. La Library of Congress cite les Boni (Aweera) parmi les groupes qui sont restés longtemps chasseurs, sur la côte de Lamu au Kenya et dans le sud de la Somalie.",
+      "famille": "afro-asiatique, couchitique oriental (sous-groupe non précisé)",
+      "glottocode": "boon1242",
+      "statut_linguistique": [
+        "minoritaire",
+        "menacée"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S20",
+        "S5",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Statut « moribonde » d'après Glottolog (AES)."
+      },
+      "nom_local": "Af-Boon",
+      "regions": [
+        "sud de la Somalie"
+      ],
+      "wikidata": "Q56616"
+    },
+    {
+      "id": "SO-langue-mushunguli",
+      "nom": "Mushunguli (kizigua)",
+      "description": "Le mushunguli est une variété bantoue proche du zigula de Tanzanie, parlée dans le sud de la Somalie par des communautés issues des vallées du Jubba et du Shabeelle. Glottolog la classe comme menacée. De nombreux locuteurs parlent aussi le maay ou le somali.",
+      "famille": "bantou (Niger-Congo), groupe zigula-mushungulu",
+      "glottocode": "mush1238",
+      "statut_linguistique": [
+        "minoritaire",
+        "menacée"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S21",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "Kimushungulu",
+      "regions": [
+        "vallée du Jubba",
+        "sud de la Somalie"
+      ],
+      "wikidata": "Q11732489"
+    },
+    {
+      "id": "SO-langue-oromo-borana",
+      "nom": "Oromo borana",
+      "description": "Le borana est une variété d'oromo, langue couchitique, que Glottolog signale en Éthiopie, au Kenya et en Somalie. L'oromo est l'une des principales langues du monde couchitique, voisines du somali, selon la Library of Congress.",
+      "famille": "afro-asiatique, couchitique oriental, groupe oromoïde",
+      "glottocode": "bora1271",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S23",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "Afaan Oromoo (variété borana)",
+      "regions": [
+        "Somalie (zones frontalières)"
+      ],
+      "wikidata": "Q2910610"
+    },
+    {
+      "id": "SO-langue-italien",
+      "nom": "Italien",
+      "description": "L'italien a été langue de l'administration et de l'enseignement dans le sud, hérité de la période coloniale et de la tutelle italienne. La Library of Congress note qu'avant l'adoption de l'orthographe somalie en 1973, l'anglais et l'italien étaient les langues des documents officiels, et que l'italien restait très utilisé à l'université nationale à la fin des années 1970.",
+      "famille": "indo-européen, roman",
+      "glottocode": "ital1282",
+      "statut_linguistique": [
+        "ancienne langue administrative"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S24",
+        "S7",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "Italiano",
+      "regions": [
+        "sud de la Somalie"
+      ]
+    },
+    {
+      "id": "SO-langue-anglais",
+      "nom": "Anglais",
+      "description": "L'anglais a été la langue de l'administration dans l'ancienne Somalie britannique et il a pris l'avantage sur l'italien dans l'enseignement avant 1969. Il reste une langue d'ouverture internationale, mais les dirigeants de 1969 voyaient dans son usage officiel une source de fracture sociale entre ceux qui le maîtrisent et les autres.",
+      "famille": "indo-européen, germanique",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "langue étrangère de grande diffusion"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S25",
+        "S7",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "English",
+      "regions": [
+        "nord de la Somalie"
+      ]
+    }
+  ],
+  "peuples": [
+    {
+      "id": "SO-peuple-somali-samaal",
+      "nom": "Somalis (familles de clans samaal)",
+      "description": "La Library of Congress place les ancêtres des Somalis parmi les peuples couchitiques venus des hautes terres du sud de l'Éthiopie, puis répartis dans la péninsule. Les clans nomades dits samaal, regroupés en grandes familles de clans comme les Daarood, Dir, Isaaq et Hawiye, s'organisent autour de la filiation par les hommes et de contrats collectifs de paiement de la compensation (diya). Chaque lignage garde des liens de solidarité et d'entraide qui jouent un rôle économique et juridique.",
+      "langues": [
+        "somali"
+      ],
+      "regions": [
+        "toute la Somalie",
+        "Éthiopie",
+        "Kenya",
+        "Djibouti"
+      ],
+      "sources": [
+        "S5",
+        "S26",
+        "S27"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "L'organisation en clans est décrite d'après une synthèse de 1993 ; elle évolue et doit être complétée par des travaux plus récents."
+      },
+      "pays_partages": [
+        "DJ",
+        "ET",
+        "KE"
+      ],
+      "organisation": "Familles de clans, clans, lignages et groupes payeurs de diya, avec des conseils d'anciens.",
+      "activites": [
+        "élevage nomade de chameaux, moutons et chèvres",
+        "commerce",
+        "poésie orale"
+      ],
+      "wikidata": "Q241696",
+      "sensible": true,
+      "note_sensibilite": "Les appartenances de clan ont été au cœur des conflits récents ; la fiche décrit l'organisation sociale sans hiérarchiser les groupes. À relire par des spécialistes."
+    },
+    {
+      "id": "SO-peuple-digil-rahanweyn",
+      "nom": "Digil et Rahanweyn",
+      "description": "Les Digil et les Rahanweyn sont des clans surtout agriculteurs, installés entre les fleuves Jubba et Shabeelle, qui parlent le maay. Leur organisation repose sur des clans territoriaux formés par pacte entre lignages d'origines diverses, avec des chefs ou des anciens qui gèrent les affaires. La Library of Congress précise que le mot « sab », parfois appliqué à ces groupes dans d'anciens textes, est jugé péjoratif par eux-mêmes et par la plupart des Somalis.",
+      "langues": [
+        "maay"
+      ],
+      "regions": [
+        "région interfluviale Jubba–Shabeelle",
+        "Afgooye",
+        "Baidoa (Bay)"
+      ],
+      "sources": [
+        "S11",
+        "S6",
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le terme « sab » est cité dans la source uniquement pour signaler son caractère péjoratif ; il n'est pas utilisé dans la fiche pour désigner le groupe."
+      },
+      "organisation": "Clans territoriaux avec anciens (gobweyn et gobyar chez les Helai) et lignages possédant des droits sur la terre.",
+      "activites": [
+        "agriculture",
+        "élevage"
+      ],
+      "wikidata": "Q2005663"
+    },
+    {
+      "id": "SO-peuple-benadiri",
+      "nom": "Benadiri (habitants des anciennes villes côtières)",
+      "description": "Sur la côte du Banaadir, des villes comme Mogadiscio, Merca et Barawa sont décrites par la Library of Congress comme le fruit d'un mélange entre arrivants persans et arabes et populations somalies, qui a produit une culture hybride dès le IXe siècle. Ces centres urbains vivaient de commerce et d'enseignement, et rayonnaient sur leur arrière-pays. Les habitants de ces anciennes villes, souvent appelés Benadiri ou Reer Xamar à Mogadiscio, gardent un patrimoine d'architecture, de langue et de savoirs religieux.",
+      "langues": [
+        "somali",
+        "arabe",
+        "swahili (dialectes)"
+      ],
+      "regions": [
+        "Mogadiscio (Xamar Weyne, Shingani)",
+        "Merca",
+        "Barawa"
+      ],
+      "sources": [
+        "S28",
+        "S29",
+        "S27"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Q816665 (Benadiri people) confirmé ; page source ouverte."
+      },
+      "wikidata": "Q816665"
+    },
+    {
+      "id": "SO-peuple-bajuni",
+      "nom": "Bajuni",
+      "description": "Les Bajuni sont des pêcheurs, marins et commerçants issus d'un mélange de populations côtières, dont des colons arabes ou persans et des gens de mer de l'Inde et d'Insulinde, d'après la Library of Congress. Ils vivent sur la côte et dans les îles Bajun, au large de Kismayo, jusqu'à Lamu au Kenya, et parlent un dialecte swahili. Une conscience ethnique forte et un relatif isolement les distinguent de leurs voisins somalis.",
+      "langues": [
+        "swahili (dialecte bajuni)"
+      ],
+      "regions": [
+        "îles Bajun",
+        "région de Kismayo"
+      ],
+      "sources": [
+        "S14",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Q804212 (Bajuni people) confirmé."
+      },
+      "pays_partages": [
+        "KE"
+      ],
+      "activites": [
+        "pêche",
+        "navigation",
+        "commerce"
+      ],
+      "wikidata": "Q804212"
+    },
+    {
+      "id": "SO-peuple-amarani",
+      "nom": "Amarani (Barawani)",
+      "description": "Les Amarani habitent de petites communautés de pêcheurs à Barawa, Mogadiscio, Merca et Afgooye. La Library of Congress les décrit comme descendants de populations côtières métissées, qui parlent un dialecte du swahili et vivent en relative retrait, sauf dans les villes. Ils étaient estimés à moins de 1 000 personnes au début des années 1990.",
+      "langues": [
+        "swahili (dialecte)"
+      ],
+      "regions": [
+        "Barawa",
+        "Mogadiscio",
+        "Merca",
+        "Afgooye"
+      ],
+      "sources": [
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Estimation datant du début des années 1990, très probablement obsolète."
+      },
+      "activites": [
+        "pêche"
+      ]
+    },
+    {
+      "id": "SO-peuple-communautes-riveraines",
+      "nom": "Communautés riveraines des vallées du Jubba et du Shabeelle (Jareer, « Bantous somaliens »)",
+      "description": "Dans les vallées du Jubba et du Shabeelle vivent des communautés d'agriculteurs, descendantes de populations installées avant l'arrivée des Somalis ou de personnes réduites en esclavage puis libérées au XIXe siècle. Elles parlent le somali ou le maay, parfois des langues bantoues comme le mushunguli, et la plupart sont de religion musulmane. La Library of Congress les désigne par le terme habash, que cette fiche ne reprend pas, et rappelle qu'elles ont longtemps été tenues pour inférieures par des voisins pasteurs.",
+      "langues": [
+        "maay",
+        "somali",
+        "mushunguli"
+      ],
+      "regions": [
+        "vallée du Jubba",
+        "vallée du Shabeelle",
+        "Bay"
+      ],
+      "sources": [
+        "S14",
+        "S22",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les chiffres divergent fortement (Wikipédia cite de 0,9 à 1,5 million, la Library of Congress parle de moins de 2 % de la population en 1993) ; aucun recensement fiable n'existe."
+      },
+      "pays_partages": [
+        "KE",
+        "TZ"
+      ],
+      "activites": [
+        "agriculture",
+        "chasse (Eyle)"
+      ],
+      "wikidata": "Q1651019",
+      "sensible": true,
+      "note_sensibilite": "Groupes historiquement discriminés ; les noms et les chiffres sont disputés. Terminologie à valider avec des représentants des communautés."
+    },
+    {
+      "id": "SO-peuple-boni-aweer",
+      "nom": "Boni (Aweer)",
+      "description": "Les Boni, ou Aweer, sont un groupe de chasseurs-cueilleurs de la côte du Kenya et du sud de la Somalie. La Library of Congress les rattache aux peuples couchitiques proches des Somalis, et note qu'ils sont restés chasseurs jusqu'au XXe siècle, ce qui les a exposés au mépris des voisins pasteurs. Leur langue, le boon, est jugée moribonde par Glottolog.",
+      "langues": [
+        "boon"
+      ],
+      "regions": [
+        "sud de la Somalie",
+        "côte de Lamu (Kenya)"
+      ],
+      "sources": [
+        "S5",
+        "S14",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description d'après des sources générales ; aucune source récente sur les effectifs."
+      },
+      "pays_partages": [
+        "KE"
+      ],
+      "activites": [
+        "chasse"
+      ],
+      "wikidata": "Q892470"
+    },
+    {
+      "id": "SO-peuple-jiiddu",
+      "nom": "Jiiddu",
+      "description": "Le jiiddu désigne une langue et les clans qui la parlent, classés dans la famille de clans digil d'après la Library of Congress. Leurs clans sont organisés en deux sous-clans. Glottolog classe leur langue parmi les langues menacées de Somalie.",
+      "langues": [
+        "jiiddu"
+      ],
+      "regions": [
+        "Somalie (zone de la Jubba et de la Shabeelle)"
+      ],
+      "sources": [
+        "S11",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les zones d'habitat précises ne sont pas indiquées dans les sources ouvertes ; à compléter."
+      }
+    },
+    {
+      "id": "SO-peuple-communautes-metiers",
+      "nom": "Communautés de métiers spécialisés (forgerons, travailleurs du cuir, chasseurs, bénisseurs)",
+      "description": "La Library of Congress décrit des groupes de spécialistes, dits « sab » par les pasteurs, qui exerçaient le travail du fer, du cuir, la chasse, la circoncision ou la fabrication d'amulettes. Ils parlent somali et restaient rattachés à des lignages protecteurs. Leur statut inférieur dans la hiérarchie sociale a fait l'objet de réformes depuis l'indépendance, et un des noms historiques est désormais interdit par la loi.",
+      "langues": [
+        "somali"
+      ],
+      "regions": [
+        "Somalie"
+      ],
+      "sources": [
+        "S30"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Décrit d'après une synthèse de 1993 ; les noms utilisés dans la source sont ceux d'époque."
+      },
+      "activites": [
+        "travail du métal",
+        "travail du cuir",
+        "chasse"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Groupes historiquement stigmatisés : toute formulation doit être validée avec leurs représentants. Plusieurs termes de la source sont jugés péjoratifs."
+    }
+  ],
+  "sites": [
+    {
+      "id": "SO-site-bushbushle",
+      "nom": "Parc national de Bushbushle",
+      "type": "liste_indicative",
+      "description": "Le parc national de Bushbushle est un site naturel inscrit sur la Liste indicative de la Somalie en 2024. Il couvre environ 3 340 km² dans le district de Badhadhe, dans la région du Bas-Jubba (État du Jubaland), et fait partie de la forêt côtière d'Afrique de l'Est. Le dossier le présente comme un lieu de forte biodiversité et d'endémisme, avec quatre saisons locales (jilal, gu', haga et deyr).",
+      "regions": [
+        "Bas-Jubba",
+        "Jubaland"
+      ],
+      "sources": [
+        "S31",
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées de la fiche UNESCO mal formatées (« 1.263050S, 41433734E ») : non reprises."
+      },
+      "periode": "Liste indicative 2024",
+      "liste_indicative_ref": "6752"
+    },
+    {
+      "id": "SO-site-hobyo-prairie",
+      "nom": "Prairies et fourrés de Hobyo",
+      "type": "liste_indicative",
+      "description": "Les prairies et fourrés de Hobyo forment une étroite bande de dunes blanches et orangées le long de la côte sud-est, de Galkacyo à Warsheikh, dans le Mudug (État de Galmudug). Le dossier déposé à l'UNESCO en 2024 les rattache à un centre d'endémisme végétal somalo-masaï ; les dunes atteignent 160 m de haut et le climat est chaud et sec.",
+      "regions": [
+        "Mudug",
+        "Galmudug"
+      ],
+      "sources": [
+        "S33",
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "Liste indicative 2024",
+      "coordonnees": {
+        "lat": 4.43537,
+        "lng": 47.493575
+      },
+      "liste_indicative_ref": "6753"
+    },
+    {
+      "id": "SO-site-phare-secondo-lido",
+      "nom": "Phare de Secondo-Lido (Mogadiscio)",
+      "type": "liste_indicative",
+      "description": "Le phare de Secondo-Lido, à Mogadiscio, est présenté dans le dossier de 2025 comme un témoin de l'histoire maritime de la Somalie et des infrastructures de la période coloniale italienne, au début du XXe siècle. Le texte le décrit comme une tour cylindrique blanche, repère pour les navires de l'océan Indien. Il a été déposé sur la Liste indicative par l'Académie somalienne des sciences, de la culture et des arts.",
+      "regions": [
+        "Mogadiscio",
+        "Banaadir"
+      ],
+      "sources": [
+        "S34",
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "début du XXe siècle (inscription sur la Liste indicative : 2025)",
+      "coordonnees": {
+        "lat": 2.0343,
+        "lng": 45.3441
+      },
+      "liste_indicative_ref": "6754"
+    },
+    {
+      "id": "SO-site-mogadiscio",
+      "nom": "Mogadiscio",
+      "type": "ville_historique",
+      "description": "Mogadiscio est la capitale de la Somalie et l'une des grandes cités marchandes de la côte de l'océan Indien. La Library of Congress la date d'au moins le IXe siècle et cite le voyageur Ibn Battûta, qui la décrit en 1331 comme une très grande ville exportant du tissu vers l'Égypte. Elle est devenue la ville la plus importante de Somalie aux XVIIIe et XIXe siècles, et son ancien quartier de Xamar Weyne conserve des mosquées médiévales.",
+      "regions": [
+        "Banaadir"
+      ],
+      "sources": [
+        "S28",
+        "S35",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "depuis au moins le IXe siècle",
+      "coordonnees": {
+        "lat": 2.03917,
+        "lng": 45.34194
+      },
+      "wikidata": "Q2449"
+    },
+    {
+      "id": "SO-site-mosquee-fakhr-al-din",
+      "nom": "Mosquée Fakhr al-Din",
+      "type": "monument",
+      "description": "La mosquée Fakhr al-Din se trouve dans le quartier historique de Hamar Weyne, à Mogadiscio. Une inscription la date de 1269 et attribue sa construction au sultan Fakr ad-Din. Elle a un plan rectangulaire compact, deux coupoles coniques (une ronde, une hexagonale) et un mihrab en marbre venu du nord de l'Inde.",
+      "regions": [
+        "Mogadiscio (Hamar Weyne)"
+      ],
+      "sources": [
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription de 1269, sultan Fakr ad-Din, Hamar Weyne, deux coupoles, mihrab en marbre du nord de l'Inde, coordonnées confirmés (Wikipédia) ; QID Q186169 confirmé."
+      },
+      "periode": "1269",
+      "coordonnees": {
+        "lat": 2.03361,
+        "lng": 45.33583
+      },
+      "wikidata": "Q186169"
+    },
+    {
+      "id": "SO-site-mosquee-arbaa-rukun",
+      "nom": "Mosquée Arba'a Rukun",
+      "type": "monument",
+      "description": "La mosquée Arba'a Rukun est située dans le quartier médiéval de Shangani, à Mogadiscio. Construite vers 1268-1269, en même temps que la mosquée Fakhr al-Din, elle compte parmi les plus anciens lieux de culte islamiques de la ville. L'inscription de son mihrab rappelle le nom de son fondateur, Khusra ibn Mubarak al-Shirazi.",
+      "regions": [
+        "Mogadiscio (Shangani)"
+      ],
+      "sources": [
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique : Wikipédia."
+      },
+      "periode": "vers 1268-1269",
+      "coordonnees": {
+        "lat": 2.035,
+        "lng": 45.3425
+      },
+      "wikidata": "Q15186773"
+    },
+    {
+      "id": "SO-site-merca",
+      "nom": "Merca (Marka)",
+      "type": "ville_historique",
+      "description": "Merca est un port de la côte du Banaadir, à une centaine de kilomètres au sud-ouest de Mogadiscio, cité par la Library of Congress parmi les trois grandes villes côtières médiévales avec Mogadiscio et Barawa. Selon Wikipédia, elle serait l'héritière de l'ancien port d'Essina mentionné par le Périple de la mer Érythrée. Elle est aussi un foyer de la tradition soufie, avec le tombeau du poète cheikh Ali Maye Durogba.",
+      "regions": [
+        "Bas-Shabeelle"
+      ],
+      "sources": [
+        "S28",
+        "S37",
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "Antiquité à nos jours",
+      "coordonnees": {
+        "lat": 1.71333,
+        "lng": 44.76556
+      }
+    },
+    {
+      "id": "SO-site-barawa",
+      "nom": "Barawa (Baraawe)",
+      "type": "ville_historique",
+      "description": "Barawa est un port du Bas-Shabeelle, qualifié par la Library of Congress de centre d'élégance urbaine et de savoir dès le XIVe siècle. C'est la ville d'origine du cheikh Uways al-Barawi, figure de la confrérie Qadiriyya. Elle abrite des communautés de pêcheurs amarani, et la tradition orale, selon Wikipédia, en attribue la fondation à Aw-Ali, de la communauté tunni.",
+      "regions": [
+        "Bas-Shabeelle"
+      ],
+      "sources": [
+        "S28",
+        "S37",
+        "S14",
+        "S19"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "médiéval à nos jours",
+      "coordonnees": {
+        "lat": 1.11333,
+        "lng": 44.03028
+      },
+      "wikidata": "Q613246"
+    },
+    {
+      "id": "SO-site-zeila",
+      "nom": "Zeila (Saylac)",
+      "type": "ville_historique",
+      "description": "Zeila est un ancien port du golfe d'Aden, aujourd'hui dans la région d'Awdal, au Somaliland. La Library of Congress la présente comme un grand centre de commerce et de culture musulmane, réputé pour ses écoles et ses mosquées, et capitale de l'État médiéval d'Adal. Elle a décliné après les expéditions éthiopiennes des années 1560-1660, au profit de Berbera.",
+      "regions": [
+        "Awdal"
+      ],
+      "sources": [
+        "S27",
+        "S39",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "médiéval à moderne",
+      "coordonnees": {
+        "lat": 11.35389,
+        "lng": 43.47306
+      },
+      "wikidata": "Q157800",
+      "sensible": true,
+      "note_sensibilite": "Site situé dans le territoire du Somaliland, dont le statut est contesté : Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-site-berbera",
+      "nom": "Berbera",
+      "type": "ville_historique",
+      "description": "Berbera est un port du golfe d'Aden, devenu après le déclin de Zeila le principal centre du commerce musulman du nord de la péninsule. La Library of Congress rappelle que le major A. Hunter y a négocié en février 1884 les traités de protection avec les clans, point de départ de l'occupation britannique du nord. Elle a été la capitale du protectorat britannique de 1884 à 1941, selon Wikipédia.",
+      "regions": [
+        "Sahil"
+      ],
+      "sources": [
+        "S27",
+        "S41",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "du Moyen Âge à nos jours",
+      "coordonnees": {
+        "lat": 10.43556,
+        "lng": 45.01639
+      },
+      "wikidata": "Q191718",
+      "sensible": true,
+      "note_sensibilite": "Site situé dans le territoire du Somaliland, dont le statut est contesté : Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-site-laas-geel",
+      "nom": "Laas Geel",
+      "type": "site_archeologique",
+      "description": "Laas Geel est un ensemble d'abris sous roche aux portes de Hargeisa, découvert en 2002, qui compte parmi les plus anciennes peintures rupestres représentant des bovins domestiqués dans la Corne de l'Afrique. Wikipédia date ces peintures d'environ 4 500 à 5 500 ans. Le site est situé au Somaliland.",
+      "regions": [
+        "Hargeisa (Maroodi Jeex)"
+      ],
+      "sources": [
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Découverte 2002 (mission française), 4 500 à 5 500 ans, Hargeisa, Maroodi Jeex confirmés ; QID Q1799347 confirmé."
+      },
+      "periode": "vers 3500-2500 av. J.-C. (estimation)",
+      "coordonnees": {
+        "lat": 9.7809111,
+        "lng": 44.4436417
+      },
+      "wikidata": "Q1799347",
+      "sensible": true,
+      "note_sensibilite": "Site situé dans le territoire du Somaliland, dont le statut est contesté : Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-site-taleh",
+      "nom": "Taleh (Taleex)",
+      "type": "lieu_de_memoire",
+      "description": "Taleh est une ville du nord-est, ancienne capitale du mouvement derviche mené par Mohammed Abdullah Hassan. La Library of Congress cite le bombardement de Taleex par l'aviation britannique en 1920 comme coup décisif contre les derviches. Wikipédia décrit les forts de Taleh construits en 1909-1910, parmi les structures les moins altérées de cette époque dans la province de Sool.",
+      "regions": [
+        "Sool"
+      ],
+      "sources": [
+        "S44",
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "1909-1920",
+      "coordonnees": {
+        "lat": 9.1475,
+        "lng": 48.42083
+      },
+      "wikidata": "Q1111521",
+      "sensible": true,
+      "note_sensibilite": "Site de mémoire d'un conflit colonial et lié à une zone au statut politique disputé (Sool) : Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-site-hafun",
+      "nom": "Hafun (Opone)",
+      "type": "site_archeologique",
+      "description": "Hafun est une petite ville de la côte du Bari, la plus orientale du continent africain, que Wikipédia identifie à l'ancien port d'Opone cité par le Périple de la mer Érythrée au Ier siècle. Le site aurait fait commerce de cannelle, d'ivoire, de peaux et d'encens, et des poteries découvertes à Damo auraient été comparées à des productions du monde mycénien.",
+      "regions": [
+        "Bari",
+        "Puntland"
+      ],
+      "sources": [
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Identification à Opone (Périple, Ier s.), Damo/poteries mycéniennes, commerce cannelle, ivoire, peaux, encens confirmés sur la page citée ; QID Q1017205 (cap) cohérent."
+      },
+      "periode": "Antiquité",
+      "coordonnees": {
+        "lat": 10.41667,
+        "lng": 51.26667
+      },
+      "wikidata": "Q1017205"
+    },
+    {
+      "id": "SO-site-musee-national",
+      "nom": "Musée national de Somalie",
+      "type": "musee",
+      "description": "Le musée national de Somalie, à Mogadiscio, a été créé en 1933 sous l'administration coloniale italienne dans l'ancienne résidence du gouverneur (Garesa). Détruit pendant la guerre civile, qui a fait disparaître l'essentiel de ses collections, il a rouvert le 1er juillet 2020 après une reconstruction. Il présente des pièces archéologiques, des armes, des objets d'artisanat et de l'histoire de la résistance coloniale.",
+      "regions": [
+        "Mogadiscio"
+      ],
+      "sources": [
+        "S47",
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "periode": "1933, rouvert en 2020",
+      "coordonnees": {
+        "lat": 2.043,
+        "lng": 45.337167
+      },
+      "wikidata": "Q2033310"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "SO-tradition-zaffa",
+      "nom": "La zaffa, procession nuptiale traditionnelle",
+      "categorie": "fete",
+      "description": "La zaffa est une procession qui accompagne le passage de la fiancée et du marié à la vie conjugale, avec rites, musique, danse et fête. Elle commence par des préparatifs : bain de purification, henné, vêtements et bijoux. Des gestes symboliques protègent le couple, comme boire du lait, casser un œuf ou porter la cape d'un parent. L'élément est inscrit en 2025 sur la liste représentative de l'UNESCO, par la Somalie avec la Mauritanie, la Jordanie, l'Irak, les Émirats arabes unis, les Comores et Djibouti.",
+      "communautes": [
+        "communautés du pays"
+      ],
+      "regions": [
+        "Somalie"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "02283",
+        "annee": 2025,
+        "url": "https://ich.unesco.org/en/RL/the-zaffa-in-the-traditional-wedding-02283"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S48",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2025 (20.COM), id 02283, sept États, gestes symboliques (lait, œuf, cape) confirmés sur la page UNESCO."
+      },
+      "periode": "depuis longtemps ; inscrit en 2025"
+    },
+    {
+      "id": "SO-tradition-xeer-ciise",
+      "nom": "Xeer Ciise, lois coutumières orales des communautés somali-Issa",
+      "categorie": "oralite",
+      "description": "Le Xeer Ciise désigne l'ensemble des lois coutumières orales des communautés somali-Issa d'Éthiopie, de Djibouti et de Somalie. Il comprend une constitution politique qui répartit le pouvoir, un code pénal axé sur la réconciliation et la compensation, et un code de conduite sociale. Il se transmet par des contes, proverbes, jeux, poèmes et rites d'initiation, ainsi que par des programmes d'éducation. Il a été inscrit en 2024 sur la liste représentative de l'UNESCO.",
+      "communautes": [
+        "Issa (Somali-Issa)"
+      ],
+      "regions": [
+        "Somalie",
+        "Éthiopie",
+        "Djibouti"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "02087",
+        "annee": 2024,
+        "url": "https://ich.unesco.org/en/RL/xeer-ciise-oral-customary-laws-of-somali-issa-communities-in-ethiopia-djibouti-and-somalia-02087"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S50",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2024 (19.COM), id 02087, trois composantes confirmés sur la page UNESCO. Le QID Q3236718 désigne le système juridique xeer en général (pas la seule inscription Issa)."
+      },
+      "periode": "inscrit en 2024",
+      "wikidata": "Q3236718"
+    },
+    {
+      "id": "SO-tradition-dhaanto",
+      "nom": "Dhaanto, chant et danse populaires",
+      "categorie": "danse",
+      "description": "Le dhaanto est un style de chant et de danse collective de la tradition somalie. Wikipédia indique que le nom signifie à peu près « la meilleure des danses » et que ce genre était très répandu dans l'Ogaden. Le mouvement derviche l'aurait relancé à la fin du XIXe siècle pour soutenir le moral des combattants, parfois chanté à cheval. Il a ensuite servi dans l'Ogaden et se pratique encore lors de fêtes régionales.",
+      "communautes": [
+        "Somali"
+      ],
+      "regions": [
+        "Ogaden",
+        "Jubaland",
+        "Somalie"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S51",
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Sens du nom, Ogaden, relance par les derviches fin XIXe confirmés sur Wikipédia ; QID Q16960459 confirmé."
+      },
+      "wikidata": "Q16960459"
+    },
+    {
+      "id": "SO-tradition-buraanbur",
+      "nom": "Buraanbur, poésie des femmes",
+      "categorie": "oralite",
+      "description": "Le buraanbur est une forme poétique traditionnellement composée par les femmes, souvent récitée avec des tambours, des battements de mains et une danse lors de mariages ou d'autres rassemblements. Wikipédia le présente comme la contrepartie féminine du gabay, de mesure plus légère. Il a servi à exprimer l'expérience des femmes et à porter des messages politiques ou éducatifs, notamment pendant le mouvement d'indépendance.",
+      "communautes": [
+        "femmes somalies"
+      ],
+      "regions": [
+        "Somalie",
+        "Somaliland",
+        "Djibouti",
+        "Éthiopie"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique : Wikipédia (Abdullahi 2001, Wieringa 1995) ; à confirmer par la publication d'origine."
+      },
+      "wikidata": "Q18205354"
+    },
+    {
+      "id": "SO-tradition-poesie-orale",
+      "nom": "Poésie orale et art de la parole (gabay, proverbes)",
+      "categorie": "oralite",
+      "description": "La Library of Congress souligne que, chez les Somalis, la maîtrise de la parole et du vers donne du prestige, et que poèmes et proverbes poétiques servaient dans les assemblées politiques ou religieuses et dans les tribunaux. Wikipédia rappelle l'idée de « nation de poètes », reprise par Margaret Laurence, et présente le gabay comme la forme la plus haute de la poésie, généralement composée par les hommes. Nuruddin Farah dit avoir grandi dans une culture où la poésie est un art qui demande des années d'apprentissage.",
+      "communautes": [
+        "Somalis"
+      ],
+      "regions": [
+        "toute la région somalie"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S6",
+        "S53",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "nom_local": "Maanso, gabay",
+      "wikidata": "Q3831139"
+    },
+    {
+      "id": "SO-tradition-dabqaad",
+      "nom": "Dabqaad, brûle-encens",
+      "categorie": "artisanat",
+      "description": "Le dabqaad est un brûle-parfum d'argile ou de pierre tendre que les familles somalies utilisent pour parfumer la maison après un grand repas ou à l'arrivée d'invités. On pose de l'encens (foox) ou de l'uunsi sur du charbon ardent : la fumée parfume la pièce pendant des heures. Wikipédia indique que le matériau est la sépiolite, extraite autour d'El Buur.",
+      "communautes": [
+        "foyers somalis"
+      ],
+      "regions": [
+        "Somalie",
+        "Djibouti",
+        "Éthiopie"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S55"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique : Wikipédia (Abdullahi 2001, p. 98-99)."
+      },
+      "nom_local": "Dabqaad (girgire)",
+      "wikidata": "Q1156584"
+    },
+    {
+      "id": "SO-tradition-petit-dejeuner",
+      "nom": "Canjeero (laxoox) et thé épicé : le petit-déjeuner somali",
+      "categorie": "cuisine",
+      "description": "Le petit-déjeuner somali associe le thé épicé (shaah) ou le café à une crêpe fine, le canjeero ou laxoox, mangée avec du beurre clarifié, du miel ou de l'huile de sésame. Selon Wikipédia, elle est plus petite, plus fine et plus sucrée que l'injera éthiopienne. D'autres pains, comme le sabaayad et le muufo, et des plats de foie ou de viande séchée complètent le repas.",
+      "communautes": [
+        "Somalis"
+      ],
+      "regions": [
+        "sud (canjeero)",
+        "nord (laxoox)"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S56"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique : Wikipédia."
+      },
+      "nom_local": "Canjeero / Laxoox",
+      "wikidata": "Q846538"
+    },
+    {
+      "id": "SO-tradition-dhikr-soufi",
+      "nom": "Dhikr et culte des saints des confréries soufies",
+      "categorie": "rite",
+      "description": "Les confréries soufies (Qadiriyya, Ahmadiyya-Idrisiyya, Salihiyya) tiennent une place majeure dans l'islam somali, d'après la Library of Congress. Leurs cérémonies de dhikr induisent des états d'extase par des chants de textes religieux et des gestes rythmés, et leurs fondateurs ont créé des communautés agricoles appelées jamaat. Les tombeaux de saints comme cheikh Ali Maye Durogba à Merca sont des lieux de pèlerinage.",
+      "communautes": [
+        "confréries soufies (Qadiriyya, Salihiyya, Ahmadiyya-Idrisiyya)"
+      ],
+      "regions": [
+        "Mogadiscio",
+        "Merca",
+        "Barawa",
+        "Jubba"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S37"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description d'après une synthèse de 1993 ; la pratique contemporaine n'est pas documentée ici."
+      },
+      "nom_local": "Dhikr, tariqa",
+      "sensible": true,
+      "note_sensibilite": "Pratique religieuse et lieux de culte : validation par des représentants des confréries avant publication."
+    },
+    {
+      "id": "SO-tradition-diya",
+      "nom": "Groupes de paiement de la diya (compensation collective)",
+      "categorie": "savoir",
+      "description": "La Library of Congress décrit les groupes de paiement de la diya comme des alliances de lignages liées par un contrat, traditionnellement oral. Ils règlent les compensations en cas de meurtre ou de blessure, et servent aussi d'entraide en cas de difficulté économique. En 1964, on en comptait plus de 1 000, de 300 à plus de 5 000 hommes chez les nomades.",
+      "communautes": [
+        "Somalis"
+      ],
+      "regions": [
+        "toute la Somalie"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S26",
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Données de 1964 rapportées par une synthèse de 1993 ; la pratique actuelle n'est pas documentée ici."
+      },
+      "nom_local": "Mag, diya",
+      "sensible": true,
+      "note_sensibilite": "Sujet lié à l'organisation en clans, au cœur des tensions politiques : à relire par des spécialistes."
+    },
+    {
+      "id": "SO-tradition-pastoralisme",
+      "nom": "Pastoralisme nomade et migrations saisonnières",
+      "categorie": "savoir",
+      "description": "Une grande part de la population vit de l'élevage nomade, avec des déplacements liés aux saisons. Selon la Library of Congress, en saison sèche les nomades se rassemblent autour de points d'eau permanents ; à la saison des pluies, ils se dispersent dans le Haud avec leurs troupeaux de moutons, de chèvres et de chameaux. Le recensement de 1975 comptait 59 % de nomades.",
+      "communautes": [
+        "Haud",
+        "vallée du Nugaal",
+        "Ogo"
+      ],
+      "regions": [
+        "nord et centre de la Somalie"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S57"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre de 1975 (recensement contesté) ; part actuelle de nomades non documentée ici."
+      }
+    },
+    {
+      "id": "SO-tradition-navigation-bajuni",
+      "nom": "Pêche, navigation et commerce côtier des Bajuni et Amarani",
+      "categorie": "savoir",
+      "description": "Les Bajuni et les Amarani ont fait de la pêche, de la navigation et du petit commerce leur activité principale, sur la côte de Kismayo à Lamu pour les premiers, à Barawa, Mogadiscio, Merca et Afgooye pour les seconds. Ils parlent des dialectes du swahili et ont peu de contacts avec les autres communautés, sauf en ville, d'après la Library of Congress.",
+      "communautes": [
+        "Bajuni",
+        "Amarani"
+      ],
+      "regions": [
+        "îles Bajun",
+        "côte du Banaadir"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source de 1993 ; état actuel non documenté ici."
+      }
+    },
+    {
+      "id": "SO-tradition-jamaa",
+      "nom": "Jamaa, communautés religieuses agricoles",
+      "categorie": "architecture",
+      "description": "Les jamaa sont des communautés agricoles fondées par des chefs de confréries soufies, d'après la Library of Congress. Le cheikh Ibrahim Hassan Jebro a fondé en 1819 le premier jamaa somali sur le fleuve Jubba, et d'autres ont été créés par des disciples de la Salihiyya chez les Shidle et les Ajuran. Certaines étaient réservées à des hommes célibataires, la plupart accueillaient des familles.",
+      "communautes": [
+        "Jubba",
+        "Shabeelle"
+      ],
+      "regions": [
+        "vallées du Jubba et du Shabeelle"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S37"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source de 1993 ; la catégorie « architecture » est approximative (communauté et habitat)."
+      }
+    },
+    {
+      "id": "SO-tradition-musique-moderne",
+      "nom": "Musique moderne des années 1960-1980 et troupe Waaberi",
+      "categorie": "musique",
+      "description": "Dès les années 1960, la chanteuse Maryam Mursal fait carrière à Mogadiscio en mêlant blues, soul et influences somalies et arabes, ce qu'on a appelé « jazz somalien ». Wikipédia rapporte qu'elle a collaboré avec Waaberi, une troupe de 300 membres liée au Théâtre national. Real World Records la décrit comme la première étoile féminine d'une société musulmane fortement masculine, dont le répertoire traditionnel accompagne le oud et des percussions.",
+      "communautes": [
+        "Mogadiscio"
+      ],
+      "regions": [
+        "Mogadiscio",
+        "Hargeisa"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S58",
+        "S59"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "« Jazz somalien » : expression de Wikipédia."
+      },
+      "nom_local": "Waaberi"
+    },
+    {
+      "id": "SO-tradition-xagaa-bax",
+      "nom": "Xagaa-bax, villégiature estivale sur la côte",
+      "categorie": "fete",
+      "description": "À Berbera, les habitants quittent les lieux chauds de l'été pour des endroits plus frais, une coutume nommée xagaa-bax, qui existe aussi dans d'autres villes côtières comme Djibouti et Bosaso. Wikipédia relie ce usage à l'origine du nom de la ville, qui viendrait du somali beri-beri (« de temps en temps »), puisque Berbera n'était d'abord habitée que pendant les mois frais.",
+      "communautes": [
+        "Berbera",
+        "villes côtières"
+      ],
+      "regions": [
+        "nord de la Somalie"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique : Wikipédia ; étymologie à vérifier."
+      },
+      "nom_local": "Xagaa-bax"
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "SO-personnalite-ahmad-guray",
+      "nom": "Ahmad ibn Ibrahim al-Ghazi (Ahmad Guray, « Gragn »)",
+      "wikidata": "Q335728",
+      "description": "Imam du sultanat d'Adal, il mena au XVIe siècle des campagnes contre le royaume chrétien d'Éthiopie. La Library of Congress le cite sous le nom d'imam Ahmad Guray (1506-1543) et rappelle qu'une expédition portugaise a aidé l'Éthiopie ; l'imam est mort sur le champ de bataille. Il reste une figure centrale de l'histoire de la Corne de l'Afrique.",
+      "roles": [
+        "imam du sultanat d'Adal",
+        "chef militaire"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XVIe siècle",
+      "naissance": {
+        "date": "1506",
+        "lieu": "Hubat, sultanat d'Adal (selon Wikipédia)"
+      },
+      "sources": [
+        "S39",
+        "S60"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Figure partagée entre la Somalie et l'Éthiopie ; dates d'après Wikipédia (naissance c. 1506, mort le 21 février 1543). Lieux à vérifier."
+      },
+      "deces": {
+        "date": "1543-02-21",
+        "lieu": "champ de bataille"
+      },
+      "sensible": true,
+      "note_sensibilite": "Figure controversée dans l'historiographie éthiopienne et somalienne : présentation neutre à valider."
+    },
+    {
+      "id": "SO-personnalite-sayyid-mohammed",
+      "nom": "Mohammed Abdullah Hassan (le Sayyid)",
+      "wikidata": "Q557341",
+      "description": "Poète, orateur et chef religieux de la confrérie Salihiyya, il dirigea de 1899 à 1920 le mouvement derviche qui résista aux Britanniques, aux Éthiopiens et aux Italiens. La Library of Congress note que les Britanniques le surnommaient le « Mad Mullah » et qu'il est devenu un héros du nationalisme somali. Son talent poétique a été essentiel à son influence.",
+      "roles": [
+        "chef du mouvement derviche",
+        "poète"
+      ],
+      "domaines": [
+        "résistance",
+        "politique",
+        "poésie"
+      ],
+      "epoque": "XIXe-XXe siècles",
+      "naissance": {
+        "date": "1856-04-07",
+        "lieu": "vallée de Sacmadeeqa, région de Ciid (selon Wikipédia)"
+      },
+      "sources": [
+        "S44",
+        "S61",
+        "S37"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de naissance : Wikipédia donne 1856 ; d'autres références donnent 1864. Date de décès : 21 décembre 1920 selon Wikipédia, 1920 ou 1921 selon d'autres sources. Lieu de décès à préciser."
+      },
+      "deces": {
+        "date": "1920-12-21"
+      },
+      "sensible": true,
+      "note_sensibilite": "Figure de résistance au bilan débattu (pertes humaines importantes dans le nord) : à valider."
+    },
+    {
+      "id": "SO-personnalite-uways-barawi",
+      "nom": "Cheikh Uways al-Barawi",
+      "wikidata": "Q7903801",
+      "description": "Cheikh de la confrérie Qadiriyya, mort en 1909 (né en 1846 ou 1847 selon les passages de Wikipédia), il a diffusé son enseignement dans l'intérieur du sud de la Somalie. La Library of Congress précise qu'il écrivait une poésie dévote en arabe et qu'il a essayé de traduire des hymnes en somali en créant son propre système phonétique. Omniglot rappelle que son alphabet d'inspiration arabe a précédé l'osmanya.",
+      "roles": [
+        "maître soufi",
+        "poète"
+      ],
+      "domaines": [
+        "savoirs",
+        "poésie",
+        "religion"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "1846",
+        "lieu": "Barawa (selon Wikipédia)"
+      },
+      "sources": [
+        "S37",
+        "S8",
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Wikipédia donne 1846 dans l'infobox mais 1847 dans l'introduction : incertitude signalée dans la description. Décès 1909, Qadiriyya, Barawa confirmés."
+      },
+      "deces": {
+        "date": "1909"
+      }
+    },
+    {
+      "id": "SO-personnalite-osman-kenadid",
+      "nom": "Osman Yusuf Kenadid (Cusmaan Yuusuf Keenadiid)",
+      "wikidata": "Q1054273",
+      "description": "Poète, enseignant et membre de la famille régnante de Hobyo, il a créé l'alphabet osmanya, destiné à écrire le somali. Omniglot situe cette création entre 1920 et 1922 ; l'alphabet a été utilisé dans les écoles de son sultanat puis, surtout dans les années 1970, pour la correspondance personnelle. Il a été remplacé comme orthographe officielle par l'alphabet latin en 1972.",
+      "roles": [
+        "inventeur de l'alphabet osmanya",
+        "poète",
+        "enseignant"
+      ],
+      "domaines": [
+        "savoirs",
+        "littérature"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1889",
+        "lieu": "Ceel Huur, sultanat de Hobyo (selon Wikipédia)"
+      },
+      "sources": [
+        "S8",
+        "S63",
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de décès : le 14 août selon l'en-tête de Wikipédia, le 31 août dans le texte du même article ; à vérifier."
+      },
+      "deces": {
+        "date": "1972-08-14",
+        "lieu": "Mogadiscio"
+      }
+    },
+    {
+      "id": "SO-personnalite-aden-adde",
+      "nom": "Aden Abdullah Osman Daar (Aden Adde)",
+      "wikidata": "Q157197",
+      "description": "Premier président de la République somalie, de 1960 à 1967, il avait présidé l'Assemblée législative de 1956 à 1960 et appartenait à la Ligue de la jeunesse somalie. La Library of Congress le mentionne comme premier président. Il est mort à Nairobi à 98 ans.",
+      "roles": [
+        "premier président de la République",
+        "président de l'Assemblée législative"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1908-12-09",
+        "lieu": "Beledweyne"
+      },
+      "sources": [
+        "S65",
+        "S66",
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates et lieux : Wikipédia uniquement ; la Library of Congress ne cite que sa fonction."
+      },
+      "deces": {
+        "date": "2007-06-08",
+        "lieu": "Nairobi"
+      }
+    },
+    {
+      "id": "SO-personnalite-abdullahi-issa",
+      "nom": "Abdullahi Issa Mohamud",
+      "wikidata": "Q317806",
+      "description": "Dirigeant de la Ligue de la jeunesse somalie, il est devenu en 1956 le premier premier ministre du territoire sous tutelle italienne, à la tête d'un gouvernement de cinq ministères tous confiés à des Somalis. Son gouvernement a préparé les conditions de l'indépendance pendant quatre ans, jusqu'en 1960.",
+      "roles": [
+        "premier ministre (1956-1960)",
+        "dirigeant de la SYL"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {},
+      "sources": [
+        "S67",
+        "S68"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates et lieux de naissance et de décès non retenus : aucune source ouverte pendant ce travail. La Library of Congress écrit « Abdullaahi Iise »."
+      }
+    },
+    {
+      "id": "SO-personnalite-hadraawi",
+      "nom": "Hadraawi (Maxamed Ibraahim Warsame)",
+      "wikidata": "Q2961273",
+      "description": "Poète et dramaturge, lauréat 2012 du Fonds Prince Claus, il est considéré comme l'un des poètes somalis les plus importants du XXe siècle. Ses œuvres, écrites surtout en somali, tournent autour de la liberté, de la justice et de la démocratie. Il a aussi plaidé pour la paix et la réconciliation.",
+      "roles": [
+        "poète",
+        "dramaturge",
+        "parolier"
+      ],
+      "domaines": [
+        "littérature",
+        "poésie"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1943",
+        "lieu": "Balli-Alanle, région du Togdheer (selon Wikipédia ; Burao selon une autre source citée)"
+      },
+      "sources": [
+        "S69",
+        "S70"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Prix Prince Claus 2012, 1943-2022, naissance Balli-Alanle ou Burao, décès 18 août 2022 à Hargeisa confirmés ; QID Q2961273 confirmé."
+      },
+      "deces": {
+        "date": "2022-08-18",
+        "lieu": "Hargeisa"
+      },
+      "sensible": true,
+      "note_sensibilite": "Il est étroitement lié à l'histoire du Somaliland ; présentation neutre à valider."
+    },
+    {
+      "id": "SO-personnalite-nuruddin-farah",
+      "nom": "Nuruddin Farah",
+      "wikidata": "Q323344",
+      "description": "Romancier somalien né à Baidoa, lauréat du Neustadt International Prize en 1998. Il a grandi dans un milieu multilingue, d'une mère poétesse et d'un père marchand et interprète, et choisi l'anglais pour écrire. Son deuxième roman, A Naked Needle (1976), a indisposé le régime et l'a poussé à l'exil.",
+      "roles": [
+        "romancier",
+        "dramaturge",
+        "essayiste"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1945",
+        "lieu": "Baidoa"
+      },
+      "sources": [
+        "S71",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "SO-personnalite-abdi-bile",
+      "nom": "Abdi Bile",
+      "wikidata": "Q308151",
+      "description": "Coureur de demi-fond, il est devenu en 1987 le premier Somalien champion du monde, sur 1 500 m à Rome. World Athletics rappelle qu'il a donné son maillot de cette course à une exposition du patrimoine de l'athlétisme en 2022. Il est considéré comme l'athlète somalien le plus titré.",
+      "roles": [
+        "athlète",
+        "champion du monde du 1 500 m (1987)"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1962-12-28",
+        "lieu": "Las Anod"
+      },
+      "sources": [
+        "S72",
+        "S73"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 28 décembre 1962 à Las Anod, premier Somalien champion du monde 1987 (1 500 m), maillot donné en 2022 confirmés (World Athletics, Wikipédia)."
+      },
+      "sensible": true,
+      "note_sensibilite": "Las Anod se trouve dans une zone dont le contrôle politique est disputé ; la ville est citée comme lieu de naissance seulement."
+    },
+    {
+      "id": "SO-personnalite-maryam-mursal",
+      "nom": "Maryam Mursal",
+      "wikidata": "Q467153",
+      "description": "Chanteuse et compositrice, elle a commencé à chanter professionnellement à Mogadiscio en 1966, première star féminine dans une société très masculine, selon Real World Records. Elle a fui la guerre civile, avec ses cinq enfants, à pied jusqu'à Djibouti, où l'ambassade du Danemark l'a accueillie. Son premier disque occidental, New Dawn, est sorti chez Real World.",
+      "roles": [
+        "chanteuse",
+        "compositrice"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1950-01-01",
+        "lieu": "Somalie (famille originaire de Boorama, selon Wikipédia)"
+      },
+      "sources": [
+        "S58",
+        "S59"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de naissance (1er janvier 1950) : Wikipédia uniquement."
+      }
+    },
+    {
+      "id": "SO-personnalite-fatima-jibrell",
+      "nom": "Fatima Jibrell",
+      "wikidata": "Q534878",
+      "description": "Militante écologiste somalienne, lauréate du prix Goldman en 2002. Elle a obtenu du gouvernement régional du nord-est l'interdiction des exportations de charbon de bois issu d'acacias centenaires, et dirigé l'ONG Horn Relief (aujourd'hui Adeso). Elle a aussi contribué à créer la Coalition des femmes pour la paix.",
+      "roles": [
+        "écologiste",
+        "fondatrice d'ONG"
+      ],
+      "domaines": [
+        "environnement",
+        "société civile"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1947-12-30",
+        "lieu": "Sanaag"
+      },
+      "sources": [
+        "S74",
+        "S75"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date et lieu de naissance : Wikipédia uniquement."
+      }
+    },
+    {
+      "id": "SO-personnalite-samia-yusuf-omar",
+      "nom": "Samia Yusuf Omar",
+      "wikidata": "Q290451",
+      "description": "Sprinteuse née à Mogadiscio, elle a couru le 200 m aux Jeux olympiques de Pékin en 2008 et a été longuement applaudie malgré sa dernière place de série. Olympedia rapporte qu'elle a reçu des menaces après ces Jeux, a quitté la Somalie en 2010 pour chercher un entraîneur et est morte en Méditerranée en tentant de rejoindre l'Italie, en avril 2012.",
+      "roles": [
+        "athlète",
+        "sprinteuse"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1991-03-25",
+        "lieu": "Mogadiscio"
+      },
+      "sources": [
+        "S76",
+        "S77",
+        "S78"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 25 mars 1991 à Mogadiscio (Olympedia signale une incertitude avec le 30 avril), décès 2 avril 2012 en Méditerranée, départ en octobre 2010, 8e de série au 200 m confirmés."
+      },
+      "deces": {
+        "date": "2012-04-02",
+        "lieu": "mer Méditerranée"
+      },
+      "sensible": true,
+      "note_sensibilite": "Sujet de mort tragique d'une personne récente : ton respectueux, validation de la famille ou d'un partenaire conseillée."
+    },
+    {
+      "id": "SO-personnalite-hawa-abdi",
+      "nom": "Hawa Abdi",
+      "wikidata": "Q3595473",
+      "description": "Médecin et militante des droits humains, première gynécologue-obstétricienne de Somalie. Elle a ouvert une clinique sur les terres familiales du couloir d'Afgooye, devenue pendant la guerre civile un refuge pour des milliers de déplacés. Elle a été nommée pour le prix Nobel de la paix et a fondé la fondation qui porte son nom.",
+      "roles": [
+        "médecin",
+        "fondatrice de fondation humanitaire"
+      ],
+      "domaines": [
+        "médecine",
+        "droits humains"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1947",
+        "lieu": "Mogadiscio"
+      },
+      "sources": [
+        "S79",
+        "S80",
+        "S81",
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour de naissance (17 mai 1947) : Wikipédia uniquement."
+      },
+      "deces": {
+        "date": "2020-08-05",
+        "lieu": "Mogadiscio"
+      }
+    },
+    {
+      "id": "SO-personnalite-ilwad-elman",
+      "nom": "Ilwad Elman",
+      "wikidata": "Q16728813",
+      "description": "Militante sociale somali-canadienne, active au Centre Elman pour la paix et les droits humains à Mogadiscio, fondé par sa famille. Elle y travaille sur la réinsertion des enfants et jeunes sortis de groupes armés et sur l'accompagnement des survivantes de violences sexuelles et de genre. Elle est revenue en Somalie en 2010.",
+      "roles": [
+        "militante",
+        "dirigeante d'ONG"
+      ],
+      "domaines": [
+        "société civile",
+        "droits humains"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1988 ou 1989",
+        "lieu": "Mogadiscio"
+      },
+      "sources": [
+        "S83",
+        "S84"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de naissance incertaine (1988-1990 selon les sources)."
+      }
+    },
+    {
+      "id": "SO-personnalite-warsan-shire",
+      "nom": "Warsan Shire",
+      "wikidata": "Q16232420",
+      "description": "Poétesse britannique née de parents somaliens à Nairobi, élevée à Londres. Elle a reçu le premier Brunel International African Poetry Prize et été la première Young Poet Laureate de Londres, selon la Poetry Foundation. Elle a écrit les poèmes du film musical Lemonade et du film Black Is King.",
+      "roles": [
+        "poétesse",
+        "éditrice"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1988-08-01",
+        "lieu": "Nairobi (Kenya)"
+      },
+      "sources": [
+        "S85",
+        "S86"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Née au Kenya de parents somaliens et élevée au Royaume-Uni : appartenance à la diaspora somalienne."
+      }
+    },
+    {
+      "id": "SO-personnalite-waris-dirie",
+      "nom": "Waris Dirie",
+      "wikidata": "Q78644",
+      "description": "Mannequin, autrice et militante contre les mutilations génitales féminines. Encyclopedia.com la dit issue d'une famille nomade daarood, née vers 1965 selon son estimation, qui a fui un mariage forcé avant de devenir mannequin à Londres. Son nom signifie « fleur du désert » et est devenu le titre de son premier livre, Desert Flower.",
+      "roles": [
+        "mannequin",
+        "autrice",
+        "militante"
+      ],
+      "domaines": [
+        "société civile",
+        "droits des femmes"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1965 (estimation)",
+        "lieu": "désert somalien (Galkayo selon Wikipédia)"
+      },
+      "sources": [
+        "S87",
+        "S88"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Famille nomade daarood, naissance vers 1965, fuite d'un mariage forcé, « fleur du désert », Londres confirmés ; Galkayo (21 octobre 1965) selon Wikipédia confirmé."
+      },
+      "sensible": true,
+      "note_sensibilite": "Sujet de mutilations génitales féminines : formulation à relire."
+    }
+  ],
+  "evenements": [
+    {
+      "id": "SO-evenement-samaale-peninsule",
+      "titre": "Les Samaale occupent la péninsule",
+      "date": "0100-01-01",
+      "date_affichee": "vers 100",
+      "precision": "siecle",
+      "description": "Selon la Library of Congress, qui s'appuie sur le linguiste Bernd Heine, les proto-Somalis (Samaale) auraient atteint l'ensemble de la Corne de l'Afrique vers l'an 100. Leurs ancêtres venaient d'une zone allant du lac Turkana à l'océan Indien et avaient peu à peu gagné le nord.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Reconstruction historique approximative d'après archéologie et linguistique."
+      },
+      "acteurs": [
+        "Samaale"
+      ],
+      "regions": [
+        "Corne de l'Afrique"
+      ]
+    },
+    {
+      "id": "SO-evenement-ibn-battuta",
+      "titre": "Ibn Battûta à Mogadiscio",
+      "date": "1331-01-01",
+      "date_affichee": "1331",
+      "precision": "annee",
+      "description": "Le voyageur arabe Ibn Battûta visite Mogadiscio en 1331. Il décrit une ville très grande dont les marchands exportent du tissu vers l'Égypte, au moment où la cité atteint, selon la Library of Congress, son plus haut niveau de prospérité.",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Ibn Battûta"
+      ],
+      "regions": [
+        "Mogadiscio"
+      ]
+    },
+    {
+      "id": "SO-evenement-yeshaq-ifat",
+      "titre": "Campagne éthiopienne contre l'Ifat et première mention écrite du mot « Somali »",
+      "date": "1415-01-01",
+      "date_affichee": "1415",
+      "precision": "annee",
+      "description": "Le roi d'Éthiopie Yeshaq envahit le royaume musulman d'Ifat en 1415 et poursuit son roi Saad ad Din jusqu'à une île au large de Zeila, où celui-ci est tué. La Library of Congress note que le mot « Somali » apparaît pour la première fois dans une trace écrite, dans l'hymne de victoire composé sur l'ordre de Yeshaq.",
+      "sources": [
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chronologie de la Library of Congress ; à confirmer par la recherche historique."
+      },
+      "acteurs": [
+        "Yeshaq",
+        "Saad ad Din"
+      ],
+      "regions": [
+        "Zeila",
+        "Corne de l'Afrique"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode de conflit religieux : présentation neutre."
+    },
+    {
+      "id": "SO-evenement-mort-ahmad-guray",
+      "titre": "Mort de l'imam Ahmad Guray",
+      "date": "1543-01-01",
+      "date_affichee": "1543",
+      "precision": "annee",
+      "description": "L'imam Ahmad Guray (1506-1543) dirige une armée musulmane qui s'enfonce profondément en Éthiopie au XVIe siècle. Une expédition portugaise conduite par Pedro da Gama aide alors l'Éthiopie, et la Library of Congress précise que l'imam meurt sur le champ de bataille.",
+      "sources": [
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Ahmad Guray",
+        "Pedro da Gama"
+      ],
+      "regions": [
+        "Éthiopie",
+        "Adal"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit religieux interrégional ancien : à présenter sans polarisation."
+    },
+    {
+      "id": "SO-evenement-ajuran",
+      "titre": "État ajuran",
+      "date": "1550-01-01",
+      "date_affichee": "1550-1650",
+      "precision": "annee",
+      "description": "Entre 1550 et 1650, le pouvoir se déplace vers l'intérieur, entre les fleuves Shabeelle et Jubba, avec l'essor de l'État ajuran sous le clan des Gareen. Il garde une grande puissance jusqu'à la pénétration portugaise sur la côte, selon la Library of Congress.",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1650-12-31",
+      "acteurs": [
+        "Ajuran",
+        "Gareen"
+      ],
+      "regions": [
+        "entre Shabeelle et Jubba"
+      ]
+    },
+    {
+      "id": "SO-evenement-sultanats-majeerteen-hobyo",
+      "titre": "Sultanats des Majeerteen et de Hobyo",
+      "date": "1870-01-01",
+      "date_affichee": "années 1870",
+      "precision": "siecle",
+      "description": "Au milieu du XIXe siècle, deux petits royaumes se forment sur la côte nord-est : celui du Boqor Ismaan Mahamuud et celui du sultan Yuusuf Ali Keenadiid à Hobyo, fondé dans les années 1870 après le retour d'exil de ce dernier avec des mousquetaires hadramis. Ils sont ensuite absorbés par l'expansion coloniale italienne.",
+      "sources": [
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Ismaan Mahamuud",
+        "Yuusuf Ali Keenadiid"
+      ],
+      "regions": [
+        "Majeerteen",
+        "Hobyo"
+      ]
+    },
+    {
+      "id": "SO-evenement-britanniques-berbera",
+      "titre": "Les Britanniques s'installent à Berbera",
+      "date": "1884-02-01",
+      "date_affichee": "février 1884",
+      "precision": "mois",
+      "description": "En février 1884, le major A. Hunter arrive à Berbera pour négocier des traités de protection avec de nombreux clans, et des vice-consuls sont installés à Berbera, Bullaxaar et Saylac. C'est le début de l'occupation britannique du nord de la côte somalie.",
+      "sources": [
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "major A. Hunter"
+      ],
+      "regions": [
+        "Berbera",
+        "Bullaxaar",
+        "Zeila"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode colonial lié au Somaliland actuel : présentation neutre."
+    },
+    {
+      "id": "SO-evenement-protectorats-italiens",
+      "titre": "Protectorats italiens sur Hobyo et les Majeerteen",
+      "date": "1888-01-01",
+      "date_affichee": "1888-1889",
+      "precision": "annee",
+      "description": "L'Italie obtient sa première possession dans le sud en 1888, quand le sultan de Hobyo Keenadiid accepte sa « protection ». En 1889, le sultanat des Majeerteen fait de même, et l'Italie notifie ce protectorat aux puissances de la conférence de Berlin.",
+      "sources": [
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1889-12-31",
+      "acteurs": [
+        "Italie",
+        "Keenadiid",
+        "Ismaan Mahamuud"
+      ],
+      "regions": [
+        "Hobyo",
+        "Majeerteen"
+      ]
+    },
+    {
+      "id": "SO-evenement-derviches",
+      "titre": "Guerre de résistance des derviches",
+      "date": "1899-01-01",
+      "date_affichee": "1899-1920",
+      "precision": "annee",
+      "description": "De 1899 à 1920, les derviches, derrière Mohammed Abdullah Hassan, mènent une guerre contre les Éthiopiens et les Britanniques, l'une des plus longues résistances à la pénétration étrangère en Afrique subsaharienne. La Library of Congress estime qu'elle a coûté la vie à un tiers de la population du nord et ruiné son économie.",
+      "sources": [
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1920-12-31",
+      "acteurs": [
+        "Mohammed Abdullah Hassan",
+        "derviches"
+      ],
+      "regions": [
+        "nord de la Somalie",
+        "Ogaden"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit à lourd bilan humain : les chiffres sont des estimations de 1993."
+    },
+    {
+      "id": "SO-evenement-bombardement-taleex",
+      "titre": "Bombardement de Taleex et fin du mouvement derviche",
+      "date": "1920-01-01",
+      "date_affichee": "1920",
+      "precision": "annee",
+      "description": "En 1920, la Royal Air Force bombarde Taleex, capitale des derviches, après des opérations au sol. La mort de Mohammed Abdullah Hassan met fin à l'insurrection, d'après la Library of Congress.",
+      "sources": [
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Royal Air Force",
+        "Mohammed Abdullah Hassan"
+      ],
+      "regions": [
+        "Taleex"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Violence coloniale : présentation factuelle."
+    },
+    {
+      "id": "SO-evenement-jubaland-italie",
+      "titre": "Cession de la région de Kismayo à l'Italie",
+      "date": "1925-01-01",
+      "date_affichee": "1925",
+      "precision": "annee",
+      "description": "En 1925, la région de Chisimayu (Kismayo), passée aux Britanniques après leur protectorat sur Zanzibar, est cédée à l'Italie, qui complète ainsi son contrôle sur le sud de la Somalie.",
+      "sources": [
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Italie",
+        "Royaume-Uni"
+      ],
+      "regions": [
+        "Kismayo"
+      ]
+    },
+    {
+      "id": "SO-evenement-guerre-mondiale",
+      "titre": "Occupation italienne du nord puis reconquête britannique",
+      "date": "1940-01-01",
+      "date_affichee": "1940-1941",
+      "precision": "annee",
+      "description": "En 1940, l'Italie envahit la Somalie britannique et réunit pour la première fois depuis quarante ans l'ensemble des territoires somalis. En mars 1941, les Britanniques contre-attaquent, reprennent le nord et placent le sud et l'Ogaden sous administration militaire.",
+      "sources": [
+        "S89"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1941-12-31",
+      "acteurs": [
+        "Italie",
+        "Royaume-Uni"
+      ],
+      "regions": [
+        "Somalie britannique",
+        "Somalie italienne",
+        "Ogaden"
+      ]
+    },
+    {
+      "id": "SO-evenement-syl",
+      "titre": "Fondation du Somali Youth Club, ancêtre de la Ligue de la jeunesse somalie",
+      "date": "1943-05-15",
+      "date_affichee": "15 mai 1943",
+      "precision": "jour",
+      "description": "Le Somali Youth Club est fondé à Mogadiscio le 15 mai 1943, sous occupation militaire britannique, par un groupe de jeunes citadins, selon l'article de Hiiraan Online. D'abord tourné vers l'action sociale, l'éducation et la santé, il devient plus tard la Ligue de la jeunesse somalie (SYL), principal parti nationaliste.",
+      "sources": [
+        "S68",
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La date du 15 mai 1943 est celle de l'article de Hiiraan ; d'autres sources parlent du 13 mai et de plusieurs versions sur la fondation."
+      },
+      "acteurs": [
+        "Somali Youth Club",
+        "SYL"
+      ],
+      "regions": [
+        "Mogadiscio"
+      ]
+    },
+    {
+      "id": "SO-evenement-ogaden-1948",
+      "titre": "Retour de l'Ogaden à l'Éthiopie",
+      "date": "1948-01-01",
+      "date_affichee": "1948",
+      "precision": "annee",
+      "description": "En 1948, sous la pression des États-Unis et de l'Union soviétique, la Grande-Bretagne rend l'Ogaden à l'Éthiopie, malgré de vastes protestations somalies.",
+      "sources": [
+        "S90"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Royaume-Uni",
+        "Éthiopie"
+      ],
+      "regions": [
+        "Ogaden"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Question territoriale à l'origine de tensions durables : présentation neutre."
+    },
+    {
+      "id": "SO-evenement-tutelle-italienne",
+      "titre": "Tutelle italienne (AFIS) en vue de l'indépendance",
+      "date": "1950-01-01",
+      "date_affichee": "1950-1960",
+      "precision": "annee",
+      "description": "Un accord de l'ONU crée l'Administration fiduciaire italienne de la Somalie (AFIS), chargée de préparer le sud à l'indépendance en dix ans. Un Conseil territorial consultatif, dominé par la SYL, joue le rôle de parlement embryonnaire.",
+      "sources": [
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1960-06-30",
+      "acteurs": [
+        "ONU",
+        "Italie",
+        "SYL"
+      ],
+      "regions": [
+        "Somalie italienne"
+      ]
+    },
+    {
+      "id": "SO-evenement-elections-1956",
+      "titre": "Premières élections territoriales et gouvernement d'Abdullahi Issa",
+      "date": "1956-01-01",
+      "date_affichee": "1956",
+      "precision": "annee",
+      "description": "Des élections se tiennent en 1956 dans le sud. La SYL remporte 43 des sièges de la nouvelle Assemblée législative, et son dirigeant Abdullahi Issa devient le premier premier ministre d'un gouvernement de cinq ministères tenus par des Somalis, pour un mandat de quatre ans.",
+      "sources": [
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "SYL",
+        "Abdullahi Issa"
+      ],
+      "regions": [
+        "Somalie italienne"
+      ]
+    },
+    {
+      "id": "SO-evenement-independance",
+      "titre": "Indépendance et union des deux territoires",
+      "date": "1960-07-01",
+      "date_affichee": "1er juillet 1960",
+      "precision": "jour",
+      "description": "Le protectorat britannique accède à l'indépendance le 25 juin 1960 sous le nom d'État de Somalie, puis fusionne le 1er juillet avec le territoire sous tutelle italienne pour former la République somalie. La BBC résume qu'en 1960 les deux territoires se sont unis.",
+      "sources": [
+        "S3",
+        "S2",
+        "S91"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "25 juin 1960 (État de Somalie) et fusion du 1er juillet 1960 confirmés par Wikipédia fr ; BBC confirme l'union en 1960."
+      },
+      "acteurs": [
+        "Somaliland britannique",
+        "Somalie italienne"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-commission-ecriture",
+      "titre": "Le comité de la langue somalie recommande l'écriture latine",
+      "date": "1962-01-01",
+      "date_affichee": "1962",
+      "precision": "annee",
+      "description": "Quelques mois après l'indépendance, un comité sur la langue somalie examine neuf écritures et, dans son rapport de 1962, recommande l'écriture latine. Les désaccords entre factions empêchent toute décision pendant dix ans.",
+      "sources": [
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "comité de la langue somalie"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-suffrage-femmes",
+      "titre": "Suffrage des femmes étendu à l'ancien Somaliland britannique",
+      "date": "1963-05-01",
+      "date_affichee": "mai 1963",
+      "precision": "mois",
+      "description": "Les femmes votaient dans la Somalie italienne depuis les élections municipales de 1958. En mai 1963, l'Assemblée étend le droit de vote aux femmes de l'ancien Somaliland britannique, par 52 voix contre 42.",
+      "sources": [
+        "S91"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Assemblée nationale"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-coup-1969",
+      "titre": "Assassinat du président Shermaarke et coup d'État",
+      "date": "1969-10-21",
+      "date_affichee": "15 et 21 octobre 1969",
+      "precision": "jour",
+      "description": "Le 15 octobre 1969, un garde du corps tue le président Shermaarke. Le 21 octobre, des unités de l'armée prennent Mogadiscio et le général Siad Barre devient président du Conseil suprême révolutionnaire. Les partis sont interdits, l'Assemblée dissoute, et le pays est rebaptisé République démocratique somalie.",
+      "sources": [
+        "S92"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les deux événements (15 et 21 octobre) sont regroupés ; la date retenue est celle du coup."
+      },
+      "acteurs": [
+        "Siad Barre",
+        "Shermaarke",
+        "armée"
+      ],
+      "regions": [
+        "Mogadiscio"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-evenement-alphabet-latin",
+      "titre": "Adoption officielle de l'écriture latine pour le somali",
+      "date": "1972-10-21",
+      "date_affichee": "21 octobre 1972",
+      "precision": "jour",
+      "description": "À l'occasion du troisième anniversaire du coup de 1969, le gouvernement annonce qu'une écriture latine servira d'orthographe standard à partir du 1er janvier 1973. Les fonctionnaires reçoivent trois mois, puis six, pour l'apprendre. Le somali devient peu à peu langue d'enseignement, jusqu'à l'université à la fin des années 1980.",
+      "sources": [
+        "S7",
+        "S6",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le 21 octobre est déduit de « troisième anniversaire du coup » (21 octobre 1969)."
+      },
+      "acteurs": [
+        "Conseil suprême révolutionnaire"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-campagne-alphabetisation",
+      "titre": "Campagnes d'alphabétisation en somali",
+      "date": "1973-01-01",
+      "date_affichee": "1973-1975",
+      "precision": "annee",
+      "description": "Après l'adoption de l'écriture, une première campagne en 1973 touche les villes et les zones rurales sédentaires, avec jusqu'à 8 000 enseignants. En 1974-1975, une seconde vise les nomades, avec plus de 20 000 enseignants, dont la moitié de lycéens. La Library of Congress estime le taux d'alphabétisation à 5 % en 1972.",
+      "sources": [
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1975-12-31",
+      "acteurs": [
+        "gouvernement",
+        "enseignants"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-recensement-1975",
+      "titre": "Premier recensement national",
+      "date": "1975-02-01",
+      "date_affichee": "février 1975",
+      "precision": "mois",
+      "description": "Le premier recensement de la Somalie, en février 1975, compte 3,3 millions d'habitants. La Library of Congress précise qu'il a eu lieu pendant une grave sécheresse et que sa fiabilité est discutée.",
+      "sources": [
+        "S57"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "ministère de la Planification"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-effondrement-1991",
+      "titre": "Chute du régime de Siad Barre et début de la guerre civile",
+      "date": "1991-01-01",
+      "date_affichee": "1991",
+      "precision": "annee",
+      "description": "En 1991, le renversement de Siad Barre ouvre des décennies de guerre civile entre clans et la désintégration de l'autorité centrale. L'ancien Somaliland britannique proclame unilatéralement son indépendance, que la communauté internationale ne reconnaît pas, d'après la BBC.",
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Siad Barre",
+        "clans"
+      ],
+      "regions": [
+        "Somalie",
+        "Somaliland"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-evenement-gouvernement-union-2000",
+      "titre": "Formation d'un gouvernement d'union soutenu par la communauté internationale",
+      "date": "2000-01-01",
+      "date_affichee": "2000",
+      "precision": "annee",
+      "description": "En 2000, un gouvernement d'union soutenu par la communauté internationale est formé, mais il peine à imposer son autorité, selon la BBC. Des mouvements séparatistes subsistent au nord, au Somaliland et au Puntland.",
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La BBC ne nomme pas le gouvernement ; la mention « Arta » n'est donc pas reprise."
+      },
+      "acteurs": [
+        "gouvernement d'union"
+      ],
+      "regions": [
+        "Somalie"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-evenement-tribunaux-islamiques-2006",
+      "titre": "Les Tribunaux islamiques prennent Mogadiscio",
+      "date": "2006-06-01",
+      "date_affichee": "2006",
+      "precision": "annee",
+      "description": "En 2006, les milices de l'Union des tribunaux islamiques prennent Mogadiscio et une grande partie du sud. Cette victoire entraîne une intervention éthiopienne puis africaine, d'après la BBC.",
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le mois n'est pas indiqué par la BBC ; la date est donnée à l'année."
+      },
+      "acteurs": [
+        "Union des tribunaux islamiques",
+        "Éthiopie"
+      ],
+      "regions": [
+        "Mogadiscio"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-evenement-amisom-2007",
+      "titre": "Déploiement de l'AMISOM",
+      "date": "2007-01-01",
+      "date_affichee": "2007",
+      "precision": "annee",
+      "description": "À partir de 2007, une force de maintien de la paix de l'Union africaine (AMISOM) commence à se déployer en Somalie, tandis que les troupes éthiopiennes se retirent en 2009, selon la BBC.",
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "Union africaine"
+      ],
+      "regions": [
+        "Somalie"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-evenement-institutions-2012",
+      "titre": "Premier Parlement formel et première élection présidentielle depuis 1967",
+      "date": "2012-01-01",
+      "date_affichee": "2012",
+      "precision": "annee",
+      "description": "En 2012, la Somalie voit l'assermentation du premier Parlement formel depuis plus de vingt ans et la tenue de la première élection présidentielle depuis 1967, d'après la BBC.",
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La BBC écrit « first presidential election since 1967 » ; l'élection est indirecte (par les parlementaires), précision non reprise dans la source."
+      },
+      "acteurs": [
+        "Parlement",
+        "gouvernement fédéral"
+      ],
+      "regions": [
+        "Somalie"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : présentation neutre, à relire par des spécialistes de la Corne de l'Afrique avant publication."
+    },
+    {
+      "id": "SO-evenement-ratification-2020",
+      "titre": "Ratification des conventions de l'UNESCO sur le patrimoine",
+      "date": "2020-07-23",
+      "date_affichee": "23 juillet 2020",
+      "precision": "jour",
+      "description": "Les pages UNESCO donnent le 23 juillet 2020 comme date de ratification par la Somalie, à la fois de la Convention du patrimoine mondial et de la Convention pour la sauvegarde du patrimoine culturel immatériel. Ces ratifications ouvrent la voie aux listes indicatives et aux candidatures.",
+      "sources": [
+        "S32",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Ratification le 23 juillet 2020 confirmée sur les pages UNESCO patrimoine mondial et PCI."
+      },
+      "acteurs": [
+        "Somalie",
+        "UNESCO"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-xeer-ciise-2024",
+      "titre": "Inscription du Xeer Ciise sur la liste représentative de l'UNESCO",
+      "date": "2024-01-01",
+      "date_affichee": "2024",
+      "precision": "annee",
+      "description": "Le Xeer Ciise, ensemble de lois coutumières orales des communautés somali-Issa d'Éthiopie, de Djibouti et de Somalie, est inscrit en 2024 sur la Liste représentative du patrimoine culturel immatériel. C'est le premier élément somalien de la liste.",
+      "sources": [
+        "S50",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "« Premier élément somalien » déduit de la page État partie (inscription 2024 puis 2025)."
+      },
+      "acteurs": [
+        "UNESCO",
+        "Somali-Issa"
+      ],
+      "regions": [
+        "Somalie",
+        "Éthiopie",
+        "Djibouti"
+      ]
+    },
+    {
+      "id": "SO-evenement-zaffa-2025",
+      "titre": "Inscription de la zaffa sur la liste représentative de l'UNESCO",
+      "date": "2025-01-01",
+      "date_affichee": "2025",
+      "precision": "annee",
+      "description": "La zaffa, procession nuptiale traditionnelle, est inscrite en 2025 sur la Liste représentative du patrimoine culturel immatériel. L'élément est porté conjointement par la Somalie, la Mauritanie, la Jordanie, l'Irak, les Émirats arabes unis, les Comores et Djibouti.",
+      "sources": [
+        "S48",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "acteurs": [
+        "UNESCO"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-listes-indicatives",
+      "titre": "Dépôt des trois sites de la Liste indicative",
+      "date": "2024-02-20",
+      "date_affichee": "20 février 2024 - 22 janvier 2025",
+      "precision": "jour",
+      "description": "Entre février 2024 et janvier 2025, la Somalie dépose trois sites sur la Liste indicative de l'UNESCO : les prairies et fourrés de Hobyo (20 février 2024), le parc national de Bushbushle (20 mars 2024) et le phare de Secondo-Lido (22 janvier 2025). Le pays n'a aucun bien inscrit au patrimoine mondial.",
+      "sources": [
+        "S32",
+        "S31",
+        "S33",
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "2025-01-22",
+      "acteurs": [
+        "Somalie",
+        "UNESCO"
+      ],
+      "regions": [
+        "Somalie"
+      ]
+    },
+    {
+      "id": "SO-evenement-bile-1987",
+      "titre": "Abdi Bile, champion du monde du 1 500 m",
+      "date": "1987-09-06",
+      "date_affichee": "6 septembre 1987",
+      "precision": "jour",
+      "description": "Le 6 septembre 1987, au Stadio Olimpico de Rome, Abdi Bile remporte la finale du 1 500 m des Championnats du monde d'athlétisme, premier titre mondial d'un Somalien selon Wikipédia. World Athletics évoque la course, vue par 80 000 spectateurs.",
+      "sources": [
+        "S72",
+        "S73"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "6 septembre 1987, Stadio Olimpico de Rome, 80 000 spectateurs confirmés par World Athletics."
+      },
+      "acteurs": [
+        "Abdi Bile"
+      ],
+      "regions": [
+        "Rome"
+      ]
+    },
+    {
+      "id": "SO-evenement-samia-2008",
+      "titre": "Samia Yusuf Omar aux Jeux olympiques de Pékin",
+      "date": "2008-08-01",
+      "date_affichee": "août 2008",
+      "precision": "mois",
+      "description": "En 2008, Samia Yusuf Omar court le 200 m des Jeux olympiques de Pékin pour la Somalie. Elle termine huitième de sa série, mais son passage est salué par le public, d'après Olympedia et Al Jazeera.",
+      "sources": [
+        "S76",
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "200 m des JO de Pékin 2008, 8e de la série (Olympedia) confirmé."
+      },
+      "acteurs": [
+        "Samia Yusuf Omar"
+      ],
+      "regions": [
+        "Pékin"
+      ]
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "SO-oeuvre-appuie-tete-somali",
+      "titre": "Barkin ou barshin, appuie-tête",
+      "type": "sculpture",
+      "description": "Cet appuie-tête en bois, appelé barkin ou barshin, est attribué par le Met aux peuples somalis et daté du XIXe au milieu du XXe siècle. Il sert de support de nuque pour dormir en protégeant la coiffure. Le musée l'enregistre sous le numéro 1979.206.31.",
+      "sources": [
+        "S93"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Titre, culture somali, 19e-milieu 20e s., bois, 1979.206.31, Rockefeller Wing confirmés via l'API du Met."
+      },
+      "communaute": "peuples somalis (selon le Met)",
+      "materiaux": [
+        "bois"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "1979.206.31",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/312203",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "XIXe-milieu du XXe siècle"
+    },
+    {
+      "id": "SO-oeuvre-appuie-tete-boni",
+      "titre": "Barkin ou barshin, appuie-tête boni",
+      "type": "sculpture",
+      "description": "Cet appuie-tête en bois est attribué par le Met aux peuples boni de Somalie et daté du XIXe au milieu du XXe siècle. Il fait partie d'une série d'appuie-tête de la Corne de l'Afrique conservés par le musée. Il porte le numéro d'inventaire 1986.478.12.",
+      "sources": [
+        "S94",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "communaute": "Boni (selon le Met)",
+      "materiaux": [
+        "bois"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "1986.478.12",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/314988",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "XIXe-milieu du XXe siècle"
+    },
+    {
+      "id": "SO-oeuvre-vase-couvert",
+      "titre": "Vase à couvercle en vannerie et cuir",
+      "type": "sculpture",
+      "description": "Ce vase à couvercle combine de la canne, du cuir et des matières organiques, d'après la notice du Met. Il est attribué à la Somalie et daté du XIXe-XXe siècle. Il est conservé au Met sous le numéro 1989.386.5a, b.",
+      "sources": [
+        "S95"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Titre, matériaux (canne, cuir, matières organiques), 19e-20e s., 1989.386.5a, b, Rockefeller Wing confirmés via l'API du Met."
+      },
+      "materiaux": [
+        "canne",
+        "cuir",
+        "matières organiques"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "1989.386.5a,b",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/315742",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "XIXe-XXe siècle"
+    },
+    {
+      "id": "SO-oeuvre-new-dawn",
+      "titre": "New Dawn",
+      "type": "musique",
+      "description": "New Dawn est le premier disque occidental de Maryam Mursal, publié par Real World Records. Il fait entendre des chansons somalies traditionnelles accompagnées de oud et de percussions, mêlant influences africaines et arabes, d'après le label.",
+      "sources": [
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La date de sortie n'est pas donnée par la page ouverte."
+      },
+      "createur": "Maryam Mursal",
+      "periode": "années 1990"
+    },
+    {
+      "id": "SO-oeuvre-from-a-crooked-rib",
+      "titre": "From a Crooked Rib",
+      "type": "livre",
+      "description": "Premier roman de Nuruddin Farah, publié en 1970, il décrit le rôle autoritaire du patriarcat dans la société africaine, ce qui a valu à son auteur d'être qualifié de « féministe masculin », d'après le prix Neustadt.",
+      "sources": [
+        "S71",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "createur": "Nuruddin Farah",
+      "periode": "1970"
+    },
+    {
+      "id": "SO-oeuvre-a-naked-needle",
+      "titre": "A Naked Needle",
+      "type": "livre",
+      "description": "Deuxième roman de Nuruddin Farah, publié en 1976. Selon la présentation du prix Neustadt, il a mécontenté le régime dictatorial et, après des menaces de mort, a conduit l'auteur à l'exil.",
+      "sources": [
+        "S71"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "createur": "Nuruddin Farah",
+      "periode": "1976",
+      "sensible": true,
+      "note_sensibilite": "Œuvre liée à la censure politique : présentation factuelle."
+    },
+    {
+      "id": "SO-oeuvre-siinley",
+      "titre": "Siinley et Tawaawac",
+      "type": "livre",
+      "description": "En 1973, Hadraawi écrit le poème Siinley et la pièce Tawaawac (« Lamentation »), critiques envers le régime militaire alors au pouvoir. Wikipédia indique qu'il a été arrêté pour cela et emprisonné jusqu'en avril 1978, et que son œuvre a été interdite en Somalie.",
+      "sources": [
+        "S70"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique : Wikipédia."
+      },
+      "createur": "Hadraawi",
+      "periode": "1973",
+      "sensible": true,
+      "note_sensibilite": "Œuvre liée à la censure politique : présentation factuelle."
+    },
+    {
+      "id": "SO-oeuvre-aqoon-iyo-afgarad",
+      "titre": "Aqoon iyo Afgarad",
+      "type": "livre",
+      "description": "Aqoon iyo Afgarad est une pièce de Hadraawi citée par le Fonds Prince Claus parmi ses œuvres majeures, avec les poèmes « Daba Huwan » et « Hooyo ». Ces œuvres ont contribué à faire connaître la littérature somalie à l'international et à nourrir l'identité nationale.",
+      "sources": [
+        "S69"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "createur": "Hadraawi"
+    },
+    {
+      "id": "SO-oeuvre-teaching-my-mother",
+      "titre": "Teaching My Mother How to Give Birth",
+      "type": "livre",
+      "description": "Recueil de poèmes de Warsan Shire, publié en 2011 sous forme de chapbook. La Poetry Foundation le cite comme l'une de ses deux brochures, avec Her Blue Body.",
+      "sources": [
+        "S85",
+        "S86"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "createur": "Warsan Shire",
+      "periode": "2011"
+    },
+    {
+      "id": "SO-oeuvre-bless-the-daughter",
+      "titre": "Bless the Daughter Raised by a Voice in Her Head",
+      "type": "livre",
+      "description": "Premier recueil complet de Warsan Shire, paru en 2022 d'après Wikipédia. La Poetry Foundation le présente comme son premier livre de poésie en pleine longueur.",
+      "sources": [
+        "S85",
+        "S86"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "createur": "Warsan Shire",
+      "periode": "2022"
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "SO-proverbe-xishood",
+      "texte_original": "Nin wax cunay xishood.",
+      "langue": "somali",
+      "traduction": "Celui qui a mangé quelque chose en éprouve de la gêne.",
+      "sens": "La publication citée ne donne pas d'explication ; le sens est à documenter avec un spécialiste.",
+      "publication": "Matthew Kelly Gordon B, OMIMEE's English-Somali Dictionary, 1993, p. 11, ISBN 978-3-921008-06-5 (référence donnée par Wikiquote, https://en.wikiquote.org/wiki/Somali_proverbs)",
+      "sources": [
+        "S96"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte et référence (Gordon, OMIMEE's English-Somali Dictionary, 1993, p. 11, ISBN) confirmés sur Wikiquote."
+      }
+    },
+    {
+      "id": "SO-proverbe-talo-walaal",
+      "texte_original": "Talo walaal diide taagoogta ayuu kajabaa.",
+      "langue": "somali",
+      "traduction": "Celui qui refuse le conseil d'un frère ou d'une sœur se brise le bras.",
+      "sens": "La publication citée ne donne pas d'explication ; le sens est à documenter avec un spécialiste.",
+      "publication": "Heather Knowles, « Language & Expressions », dans Welcome to Somalia: Passport to Africa, 2011, p. 84, ISBN 978-0-7877-2747-5 (référence donnée par Wikiquote, https://en.wikiquote.org/wiki/Somali_proverbs)",
+      "sources": [
+        "S96"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte et référence (Knowles, 2011, p. 84, ISBN) confirmés sur Wikiquote."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Banque mondiale, Population totale (SP.POP.TOTL), Somalie",
+      "institution": "Banque mondiale",
+      "annee": 2025,
+      "url": "https://api.worldbank.org/v2/country/SO/indicator/SP.POP.TOTL?format=json&mrv=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Somalie",
+      "institution": "Wikipédia en français",
+      "url": "https://fr.wikipedia.org/wiki/Somalie",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "Somalia country profile",
+      "institution": "BBC News",
+      "annee": 2024,
+      "url": "https://www.bbc.com/news/world-africa-14094503",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Glottolog — Somali (soma1255)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/soma1255",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Somalia : a country study — Origins, migrations, and settlement",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/3.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Somalia : a country study — Language",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/51.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "Somalia : a country study — The language and literacy issue",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/25.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Osmanya alphabet",
+      "institution": "Omniglot",
+      "url": "https://omniglot.com/writing/osmanya.htm",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "Somali language",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Somali_language",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Glottolog — Maay (maay1238)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/maay1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Somalia : a country study — Digil and Rahanwayn",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/39.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Glottolog — Arabic (arab1395)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/arab1395",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Glottolog — Swahili (swah1253)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/swah1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Somalia : a country study — Riverine and coastal people of non-Somali origin",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/40.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Glottolog — Garre (garr1259)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/garr1259",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Glottolog — Jiiddu (jiid1238)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/jiid1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Glottolog — Dabarre (daba1260)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/daba1260",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Glottolog — Tunni (tunn1238)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/tunn1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Barawa",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Barawa,_Somalia",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Glottolog — Boon (boon1242)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/boon1242",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Glottolog — Mushungulu (mush1238)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/mush1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Somali Bantus",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Somali_Bantu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Glottolog — Borana-Arsi-Guji Oromo (bora1271)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/bora1271",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Glottolog — Italian (ital1282)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/ital1282",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Glottolog — English (stan1293)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Somalia : a country study — Samaal",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/38.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Somalia : a country study — Coastal towns",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/4.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Somalia : a country study — Mogadishu and its Banaadir hinterlands",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/6.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Fakhr al-Din Mosque",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Fakr_ad-Din_Mosque",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Somalia : a country study — Specialized occupational groups",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/41.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Bushbushle National Park (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "annee": 2024,
+      "url": "https://whc.unesco.org/en/tentativelists/6752/",
+      "type": "unesco",
+      "licence": "tous droits réservés (© UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Somalia (États parties)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/statesparties/so",
+      "type": "unesco",
+      "licence": "tous droits réservés (© UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "The Hobyo grass and Shrubland (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "annee": 2024,
+      "url": "https://whc.unesco.org/en/tentativelists/6753/",
+      "type": "unesco",
+      "licence": "tous droits réservés (© UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Mogadishu Secondo-Lido Lighthouse (Liste indicative)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "annee": 2025,
+      "url": "https://whc.unesco.org/en/tentativelists/6754/",
+      "type": "unesco",
+      "licence": "tous droits réservés (© UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Mogadishu",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Mogadishu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Arba'a Rukun Mosque",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Arba%27a_Rukun_Mosque",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "Somalia : a country study — Religious orders and the cult of the saints",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/47.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Merca",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Merca",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Somalia : a country study — Emergence of Adal",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/5.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Zeila",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Zeila",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Somalia : a country study — Imperial partition",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/9.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Berbera",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Berbera",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Laas Geel",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Laas_Geel",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Somalia : a country study — Dervish resistance to colonial occupation",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/10.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Taleh",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Taleh",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Hafun",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Hafun",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "National Museum of Somalia",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/National_Museum_of_Somalia",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "The zaffa in the traditional wedding",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "annee": 2025,
+      "url": "https://ich.unesco.org/en/RL/the-zaffa-in-the-traditional-wedding-02283",
+      "type": "unesco",
+      "licence": "tous droits réservés (© UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Somalia (page État partie)",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/somalia-SO",
+      "type": "unesco",
+      "licence": "tous droits réservés (© UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Xeer Ciise: Oral customary laws of Somali-Issa communities in Ethiopia, Djibouti and Somalia",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "annee": 2024,
+      "url": "https://ich.unesco.org/en/RL/xeer-ciise-oral-customary-laws-of-somali-issa-communities-in-ethiopia-djibouti-and-somalia-02087",
+      "type": "unesco",
+      "licence": "tous droits réservés (© UNESCO)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Dhaanto",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Dhaanto",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Buraanbur",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Buraanbur",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Somali literature",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Somali_literature",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Farah, Nuruddin",
+      "institution": "Encyclopedia.com (Gale)",
+      "url": "https://www.encyclopedia.com/arts/encyclopedias-almanacs-transcripts-and-maps/farah-nuruddin",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Dabqaad",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Dabqaad",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Somali cuisine",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Somali_cuisine",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Somalia : a country study — Population",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/36.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Maryam Mursal",
+      "institution": "Real World Records",
+      "url": "https://realworldrecords.com/artists/maryam-mursal/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Maryam Mursal",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Maryam_Mursal",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Ahmad ibn Ibrahim al-Ghazi",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Ahmad_ibn_Ibrahim_al-Ghazi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Mohammed Abdullah Hassan",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Mohammed_Abdullah_Hassan",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Sheikh Uways al-Barawi",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Sheikh_Uways_al-Barawi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Osman Yusuf Kenadid",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Osman_Yusuf_Kenadid",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Somalia : a country study — The Majeerteen sultanates",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/8.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Aden Abdullah Osman Daar",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Aden_Abdullah_Osman_Daar",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Somalia : a country study — Harrying of the Hawiye",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/31.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S67",
+      "titre": "Somalia : a country study — Trusteeship and protectorate: the road to independence",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/14.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "75th Anniversary of SYL — 15 May 1943",
+      "institution": "Hiiraan Online",
+      "auteur": "Mohamed Issa Trunji",
+      "annee": 2018,
+      "url": "https://hiiraan.com/op4/2018/May/158090/75th_anniversary_of_syl_15_may_1943.aspx",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Maxamed Ibraahim Warsame (Hadraawi), lauréat 2012",
+      "institution": "Fonds Prince Claus",
+      "annee": 2012,
+      "url": "https://princeclausfund.nl/awardees/maxamed-ibraahim-warsame",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Hadrawi",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Hadraawi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "1998 Neustadt Prize Laureate — Nuruddin Farah",
+      "institution": "World Literature Today (Université d'Oklahoma)",
+      "annee": 1998,
+      "url": "https://worldliteraturetoday.org/neustadt-prize/1998-neustadt-prize-laureate-nuruddin-farah",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Bile, a humble man who took memorable victories over Cram and Coe",
+      "institution": "World Athletics",
+      "annee": 2022,
+      "url": "https://worldathletics.org/heritage/news/abdi-bile-rome-1500m-mowa-donation",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Abdi Bile",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Abdi_Bile",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Fatima Jibrell — Goldman Environmental Prize 2002",
+      "institution": "Goldman Environmental Foundation",
+      "annee": 2002,
+      "url": "https://www.goldmanprize.org/recipient/fatima-jibrell/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S75",
+      "titre": "Fatima Jibrell",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Fatima_Jibrell",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S76",
+      "titre": "Olympedia — Samia Omar",
+      "institution": "Olympedia",
+      "url": "https://www.olympedia.org/athletes/115200",
+      "type": "base_de_donnees",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S77",
+      "titre": "Somali inspiration battles against the odds",
+      "institution": "Al Jazeera",
+      "auteur": "Teresa Krug",
+      "annee": 2012,
+      "url": "https://www.aljazeera.com/sports/2012/8/20/somali-inspiration-battles-against-the-odds",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S78",
+      "titre": "Samia Yusuf Omar",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Samia_Yusuf_Omar",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S79",
+      "titre": "Our Founder: Dr. Hawa Abdi (1947-2020)",
+      "institution": "Dr. Hawa Abdi Foundation",
+      "url": "https://dhaf.org/our-founder",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S80",
+      "titre": "Dr. Hawa Abdi, Somali Physician and Humanitarian, Remembered for Lifetime of Service",
+      "institution": "Yale Law School",
+      "annee": 2020,
+      "url": "https://law.yale.edu/yls-today/news/dr-hawa-abdi-somali-physician-and-humanitarian-remembered-lifetime-service",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S81",
+      "titre": "The World Mourns Dr. Hawa Abdi, a Somali Doctor Who Changed 90,000 Lives",
+      "institution": "Global Citizen",
+      "annee": 2020,
+      "url": "https://globalcitizen.org/en/content/dr-hawa-abdi-dies-somalia-women-health",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S82",
+      "titre": "Hawa Abdi",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Hawa_Abdi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S83",
+      "titre": "Ilwad Elman",
+      "institution": "NGO Working Group on Women, Peace and Security",
+      "url": "https://www.womenpeacesecurity.org/peacebuilder/ilwad-elman/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S84",
+      "titre": "Ilwad Elman",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Ilwad_Elman",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S85",
+      "titre": "Warsan Shire",
+      "institution": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/warsan-shire",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S86",
+      "titre": "Warsan Shire",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Warsan_Shire",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S87",
+      "titre": "Dirie, Waris",
+      "institution": "Encyclopedia.com (Gale)",
+      "url": "https://www.encyclopedia.com/education/news-wires-white-papers-and-books/dirie-waris",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S88",
+      "titre": "Waris Dirie",
+      "institution": "Wikipédia en anglais",
+      "url": "https://en.wikipedia.org/wiki/Waris_Dirie",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S89",
+      "titre": "Somalia : a country study — Somalia during World War II",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/12.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S90",
+      "titre": "Somalia : a country study — British military administration",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/13.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S91",
+      "titre": "Somalia : a country study — From independence to revolution",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/15.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S92",
+      "titre": "Somalia : a country study — Coup d'état",
+      "institution": "Bibliothèque du Congrès des États-Unis (Country Studies)",
+      "annee": 1993,
+      "url": "https://countrystudies.us/somalia/20.htm",
+      "type": "livre",
+      "licence": "domaine public (publication du gouvernement des États-Unis)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S93",
+      "titre": "The Met — Barkin or barshin (headrest), 1979.206.31",
+      "institution": "The Metropolitan Museum of Art, Michael C. Rockefeller Wing",
+      "url": "https://www.metmuseum.org/art/collection/search/312203",
+      "type": "musee",
+      "licence": "CC0 (données Open Access du Met) ; l'objet n'est pas indiqué comme domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S94",
+      "titre": "The Met — Barkin or barshin (headrest), 1986.478.12",
+      "institution": "The Metropolitan Museum of Art, Michael C. Rockefeller Wing",
+      "url": "https://www.metmuseum.org/art/collection/search/314988",
+      "type": "musee",
+      "licence": "CC0 (données Open Access du Met) ; l'objet n'est pas indiqué comme domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S95",
+      "titre": "The Met — Lidded Vessel, 1989.386.5a, b",
+      "institution": "The Metropolitan Museum of Art, Michael C. Rockefeller Wing",
+      "url": "https://www.metmuseum.org/art/collection/search/315742",
+      "type": "musee",
+      "licence": "CC0 (données Open Access du Met) ; l'objet n'est pas indiqué comme domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S96",
+      "titre": "Somali proverbs",
+      "institution": "Wikiquote en anglais",
+      "url": "https://en.wikiquote.org/wiki/Somali_proverbs",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

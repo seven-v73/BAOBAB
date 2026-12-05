@@ -1,0 +1,3295 @@
+{
+  "code": "SZ",
+  "nom": "Eswatini",
+  "region": "australe",
+  "wikidata": "Q1050",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "Royaume d'Eswatini (appelé Swaziland jusqu'en 2018)",
+    "capitale": "Mbabane (capitale exécutive) ; Lobamba (capitale législative et traditionnelle)",
+    "langues_officielles": [
+      "siswati",
+      "anglais"
+    ],
+    "langues_nationales": [
+      "siswati"
+    ],
+    "population": {
+      "valeur": 1256174,
+      "annee": 2025,
+      "source": "S1"
+    },
+    "superficie_km2": 17364,
+    "monnaie": "Lilangeni (SZL), indexé sur le rand sud-africain",
+    "resume": "L'Eswatini est un petit royaume enclavé d'Afrique australe, bordé par l'Afrique du Sud sur presque tout son pourtour et par le Mozambique à l'est. Il a deux capitales : Mbabane abrite l'exécutif, tandis que Lobamba, dans la vallée d'Ezulwini, est le siège du Parlement et le centre cérémoniel de la monarchie. Le siswati et l'anglais y sont langues officielles. Le royaume s'est construit autour de la dynastie des Dlamini à partir du XVIIIe siècle, est devenu protectorat britannique au début du XXe siècle, puis indépendant le 6 septembre 1968 ; il a adopté son nom actuel, qui signifie « pays des Swazis », en avril 2018. Le roi (Ingwenyama) et la reine mère (Indlovukati) restent au cœur de la vie rituelle, avec l'Incwala, l'Umhlanga et la fête du marula, inscrite par l'UNESCO en 2026.",
+    "sources": [
+      "S1",
+      "S2",
+      "S4",
+      "S3",
+      "S8"
+    ]
+  },
+  "langues": [
+    {
+      "id": "SZ-langue-siswati",
+      "nom": "Swati (siswati)",
+      "description": "Le siswati est la langue de la grande majorité de la population et l'une des deux langues officielles du pays ; il est enseigné dans toutes les écoles nationales et les débats du Parlement se tiennent en siswati comme en anglais. C'est une langue bantoue du groupe nguni, proche du zoulou, parlée aussi en Afrique du Sud. Elle s'écrit en alphabet latin ; une écriture standardisée s'est surtout développée après l'indépendance, avec la création d'un Conseil de la langue siswati en 1976.",
+      "famille": "Niger-Congo, bantou du Sud, groupe nguni (d'après Wikipédia)",
+      "glottocode": "swat1243",
+      "statut_linguistique": [
+        "officielle",
+        "nationale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "nom_local": "siSwati",
+      "locuteurs": {
+        "valeur": 2500000,
+        "source": "S2",
+        "note": "environ 2,5 millions de locuteurs au total (Eswatini et Afrique du Sud), sans année précise dans la source"
+      },
+      "wikidata": "Q34014",
+      "sources": [
+        "S14",
+        "S15",
+        "S2",
+        "S29"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode swat1243 et QID Q34014 (Swati) confirmés ; statut de langue officielle confirmé par Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-langue-anglais",
+      "nom": "Anglais",
+      "description": "L'anglais est la seconde langue officielle ; il sert de langue d'enseignement dans les écoles, de langue des affaires et de la presse. Il est arrivé avec l'administration britannique, qui a gouverné le territoire de 1903 à 1968. Les débats du Parlement se font en anglais et en siswati.",
+      "famille": "Indo-européen, germanique",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "nom_local": "English",
+      "wikidata": "Q1860",
+      "sources": [
+        "S14",
+        "S16",
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pas de chiffre de locuteurs sourcé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-langue-zoulou",
+      "nom": "Zoulou",
+      "description": "Le zoulou est parlé par une minorité de personnes en Eswatini, que Wikipédia, d'après des données de 1993, estime à environ 76 000. Très proche du siswati, il est l'une des langues officielles de l'Afrique du Sud voisine. Avant la standardisation du siswati écrit, le zoulou servait souvent de langue de lecture à l'école.",
+      "famille": "Niger-Congo, bantou du Sud, groupe nguni (d'après Wikipédia)",
+      "glottocode": "zulu1248",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "nom_local": "isiZulu",
+      "locuteurs": {
+        "valeur": 76000,
+        "annee": 1993,
+        "source": "S14"
+      },
+      "sources": [
+        "S14",
+        "S17",
+        "S29"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode zulu1248 confirmé (Glottolog) ; 76 000 locuteurs (1993) confirmé par Wikipédia Languages of Eswatini."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-langue-tsonga",
+      "nom": "Tsonga (xitsonga)",
+      "description": "Le tsonga est une langue de la famille tswa-ronga, parlée dans toute la région australe, dont une petite communauté en Eswatini : environ 19 000 personnes selon des données de 1993 citées par Wikipédia. Il est aussi langue officielle en Afrique du Sud. Son rôle dans l'histoire du royaume est lié aux populations tembe-thonga voisines des premiers Dlamini.",
+      "famille": "Niger-Congo, bantou, groupe tswa-ronga (d'après Wikipédia)",
+      "glottocode": "tson1249",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "nom_local": "Xitsonga",
+      "locuteurs": {
+        "valeur": 19000,
+        "annee": 1993,
+        "source": "S14"
+      },
+      "wikidata": "Q34327",
+      "sources": [
+        "S14",
+        "S18",
+        "S3"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode tson1249 et QID Q34327 confirmés ; 19 000 locuteurs (1993) confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-langue-afrikaans",
+      "nom": "Afrikaans",
+      "description": "L'afrikaans est parlé par une partie des habitants d'ascendance afrikaner, héritage des fermiers venus du Transvaal voisin. Il n'est pas langue officielle ; Wikipédia le range parmi les langues non officielles du pays. Aucun chiffre de locuteurs n'a été trouvé dans les pages ouvertes.",
+      "famille": "Indo-européen, germanique",
+      "glottocode": "afri1274",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S2",
+        "S14",
+        "S19"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pas de chiffre de locuteurs sourcé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-langue-portugais",
+      "nom": "Portugais",
+      "description": "Le portugais est présent par la communauté venue du Mozambique et du Portugal ; la page Wikipédia sur l'Eswatini indique qu'il a été introduit comme troisième langue dans les écoles, sans citation précise. Il reste une langue minoritaire sans statut officiel.",
+      "famille": "Indo-européen, roman",
+      "glottocode": "port1283",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S2",
+        "S20"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Affirmation à source unique (Wikipédia, mention « citation needed » sur la provenance des locuteurs) ; chercher une source du ministère de l'Éducation."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-langue-chewa",
+      "nom": "Chewa (nyanja)",
+      "description": "Le chewa est une langue d'immigration, apportée par des personnes venues du Malawi ; Wikipédia cite environ 5 700 locuteurs en Eswatini d'après Ethnologue (édition 2018). Glottolog regroupe le chewa sous l'entrée « Nyanja ».",
+      "famille": "Niger-Congo, bantou central (d'après Glottolog : Nyanja)",
+      "glottocode": "nyan1308",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "nom_local": "Chichewa",
+      "locuteurs": {
+        "valeur": 5700,
+        "annee": 2018,
+        "source": "S14",
+        "note": "Ethnologue, 21e édition (2018), cité par Wikipédia ; année d'enquête non précisée"
+      },
+      "sources": [
+        "S14",
+        "S21"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode nyan1308 (Nyanja) confirmé ; 5 700 locuteurs (Ethnologue 2018) confirmé par Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-langue-sotho-sud",
+      "nom": "Sotho du Sud (sesotho)",
+      "description": "Le sotho du Sud est une langue d'immigration venue surtout du Lesotho et de la province voisine de l'État libre ; Wikipédia, d'après Ethnologue (2018), cite environ 4 700 locuteurs en Eswatini. Des clans d'origine sotho figurent aussi parmi les populations intégrées dans le royaume swazi au XIXe siècle.",
+      "famille": "Niger-Congo, bantou du Sud, groupe sotho-tswana (d'après Wikipédia)",
+      "glottocode": "sout2807",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "nom_local": "Sesotho",
+      "locuteurs": {
+        "valeur": 4700,
+        "annee": 2018,
+        "source": "S14",
+        "note": "Ethnologue, 21e édition (2018), cité par Wikipédia"
+      },
+      "sources": [
+        "S14",
+        "S22",
+        "S4"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre de seconde main."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-langue-shimaore",
+      "nom": "Shimaore (comorien de Mayotte)",
+      "description": "Le shimaore est la langue de Mayotte (archipel des Comores), parlée en Eswatini par une très petite communauté d'environ 600 personnes selon Wikipédia, qui cite Ethnologue. Glottolog la classe comme « Maore Comorian », rattachée à l'entrée Shindzwani-Shimaore.",
+      "famille": "Niger-Congo, bantou, comorien (d'après Glottolog)",
+      "glottocode": "maor1244",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "nom_local": "Shimaore",
+      "locuteurs": {
+        "valeur": 600,
+        "annee": 2018,
+        "source": "S14",
+        "note": "Ethnologue 2018 via Wikipédia"
+      },
+      "sources": [
+        "S14",
+        "S23"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode maor1244 vu sur la page Glottolog shin1269 (arbre de classification) mais sa propre page n'a pas été ouverte ; à vérifier."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "peuples": [
+    {
+      "id": "SZ-peuple-emaswati",
+      "nom": "Swazis (emaSwati)",
+      "description": "Les emaSwati forment la population majoritaire du pays ; la source les relie aux peuples de langue nguni, et leur dynastie royale, les Dlamini, a donné son nom au royaume. L'identité swazie s'étend à toutes les personnes qui reconnaissent l'autorité de l'Ingwenyama (le roi) et de l'Indlovukati (la reine mère). Le terme bakaNgwane, « gens de Ngwane », est un autre nom ancien du peuple. Une partie importante des emaSwati vit aussi en province de Mpumalanga, en Afrique du Sud.",
+      "langues": [
+        "siswati",
+        "anglais"
+      ],
+      "regions": [
+        "Hhohho",
+        "Manzini",
+        "Lubombo",
+        "Shiselweni"
+      ],
+      "pays_partages": [
+        "ZA",
+        "MZ"
+      ],
+      "organisation": "Chefferies (imiphakatsi) regroupées en circonscriptions (tinkhundla) ; clans, avec le roi et la reine mère à la tête de la nation.",
+      "activites": "Agriculture, élevage, travail salarié urbain ; travail dans les mines d'Afrique du Sud pour une partie des hommes.",
+      "wikidata": "Q939691",
+      "sources": [
+        "S4",
+        "S24",
+        "S2",
+        "S25"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q939691 = Swazi people ; Mpumalanga, apparentement nguni, bakaNgwane et rôle de la dynastie Dlamini confirmés par Wikipédia Swazi people."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-peuple-emakhandzambili",
+      "nom": "Clans emakhandzambili",
+      "description": "Emakhandzambili (« ceux trouvés devant ») désigne les clans installés dans la région avant la montée du royaume des Dlamini. L'Encyclopedia.com cite par exemple le clan Mdluli, qui a donné au pays des chefs militaires et des gouverneurs régionaux. Ces clans ont été intégrés au royaume, en particulier sous Sobhuza I.",
+      "langues": [
+        "siswati"
+      ],
+      "regions": [
+        "Hhohho (clan Mdluli du nord)"
+      ],
+      "organisation": "Clans (lignages) dotés de rôles particuliers auprès de la royauté.",
+      "sources": [
+        "S10",
+        "S3"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Sens « trouvés devant » et exemple du clan Mdluli confirmés par Encyclopedia.com."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-peuple-emafikamuva",
+      "nom": "Clans emafikamuva et bemdzabuko",
+      "description": "Selon l'article d'histoire de Wikipédia, les clans swazis se rangent en trois ensembles selon leur ancienneté dans le pays : emakhandzambili, bemdzabuko (clans « authentiques » liés aux Dlamini et à leur migration) et emafikamuva (arrivés plus tard, incorporés au fil des conquêtes, notamment sous Ngwane III et Mswati II). Cette classification explique les statuts différents des clans dans les cérémonies royales.",
+      "langues": [
+        "siswati"
+      ],
+      "organisation": "Hiérarchie de clans selon la date d'arrivée.",
+      "sources": [
+        "S3",
+        "S24"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule ; chercher Kuper, Matsebula ou Bonner pour confirmer les catégories."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-peuple-san",
+      "nom": "Peuples san (chasseurs-cueilleurs)",
+      "description": "Les premiers habitants connus de la région étaient des chasseurs-cueilleurs de langues khoisan. La liste indicative de l'UNESCO rattache à leurs ancêtres l'usage de l'ocre rouge extrait à Ngwenya pour les peintures rupestres, nombreuses dans le pays. Wikipédia indique qu'ils ont été en grande partie remplacés ou absorbés lors des migrations bantoues.",
+      "langues": [],
+      "activites": "Chasse, cueillette, art rupestre.",
+      "sources": [
+        "S6",
+        "S2",
+        "S24"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pas de communauté san actuelle documentée dans les pages ouvertes ; formulation prudente."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-peuple-tsonga",
+      "nom": "Communautés tsonga (tembe-thonga)",
+      "description": "Les Tsonga, ou Thonga, sont un grand ensemble de la région du sud du Mozambique et de l'Afrique du Sud. L'article d'histoire de Wikipédia les rattache aux Tembe-Thonga, voisins et parfois suzerains des premiers Dlamini sur la côte de la baie de Delagoa. Aujourd'hui, une petite communauté tsonga vit en Eswatini : environ 19 000 locuteurs selon des données de 1993.",
+      "langues": [
+        "tsonga"
+      ],
+      "pays_partages": [
+        "ZA",
+        "MZ"
+      ],
+      "sources": [
+        "S3",
+        "S14",
+        "S18"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Appartenance régionale à confirmer ; sources secondaires."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-peuple-sotho",
+      "nom": "Populations d'origine sotho",
+      "description": "Des clans sotho vivaient dans la région avant l'expansion du royaume. D'après SAHO, les Swazis ont repoussé une grande partie des groupes sotho du territoire, tandis que Wikipédia précise que d'autres ont été intégrés à la nation swazie. Une communauté sotho plus récente, venue du Lesotho, parle aujourd'hui le sesotho.",
+      "langues": [
+        "sotho-sud",
+        "siswati"
+      ],
+      "pays_partages": [
+        "LS",
+        "ZA"
+      ],
+      "sources": [
+        "S4",
+        "S24",
+        "S14"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Deux sources divergent sur le sort des clans sotho (expulsion ou intégration)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-peuple-europeens",
+      "nom": "Communautés d'ascendance européenne (britannique et afrikaner)",
+      "description": "Des colons, commerçants, missionnaires et chasseurs européens se sont installés au XIXe siècle, obtenant notamment des concessions foncières et minières. Leurs descendants britanniques et afrikaners forment aujourd'hui une petite minorité. Les relations foncières autour des concessions ont marqué l'histoire du royaume.",
+      "langues": [
+        "anglais",
+        "afrikaans"
+      ],
+      "pays_partages": [
+        "ZA"
+      ],
+      "sources": [
+        "S4",
+        "S2",
+        "S3"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Histoire foncière et coloniale encore débattue : présentation à relire par des historiens et des membres des communautés.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Appellation et pourcentage à préciser avec le recensement de 2017 ; éviter les catégories raciales héritées de l'époque coloniale."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-peuple-zoulou",
+      "nom": "Communautés de langue zouloue",
+      "description": "Une minorité de personnes parlant le zoulou vit dans le pays ; Wikipédia, citant des données de 1993, compte environ 76 000 locuteurs. Les Zoulous voisins ont joué un grand rôle dans l'histoire régionale, entre alliance et conflit, au temps de Sobhuza I.",
+      "langues": [
+        "zoulou"
+      ],
+      "pays_partages": [
+        "ZA"
+      ],
+      "sources": [
+        "S14",
+        "S4",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre ancien (1993) ; données du recensement de 2017 non consultées."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "sites": [
+    {
+      "id": "SZ-site-ngwenya",
+      "nom": "Mine de Ngwenya (Lion Cavern)",
+      "type": "liste_indicative",
+      "description": "La mine de Ngwenya, sur la crête de Bomvu au nord-ouest du pays, est considérée comme l'une des plus anciennes exploitations minières connues : l'État la présente à l'UNESCO comme une mine d'hématite rouge et de spécularite exploitée il y a environ 43 000 ans, puis pour le minerai de fer vers 400 de notre ère. Les peuples de l'âge de pierre moyen y extrayaient l'ocre, utilisé notamment pour l'art rupestre. Le site, déposé en 2008 sur la liste indicative, comprend aussi un bassin que la communauté locale juge sacré et capable de guérir.",
+      "regions": [
+        "Hhohho (nord-ouest)"
+      ],
+      "periode": "d'environ 43 000 ans avant le présent à nos jours",
+      "inscription": "liste indicative 2008",
+      "coordonnees": {
+        "lat": -26.19778,
+        "lng": 31.03139
+      },
+      "wikidata": "Q2558479",
+      "sources": [
+        "S6",
+        "S58",
+        "S5"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Le bassin du site est décrit comme sacré par la communauté : consulter les gardiens locaux et l'ENTC avant publication.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q2558479 = Ngwenya Mine ; liste indicative 2008, critère (iii), réf. 5421, bassin sacré et fer vers 400 confirmés par la page UNESCO ; 41 000-43 000 ans confirmé par Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-lobamba",
+      "nom": "Lobamba",
+      "type": "ville_historique",
+      "description": "Lobamba, dans la vallée d'Ezulwini, est la capitale législative et le centre cérémoniel du royaume ; le Parlement, le stade national Somhlolo, le parc mémorial du roi Sobhuza II, le village royal de Ludzidzini et le musée national s'y trouvent. L'indépendance du 6 septembre 1968 y a été annoncée dans un enclos à bétail. La ville actuelle a été créée par Sobhuza II, par distinction d'un ancien Lobamba du sud du pays.",
+      "regions": [
+        "Hhohho"
+      ],
+      "periode": "XXe siècle à nos jours",
+      "coordonnees": {
+        "lat": -26.44639,
+        "lng": 31.20167
+      },
+      "wikidata": "Q101418",
+      "sources": [
+        "S59",
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffres de population variables (3 625 en 1997, 11 000 en 2006) et non repris ici."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-ludzidzini",
+      "nom": "Village royal de Ludzidzini",
+      "type": "monument",
+      "description": "Ludzidzini est le village royal de la reine mère, près de Lobamba : on y trouve son enclos principal, des groupes d'habitations et un terrain de défilé pour les cérémonies. Le roi s'y rend pour l'Umhlanga et l'Incwala, deux rituels nationaux convoqués sous l'autorité du roi et de la reine mère. Les jeunes femmes de l'Umhlanga s'y rassemblent avant de couper les roseaux.",
+      "regions": [
+        "Hhohho"
+      ],
+      "periode": "cérémonial annuel",
+      "sources": [
+        "S59",
+        "S27",
+        "S26"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Lieu de résidence et de rites de la famille royale : à relire avec l'ENTC ; ne pas publier d'images des cérémonies sans accord.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Accès et conditions de visite non vérifiés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-musee-national",
+      "nom": "Musée national d'Eswatini (Lobamba)",
+      "type": "musee",
+      "description": "Le musée national, géré par la Commission nationale du patrimoine (ENTC), expose la culture swazie ; à l'extérieur, une reconstitution d'habitation traditionnelle en forme de ruche est visible. En 2022, une exposition y a présenté la Lion Cavern de Ngwenya, d'après le Centre du patrimoine mondial de l'UNESCO.",
+      "regions": [
+        "Hhohho"
+      ],
+      "periode": "depuis le XXe siècle",
+      "sources": [
+        "S60",
+        "S5",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description d'après la légende d'une photographie Wikipédia et la liste des événements UNESCO ; chercher la page officielle de l'ENTC."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-memorial-sobhuza",
+      "nom": "Parc mémorial du roi Sobhuza II (Lobamba)",
+      "type": "lieu_de_memoire",
+      "description": "Le parc mémorial du roi Sobhuza II est un site de mémoire de Lobamba consacré au roi qui a régné de 1899 à 1982 ; il fait partie des entités gérées par l'ENTC. Il se trouve dans le centre cérémoniel de la ville, avec le musée national et le stade Somhlolo.",
+      "regions": [
+        "Hhohho"
+      ],
+      "periode": "depuis le XXe siècle",
+      "sources": [
+        "S60",
+        "S59"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description minimale : à compléter avec la page officielle."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-mantenga",
+      "nom": "Village culturel swazi de Mantenga",
+      "type": "monument",
+      "description": "Le village culturel swazi de Mantenga fait partie des sites culturels que gère la Commission nationale du patrimoine (ENTC), avec le musée national ; l'ENTC administre aussi la réserve naturelle de Mantenga. Il présente l'habitat et les modes de vie traditionnels, d'après la description générale de l'ENTC.",
+      "periode": "depuis le XXe siècle",
+      "sources": [
+        "S60"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique, très brève (Wikipédia) ; chercher la page de l'ENTC."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-mbabane",
+      "nom": "Mbabane",
+      "type": "ville_historique",
+      "description": "Mbabane, capitale exécutive, est la deuxième ville du pays par la population selon le tableau du recensement cité par Wikipédia ; elle est la capitale de la région du Hhohho. La ville a pris son essor lorsque l'administration britannique y a installé son centre en 1902, en provenance de Bremersdorp (aujourd'hui Manzini).",
+      "regions": [
+        "Hhohho"
+      ],
+      "periode": "depuis 1902",
+      "wikidata": "Q3904",
+      "sources": [
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffres de population à contrôler (recensement 2017) ; coordonnées non reprises."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-manzini",
+      "nom": "Manzini",
+      "type": "ville_historique",
+      "description": "Manzini est la plus grande ville du pays et une ville commerciale de la région de Manzini, proche de la zone industrielle de Matsapha. Elle s'appelait Bremersdorp à l'époque coloniale et a repris son nom swazi en 1960, en hommage à un conseiller du roi Mbandzeni.",
+      "regions": [
+        "Manzini"
+      ],
+      "periode": "depuis la fin du XIXe siècle",
+      "wikidata": "Q495730",
+      "sources": [
+        "S2",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Information sur le changement de nom tirée de Wikipédia seule ; vérifier."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-mlilwane",
+      "nom": "Sanctuaire de faune de Mlilwane",
+      "type": "site_naturel",
+      "description": "Mlilwane est la plus ancienne aire protégée du pays, gérée par un fonds à but non lucratif et couvrant 4 560 hectares dans la vallée d'Ezulwini. D'après SAHO, des oiseaux et des animaux familiers y circulent librement jusqu'aux zones d'hébergement.",
+      "regions": [
+        "vallée d'Ezulwini"
+      ],
+      "periode": "XXe siècle à nos jours",
+      "coordonnees": {
+        "lat": -26.4690778,
+        "lng": 31.161861
+      },
+      "wikidata": "Q1941204",
+      "sources": [
+        "S61",
+        "S4"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "4 560 ha, vallée d'Ezulwini, plus ancienne aire protégée (Wikipédia) et animaux libres (SAHO) confirmés ; le sens du nom « petit feu » ne figure dans aucune source citée : retiré."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-malolotja",
+      "nom": "Parc national de Malolotja",
+      "type": "site_naturel",
+      "description": "Malolotja couvre environ 180 km2 de montagnes à la frontière nord-ouest, avec la montagne Ngwenya et les chutes de Malolotja, les plus hautes du pays (89 mètres). Il est adjacent à la réserve sud-africaine de Songimvelo et forme avec elle un parc de la paix transfrontalier. Il est géré par l'ENTC.",
+      "regions": [
+        "frontière nord-ouest"
+      ],
+      "periode": "depuis les années 1970",
+      "coordonnees": {
+        "lat": -26.098,
+        "lng": 31.099
+      },
+      "wikidata": "Q6744480",
+      "sources": [
+        "S62",
+        "S4",
+        "S60"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q6744480 ; 180 km2, chutes de 89 m, parc de la paix avec Songimvelo, ENTC confirmés par Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-site-hlane",
+      "nom": "Parc national royal de Hlane",
+      "type": "site_naturel",
+      "description": "Hlane, le plus grand espace protégé du pays avec environ 300 km2, était autrefois un terrain de chasse royal. Son nom, qui signifie « nature sauvage », a été donné par Sobhuza II, et le parc est tenu en fiducie pour la nation par le roi. On y trouve notamment des lions, des éléphants, des girafes et des rhinocéros blancs, ainsi qu'une forte densité de vautours à dos blanc.",
+      "regions": [
+        "nord-est de Manzini (région du Lubombo à confirmer)"
+      ],
+      "periode": "XXe siècle à nos jours",
+      "coordonnees": {
+        "lat": -26.25,
+        "lng": 31.88
+      },
+      "wikidata": "Q9067090",
+      "sources": [
+        "S63"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Q9067090 ; 300 km2, nom donné par Sobhuza II, tenu en fiducie, vautours à dos blanc confirmés par Wikipédia."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "SZ-tradition-marula",
+      "nom": "Fête du marula",
+      "categorie": "fete",
+      "description": "La fête du marula tourne autour du fruit du marula, qui mûrit en tombant au sol : femmes et enfants le ramassent, le conservent jusqu'à ce qu'il devienne jaune crème, puis le font tremper, fermenter et distiller pour obtenir une boisson. Vers février ou mars, les femmes préparent cette boisson pour la présenter à la famille royale, et nul ne la boit avant que celle-ci n'y ait goûté. Les femmes du régiment Lutsango en sont les gardiennes, avec le soutien de la reine mère.",
+      "communautes": [
+        "femmes du régiment Lutsango",
+        "famille royale"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "periode": "annuelle, vers février-mars",
+      "unesco": {
+        "liste": "Liste représentative du patrimoine culturel immatériel de l'humanité",
+        "id": "02446",
+        "annee": 2026,
+        "url": "https://ich.unesco.org/en/RL/marula-festival-02446"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S8",
+        "S7"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Fête liée à la famille royale et à des savoirs féminins : relecture par l'ENTC et les communautés avant publication.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description reformulée à partir de la page UNESCO ; le nom local n'est pas donné sur la page ouverte : à demander à l'ENTC."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-incwala",
+      "nom": "Incwala (cérémonie de la royauté)",
+      "categorie": "rite",
+      "description": "L'Incwala est le grand rituel de la royauté swazie, célébré autour du solstice d'été sur environ un mois, de la « petite » à la « grande » Incwala. Sans roi, il n'y a pas d'Incwala : il est convoqué sous l'autorité du roi et de la reine mère, et le peuple y participe par régiments. Parmi les acteurs figurent des prêtres de l'eau (bemanti) qui vont chercher l'eau des rivières et de la mer, et les temps forts comprennent des chants sacrés, des danses en tenue de régiment et la grande journée finale. On le traduit souvent par « fête des premiers fruits », mais ce n'est qu'un aspect de la cérémonie.",
+      "nom_local": "Incwala",
+      "communautes": [
+        "roi, reine mère, régiments, bemanti"
+      ],
+      "regions": [
+        "Lobamba (Ludzidzini)",
+        "Shiselweni (origine à Zombodze)"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "periode": "ancienne ; célébrée à Zombodze sous Ngwane III (selon Wikipédia)",
+      "unesco": null,
+      "transmission": "vivante",
+      "wikidata": "Q4201111",
+      "sources": [
+        "S26",
+        "S25",
+        "S3"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Rite de la royauté comportant des éléments sacrés : texte à valider par l'ENTC et les détenteurs ; ne pas détailler les phases secrètes.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Solstice d'été, rôle du roi, Bemanti confirmés par Wikipédia Incwala ; Q4201111 = incwala."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-umhlanga",
+      "nom": "Umhlanga (danse des roseaux)",
+      "categorie": "fete",
+      "description": "L'Umhlanga se tient à la fin d'août ou au début de septembre : des dizaines de milliers de jeunes femmes célibataires et sans enfant se rendent à Ludzidzini, coupent des roseaux, les remettent à la reine mère pour réparer les clôtures du village royal, puis défilent et dansent. Sous cette forme, il remonte aux années 1940, sous Sobhuza II, et prolonge l'ancienne coutume de l'umchwasho. Les buts officiels cités sont de préserver la chasteté des jeunes femmes, de fournir un travail à la reine mère et de créer de la solidarité entre elles.",
+      "nom_local": "Umhlanga",
+      "communautes": [
+        "jeunes femmes de tout le pays",
+        "reine mère",
+        "famille royale"
+      ],
+      "regions": [
+        "Lobamba (Ludzidzini)",
+        "toutes les chefferies"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "periode": "depuis les années 1940",
+      "unesco": null,
+      "transmission": "vivante",
+      "wikidata": "Q2382828",
+      "sources": [
+        "S27",
+        "S25",
+        "S2"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Rite lié au corps et à la chasteté des jeunes femmes, avec des débats publics : présentation neutre, à relire par des spécialistes du genre et des communautés ; pas d'images de jeunes femmes.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Fin août/début septembre, dizaines de milliers de jeunes femmes, Ludzidzini, origine années 1940 sous Sobhuza II confirmés par Wikipédia ; Q2382828 = Umhlanga."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-umchwasho",
+      "nom": "Umchwasho (rite de chasteté)",
+      "categorie": "rite",
+      "description": "L'umchwasho est une coutume dans laquelle les jeunes filles sont placées dans un régiment d'âge, interdites de relations sexuelles, et portent des glands de laine ; une grossesse hors mariage entraînait une amende, traditionnellement une vache. La dernière période a été ordonnée par le roi Mswati III du 9 septembre 2001 au 19 août 2005 dans le contexte de l'épidémie de VIH, et a fait l'objet d'une forte opposition. À la fin, les glands ont été brûlés lors d'une cérémonie.",
+      "nom_local": "umchwasho",
+      "communautes": [
+        "jeunes filles, régiments d'âge"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "periode": "coutume ancienne ; dernière période 2001-2005",
+      "unesco": null,
+      "transmission": "fragile",
+      "wikidata": "Q3548216",
+      "sources": [
+        "S28",
+        "S27"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique et de santé publique, contesté : à relire par des spécialistes et des organisations de femmes.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Période 9 septembre 2001-19 août 2005 confirmée par la page Wikipédia ; Q3548216 = Umchwasho."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-elever-enfant",
+      "nom": "Élever un enfant selon les traditions et coutumes emaSwati",
+      "categorie": "savoir",
+      "description": "Cette pratique regroupe les savoirs, les rites de passage, l'éducation morale et la socialisation par lesquels garçons et filles sont élevés dans le cadre culturel emaSwati : langue, responsabilités du clan, respect des aînés, solidarité, activités propres à chaque âge. Elle se transmet oralement et par la pratique, par les aînés, les régiments, les personnes qui s'occupent des enfants et les chefs traditionnels. L'UNESCO précise que l'urbanisation et l'évolution des familles la mettent sous pression ; l'Eswatini a obtenu en 2026 une aide préparatoire pour proposer son inscription sur la liste de sauvegarde urgente.",
+      "communautes": [
+        "aînés, régiments, familles, chefs traditionnels"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "periode": "ancienne",
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S9"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Non inscrit : seule une assistance préparatoire (10 000 dollars US, 2026) est mentionnée par l'UNESCO. Nom local à ajouter après vérification."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-guerison",
+      "nom": "Guérisseurs traditionnels (sangoma et inyanga)",
+      "categorie": "savoir",
+      "description": "Dans la vie sociale swazie, le sangoma est un devin choisi par les ancêtres d'une famille et formé lors d'un apprentissage appelé kwetfwasa, qui s'achève par une cérémonie de remise de diplôme ; l'inyanga est un spécialiste de la pharmacopée et lit les os (kushaya ematsambo). Ils sont consultés pour connaître les causes d'une maladie ou d'un décès. La chimiste Lydia Makhubu a étudié les effets médicaux des plantes utilisées par les guérisseurs traditionnels et la logique de la médecine traditionnelle.",
+      "nom_local": "sangoma ; inyanga",
+      "communautes": [
+        "guérisseurs traditionnels"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "periode": "ancienne",
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S25",
+        "S33",
+        "S34"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Savoirs thérapeutiques et initiatiques : présentation à valider avec l'association des guérisseurs et l'ENTC.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description de Wikipédia (article marqué « citations needed ») ; l'étude de Makhubu confirme l'existence et la place de ces praticiens, pas le détail des rites."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-habitat",
+      "nom": "Habitat traditionnel et enclos à bétail",
+      "categorie": "architecture",
+      "description": "Le foyer traditionnel swazi se compose de huttes en forme de ruche, recouvertes d'herbe séchée ; dans un foyer polygame, chaque épouse a sa hutte et sa cour, entourées de clôtures de roseaux. Au centre se trouve l'enclos à bétail, circulaire, entouré de grands troncs, qui sert de réserve de richesse, de symbole de prestige et d'espace rituel, avec des fosses à grain scellées. Le chef de famille (umnumzane) est au centre des décisions du foyer.",
+      "communautes": [
+        "familles rurales"
+      ],
+      "regions": [
+        "campagnes du pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "periode": "ancienne ; reconstitution au musée national de Lobamba",
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S25",
+        "S2",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Sources Wikipédia seules ; état actuel de la pratique à documenter."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-makhweyane",
+      "nom": "Makhweyane (arc musical)",
+      "categorie": "musique",
+      "description": "Le makhweyane est un instrument traditionnel swazi : un arc musical à une seule corde, équipé d'une calebasse qui sert de résonateur. Wikipédia le cite comme exemple d'instrument de la culture musicale du pays.",
+      "nom_local": "Makhweyane",
+      "communautes": [
+        "musiciens traditionnels"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S25"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique, indirecte (un son d'Encarta cité par Wikipédia) ; chercher une source ethnomusicologique."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-perles",
+      "nom": "Perlerie et parures (ligcebesha, indlamu)",
+      "categorie": "textile",
+      "description": "Les Swazis fabriquent depuis longtemps des bijoux et des vêtements en perles, comme le ligcebesha, collier coloré, et l'indlamu, jupe colorée portée par les jeunes filles. Les tenues de l'Umhlanga comprennent un collier de perles, des bracelets de cheville en cocons, une ceinture et une jupe. Sarah Mkhonza a publié en 2015 un livre intitulé The Beadmakers.",
+      "nom_local": "ligcebesha ; indlamu",
+      "communautes": [
+        "jeunes filles, femmes"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S25",
+        "S27",
+        "S32"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description matérielle de Wikipédia seule ; chercher un musée ou l'ENTC."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-poterie",
+      "nom": "Poterie (tindziwo) et vannerie d'herbe",
+      "categorie": "artisanat",
+      "description": "L'artisanat swazi comprend des pots en argile appelés tindziwo, utilisés pour porter l'eau, brasser la bière et cuire, ainsi que des nattes en herbe comme les emacansi et tihlantsi, des balais et des paniers. Selon Wikipédia, les entreprises d'artisanat structurées emploient plus de 2 500 personnes, dont beaucoup de femmes (étude TechnoServe de 2011).",
+      "nom_local": "tindziwo ; emacansi ; tihlantsi",
+      "communautes": [
+        "artisanes et artisans"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S25",
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre d'emploi tiré de Wikipédia citant TechnoServe (2011) ; non vérifié à la source."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-sculpture-bois",
+      "nom": "Sculpture sur bois (appuie-tête, ustensiles)",
+      "categorie": "artisanat",
+      "description": "La sculpture sur bois est ancienne : des ustensiles comme l'umcwembe, utilisé pour servir la viande, ont été sculptés dans le bois. Le Metropolitan Museum conserve plusieurs appuie-tête en bois attribués aux peuples swazis, dont un appuie-tête zoomorphe attribué à la famille d'artistes Mdluli.",
+      "nom_local": "Umcwembe",
+      "communautes": [
+        "artisans, famille Mdluli (pour un objet du Met)"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S25",
+        "S38",
+        "S36"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Usage des appuie-tête et technique : aucune notice du Met ouverte ne l'explique ; formulation prudente."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-tradition-tibongo",
+      "nom": "Poésie de louange (tibongo) et récits oraux",
+      "categorie": "oralite",
+      "description": "Avant l'essor de l'écriture en siswati, la littérature passait par l'oralité : poésie de louange (tibongo), récits de clan, chants rituels. Les noms de louange des rois, comme celui de Ngwane III, « la mamba qui pond douze œufs et les mange », ont été consignés par des historiens. Aujourd'hui, la production écrite en siswati existe : romans, nouvelles, poèmes, théâtre.",
+      "nom_local": "tibongo",
+      "communautes": [
+        "poètes, clans, familles royales"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "siswati"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S29",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Sources Wikipédia seules ; chercher des études de J.S.M. Matsebula ou de l'Université d'Eswatini."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "SZ-personnalite-ngwane-iii",
+      "nom": "Ngwane III",
+      "wikidata": "Q887859",
+      "description": "Ngwane III est considéré par les Swazis comme leur premier roi, celui dont le peuple a pris le nom de bakaNgwane, « gens de Ngwane ». D'après Wikipédia, il a dirigé son royaume de 1745 à 1780 depuis Zombodze, dans le Shiselweni, où l'Incwala aurait été célébrée pour la première fois. Sa mère, LaYaka Ndwandwe, a exercé la régence à sa mort.",
+      "roles": [
+        "roi (premier roi du Swaziland moderne)"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XVIIIe siècle",
+      "naissance": {
+        "date": "début du XVIIIe siècle",
+        "lieu": "Nkhanini, monts Lubombo"
+      },
+      "deces": {
+        "date": "1780",
+        "lieu": "Shiselweni"
+      },
+      "sources": [
+        "S4",
+        "S43",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates de règne et naissance issues de Wikipédia ; SAHO confirme seulement qu'il est reconnu comme premier roi."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-sobhuza-i",
+      "nom": "Sobhuza I (Somhlolo)",
+      "wikidata": "Q553051",
+      "description": "Sobhuza I, surnommé Somhlolo (« homme des mystères »), est le roi qui a consolidé le royaume dans le centre du pays face aux attaques des Ndwandwe, en déplaçant sa capitale vers la vallée d'Ezulwini. Il a évité le pire des guerres du Mfecane en recourant à la diplomatie, selon SAHO, et a intégré des clans voisins. Les Swazis célèbrent la fête de Somhlolo chaque 6 septembre, jour de l'indépendance.",
+      "roles": [
+        "roi"
+      ],
+      "domaines": [
+        "politique",
+        "diplomatie"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "vers 1788",
+        "lieu": "Eswatini"
+      },
+      "deces": {
+        "date": "1836"
+      },
+      "sources": [
+        "S4",
+        "S44",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia donne deux dates de mort (1836 dans le résumé, 1850 dans l'infobox) ; règne 1815-1836 ou 1815-1839 selon les sources."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-mswati-ii",
+      "nom": "Mswati II",
+      "wikidata": "Q882710",
+      "description": "Mswati II, fils de Sobhuza I, est le roi dont le nom a donné son nom au pays et au peuple swazi. Il a considérablement étendu le territoire, organisé ses régiments et installé des avant-postes bien au-delà des frontières actuelles. SAHO rappelle qu'à sa mort, en 1868, la nation swazie était solidement établie.",
+      "roles": [
+        "roi"
+      ],
+      "domaines": [
+        "politique",
+        "armée"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "vers 1820",
+        "lieu": "près de l'actuelle Manzini"
+      },
+      "deces": {
+        "date": "1868-08",
+        "lieu": "Hhohho"
+      },
+      "sources": [
+        "S4",
+        "S45",
+        "S10"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique : présentation neutre, à relire par des historiens swazis. Les campagnes de ce règne comprenaient des razzias de bétail et de captifs.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les dates de règne varient (1840-1868 pour Wikipédia, 1844-1865 pour Encyclopedia.com, 1840-1865 pour The Journalist)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-mbandzeni",
+      "nom": "Mbandzeni",
+      "wikidata": "Q126294",
+      "description": "Mbandzeni a régné de 1875 à 1889 environ, dans une période de famines et de pressions européennes. Il a accordé de nombreuses concessions minières, agricoles et commerciales à des colons britanniques et transvaaliens, qui ont ensuite réduit les terres du royaume. Il est aussi connu pour avoir aidé les Britanniques contre Sekhukhune en 1879. Il est mort en 1889, laissant comme veuve Labotsibeni.",
+      "roles": [
+        "roi"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "vers 1855",
+        "lieu": "Gundvwini"
+      },
+      "deces": {
+        "date": "1889-10-07",
+        "lieu": "Mbekelweni"
+      },
+      "sources": [
+        "S46",
+        "S10",
+        "S3"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique : présentation neutre, à relire par des historiens swazis.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Mort le 7 octobre 1889 confirmée par Wikipédia et Encyclopedia.com ; Mbekelweni comme capitale confirmée (lieu de naissance Gundvwini non retrouvé sur la page)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-bhunu",
+      "nom": "Bhunu (Ngwane V)",
+      "wikidata": "Q512692",
+      "description": "Bhunu, fils de Mbandzeni et de Labotsibeni, a été installé comme roi en 1895 après la convention de 1894, qui plaçait le pays sous la tutelle du Transvaal. Il est mort le 10 décembre 1899 ; d'après Wikipédia, il aurait été frappé alors qu'il dansait l'Incwala, laissant le trône à son fils nourrisson Sobhuza II. Sa mère Labotsibeni a alors assumé la régence.",
+      "roles": [
+        "roi"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe siècle",
+      "naissance": {
+        "date": "1876-05-11"
+      },
+      "deces": {
+        "date": "1899-12-10",
+        "lieu": "Zombodze"
+      },
+      "sources": [
+        "S47",
+        "S10",
+        "S4"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique : présentation neutre, à relire par des historiens swazis. La mort du roi est expliquée de façons diverses selon les sources.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 11 mai 1876 et mort 10 décembre 1899 à Zombodze confirmées par Wikipédia ; Q512692 = Ngwane V."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-labotsibeni",
+      "nom": "Labotsibeni Mdluli (Gwamile)",
+      "wikidata": "Q6467347",
+      "description": "Labotsibeni, aussi appelée Gwamile, « l'indomptable », fut reine mère puis régente du Swaziland de 1899 à 1921, jusqu'à la majorité de son petit-fils Sobhuza II. Elle a défendu la souveraineté des Swazis face aux pressions coloniales, financé le journal Abantu-Batho, créé en 1912 avec le South African Native National Congress. Elle est morte en décembre 1925.",
+      "roles": [
+        "reine mère",
+        "régente",
+        "financière de presse"
+      ],
+      "domaines": [
+        "politique",
+        "résistance",
+        "presse"
+      ],
+      "epoque": "fin XIXe-début XXe siècle",
+      "naissance": {
+        "date": "vers 1858",
+        "lieu": "Luhlekweni, Hhohho"
+      },
+      "deces": {
+        "date": "1925-12",
+        "lieu": "Zombodze ou Embekelweni"
+      },
+      "sources": [
+        "S10",
+        "S11",
+        "S48"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance vers 1858 à Luhlekweni, 5 décembre 1925 (Encyclopedia.com) / 15 décembre (Wikipédia), 3 000 livres dans Abantu-Batho (The Journalist) confirmés ; Q6467347."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-sobhuza-ii",
+      "nom": "Sobhuza II",
+      "wikidata": "Q379576",
+      "description": "Sobhuza II a été roi du Swaziland de 1899 à 1982, ce qui en fait le monarque au règne documenté le plus long. Installé en 1921 à la fin de la régence de sa grand-mère, il a conduit le pays à l'indépendance en 1968, puis suspendu la constitution en 1973. Un nouveau texte de 1977 a fait du roi le détenteur du pouvoir absolu. Il est mort en 1982 à l'âge de 83 ans.",
+      "roles": [
+        "roi"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1899-07-22",
+        "lieu": "Zombodze"
+      },
+      "deces": {
+        "date": "1982-08-21",
+        "lieu": "Embo State House (SAHO) ; Wikipédia indique Mbabane"
+      },
+      "sources": [
+        "S12",
+        "S4",
+        "S49",
+        "S10"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique : présentation neutre, à relire par des historiens swazis.",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Naissance 22 juillet 1899 à Zombodze, mort le 21 août 1982, intronisation 22 décembre 1921 confirmées par Wikipédia ; lieu de mort reformulé (SAHO : Embo State House, Wikipédia : Mbabane)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-mswati-iii",
+      "nom": "Mswati III",
+      "wikidata": "Q57340",
+      "description": "Mswati III, né Makhosetive, est roi depuis 1986. Il avait 14 ans à la mort de son père Sobhuza II et étudiait en Angleterre ; ses mères, les reines Dzeliwe puis Ntombi, ont assuré la régence. Il règne dans le cadre institutionnel mis en place en 1977, où le roi détient le pouvoir absolu ; il est dit par SAHO refuser de modifier le système politique, tandis que les groupes d'opposition réclament une démocratisation.",
+      "roles": [
+        "roi (Ingwenyama)"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "depuis 1986",
+      "naissance": {
+        "date": "1968-04-19",
+        "lieu": "Manzini"
+      },
+      "sources": [
+        "S13",
+        "S4",
+        "S50"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique : présentation neutre, à relire par des historiens swazis. Les positions de l'opposition et du palais sont à citer avec leurs sources.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 19 avril 1968 à Manzini, couronné le 25 avril 1986, 14 ans à la mort de son père (SAHO) confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-ntfombi",
+      "nom": "Ntfombi Tfwala",
+      "wikidata": "Q444261",
+      "description": "Ntfombi Tfwala est reine mère (Ndlovukati) depuis 1983 et mère du roi Mswati III. Elle a exercé la régence de 1983 à 1986, jusqu'à ce que son fils soit couronné. Elle réside au village royal de Ludzidzini, centre des rituels nationaux.",
+      "roles": [
+        "reine mère",
+        "régente"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "depuis 1983",
+      "naissance": {
+        "date": "1949-12-27"
+      },
+      "sources": [
+        "S13",
+        "S51",
+        "S59"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le nom s'écrit aussi Ntombi Thwala (SAHO)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-tsandzile",
+      "nom": "Tsandzile Ndwandwe (LaZidze)",
+      "wikidata": "Q7849357",
+      "description": "Tsandzile Ndwandwe, fille du roi Zwide, était l'épouse principale de Sobhuza I et la mère de Mswati II. Elle fut reine mère, puis régente de 1868 à 1875 après la mort de son fils. Encyclopedia.com salue sa grande contribution à la création de la nation swazie.",
+      "roles": [
+        "reine mère",
+        "régente"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe siècle",
+      "sources": [
+        "S52",
+        "S10"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pas de dates de naissance ou de mort dans les sources ouvertes."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-mkhonza",
+      "nom": "Sarah Mkhonza",
+      "wikidata": "Q3473402",
+      "description": "Sarah Mkhonza est une écrivaine, enseignante et défenseure des droits des femmes. Journaliste dans la presse swazie, elle y racontait la vie des femmes et des enfants chassés de leurs terres, ce qui lui a valu menaces et agressions. Exilée aux États-Unis, où l'asile lui a été accordé en 2005, elle a publié des romans pour jeunesse, des poèmes et enseigné à Cornell et à Stanford.",
+      "roles": [
+        "écrivaine",
+        "journaliste",
+        "enseignante"
+      ],
+      "domaines": [
+        "littérature",
+        "journalisme",
+        "droits des femmes"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1957-05-07"
+      },
+      "sources": [
+        "S31",
+        "S30",
+        "S32",
+        "S53"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Personne vivante ayant subi des menaces : ne pas publier d'informations de contact ni de lieu actuel.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 7 mai 1957, asile en 2005 (Cornell Chronicle), séjour 2006-2008 Ithaca City of Asylum confirmés ; Q3473402."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-makhubu",
+      "nom": "Lydia Makhubu",
+      "wikidata": "Q6707655",
+      "description": "Lydia Makhubu a été la première Swazie à obtenir un doctorat, en chimie médicinale à l'Université de Toronto en 1973. Professeure à l'Université du Swaziland, elle en a été la vice-chancelière à partir de 1988 et a travaillé sur les plantes médicinales utilisées par les guérisseurs traditionnels. Cofondatrice et première présidente de la Third World Organization for Women in Science (aujourd'hui OWSD), elle est morte en 2021.",
+      "roles": [
+        "chimiste",
+        "universitaire",
+        "vice-chancelière"
+      ],
+      "domaines": [
+        "sciences",
+        "enseignement supérieur"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "naissance": {
+        "date": "1937-07-01",
+        "lieu": "mission d'Usuthu"
+      },
+      "deces": {
+        "date": "2021-07",
+        "lieu": "Eswatini"
+      },
+      "sources": [
+        "S33",
+        "S34",
+        "S54"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 1er juillet 1937 à la mission d'Usuthu, doctorat Toronto 1973, vice-chancelière 1988 confirmés par Encyclopedia.com et OWSD."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-mabuza",
+      "nom": "Qinisile Mabuza",
+      "wikidata": "Q42907612",
+      "description": "Qinisile Mabuza est la première femme admise comme avocate au Swaziland, en 1978, puis la première femme juge de la Haute Cour. Wikipédia rapporte qu'en 2010 elle a rendu une décision qui reconnaissait aux Swazies l'égalité en matière de propriété, au nom des réformes prévues par la constitution de 2005. Elle a ensuite siégé à la Cour de justice du COMESA.",
+      "roles": [
+        "avocate",
+        "juge"
+      ],
+      "domaines": [
+        "droit"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "sources": [
+        "S55"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source non-Wikipédia ouverte (les pages africanwomeninlaw n'ont pas répondu) ; à confirmer avant publication."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-matsenjwa",
+      "nom": "Sibusiso Matsenjwa",
+      "wikidata": "Q7507323",
+      "description": "Sibusiso Matsenjwa est un sprinter, détenteur des records nationaux sur 100 à 400 mètres. Il a couru le 200 mètres aux Jeux olympiques de 2012, 2016 et 2020, et porté le drapeau du pays en 2016. Né à Siteki en 1988, il est membre de la police royale.",
+      "roles": [
+        "sprinter"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1988-05-02",
+        "lieu": "Siteki"
+      },
+      "sources": [
+        "S56",
+        "S35"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 2 mai 1988 à Siteki, 200 m aux JO 2012, 2016 et 2020, porte-drapeau 2016 confirmés par Wikipédia et Olympedia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-personnalite-wamukoya",
+      "nom": "Ellinah Wamukoya",
+      "wikidata": "Q3051483",
+      "description": "Ellinah Wamukoya a été élue évêque anglicane du diocèse du Swaziland en 2012, devenant la première femme évêque de l'Église anglicane d'Afrique australe et de tout le continent africain. Ancienne aumônière de l'université et directrice de la ville de Manzini, elle a été retenue parmi les 100 Women de la BBC en 2016. Elle est morte du Covid-19 en janvier 2021.",
+      "roles": [
+        "évêque anglicane",
+        "aumônière",
+        "administratrice municipale"
+      ],
+      "domaines": [
+        "religion",
+        "gouvernance locale"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1951"
+      },
+      "deces": {
+        "date": "2021-01-19",
+        "lieu": "Eswatini"
+      },
+      "sources": [
+        "S57"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Élue le 18 juillet 2012, première femme évêque de l'Église anglicane d'Afrique australe, mort le 19 janvier 2021 confirmés par Wikipédia."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "evenements": [
+    {
+      "id": "SZ-evenement-presence-humaine",
+      "titre": "Premières traces humaines dans l'actuel Eswatini",
+      "date": "-107999-01-01",
+      "date_affichee": "il y a environ 110 000 ans",
+      "precision": "siecle",
+      "description": "Selon SAHO, des restes humains découverts dans l'est du pays ont été datés d'environ 110 000 ans. Wikipédia cite par ailleurs des outils de l'âge de pierre ancien vieux d'environ 200 000 ans ; les sources divergent sur l'ancienneté de la présence humaine.",
+      "acteurs": [
+        "populations de l'âge de pierre"
+      ],
+      "regions": [
+        "est du pays"
+      ],
+      "sources": [
+        "S4",
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Deux datations très différentes (110 000 et 200 000 ans) ; chercher une publication d'archéologie."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-ngwenya-ocre",
+      "titre": "Exploitation de l'ocre et de l'hématite à Ngwenya",
+      "date": "-041049-01-01",
+      "date_affichee": "il y a environ 43 000 ans",
+      "precision": "siecle",
+      "description": "Le dossier de liste indicative présenté à l'UNESCO date les premiers travaux de la mine de Ngwenya d'environ 43 000 ans, d'après une datation au radiocarbone des années 1960 ; les hommes de l'âge de pierre moyen y extrayaient de l'ocre rouge et de la spécularite. Le dossier dit « au moins 42 000 ans BP » et Wikipédia 41 000 à 43 000 ans avant le présent.",
+      "acteurs": [
+        "peuples de l'âge de pierre moyen"
+      ],
+      "regions": [
+        "Hhohho (Ngwenya)"
+      ],
+      "sources": [
+        "S6",
+        "S58"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Le dossier écrit « 43000BC » mais « 42 000 years BP » ailleurs ; Wikipédia donne 41 000-43 000 ans avant le présent : texte et date corrigés en « avant le présent » (et non av. J.-C.)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-art-rupestre",
+      "titre": "Plus anciennes peintures rupestres connues",
+      "date": "-025049-01-01",
+      "date_affichee": "vers 27 000 ans avant le présent",
+      "precision": "siecle",
+      "description": "D'après Wikipédia, des peintures rupestres vieilles d'environ 27 000 ans à des peintures du XIXe siècle se trouvent dans tout le pays. La liste indicative de l'UNESCO précise que l'ocre de Ngwenya servait à ces peintures.",
+      "acteurs": [
+        "ancêtres des San"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "sources": [
+        "S2",
+        "S6"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de Wikipédia seule ; chercher une publication d'archéologie."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-fer-agriculture",
+      "titre": "Agriculture et usage du fer",
+      "date": "0400-01-01",
+      "date_affichee": "vers 400 de notre ère",
+      "precision": "siecle",
+      "description": "Le dossier de l'État partie à l'UNESCO date vers 400 de notre ère l'arrivée de peuples bantouphones qui travaillaient le fer et en exploitaient le minerai à Ngwenya. Wikipédia indique aussi des traces d'agriculture et de fer à partir du IVe siècle.",
+      "acteurs": [
+        "peuples bantouphones"
+      ],
+      "regions": [
+        "Hhohho (Ngwenya)"
+      ],
+      "sources": [
+        "S6",
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-langues-nguni-sotho",
+      "titre": "Installation de populations parlant des langues nguni et sotho",
+      "date": "1000-01-01",
+      "date_affichee": "au plus tard au XIe siècle",
+      "precision": "siecle",
+      "description": "Selon Wikipédia, des locuteurs de langues ancêtres des langues sotho et nguni actuelles s'installaient dans la région au plus tard au XIe siècle.",
+      "acteurs": [
+        "populations bantouphones"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S3",
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique (Wikipédia) ; chercher une étude d'archéologie ou d'histoire."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-ngwane-iii",
+      "titre": "Ngwane III roi, fondation de kaNgwane",
+      "date": "1745-01-01",
+      "date_affichee": "vers 1745",
+      "precision": "annee",
+      "description": "Ngwane III prend la tête des Dlamini et établit sa résidence à Zombodze, dans le sud-est du pays actuel ; c'est de son nom que viennent bakaNgwane et kaNgwane. SAHO rappelle que les Swazis le reconnaissent comme leur premier roi.",
+      "acteurs": [
+        "Ngwane III",
+        "LaYaka Ndwandwe"
+      ],
+      "regions": [
+        "Shiselweni"
+      ],
+      "fin": "1780-01-01",
+      "sources": [
+        "S4",
+        "S3",
+        "S43"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de 1745 d'après Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-sobhuza-i-ezulwini",
+      "titre": "Sobhuza I déplace la capitale dans la vallée d'Ezulwini",
+      "date": "1815-01-01",
+      "date_affichee": "à partir de 1815",
+      "precision": "annee",
+      "description": "Sous la pression des Ndwandwe, Sobhuza I installe la capitale au centre du pays actuel, dans la vallée d'Ezulwini, et incorpore des clans voisins. Sa diplomatie lui permet, selon SAHO, d'éviter le pire des conflits régionaux du Mfecane.",
+      "acteurs": [
+        "Sobhuza I"
+      ],
+      "regions": [
+        "Hhohho",
+        "Manzini"
+      ],
+      "sources": [
+        "S4",
+        "S3",
+        "S44"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date du début de règne de Wikipédia ; la chronologie exacte du déplacement varie."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-mswati-ii",
+      "titre": "Règne de Mswati II et expansion du territoire",
+      "date": "1840-01-01",
+      "date_affichee": "vers 1840-1868",
+      "precision": "annee",
+      "description": "Mswati II, fils de Sobhuza I, étend fortement le territoire et organise des régiments ; le pays et le peuple portent son nom. Sa mort en 1868 marque la fin de la période d'expansion.",
+      "acteurs": [
+        "Mswati II",
+        "Tsandzile Ndwandwe"
+      ],
+      "regions": [
+        "Hhohho",
+        "Eswatini"
+      ],
+      "fin": "1868-01-01",
+      "sources": [
+        "S4",
+        "S3",
+        "S45",
+        "S10"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Campagnes avec razzias de bétail et de captifs : à présenter avec prudence.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les dates varient (1840-1868 ou 1844-1865)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-regence-tsandzile",
+      "titre": "Régence de la reine mère Tsandzile Ndwandwe",
+      "date": "1868-01-01",
+      "date_affichee": "1868-1875",
+      "precision": "annee",
+      "description": "À la mort de Mswati II, sa mère Tsandzile Ndwandwe assure la régence jusqu'à l'avènement de Mbandzeni.",
+      "acteurs": [
+        "Tsandzile Ndwandwe"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "fin": "1875-01-01",
+      "sources": [
+        "S52",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source principale Wikipédia ; Encyclopedia.com la mentionne comme mère de Mswati II."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-mbandzeni-concessions",
+      "titre": "Mbandzeni et les concessions foncières",
+      "date": "1875-01-01",
+      "date_affichee": "1875-1889",
+      "precision": "annee",
+      "description": "Mbandzeni accorde de nombreuses concessions minières, agricoles et commerciales à des colons britanniques et transvaaliens. Ces concessions conduisent aux conventions de 1881, 1884 et 1894, qui ont réduit les frontières du royaume.",
+      "acteurs": [
+        "Mbandzeni",
+        "colons européens",
+        "Theophilus Shepstone"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "fin": "1889-01-01",
+      "sources": [
+        "S46",
+        "S3",
+        "S4"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Histoire foncière coloniale et rôle des conseillers européens à nuancer avec des historiens.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates de règne divergentes (1872/1875) ; les conventions sont citées dans SAHO (1881, 1894)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-convention-1881",
+      "titre": "Convention de Swaziland (1881)",
+      "date": "1881-01-01",
+      "date_affichee": "1881",
+      "precision": "annee",
+      "description": "Une convention de 1881 garantit l'indépendance du Swaziland sur le papier, tout en réduisant la taille de son territoire, d'après SAHO. L'indépendance restera largement théorique.",
+      "acteurs": [
+        "Royaume-Uni",
+        "République sud-africaine",
+        "Mbandzeni"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S4",
+        "S3"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-mort-mbandzeni",
+      "titre": "Mort de Mbandzeni",
+      "date": "1889-10-07",
+      "date_affichee": "7 octobre 1889",
+      "precision": "jour",
+      "description": "Le roi Mbandzeni meurt ; Encyclopedia.com situe sa mort en 1889 et Wikipédia au 7 octobre. Son fils Bhunu est désigné héritier et sa veuve Labotsibeni accède au statut de reine mère.",
+      "acteurs": [
+        "Mbandzeni",
+        "Labotsibeni"
+      ],
+      "regions": [
+        "Mbekelweni"
+      ],
+      "sources": [
+        "S10",
+        "S46"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour : Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-convention-1894",
+      "titre": "Convention de Londres : protectorat du Transvaal",
+      "date": "1894-01-01",
+      "date_affichee": "1894",
+      "precision": "annee",
+      "description": "En 1894, une convention place le Swaziland sous la protection de la République sud-africaine (Transvaal), selon SAHO. Labotsibeni s'oppose à ce texte, d'après les notices biographiques.",
+      "acteurs": [
+        "Royaume-Uni",
+        "République sud-africaine",
+        "Labotsibeni"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S4",
+        "S3",
+        "S10"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Contexte colonial : présentation neutre, à relire par des historiens.",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-mort-bhunu-regence",
+      "titre": "Mort de Bhunu et régence de Labotsibeni",
+      "date": "1899-12-10",
+      "date_affichee": "10 décembre 1899",
+      "precision": "jour",
+      "description": "Bhunu meurt et son fils Sobhuza II, encore nourrisson, devient roi ; sa grand-mère Labotsibeni assure la régence jusqu'en 1921. Wikipédia indique qu'il serait mort pendant l'Incwala, alors que l'article d'histoire parle d'une maladie.",
+      "acteurs": [
+        "Bhunu",
+        "Labotsibeni",
+        "Sobhuza II"
+      ],
+      "regions": [
+        "Zombodze"
+      ],
+      "fin": "1921-12-22",
+      "sources": [
+        "S47",
+        "S10",
+        "S3"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Circonstances de la mort contestées : présentation neutre.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les causes de la mort diffèrent d'un article à l'autre de Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-protectorat-britannique",
+      "titre": "Protectorat britannique",
+      "date": "1903-01-01",
+      "date_affichee": "1903",
+      "precision": "annee",
+      "description": "Après la guerre anglo-boer, le Swaziland passe sous administration britannique (1903) ; SAHO précise qu'il devient un territoire du Haut-Commissaire en 1906. Les terres sont partagées en 1907-1909 : un tiers pour la nation swazie, le reste pour les Européens.",
+      "acteurs": [
+        "Royaume-Uni",
+        "Labotsibeni"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "fin": "1968-09-06",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Partage des terres : sujet foncier encore sensible.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates (1903 ou 1906) divergentes."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-abantu-batho",
+      "titre": "Fondation du journal Abantu-Batho",
+      "date": "1912-01-01",
+      "date_affichee": "1912",
+      "precision": "annee",
+      "description": "Labotsibeni finance et soutient la création d'Abantu-Batho, journal du South African Native National Congress, avec Pixley ka Seme ; elle y investit, d'après The Journalist, 3 000 livres.",
+      "acteurs": [
+        "Labotsibeni",
+        "Pixley ka Seme"
+      ],
+      "regions": [
+        "Johannesburg",
+        "Eswatini"
+      ],
+      "sources": [
+        "S11"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Fondation en 1912 et 3 000 livres confirmées par The Journalist."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-sobhuza-ii-intronise",
+      "titre": "Sobhuza II intronisé roi",
+      "date": "1921-12-22",
+      "date_affichee": "22 décembre 1921",
+      "precision": "jour",
+      "description": "À la fin de la régence de Labotsibeni, Sobhuza II est officiellement installé comme roi. Encyclopedia.com donne 1921 pour la fin de la régence, et Wikipédia le 22 décembre.",
+      "acteurs": [
+        "Sobhuza II",
+        "Labotsibeni"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S10",
+        "S49",
+        "S4"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour : Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-mort-labotsibeni",
+      "titre": "Mort de Labotsibeni",
+      "date": "1925-12-05",
+      "date_affichee": "décembre 1925",
+      "precision": "mois",
+      "description": "Labotsibeni meurt en décembre 1925 ; les sources divergent sur le jour (5 ou 15) et sur le lieu (Embekelweni ou Zombodze).",
+      "acteurs": [
+        "Labotsibeni"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S10",
+        "S48",
+        "S11"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour incertain ; précision au mois à privilégier."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-constitution-1963",
+      "titre": "Constitution de 1963 et premier Conseil législatif",
+      "date": "1963-11-01",
+      "date_affichee": "novembre 1963 ; 1964",
+      "precision": "annee",
+      "description": "Une constitution est promulguée en novembre 1963 avec des conseils législatif et exécutif ; le premier Conseil législatif est constitué en septembre 1964. SAHO signale une autonomie limitée dès 1963.",
+      "acteurs": [
+        "Royaume-Uni",
+        "Conseil national swazi (Liqoqo)"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "fin": "1964-09-09",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Histoire politique contestée.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les dates détaillées viennent de Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-ngwenya-mine-moderne",
+      "titre": "Ouverture de la mine de fer moderne de Ngwenya",
+      "date": "1964-01-01",
+      "date_affichee": "1964",
+      "precision": "annee",
+      "description": "L'exploitation moderne à ciel ouvert de la mine de Ngwenya commence en 1964 ; le dossier UNESCO précise qu'elle a entraîné la construction de la voie ferrée, du réseau électrique et de la zone industrielle de Matsapha. La mine ancienne est restée une zone protégée.",
+      "acteurs": [
+        "Swaziland Iron Ore Development Company"
+      ],
+      "regions": [
+        "Hhohho (Ngwenya)"
+      ],
+      "fin": "1977-01-01",
+      "sources": [
+        "S6",
+        "S58"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Fermeture indiquée 1977 ou 1979 selon les sources."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-independance",
+      "titre": "Indépendance du Swaziland",
+      "date": "1968-09-06",
+      "date_affichee": "6 septembre 1968",
+      "precision": "jour",
+      "description": "Le Swaziland accède à l'indépendance totale tout en restant dans le Commonwealth, avec Sobhuza II comme chef d'État. La fête nationale de Somhlolo rappelle cet événement chaque 6 septembre.",
+      "acteurs": [
+        "Sobhuza II",
+        "Royaume-Uni"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S4",
+        "S44",
+        "S59"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "6 septembre 1968 confirmé par SAHO."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-olympiques-1972",
+      "titre": "Premiers Jeux olympiques",
+      "date": "1972-01-01",
+      "date_affichee": "1972",
+      "precision": "annee",
+      "description": "Le pays participe pour la première fois aux Jeux olympiques d'été de 1972, à Munich, avec deux athlètes. Olympedia le liste ensuite à chaque édition depuis 1984.",
+      "acteurs": [
+        "comité olympique"
+      ],
+      "regions": [
+        "Munich"
+      ],
+      "sources": [
+        "S35"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Participation de 1972, 2 athlètes, confirmée par Olympedia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-constitution-suspendue-1973",
+      "titre": "Suspension de la constitution de 1968",
+      "date": "1973-04-12",
+      "date_affichee": "12 avril 1973",
+      "precision": "jour",
+      "description": "Le roi Sobhuza II suspend la constitution héritée de l'indépendance, jugée contraire à la culture swazie, et dissout le Parlement ; une nouvelle constitution est présentée en 1977, qui fait du roi le détenteur du pouvoir absolu.",
+      "acteurs": [
+        "Sobhuza II",
+        "Mouvement national Imbokodvo",
+        "NNLC"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S4",
+        "S3"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : présentation neutre, positions de l'opposition à citer avec leurs sources.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "12 avril 1973 et dissolution du Parlement confirmés par Wikipédia History of Eswatini."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-mort-sobhuza-ii",
+      "titre": "Mort du roi Sobhuza II",
+      "date": "1982-08-21",
+      "date_affichee": "21 août 1982",
+      "precision": "jour",
+      "description": "Sobhuza II meurt à 83 ans à Embo State House. Deux reines, Dzeliwe puis Ntombi, assurent ensuite la régence jusqu'au couronnement de son fils.",
+      "acteurs": [
+        "Sobhuza II",
+        "Dzeliwe Shongwe",
+        "Ntfombi Tfwala"
+      ],
+      "regions": [
+        "Lobamba"
+      ],
+      "sources": [
+        "S12",
+        "S3",
+        "S13"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "21 août 1982, 83 ans, Embo State House confirmés (SAHO, Wikipédia)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-accord-securite-1982",
+      "titre": "Accord de sécurité avec l'Afrique du Sud",
+      "date": "1982-01-01",
+      "date_affichee": "1982",
+      "precision": "annee",
+      "description": "En 1982, l'Afrique du Sud et le Swaziland concluent un accord sur leurs intérêts de sécurité ; d'après SAHO, le Swaziland s'engage à expulser les membres de l'ANC.",
+      "acteurs": [
+        "Swaziland",
+        "Afrique du Sud"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S4"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Contexte de l'apartheid : présentation neutre.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte de l'accord non ouvert."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-mswati-iii-couronne",
+      "titre": "Couronnement de Mswati III",
+      "date": "1986-04-25",
+      "date_affichee": "25 avril 1986",
+      "precision": "jour",
+      "description": "Le prince Makhosetive est couronné roi sous le nom de Mswati III. Il devient alors, selon SAHO, le plus jeune monarque en exercice au monde.",
+      "acteurs": [
+        "Mswati III",
+        "Ntfombi Tfwala"
+      ],
+      "regions": [
+        "Lobamba"
+      ],
+      "sources": [
+        "S13",
+        "S12",
+        "S50"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : présentation neutre.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour : Wikipédia ; SAHO donne l'année."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-elections-1993",
+      "titre": "Premières élections parlementaires",
+      "date": "1993-01-01",
+      "date_affichee": "1993",
+      "precision": "annee",
+      "description": "Les premières élections parlementaires du royaume se tiennent en 1993, tandis que les partis d'opposition restent interdits, d'après SAHO.",
+      "acteurs": [
+        "Parlement",
+        "électeurs"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S4",
+        "S3"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Politique contestée : présentation neutre.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les détails du scrutin sont dans Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-umchwasho-2001",
+      "titre": "Période d'umchwasho ordonnée par le roi",
+      "date": "2001-09-09",
+      "date_affichee": "9 septembre 2001",
+      "precision": "jour",
+      "description": "Le roi impose une période d'umchwasho pour les jeunes filles, dans le contexte du VIH ; elle devait durer cinq ans et a pris fin le 19 août 2005 après une forte opposition. SAHO mentionne aussi l'interdiction de 2001 pour cinq ans.",
+      "acteurs": [
+        "Mswati III",
+        "jeunes filles"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "fin": "2005-08-19",
+      "sources": [
+        "S28",
+        "S4"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet de santé publique et de droits des femmes, contesté : présentation neutre.",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Début le 9 septembre 2001 confirmé par Wikipédia Umchwasho."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-constitution-2005",
+      "titre": "Constitution de 2005",
+      "date": "2005-07-26",
+      "date_affichee": "26 juillet 2005",
+      "precision": "jour",
+      "description": "Une nouvelle constitution est adoptée en 2005 ; Wikipédia indique que le roi la signe le 26 juillet. Elle ne règle pas clairement le statut des partis politiques.",
+      "acteurs": [
+        "Mswati III"
+      ],
+      "regions": [
+        "Lobamba"
+      ],
+      "sources": [
+        "S3",
+        "S59"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique disputé : à compléter avec des sources du gouvernement et d'organisations indépendantes.",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-ratification-patrimoine-mondial",
+      "titre": "Ratification de la Convention du patrimoine mondial",
+      "date": "2005-11-30",
+      "date_affichee": "30 novembre 2005",
+      "precision": "jour",
+      "description": "Le pays ratifie la Convention du patrimoine mondial ; aucun bien n'est encore inscrit, mais la mine de Ngwenya figure sur sa liste indicative.",
+      "acteurs": [
+        "gouvernement"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "30 novembre 2005 confirmé par la page UNESCO ; 0 bien inscrit, Ngwenya sur la liste indicative."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-liste-indicative-ngwenya",
+      "titre": "Dépôt de la mine de Ngwenya sur la liste indicative",
+      "date": "2008-12-31",
+      "date_affichee": "31 décembre 2008",
+      "precision": "jour",
+      "description": "Le pays soumet la mine de Ngwenya à l'UNESCO au titre de la liste indicative, sur la base du critère (iii).",
+      "acteurs": [
+        "Commission nationale du patrimoine",
+        "Musée national"
+      ],
+      "regions": [
+        "Hhohho"
+      ],
+      "sources": [
+        "S6"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Soumission le 31/12/2008, critère (iii) confirmés par la page UNESCO réf. 5421."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-ratification-pci",
+      "titre": "Ratification de la Convention de 2003 pour la sauvegarde du patrimoine immatériel",
+      "date": "2012-10-30",
+      "date_affichee": "30 octobre 2012",
+      "precision": "jour",
+      "description": "L'Eswatini ratifie la Convention de l'UNESCO pour la sauvegarde du patrimoine culturel immatériel.",
+      "acteurs": [
+        "gouvernement"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S7"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "30 octobre 2012 confirmé par la page UNESCO PCI."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-nom-eswatini",
+      "titre": "Le pays prend le nom d'Eswatini",
+      "date": "2018-04-19",
+      "date_affichee": "19 avril 2018",
+      "precision": "jour",
+      "description": "À l'occasion du cinquantième anniversaire de l'indépendance, le roi annonce que le Swaziland reprend son nom en siswati, Eswatini, « pays des Swazis ».",
+      "acteurs": [
+        "Mswati III"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S3",
+        "S2",
+        "S4"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "19 avril 2018 confirmé par Wikipédia (BBC citée)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-evenement-marula-unesco",
+      "titre": "Inscription de la fête du marula par l'UNESCO",
+      "date": "2026-12-01",
+      "date_affichee": "novembre-décembre 2026",
+      "precision": "mois",
+      "description": "La fête du marula est inscrite sur la Liste représentative du patrimoine culturel immatériel de l'humanité par le Comité de l'UNESCO réuni à sa 21e session (décision 21.COM 7.b.54), première inscription du pays.",
+      "acteurs": [
+        "Commission nationale du patrimoine (ENTC)",
+        "Comité du PCI"
+      ],
+      "regions": [
+        "Eswatini"
+      ],
+      "sources": [
+        "S8",
+        "S7"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Session 21.COM (Xiamen, 30 novembre-5 décembre 2026), décision 21.COM 7.b.54, inscription en 2026 confirmées ; le jour exact reste approximatif (précision au mois)."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "SZ-oeuvre-appuie-tete-zoomorphe-1",
+      "titre": "Appuie-tête zoomorphe",
+      "type": "sculpture",
+      "description": "Cet appuie-tête en bois, d'environ 39 cm de long, est attribué aux peuples swazis par le Metropolitan Museum, qui le date du XXe siècle. La notice indique « Afrique du Sud » comme pays, alors qu'elle l'attribue aux Swazis.",
+      "communaute": "peuples swazis (selon la notice du Met)",
+      "materiaux": [
+        "bois"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "1993.384.9",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/316807",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "XXe siècle",
+      "sources": [
+        "S36"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met : inv. 1993.384.9, culture Swazi peoples, XXe siècle, bois, 38,7 cm, pays « South Africa », hors domaine public : conforme."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-appuie-tete-swazi-zoulou",
+      "titre": "Appuie-tête (attribution swazie ou zouloue)",
+      "type": "sculpture",
+      "description": "Appuie-tête en bois d'environ 60 cm de long, que le Metropolitan Museum attribue à un artiste swazi ou zoulou des XIXe-XXe siècles ; la provenance est indiquée « Afrique du Sud ou Swaziland ». Il fait partie du don de John B. Elliott.",
+      "communaute": "artistes swazis ou zoulous",
+      "materiaux": [
+        "bois"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "2000.160.53a, b",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/318550",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "XIXe-XXe siècle",
+      "sources": [
+        "S37"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met : inv. 2000.160.53a,b, Swazi or Zulu artist, 19e-20e siècle, 60,6 cm, don Elliott : conforme."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-appuie-tete-mdluli",
+      "titre": "Appuie-tête zoomorphe de la famille Mdluli",
+      "type": "sculpture",
+      "description": "Ce long appuie-tête en bois d'environ 54 cm est attribué par le Metropolitan Museum à la famille d'artistes Mdluli, parmi les peuples swazis ; la notice le date du XXe siècle et lui donne l'Eswatini pour provenance. Le nom Mdluli est aussi celui d'un clan important, dont était issue la reine Labotsibeni.",
+      "createur": "Famille d'artistes Mdluli",
+      "communaute": "famille d'artistes Mdluli (selon la notice du Met)",
+      "materiaux": [
+        "bois"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "1993.384.8",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/316806",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "XXe siècle",
+      "sources": [
+        "S38",
+        "S10"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met : inv. 1993.384.8, Mdluli family of artists, pays Eswatini, 54 cm : conforme ; le lien avec le clan Mdluli reste un homonyme non établi par la notice."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-appuie-tete-tsonga-zoulou-swazi",
+      "titre": "Appuie-tête (tsonga, zoulou ou swazi)",
+      "type": "sculpture",
+      "description": "Appuie-tête en bois de 62 cm de long, attribué par le Metropolitan Museum à un artiste tsonga, zoulou ou swazi de la fin du XIXe ou du début du XXe siècle. La notice donne pour provenance l'Afrique du Sud ou le Zimbabwe, ce qui montre la difficulté d'attribuer ces objets à un seul peuple.",
+      "communaute": "artistes tsonga, zoulous ou swazis",
+      "materiaux": [
+        "bois"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "2021.99",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/820397",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "fin XIXe-début XXe siècle",
+      "sources": [
+        "S39"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met : inv. 2021.99, Tsonga, Zulu, or Swazi, fin XIXe-début XXe, 62,4 cm, pays South Africa or Zimbabwe : conforme."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-pains-of-a-maid",
+      "titre": "Pains of a Maid",
+      "type": "livre",
+      "description": "Roman pour la jeunesse de Sarah Mkhonza, publié à l'origine dans la collection Pacesetters. Il fait partie des deux livres qu'elle a publiés au Swaziland avant son exil.",
+      "createur": "Sarah Mkhonza",
+      "periode": "fin des années 1980",
+      "sources": [
+        "S31",
+        "S30",
+        "S53"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année : 1989 selon Wikipédia (non reprise ici)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-what-the-future-holds",
+      "titre": "What the Future Holds",
+      "type": "livre",
+      "description": "Roman pour la jeunesse de Sarah Mkhonza, publié dans la collection Pacesetters. Avec Pains of a Maid, il est présenté comme l'un de ses deux romans pour jeunes adultes.",
+      "createur": "Sarah Mkhonza",
+      "periode": "fin des années 1980",
+      "sources": [
+        "S31",
+        "S30",
+        "S53"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année : 1989 selon Wikipédia (non reprise ici)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-woman-in-a-tree",
+      "titre": "Woman in a Tree",
+      "type": "livre",
+      "description": "Recueil de poèmes de Sarah Mkhonza publié par Vista Periodista en 2008 aux États-Unis, pendant son exil. Un extrait en est cité sur la page de l'Ithaca City of Asylum.",
+      "createur": "Sarah Mkhonza",
+      "periode": "2008",
+      "sources": [
+        "S31"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-weeding-flowerbeds",
+      "titre": "Weeding the Flowerbeds",
+      "type": "livre",
+      "description": "Livre de Sarah Mkhonza publié en 2009 par Xlibris, que l'Ithaca City of Asylum et la Poetry Foundation citent parmi ses ouvrages ; Wikipédia le présente comme des mémoires.",
+      "createur": "Sarah Mkhonza",
+      "periode": "2009",
+      "sources": [
+        "S31",
+        "S32"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Genre : mémoires selon Wikipédia, recueil selon la Poetry Foundation ; à trancher avec la notice de l'éditeur."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-the-beadmakers",
+      "titre": "The Beadmakers",
+      "type": "livre",
+      "description": "Recueil de Sarah Mkhonza publié par Macmillan en 2015 d'après la Poetry Foundation. Son titre évoque les fabricantes de perles.",
+      "createur": "Sarah Mkhonza",
+      "periode": "2015",
+      "sources": [
+        "S32"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Macmillan 2015 confirmé par la Poetry Foundation."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-sandla-semtsetfo",
+      "titre": "Sandla Semtsetfo (« Le bras de la loi »)",
+      "type": "livre",
+      "description": "Premier roman connu en siswati, publié en 1986 par Gubudla Aaron Malindzisa, selon Wikipédia. Il marque le début de la fiction écrite dans cette langue, standardisée après l'indépendance.",
+      "createur": "Gubudla Aaron Malindzisa",
+      "periode": "1986",
+      "sources": [
+        "S29"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Premier roman en siswati connu, 1986, G. A. Malindzisa : confirmé par Wikipédia Siswati literature."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-bible-siswati",
+      "titre": "Bible en siswati",
+      "type": "livre",
+      "description": "La première traduction complète de la Bible en siswati est publiée en 1996 par la Bible Society of South Africa. Elle est l'une des étapes de la fixation écrite de la langue.",
+      "createur": "Bible Society of South Africa",
+      "periode": "1996",
+      "sources": [
+        "S29"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Première traduction complète publiée en 1996 par la Bible Society of South Africa : confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-hymne-national",
+      "titre": "Nkulunkulu Mnikati wetibusiso temaSwati (hymne national)",
+      "type": "musique",
+      "description": "L'hymne national d'Eswatini, dont le titre signifie « Dieu, donateur des bénédictions des Swazis », est chanté en siswati.",
+      "periode": "depuis l'indépendance (à confirmer)",
+      "sources": [
+        "S2"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Auteur, compositeur et date non trouvés dans les pages ouvertes ; compléter."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-oeuvre-abantu-batho",
+      "titre": "Abantu-Batho (journal)",
+      "type": "livre",
+      "description": "Journal fondé en 1912 sous la direction de Pixley ka Seme avec le soutien financier de la reine régente Labotsibeni ; il portait la voix des populations africaines d'Afrique du Sud face à la dépossession foncière. Il est considéré comme le journal du South African Native National Congress.",
+      "createur": "Pixley ka Seme, avec Labotsibeni",
+      "periode": "depuis 1912",
+      "sources": [
+        "S11"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Un journal et non un livre : le type « livre » est utilisé faute de catégorie « presse »."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "SZ-proverbe-imbilaphi",
+      "texte_original": "Imbilaph' ivun' isilonda.",
+      "langue": "zoulou",
+      "traduction": "L'aine a mal en sympathie avec la plaie.",
+      "sens": "Dit par sympathie et amitié : celui qui est proche de quelqu'un partage sa douleur. L'éditeur le rattache à l'amitié et rappelle des proverbes voisins.",
+      "publication": "« April 2000 : proverbe du mois », African Proverbs, Sayings and Stories, Tangaza University College, Nairobi, https://afriprov.tangaza.ac.ke/april2000/ ; la publication l'indique « Zulu (South Africa, Swaziland) »",
+      "note": "Proverbe en zoulou, étiqueté Afrique du Sud et Swaziland par l'éditeur ; il n'est pas propre à l'Eswatini. Traduction française de MonBaobab d'après l'anglais de la publication (« The groin pains in sympathy with the sore »).",
+      "sources": [
+        "S40"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte zoulou, traduction anglaise et étiquette Zulu (South Africa, Swaziland) confirmés sur la page d'avril 2000."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-proverbe-kushaywedonsayo",
+      "texte_original": "Kushayw'edonsayo.",
+      "langue": "zoulou",
+      "traduction": "La vache de tête est celle qu'on fouette le plus.",
+      "sens": "Celui qui fait le travail le plus difficile est le plus blâmé quand quelque chose va mal ; la pression est la plus forte sur ceux qui dirigent. L'image est celle de la bête de tête dans un attelage.",
+      "publication": "« Nov. 2007 : proverbe du mois », African Proverbs, Sayings and Stories, Tangaza University College, Nairobi, https://afriprov.tangaza.ac.ke/nov2007/ ; la publication l'indique « Zulu (South Africa, Swaziland) »",
+      "note": "Proverbe en zoulou, étiqueté Afrique du Sud et Swaziland ; la publication ajoute des parallèles bibliques qui ne sont pas repris ici.",
+      "sources": [
+        "S41"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte zoulou, traduction anglaise et sens confirmés sur la page de novembre 2007."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "SZ-proverbe-isihlahla",
+      "texte_original": "Isihlahla saziwa ngezithelo zaso.",
+      "langue": "zoulou",
+      "traduction": "On reconnaît un arbre à ses fruits.",
+      "sens": "La réussite d'une personne se voit à ses actes plutôt qu'à ses paroles.",
+      "publication": "« May 2008 : proverbe du mois », African Proverbs, Sayings and Stories, Tangaza University College, Nairobi, https://afriprov.tangaza.ac.ke/may2008/ ; la publication l'indique « Zulu (South Africa, Swaziland) »",
+      "note": "Proverbe en zoulou, étiqueté Afrique du Sud et Swaziland ; la publication y ajoute des commentaires religieux non repris.",
+      "sources": [
+        "S42"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte zoulou, traduction anglaise et sens confirmés sur la page de mai 2008."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Banque mondiale, Population totale (SP.POP.TOTL), Eswatini",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/SZ/indicator/SP.POP.TOTL?format=json&mrv=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2025
+    },
+    {
+      "id": "S2",
+      "titre": "Eswatini",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Eswatini",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "History of Eswatini",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/History_of_Eswatini",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Eswatini (formerly Swaziland)",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/place/eswatini-formerly-swaziland",
+      "type": "institution",
+      "licence": "licence non vérifiée (voir le site SAHO)",
+      "consulte_le": "2026-12-05",
+      "annee": 2011
+    },
+    {
+      "id": "S5",
+      "titre": "Eswatini, États parties à la Convention du patrimoine mondial",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/statesparties/sz",
+      "type": "unesco",
+      "licence": "voir conditions d'usage UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Ngwenya Mines, liste indicative n° 5421",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/tentativelists/5421/",
+      "type": "unesco",
+      "licence": "voir conditions d'usage UNESCO",
+      "consulte_le": "2026-12-05",
+      "annee": 2008
+    },
+    {
+      "id": "S7",
+      "titre": "Eswatini, patrimoine culturel immatériel",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/eswatini-SZ",
+      "type": "unesco",
+      "licence": "voir conditions d'usage UNESCO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Marula Festival (Eswatini), Liste représentative, 2026",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/marula-festival-02446",
+      "type": "unesco",
+      "licence": "voir conditions d'usage UNESCO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S9",
+      "titre": "Élever un enfant selon les traditions et les coutumes de l'emaSwati (assistance préparatoire n° 02600)",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/fr/assistances/elever-un-enfant-selon-les-traditions-et-les-coutumes-de-l-emaswati-02600?cote_new=02600",
+      "type": "unesco",
+      "licence": "voir conditions d'usage UNESCO",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S10",
+      "titre": "Labotsibeni Gwamile laMdluli (c. 1858-1925)",
+      "institution": "Encyclopedia.com (Dictionary of Women Worldwide, Gale)",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/labotsibeni-gwamile-lamdluli-c-1858-1925",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Pioneers: Swazi Queen Labotsibeni",
+      "institution": "The Journalist",
+      "url": "https://www.thejournalist.org.za/pioneers/pioneers-swazi-queen-labotsibeni/",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2017
+    },
+    {
+      "id": "S12",
+      "titre": "Swazi King Sobhuza II dies",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/dated-event/swazi-king-sobhuza-ii-dies",
+      "type": "institution",
+      "licence": "licence non vérifiée (voir le site SAHO)",
+      "consulte_le": "2026-12-05",
+      "annee": 2011
+    },
+    {
+      "id": "S13",
+      "titre": "Mswati III becomes King of Swaziland",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/dated-event/mswati-iii-becomes-king-swaziland",
+      "type": "institution",
+      "licence": "licence non vérifiée (voir le site SAHO)",
+      "consulte_le": "2026-12-05",
+      "annee": 2011
+    },
+    {
+      "id": "S14",
+      "titre": "Languages of Eswatini",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Eswatini",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Glottolog, Swati (swat1243)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/swat1243",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Glottolog, English (stan1293)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Glottolog, Zulu (zulu1248)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/zulu1248",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Glottolog, Tsonga (tson1249)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/tson1249",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Glottolog, Afrikaans (afri1274)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/afri1274",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Glottolog, Portuguese (port1283)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/port1283",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Glottolog, Nyanja (nyan1308)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/nyan1308",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Glottolog, Southern Sotho (sout2807)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/sout2807",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Glottolog, Shindzwani-Shimaore (shin1269)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/shin1269",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Swazi people",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Swazi_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Culture of Eswatini",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Culture_of_Eswatini",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Incwala",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Incwala",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Umhlanga (ceremony) / Reed Dance",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Reed_Dance",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Umchwasho",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Umcwasho",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Siswati literature",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Siswati_literature",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Dissident and novelist from African autocracy finds sanctuary at Cornell",
+      "institution": "Cornell Chronicle (Cornell University)",
+      "url": "https://news.cornell.edu/stories/2006/09/dissident-african-writer-finds-sanctuary-cornell",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2006
+    },
+    {
+      "id": "S31",
+      "titre": "Sarah Mkhonza (2006-2008)",
+      "institution": "Ithaca City of Asylum",
+      "url": "https://ithacacityofasylum.org/residents/sarah-mkhonza/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Sarah Mkhonza",
+      "institution": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/sarah-mkhonza",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Statement on the passing of Lydia Makhubu",
+      "institution": "OWSD (Organization for Women in Science for the Developing World)",
+      "url": "https://owsd.net/news/statement-passing-lydia-makhubu",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2021
+    },
+    {
+      "id": "S34",
+      "titre": "Makhubu, Lydia (1937-)",
+      "institution": "Encyclopedia.com (Dictionary of Women Worldwide, Gale)",
+      "url": "https://encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/makhubu-lydia-1937",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Eswatini (SWZ), page pays",
+      "institution": "Olympedia",
+      "url": "https://www.olympedia.org/countries/SWZ",
+      "type": "base_de_donnees",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "The Metropolitan Museum of Art, objet 316807 (API Open Access)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/316807",
+      "type": "musee",
+      "licence": "métadonnées en accès libre (Met Open Access) ; image non reprise",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "The Metropolitan Museum of Art, objet 318550 (API Open Access)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/318550",
+      "type": "musee",
+      "licence": "métadonnées en accès libre (Met Open Access) ; image non reprise",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "The Metropolitan Museum of Art, objet 316806 (API Open Access)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/316806",
+      "type": "musee",
+      "licence": "métadonnées en accès libre (Met Open Access) ; image non reprise",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "The Metropolitan Museum of Art, objet 820397 (API Open Access)",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1/objects/820397",
+      "type": "musee",
+      "licence": "métadonnées en accès libre (Met Open Access) ; image non reprise",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "African Proverbs, Sayings and Stories, Proverbe du mois, avril 2000",
+      "institution": "Tangaza University College (Nairobi)",
+      "url": "https://afriprov.tangaza.ac.ke/april2000/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "African Proverbs, Sayings and Stories, Proverbe du mois, novembre 2007",
+      "institution": "Tangaza University College (Nairobi)",
+      "url": "https://afriprov.tangaza.ac.ke/nov2007/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "African Proverbs, Sayings and Stories, Proverbe du mois, mai 2008",
+      "institution": "Tangaza University College (Nairobi)",
+      "url": "https://afriprov.tangaza.ac.ke/may2008/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Ngwane III",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ngwane_III",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Sobhuza I",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Sobhuza_I",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Mswati II",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Mswati_II",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Mbandzeni",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Mbandzeni",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Ngwane V",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ngwane_V",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Labotsibeni Mdluli",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Labotsibeni_Mdluli",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Sobhuza II",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Sobhuza_II",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Mswati III",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Mswati_III",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Ntfombi Tfwala",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ntfombi_Tfwala",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Tsandzile Ndwandwe",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Tsandzile_Ndwandwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Sarah Mkhonza",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Sarah_Mkhonza",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Lydia Makhubu",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Lydia_Makhubu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Qinisile Mabuza",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Qinisile_Mabuza",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Sibusiso Matsenjwa",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Sibusiso_Matsenjwa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Ellinah Wamukoya",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ellinah_Wamukoya",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Ngwenya Mine",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Ngwenya_Mine",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Lobamba",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Lobamba",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Eswatini National Trust Commission",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Eswatini_National_Trust_Commission",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Mlilwane Wildlife Sanctuary",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Mlilwane_Wildlife_Sanctuary",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Malolotja National Park",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Malolotja_National_Park",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Hlane Royal National Park",
+      "institution": "Wikipédia (anglais)",
+      "url": "https://en.wikipedia.org/wiki/Hlane_Royal_National_Park",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

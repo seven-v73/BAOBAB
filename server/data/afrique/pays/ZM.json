@@ -1,0 +1,4216 @@
+{
+  "code": "ZM",
+  "nom": "Zambie",
+  "region": "australe",
+  "wikidata": "Q953",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République de Zambie",
+    "capitale": "Lusaka",
+    "langues_officielles": [
+      "anglais"
+    ],
+    "langues_nationales": [
+      "bemba",
+      "kaonde",
+      "lozi",
+      "lunda",
+      "luvale",
+      "nyanja",
+      "tonga"
+    ],
+    "population": {
+      "valeur": 21913874,
+      "annee": 2025,
+      "source": "S11"
+    },
+    "superficie_km2": 752612,
+    "monnaie": "Kwacha zambien (ZMW)",
+    "resume": "La Zambie est un pays enclavé d'Afrique australe dont le nom vient du fleuve Zambèze et dont la capitale est Lusaka. Ancienne Rhodésie du Nord britannique, elle est devenue indépendante le 24 octobre 1964, avec Kenneth Kaunda pour premier président. Elle compte une quarantaine de langues autochtones, dont sept reconnues pour l'enseignement primaire, alors que l'anglais est la seule langue officielle. Sa vie culturelle s'exprime dans de nombreuses cérémonies annuelles de chefferies, comme le Kuomboka des Lozi, et dans six éléments inscrits au patrimoine immatériel de l'UNESCO. Elle partage avec le Zimbabwe les chutes Mosi-oa-Tunya, inscrites en 1989, et conserve à Kalambo Falls la plus ancienne structure en bois connue, datée d'au moins 476 000 ans.",
+    "sources": [
+      "S66",
+      "S11",
+      "S12",
+      "S1",
+      "S2",
+      "S67",
+      "S15",
+      "S65",
+      "S13"
+    ]
+  },
+  "langues": [
+    {
+      "id": "ZM-langue-bemba",
+      "nom": "Bemba",
+      "description": "Le bemba est une langue bantoue parlée surtout dans le nord du pays, la province de Luapula, le Muchinga et la Copperbelt. Glottolog le signale comme reconnu par la loi de 1994 sur la citoyenneté, et précise que le « bemba de ville » sert de langue véhiculaire urbaine, avec un statut supérieur à celui des autres langues sauf l'anglais. Le recensement de 2010 la place comme langue la plus utilisée au quotidien par 31,0 % de la population (relevé repris par Wikipédia).",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "bemb1257",
+      "statut_linguistique": [
+        "régionale",
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S32",
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottolog : code bemb1257 et mention de la loi de 1994 sur la citoyenneté ; 31,0 % au recensement de 2010 confirmé par S67."
+      },
+      "nom_local": "ichiBemba",
+      "regions": [
+        "Nord",
+        "Luapula",
+        "Muchinga",
+        "Copperbelt"
+      ]
+    },
+    {
+      "id": "ZM-langue-nyanja",
+      "nom": "Nyanja (chewa)",
+      "description": "Le nyanja est une langue bantoue utilisée à Lusaka et dans la province de l'Est, où elle joue un rôle de langue de communication. C'est l'une des sept langues zambiennes reconnues pour l'enseignement primaire et certaines publications officielles. Le recensement de 2010 la place comme langue la plus utilisée au quotidien par 25,3 % de la population (relevé repris par Wikipédia).",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "nyan1308",
+      "statut_linguistique": [
+        "régionale",
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S33",
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode nyan1308 (Nyanja) lu sur Glottolog ; il correspond au chewa de la graine Wikidata. Pourcentage du recensement 2010 rapporté par Wikipédia, à recouper avec l'Agence zambienne de statistique."
+      },
+      "nom_local": "chiNyanja",
+      "regions": [
+        "Lusaka",
+        "Est"
+      ]
+    },
+    {
+      "id": "ZM-langue-tonga",
+      "nom": "Tonga de Zambie",
+      "description": "Le tonga est la langue des communautés tonga du sud du pays, apparentée à l'ila. Il compte parmi les sept langues reconnues pour l'enseignement primaire et les publications officielles, avec le lozi pour la province du Sud. Le recensement de 2010 la place comme langue la plus utilisée au quotidien par 17,5 % de la population (relevé repris par Wikipédia).",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "tong1318",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S34",
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode tong1318 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "nom_local": "chiTonga",
+      "regions": [
+        "Sud"
+      ]
+    },
+    {
+      "id": "ZM-langue-lozi",
+      "nom": "Lozi",
+      "description": "Le lozi (silozi) s'est formé au XIXe siècle à partir des migrations et de l'histoire du royaume du Barotseland. Il est reconnu pour l'enseignement dans la province de l'Ouest et, avec le tonga, dans la province du Sud.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "lozi1239",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S35",
+        "S67",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode lozi1239 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "nom_local": "siLozi",
+      "regions": [
+        "Ouest",
+        "Sud"
+      ]
+    },
+    {
+      "id": "ZM-langue-kaonde",
+      "nom": "Kaonde",
+      "description": "Le kaonde est la principale langue reconnue de la province du Nord-Ouest avec le lunda et le luvale. Il fait partie des sept langues utilisées avec l'anglais dans les premières années de l'école primaire.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "kaon1241",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S36",
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode kaon1241 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "nom_local": "ciKaonde",
+      "regions": [
+        "Nord-Ouest"
+      ]
+    },
+    {
+      "id": "ZM-langue-luvale",
+      "nom": "Luvale",
+      "description": "Le luvale est une langue bantoue du nord-ouest de la Zambie, parlée aussi dans le sud-est de l'Angola, où on l'appelle luena. Wikipédia le décrit comme langue régionale reconnue pour l'enseignement et l'administration, avec environ 168 000 locuteurs en 2006.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "luva1239",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S37",
+        "S67",
+        "S89"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottolog : code luva1239 ; 168 000 locuteurs (2006) confirmés par la page Wikipédia des Luvale."
+      },
+      "nom_local": "chiLuvale",
+      "regions": [
+        "Nord-Ouest",
+        "Zambèze"
+      ]
+    },
+    {
+      "id": "ZM-langue-lunda",
+      "nom": "Lunda",
+      "description": "Le lunda est la langue des populations lunda du nord-ouest du pays, héritières du royaume de Mwata Yamvo né dans l'actuel bassin du Congo. Il fait partie des sept langues zambiennes reconnues pour l'enseignement.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "lund1266",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S38",
+        "S67",
+        "S88"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode lund1266 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "nom_local": "ciLunda",
+      "regions": [
+        "Nord-Ouest",
+        "Luapula"
+      ]
+    },
+    {
+      "id": "ZM-langue-nsenga",
+      "nom": "Nsenga",
+      "description": "Le nsenga est parlé dans l'est du pays, notamment dans les districts de Nyimba et de Petauke. Il fait partie des langues minoritaires citées par Wikipédia dans la liste des langues de Zambie.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "nsen1242",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S39",
+        "S67",
+        "S92"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode nsen1242 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "regions": [
+        "Est"
+      ]
+    },
+    {
+      "id": "ZM-langue-tumbuka",
+      "nom": "Tumbuka",
+      "description": "Le tumbuka est une langue bantoue parlée dans le nord-est de la Zambie ainsi qu'au Malawi. Le recensement de 2010 le classe parmi les langues les plus employées au quotidien, avec environ 3,3 % de la population (relevé repris par Wikipédia).",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "tumb1250",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S40",
+        "S67",
+        "S91"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode tumb1250 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "nom_local": "chiTumbuka",
+      "regions": [
+        "Est",
+        "Muchinga"
+      ]
+    },
+    {
+      "id": "ZM-langue-mambwe",
+      "nom": "Mambwe-Lungu",
+      "description": "Le mambwe-lungu est parlé autour de Mbala et de la région des lacs du nord-est. C'est la langue des Mambwe, dont la danse mangwengwe, avec les Namwanga, figure sur la liste du patrimoine immatériel de l'UNESCO.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "mamb1296",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S41",
+        "S67",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode mamb1296 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "regions": [
+        "Nord",
+        "Mbala"
+      ]
+    },
+    {
+      "id": "ZM-langue-lenje",
+      "nom": "Lenje",
+      "description": "Le lenje est la langue des Lenje de la province Centrale, aussi présents dans la Copperbelt et à Lusaka. Leur danse mooba est inscrite par l'UNESCO depuis 2018.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "lenj1248",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S42",
+        "S67",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode lenj1248 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "regions": [
+        "Centre",
+        "Copperbelt",
+        "Lusaka"
+      ]
+    },
+    {
+      "id": "ZM-langue-ila",
+      "nom": "Ila",
+      "description": "L'ila est la langue des Ba-ila de la région de Namwala, étudiée dès 1920 par Edwin W. Smith et Andrew M. Dale dans une monographie de référence. Elle est proche du tonga.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "ilaa1246",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S43",
+        "S67",
+        "S23",
+        "S94"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottolog : code ilaa1246, ISO ilb."
+      },
+      "nom_local": "ciIla",
+      "regions": [
+        "Namwala",
+        "Sud"
+      ]
+    },
+    {
+      "id": "ZM-langue-mbunda",
+      "nom": "Mbunda",
+      "description": "Le mbunda est parlé dans l'ouest du pays, notamment autour de Kabompo, et en Angola. Ses locuteurs comptent parmi les communautés qui pratiquent le masque makishi inscrit par l'UNESCO.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "mbun1249",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S44",
+        "S67",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode mbun1249 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "regions": [
+        "Nord-Ouest",
+        "Ouest"
+      ]
+    },
+    {
+      "id": "ZM-langue-lamba",
+      "nom": "Lamba",
+      "description": "Le lamba est parlé en Copperbelt, notamment autour de Masaiti et de Mpongwe. Le linguiste Clement M. Doke y a recueilli en 1927 un important corpus de contes, proverbes et chants.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "lamb1271",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S45",
+        "S67",
+        "S24"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottolog : code lamb1271 ; recueil de Doke 1927 confirmé."
+      },
+      "nom_local": "ciLamba",
+      "regions": [
+        "Copperbelt"
+      ]
+    },
+    {
+      "id": "ZM-langue-nkoya",
+      "nom": "Nkoya",
+      "description": "Le nkoya est la langue des Nkoya de la région de Kaoma, dans l'ouest du pays. Wikipédia le range parmi les langues minoritaires de Zambie.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "nkoy1244",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S46",
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode nkoy1244 lu sur la page Glottolog de la langue (statut de menace indiqué par Glottolog)."
+      },
+      "regions": [
+        "Ouest"
+      ]
+    },
+    {
+      "id": "ZM-langue-anglais",
+      "nom": "Anglais",
+      "description": "L'anglais est la seule langue officielle de la Zambie et la principale langue d'enseignement et d'administration. Wikipédia indique qu'il est la langue première d'environ 2 % des Zambiens mais la seconde langue la plus répandue, avec des particularités locales de vocabulaire et de grammaire.",
+      "famille": "Indo-européen (germanique)",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "sources": [
+        "S47",
+        "S67",
+        "S66"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Glottocode stan1293 lu sur Glottolog (anglais standard)."
+      },
+      "nom_local": "English"
+    }
+  ],
+  "peuples": [
+    {
+      "id": "ZM-peuple-bemba",
+      "nom": "Bemba (Babemba)",
+      "description": "Les Bemba vivent dans le nord du pays, la Copperbelt et la province de Luapula, et leur langue est la plus employée au quotidien en Zambie. Leur chef suprême, le Chitimukulu, est associé à la cérémonie annuelle Ukusefya Pa Ng'wena, tenue à Mungwi en août. La danse kalela, inscrite par l'UNESCO, est née dans la province de Luapula à l'époque coloniale.",
+      "langues": [
+        "bemba"
+      ],
+      "regions": [
+        "Nord",
+        "Luapula",
+        "Copperbelt"
+      ],
+      "sources": [
+        "S83",
+        "S82",
+        "S6",
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le lien entre la danse kalela et un peuple précis n'est pas établi par la page UNESCO lue (elle nomme la province de Luapula) ; Aucune source institutionnelle ouverte pour ce peuple en dehors de Wikipédia et de Glottolog (langue) ; effectifs non repris car variables selon les sources."
+      },
+      "pays_partages": [
+        "CD"
+      ],
+      "activites": [
+        "agriculture"
+      ],
+      "organisation": "chefferie, avec un chef suprême (Chitimukulu)"
+    },
+    {
+      "id": "ZM-peuple-lozi",
+      "nom": "Lozi (Barotse)",
+      "description": "Les Lozi habitent la plaine inondable du haut Zambèze, dans la province de l'Ouest. Leur royaume, le Barotseland, est dirigé par le Litunga, « gardien de la terre », assisté d'un Premier ministre (Ngambela) et d'indunas. Chaque année, la cérémonie du Kuomboka accompagne le déplacement du roi vers les terres hautes à la montée des eaux.",
+      "langues": [
+        "lozi"
+      ],
+      "regions": [
+        "Ouest",
+        "Mongu",
+        "Limulunga",
+        "Lealui"
+      ],
+      "sources": [
+        "S17",
+        "S84",
+        "S68",
+        "S35"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Sources non institutionnelles pour la description (site dédié au Kuomboka, Wikipédia)."
+      },
+      "pays_partages": [
+        "AO",
+        "NA",
+        "BW",
+        "ZW"
+      ],
+      "organisation": "monarchie du Litunga (Barotseland)"
+    },
+    {
+      "id": "ZM-peuple-tonga",
+      "nom": "Tonga de Zambie",
+      "description": "Les Tonga vivent dans le sud de la Zambie et le nord du Zimbabwe, et ne sont pas liés aux Tonga du Malawi. Wikipédia les décrit comme surtout agriculteurs de subsistance, certains vivant aussi de la pêche sur le Zambèze. Ils célèbrent les Lwiindi, fêtes de reconnaissance après les bonnes pluies et les récoltes, dans plusieurs chefferies du sud.",
+      "langues": [
+        "tonga"
+      ],
+      "regions": [
+        "Sud",
+        "Monze",
+        "Kalomo"
+      ],
+      "sources": [
+        "S85",
+        "S82",
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source institutionnelle ouverte pour ce peuple en dehors de Wikipédia et de Glottolog (langue) ; effectifs non repris car variables selon les sources."
+      },
+      "pays_partages": [
+        "ZW"
+      ],
+      "activites": [
+        "agriculture"
+      ]
+    },
+    {
+      "id": "ZM-peuple-ngoni",
+      "nom": "Ngoni",
+      "description": "Les Ngoni de l'est de la Zambie, installés dans la région de Chipata, descendent de groupes nguni venus d'Afrique australe au XIXe siècle. Selon Wikipédia, la troupe de Zwangendaba a franchi le Zambèze en 1835 avant de bâtir un État dans la région. Leur cérémonie annuelle N'cwala se tient à Chipata en février auprès du chef suprême Mpezeni.",
+      "langues": [
+        "ngoni (chingoni)"
+      ],
+      "regions": [
+        "Est",
+        "Chipata"
+      ],
+      "sources": [
+        "S86",
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source institutionnelle ouverte pour ce peuple en dehors de Wikipédia et de Glottolog (langue) ; effectifs non repris car variables selon les sources."
+      },
+      "pays_partages": [
+        "MW"
+      ],
+      "organisation": "chefferie suprême (Mpezeni)"
+    },
+    {
+      "id": "ZM-peuple-chewa",
+      "nom": "Chewa",
+      "description": "Les Chewa vivent surtout au Malawi et dans l'est de la Zambie, avec quelques groupes au Mozambique. Leur confrérie Nyau, société d'hommes initiés, pratique le Gule Wamkulu, danse masquée inscrite par l'UNESCO en 2008. La cérémonie Kulamba, à Katete, rassemble les Chewa auprès de leur chef suprême en août.",
+      "langues": [
+        "chewa (nyanja)"
+      ],
+      "regions": [
+        "Est",
+        "Katete"
+      ],
+      "sources": [
+        "S10",
+        "S87",
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Danse et société d'initiés : à valider avec les communautés concernées. Effectifs non repris."
+      },
+      "pays_partages": [
+        "MW",
+        "MZ"
+      ],
+      "sensible": true,
+      "note_sensibilite": "La fiche UNESCO décrit une société secrète d'initiés ; seules les informations publiques de l'UNESCO sont reprises."
+    },
+    {
+      "id": "ZM-peuple-lunda",
+      "nom": "Lunda",
+      "description": "Les Lunda sont issus du royaume de Mwata Yamvo, fondé au XVIIe siècle dans l'actuel bassin du Congo, et se sont répandus jusqu'au nord-ouest de la Zambie. Dans la province de Luapula, les Lunda du Kazembe célèbrent chaque année le Mutomboko auprès du chef suprême Mwata Kazembe. La cérémonie Lunda Lubanza, à Zambezi, rassemble les Lunda du nord-ouest.",
+      "langues": [
+        "lunda"
+      ],
+      "regions": [
+        "Luapula",
+        "Nord-Ouest",
+        "Kawambwa"
+      ],
+      "sources": [
+        "S88",
+        "S82",
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source institutionnelle ouverte pour ce peuple en dehors de Wikipédia et de Glottolog (langue) ; effectifs non repris car variables selon les sources."
+      },
+      "pays_partages": [
+        "CD",
+        "AO"
+      ]
+    },
+    {
+      "id": "ZM-peuple-luvale",
+      "nom": "Luvale, Chokwe, Luchazi et Mbunda",
+      "description": "L'UNESCO décrit ces communautés, regroupées sous le nom de Vaka Chiyama Cha Mukwamayi, comme vivant dans les provinces du nord-ouest et de l'ouest de la Zambie. Elles pratiquent ensemble le mukanda, rite d'initiation des garçons qui s'achève par les mascarades makishi. Les Luvale célèbrent aussi le Likumbi Lya Mize à Zambezi en août.",
+      "langues": [
+        "luvale",
+        "mbunda"
+      ],
+      "regions": [
+        "Nord-Ouest",
+        "Ouest",
+        "Zambezi"
+      ],
+      "sources": [
+        "S9",
+        "S89",
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Rites d'initiation : détails non repris ; à valider avec les communautés."
+      },
+      "pays_partages": [
+        "AO",
+        "CD"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Le mukanda est un rite d'initiation ; seules les informations publiques de l'UNESCO sont reprises."
+    },
+    {
+      "id": "ZM-peuple-mambwe-namwanga",
+      "nom": "Mambwe et Namwanga",
+      "description": "Les Mambwe et les Namwanga du nord-est de la Zambie pratiquent le mangwengwe, danse remontant aux temps précoloniaux, dont les chants sont surtout portés par des femmes. Les Mambwe se concentrent autour de Mbala et de Senga Hill. La danse accompagne mariages, funérailles et cérémonies, et elle seule se danse aux obsèques d'un chef.",
+      "langues": [
+        "mambwe"
+      ],
+      "regions": [
+        "Nord",
+        "Mbala",
+        "Senga Hill"
+      ],
+      "sources": [
+        "S5",
+        "S90",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Page UNESCO ouverte (inscription 2024) ; effectifs non repris."
+      },
+      "pays_partages": [
+        "TZ"
+      ]
+    },
+    {
+      "id": "ZM-peuple-lenje",
+      "nom": "Lenje",
+      "description": "Les Lenje vivent principalement dans la province Centrale, avec des groupes en Copperbelt et à Lusaka. Leur danse principale, la mooba, pratiquée depuis l'époque précoloniale, est inscrite par l'UNESCO depuis 2018. Wikipédia les décrit comme surtout cultivateurs de maïs, avec aussi la pêche près des marais de Lukanga.",
+      "langues": [
+        "lenje"
+      ],
+      "regions": [
+        "Centre",
+        "Copperbelt",
+        "Lusaka"
+      ],
+      "sources": [
+        "S8",
+        "S93",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Danse de possession : voir la fiche tradition correspondante."
+      },
+      "activites": [
+        "agriculture",
+        "pêche"
+      ]
+    },
+    {
+      "id": "ZM-peuple-wee",
+      "nom": "Wee",
+      "description": "L'UNESCO attribue aux Wee la danse guerrière budima, exécutée toute l'année lors de cérémonies traditionnelles, funérailles, mariages, initiations et installations de chefs. Hommes, femmes et enfants y participent, avec lances, sifflets, flûtes, tambours et hochets.",
+      "langues": [],
+      "regions": [
+        "Zambie"
+      ],
+      "sources": [
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Région et langue des Wee non précisées dans la page lue ; à compléter avec le dossier de candidature (disponible en anglais, consentement en langue wee)."
+      },
+      "activites": [
+        "danse guerrière"
+      ]
+    },
+    {
+      "id": "ZM-peuple-ila",
+      "nom": "Ila (Ba-ila)",
+      "description": "Les Ila résident surtout dans le district de Namwala, à Itezhi-Tezhi et à Mumbwa, et leur langue est proche du tonga. Ils sont connus pour la cérémonie Shimunenga, à Maala. En 1920, Edwin W. Smith et Andrew M. Dale leur ont consacré une monographie en deux volumes, qui consigne notamment leurs proverbes.",
+      "langues": [
+        "ila"
+      ],
+      "regions": [
+        "Namwala",
+        "Itezhi-Tezhi",
+        "Mumbwa"
+      ],
+      "sources": [
+        "S23",
+        "S94",
+        "S78",
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La monographie de 1920 est une source d'époque coloniale ; son vocabulaire et ses jugements sont à lire avec recul."
+      },
+      "activites": [
+        "élevage",
+        "agriculture"
+      ]
+    },
+    {
+      "id": "ZM-peuple-tumbuka",
+      "nom": "Tumbuka",
+      "description": "Les Tumbuka forment un ensemble de groupes apparentés présents en Zambie, au Malawi, en Tanzanie et au Zimbabwe, qui parlent des dialectes d'une même langue. En Zambie, on les trouve notamment dans la région de Lundazi et d'Isoka. Plusieurs cérémonies annuelles leur sont associées, comme le Vimbuza ou le Kulonga.",
+      "langues": [
+        "tumbuka"
+      ],
+      "regions": [
+        "Est",
+        "Muchinga",
+        "Lundazi",
+        "Isoka"
+      ],
+      "sources": [
+        "S91",
+        "S82",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source institutionnelle ouverte pour ce peuple en dehors de Wikipédia et de Glottolog (langue) ; effectifs non repris car variables selon les sources."
+      },
+      "pays_partages": [
+        "MW",
+        "TZ",
+        "ZW"
+      ]
+    },
+    {
+      "id": "ZM-peuple-nsenga",
+      "nom": "Nsenga",
+      "description": "Les Nsenga habitent les districts de Nyimba et de Petauke, dans l'est du pays. Wikipédia les décrit comme réputés pour la vannerie et le travail des perles, et comme cultivateurs d'arachide, de maïs, de millet et de sorgho. Leur cérémonie Tuwimba se tient à Petauke en octobre.",
+      "langues": [
+        "nsenga"
+      ],
+      "regions": [
+        "Est",
+        "Petauke",
+        "Nyimba"
+      ],
+      "sources": [
+        "S92",
+        "S82",
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source institutionnelle ouverte pour ce peuple en dehors de Wikipédia et de Glottolog (langue) ; effectifs non repris car variables selon les sources."
+      },
+      "pays_partages": [
+        "MZ"
+      ],
+      "activites": [
+        "agriculture",
+        "vannerie",
+        "perlage"
+      ]
+    },
+    {
+      "id": "ZM-peuple-kaonde",
+      "nom": "Kaonde",
+      "description": "Les Kaonde, dont les cérémonies annuelles se tiennent surtout dans la province du Nord-Ouest et à Mumbwa, célèbrent notamment Kufukwila à Kalumbila en mai ou Nsomo à Kasempa en juin. Leur langue est l'une des sept reconnues pour l'enseignement.",
+      "langues": [
+        "kaonde"
+      ],
+      "regions": [
+        "Nord-Ouest",
+        "Solwezi",
+        "Kasempa",
+        "Mumbwa"
+      ],
+      "sources": [
+        "S82",
+        "S67",
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Aucune source institutionnelle ouverte pour ce peuple en dehors de Wikipédia et de Glottolog (langue) ; effectifs non repris car variables selon les sources."
+      }
+    }
+  ],
+  "sites": [
+    {
+      "id": "ZM-site-mosi-oa-tunya",
+      "nom": "Mosi-oa-Tunya / Chutes Victoria",
+      "description": "Sur le Zambèze, large de plus de 2 km à cet endroit, le fleuve plonge dans une série de gorges de basalte et soulève une brume visible à plus de 20 km. Le site transfrontalier, partagé avec le Zimbabwe, couvre plus de 6 860 ha, dont 3 779 ha du parc national de Mosi-oa-Tunya côté zambien. Il a été inscrit en 1989 au titre des critères (vii) et (viii). Le nom local, Mosi-oa-Tunya, évoque la fumée qui tonne.",
+      "type": "patrimoine_mondial",
+      "sources": [
+        "S2",
+        "S3",
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : inscrit en 1989, 6860 ha dont 3779 ha côté zambien, critères vii et viii."
+      },
+      "unesco_id": "509",
+      "inscription": 1989,
+      "regions": [
+        "Sud",
+        "Livingstone"
+      ],
+      "wikidata": "Q139989268"
+    },
+    {
+      "id": "ZM-site-kalambo",
+      "nom": "Chutes de Kalambo",
+      "description": "La rivière Kalambo se jette d'une hauteur de 235 m à la frontière entre la Zambie et la Tanzanie, au sud-est du lac Tanganyika. Le site est l'un des plus importants d'Afrique pour l'archéologie, avec une occupation humaine continue sur des centaines de milliers d'années. En 2023, une équipe dirigée par Larry Barham y a décrit deux troncs imbriqués, datés d'au moins 476 000 ans, la plus ancienne structure en bois connue. Le site figure sur la liste indicative de la Zambie.",
+      "type": "liste_indicative",
+      "sources": [
+        "S15",
+        "S16",
+        "S70",
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Chute de 235 m (Wikipédia) ; structure en bois d'au moins 476 000 ans (Nature) ; Larry Barham cité par le Guardian."
+      },
+      "coordonnees": {
+        "lat": -8.5974,
+        "lng": 31.2396
+      },
+      "regions": [
+        "Nord",
+        "Mbala"
+      ]
+    },
+    {
+      "id": "ZM-site-kabwe",
+      "nom": "Site de Kabwe (Broken Hill)",
+      "description": "Une mine de plomb et de zinc ouverte au début du XXe siècle à Kabwe, alors appelée Broken Hill, a livré en 1921 un crâne humain archaïque connu sous le nom de Kabwe 1. Il a environ 300 000 ans et fut le premier fossile d'humain archaïque découvert en Afrique. Le directeur de la compagnie minière a envoyé les restes au British Museum, à Londres.",
+      "type": "site_archeologique",
+      "sources": [
+        "S69",
+        "S66"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : découvert en 1921, environ 300 000 ans, premier fossile d'humain archaïque d'Afrique, envoyé au British Museum."
+      },
+      "coordonnees": {
+        "lat": -14.46,
+        "lng": 28.426
+      },
+      "regions": [
+        "Centre",
+        "Kabwe"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Restes humains fossiles conservés hors du pays ; statut et restitution à traiter avec les institutions zambiennes."
+    },
+    {
+      "id": "ZM-site-ingombe-ilede",
+      "nom": "Ing'ombe Ilede",
+      "description": "Sur une colline proche de la confluence du Zambèze et de la Lusitu, près de Siavonga, cette butte tire son nom d'un baobab couché évoquant une vache endormie. Les fouilles menées à partir de 1960 ont mis au jour une quarantaine de tombes avec bracelets et croisettes de cuivre, perles de verre et objets de métier. Wikipédia le décrit comme un lieu d'échanges entre l'intérieur et la côte de l'océan Indien, et il figure sur la liste indicative de la Zambie.",
+      "type": "site_archeologique",
+      "sources": [
+        "S71",
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : coordonnées 16,16 S / 28,80417 E, datations révisées XIVe-XVe siècles, croisettes de cuivre."
+      },
+      "coordonnees": {
+        "lat": -16.16,
+        "lng": 28.80417
+      },
+      "regions": [
+        "Sud",
+        "Siavonga"
+      ]
+    },
+    {
+      "id": "ZM-site-livingstone-museum",
+      "nom": "Livingstone Museum",
+      "description": "Le plus ancien et le plus grand musée de Zambie se trouve à Livingstone, près des chutes. Fondé en 1934 sous le nom de David Livingstone Memorial Museum, puis Rhodes-Livingstone Museum, il a pris son nom actuel en 1966. Il expose archéologie, ethnographie, instruments de musique et objets liés à l'explorateur, et a patronné plusieurs fouilles, dont celles de Kalambo.",
+      "type": "musee",
+      "sources": [
+        "S73"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : fondé en 1934, renommé en 1966."
+      },
+      "coordonnees": {
+        "lat": -17.8481,
+        "lng": 25.8553
+      },
+      "regions": [
+        "Sud",
+        "Livingstone"
+      ]
+    },
+    {
+      "id": "ZM-site-musee-national-lusaka",
+      "nom": "Musée national de Lusaka",
+      "description": "Ouvert au public en octobre 1996, ce musée de la capitale a commencé à être conçu dans les années 1980 avec la Chine comme musée de l'indépendance. Son projet s'est tourné vers l'histoire culturelle. Le rez-de-chaussée suit l'archéologie et l'histoire, de l'âge de pierre à la Zambie actuelle, et l'étage abrite une galerie d'art contemporain.",
+      "type": "musee",
+      "sources": [
+        "S74"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : ouvert au public en octobre 1996."
+      },
+      "coordonnees": {
+        "lat": -15.422,
+        "lng": 28.2913
+      },
+      "regions": [
+        "Lusaka"
+      ]
+    },
+    {
+      "id": "ZM-site-moto-moto",
+      "nom": "Musée Moto Moto de Mbala",
+      "description": "Ce musée de Mbala conserve des objets de la culture zambienne rassemblés dans les années 1940 par le prêtre canadien Jean Jacques Corbeil. La collection a séjourné à la mission de Mulilansolo, puis à Serenje et à Isoka avant de s'installer sur son site actuel, un ancien atelier de menuiserie et de maçonnerie.",
+      "type": "musee",
+      "sources": [
+        "S75"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Article Wikipédia court reposant sur une seule source."
+      },
+      "regions": [
+        "Nord",
+        "Mbala"
+      ]
+    },
+    {
+      "id": "ZM-site-chishimba",
+      "nom": "Chutes de Chishimba",
+      "description": "À une quarantaine de kilomètres au nord-ouest de Kasama, la rivière Luombe forme trois chutes sur environ 300 m : Mutumuna, Kayela et les chutes principales de Chishimba. Elles alimentent une petite centrale hydroélectrique mise en service en 1959, et un musée y est en projet. Le site est un lieu touristique de la province du Nord.",
+      "type": "site_naturel",
+      "sources": [
+        "S76"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : centrale mise en service en 1959."
+      },
+      "coordonnees": {
+        "lat": -10.10833,
+        "lng": 30.9175
+      },
+      "regions": [
+        "Nord",
+        "Kasama"
+      ]
+    },
+    {
+      "id": "ZM-site-livingstone",
+      "nom": "Livingstone",
+      "description": "Fondée en 1905 à une dizaine de kilomètres du Zambèze, Livingstone est devenue en 1907 la capitale du territoire administré par la British South Africa Company. Elle doit sa fortune à sa position sur la route entre les deux rives du fleuve, puis au tourisme des chutes Victoria. Le recensement de 2022 y compte 177 393 habitants.",
+      "type": "ville_historique",
+      "sources": [
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de fin du statut de capitale non vérifiée."
+      },
+      "regions": [
+        "Sud"
+      ]
+    },
+    {
+      "id": "ZM-site-paysage-barotse",
+      "nom": "Paysage culturel du Barotse",
+      "description": "La plaine inondable du haut Zambèze, domaine des Lozi, est le cadre du Kuomboka : le roi (Litunga) quitte Lealui pour la résidence de crue de Limulunga lors de la montée des eaux. Le Paysage culturel du Barotse figure sur la liste indicative de la Zambie depuis 2009.",
+      "type": "liste_indicative",
+      "sources": [
+        "S4",
+        "S68",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description du contenu de la proposition indicative non lue (page détaillée non ouverte)."
+      },
+      "regions": [
+        "Ouest",
+        "Mongu",
+        "Limulunga",
+        "Lealui"
+      ]
+    }
+  ],
+  "traditions": [
+    {
+      "id": "ZM-tradition-mangwengwe",
+      "nom": "Danse mangwengwe",
+      "description": "Cette danse des Mambwe et des Namwanga remonte aux temps précoloniaux et se caractérise par des mouvements circulaires des épaules, parfois de la taille. Le rythme naît du frottement de tabourets de bois contre le fond de pots en terre ; chants, danse et battements de mains sont surtout assurés par des femmes. Les paroles, composées par les participants, évoquent la vie quotidienne, la terre, les dirigeants et l'actualité. C'est la seule danse exécutée aux funérailles d'un chef.",
+      "categorie": "danse",
+      "communautes": [
+        "Mambwe",
+        "Namwanga"
+      ],
+      "langues": [
+        "mambwe"
+      ],
+      "regions": [
+        "Nord-Est"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "01855",
+        "annee": 2024,
+        "url": "https://ich.unesco.org/en/RL/mangwengwe-dance-01855"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S5",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : inscrite en 2024 (19.COM) sur la Liste représentative ; communautés mambwe/namwanga cohérentes."
+      },
+      "nom_local": "Mangwengwe"
+    },
+    {
+      "id": "ZM-tradition-kalela",
+      "nom": "Danse kalela",
+      "description": "Née à l'époque coloniale dans la province de Luapula, la kalela a été adoptée par des mineurs et dansée au palais du chef lors de cérémonies, funérailles et fêtes de récolte. Les danseurs forment deux ou trois lignes qui avancent et reculent au rythme de trois tambours, deux grands et un petit, placés au centre. Un chanteur principal est soutenu par les autres, et le savoir passe par le chant, l'observation et parfois des leçons de maîtres tambourinaires.",
+      "categorie": "danse",
+      "communautes": [
+        "communautés de la province de Luapula"
+      ],
+      "langues": [],
+      "regions": [
+        "Luapula"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "01698",
+        "annee": 2022,
+        "url": "https://ich.unesco.org/en/RL/kalela-dance-01698"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S6",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : inscrite en 2022 (17.COM) ; province de Luapula, danse née à l'époque coloniale."
+      },
+      "nom_local": "Kalela"
+    },
+    {
+      "id": "ZM-tradition-budima",
+      "nom": "Danse budima",
+      "description": "Danse guerrière des Wee, exécutée toute l'année lors de cérémonies traditionnelles, cortèges funéraires, mariages, initiations, installations de chefs et fêtes de récolte. Les hommes figurent des combattants aguerris qui brandissent lances, bâtons et haches en mimant la guerre, tandis que d'autres jouent sifflets, flûtes, cornes, tambours et hochets. Hommes, femmes et enfants y prennent part.",
+      "categorie": "danse",
+      "communautes": [
+        "Wee"
+      ],
+      "langues": [],
+      "regions": [
+        "Zambie"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "01567",
+        "annee": 2020,
+        "url": "https://ich.unesco.org/en/RL/budima-dance-01567"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S7",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : inscrite en 2020 (15.COM), danse guerrière du peuple Wee."
+      },
+      "nom_local": "Budima"
+    },
+    {
+      "id": "ZM-tradition-mooba",
+      "nom": "Danse mooba des Lenje",
+      "description": "La mooba est la danse principale des Lenje de la province Centrale, pratiquée depuis l'époque précoloniale, aussi dans des zones de la Copperbelt et de Lusaka, par des hommes et des femmes. Au sommet de la danse, certains danseurs principaux sont possédés par des esprits ancestraux, les BaChooba, qui dirigent alors le mouvement, les tambours et le chant. Les costumes comptent perles, jupe buyombo et hochets aux mollets, et les danseurs portent un bâton spirituel appelé chimika.",
+      "categorie": "danse",
+      "communautes": [
+        "Lenje"
+      ],
+      "langues": [
+        "lenje"
+      ],
+      "regions": [
+        "Centre",
+        "Copperbelt",
+        "Lusaka"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "01372",
+        "annee": 2018,
+        "url": "https://ich.unesco.org/en/RL/mooba-dance-of-the-lenje-ethnic-group-of-central-province-of-zambia-01372"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S8",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : inscrite en 2018 (13.COM), consentement des Lenje."
+      },
+      "nom_local": "Mooba",
+      "sensible": true,
+      "note_sensibilite": "Danse comportant une possession par les esprits ancestraux ; seules les informations publiques de l'UNESCO sont reprises."
+    },
+    {
+      "id": "ZM-tradition-makishi",
+      "nom": "Mascarade makishi",
+      "description": "Les makishi sont des personnages masqués qui apparaissent à la fin du mukanda, rite annuel d'initiation de garçons de huit à douze ans, mené par les communautés Luvale, Chokwe, Luchazi et Mbunda du nord-ouest et de l'ouest de la Zambie. Les garçons passent un à trois mois dans un camp de brousse, où ils reçoivent des savoirs sur la nature, la vie en société et leurs futurs rôles. Chaque initié est associé à un personnage masqué. Le rite est souvent raccourci à un mois pour suivre le calendrier scolaire, et la demande de danseurs pour des fêtes publiques pourrait en altérer le caractère.",
+      "categorie": "rite",
+      "communautes": [
+        "Luvale",
+        "Chokwe",
+        "Luchazi",
+        "Mbunda"
+      ],
+      "langues": [
+        "luvale",
+        "mbunda"
+      ],
+      "regions": [
+        "Nord-Ouest",
+        "Ouest"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "00140",
+        "annee": 2008,
+        "url": "https://ich.unesco.org/en/RL/makishi-masquerade-00140"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S9",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : inscrite en 2008 (proclamée en 2005), Luvale, Chokwe, Luchazi, Mbunda."
+      },
+      "nom_local": "Makishi",
+      "sensible": true,
+      "note_sensibilite": "Rite d'initiation avec masques et circoncision ; seules les informations publiques de l'UNESCO sont reprises, validation communautaire nécessaire."
+    },
+    {
+      "id": "ZM-tradition-gule-wamkulu",
+      "nom": "Gule Wamkulu",
+      "description": "Danse rituelle de la confrérie Nyau, société d'hommes initiés chez les Chewa de Zambie, du Malawi et du Mozambique. Elle conclut l'initiation des jeunes hommes et se donne après la récolte, mais aussi pour des mariages, funérailles et installations de chefs. Des danseurs en masques de bois et de paille y figurent animaux sauvages, esprits des morts ou figures récentes comme l'hélicoptère. L'UNESCO la rattache au grand empire chewa du XVIIe siècle et note qu'elle perd parfois son sens en devenant un spectacle pour touristes ou un outil politique.",
+      "categorie": "danse",
+      "communautes": [
+        "Chewa",
+        "confrérie Nyau"
+      ],
+      "langues": [
+        "chewa (nyanja)"
+      ],
+      "regions": [
+        "Est"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "00142",
+        "annee": 2008,
+        "url": "https://ich.unesco.org/en/RL/gule-wamkulu-00142"
+      },
+      "transmission": "fragile",
+      "sources": [
+        "S10",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : inscrite en 2008 (proclamée en 2005)."
+      },
+      "nom_local": "Gule Wamkulu",
+      "sensible": true,
+      "note_sensibilite": "Pratique d'une société d'initiés (Nyau) ; validation communautaire nécessaire."
+    },
+    {
+      "id": "ZM-tradition-kuomboka",
+      "nom": "Kuomboka",
+      "description": "Le Kuomboka, « sortir de l'eau » en lozi, marque la fin de la saison des pluies, quand le haut Zambèze inonde la plaine : le Litunga, roi des Lozi, quitte Lealui pour Limulunga, sur terre plus haute. Il voyage sur la grande barque Nalikwanda, escortée de tambours royaux maoma, et revêt en chemin l'uniforme d'amiral offert en 1902 à Lewanika. Selon la tradition orale, le rite remonte à une grande crue et au dieu Nyambe, et le retour, plus discret, s'appelle Kufuluhela. Le Kuomboka a lieu en mars à Limulunga, avec une version Kuomboka Nalolo à Senanga en mai.",
+      "categorie": "fete",
+      "communautes": [
+        "Lozi"
+      ],
+      "langues": [
+        "lozi"
+      ],
+      "regions": [
+        "Ouest",
+        "Mongu",
+        "Limulunga",
+        "Lealui"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S17",
+        "S68",
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Mois (mars Limulunga, mai Nalolo/Senanga) confirmés par S82 ; uniforme de 1902 confirmé par S68 et S17."
+      },
+      "nom_local": "Kuomboka"
+    },
+    {
+      "id": "ZM-tradition-ncwala",
+      "nom": "N'cwala (Ngoni)",
+      "description": "Cérémonie annuelle des Ngoni de l'est de la Zambie, tenue à Chipata en février autour du chef suprême Mpezeni. Elle figure dans la liste officielle des cérémonies traditionnelles zambiennes reprise par Wikipédia.",
+      "categorie": "fete",
+      "communautes": [
+        "Ngoni"
+      ],
+      "langues": [
+        "ngoni (chingoni)"
+      ],
+      "regions": [
+        "Est",
+        "Chipata"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S82",
+        "S86"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description limitée à ce que dit la liste ; ne pas confondre avec l'Incwala d'Eswatini. À compléter avec une source sur le déroulement."
+      },
+      "nom_local": "N'cwala"
+    },
+    {
+      "id": "ZM-tradition-mutomboko",
+      "nom": "Mutomboko (Lunda)",
+      "description": "Cérémonie annuelle des Lunda de Luapula, tenue en juillet à Kawambwa autour du chef suprême Mwata Kazembe. Elle fait partie des grandes cérémonies traditionnelles listées pour la province.",
+      "categorie": "fete",
+      "communautes": [
+        "Lunda"
+      ],
+      "langues": [
+        "lunda"
+      ],
+      "regions": [
+        "Luapula",
+        "Kawambwa"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S82",
+        "S88"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description limitée à ce que dit la liste ; à compléter avec une source sur le déroulement."
+      },
+      "nom_local": "Mutomboko"
+    },
+    {
+      "id": "ZM-tradition-kulamba",
+      "nom": "Kulamba (Chewa)",
+      "description": "Cérémonie annuelle des Chewa, tenue à Katete le dernier samedi d'août, autour du chef suprême Kalonga Gawa Undi. C'est l'un des grands rassemblements traditionnels de la province de l'Est.",
+      "categorie": "fete",
+      "communautes": [
+        "Chewa"
+      ],
+      "langues": [
+        "chewa (nyanja)"
+      ],
+      "regions": [
+        "Est",
+        "Katete"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S82",
+        "S87"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description limitée à ce que dit la liste ; à compléter."
+      },
+      "nom_local": "Kulamba"
+    },
+    {
+      "id": "ZM-tradition-ukusefya",
+      "nom": "Ukusefya Pa Ng'wena (Bemba)",
+      "description": "Cérémonie annuelle des Bemba, tenue en août à Mungwi autour du chef suprême Chitimukulu. Elle figure parmi les grandes fêtes de la province du Nord.",
+      "categorie": "fete",
+      "communautes": [
+        "Bemba"
+      ],
+      "langues": [
+        "bemba"
+      ],
+      "regions": [
+        "Nord",
+        "Mungwi"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S82",
+        "S83"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description limitée à ce que dit la liste ; à compléter."
+      },
+      "nom_local": "Ukusefya Pa Ng'wena"
+    },
+    {
+      "id": "ZM-tradition-likumbi",
+      "nom": "Likumbi Lya Mize (Luvale)",
+      "description": "Cérémonie annuelle des Luvale tenue à Zambezi en août, auprès du chef suprême Ndungu. Elle réunit la communauté luvale du nord-ouest du pays.",
+      "categorie": "fete",
+      "communautes": [
+        "Luvale"
+      ],
+      "langues": [
+        "luvale"
+      ],
+      "regions": [
+        "Nord-Ouest",
+        "Zambezi"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S82",
+        "S89"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description limitée à ce que dit la liste ; à compléter."
+      },
+      "nom_local": "Likumbi Lya Mize"
+    },
+    {
+      "id": "ZM-tradition-lwiindi",
+      "nom": "Lwiindi (Tonga)",
+      "description": "Le Lwiindi est une fête annuelle des Tonga du sud, remerciement pour les bonnes pluies et la récolte, tenue au début de juillet. Plusieurs chefferies en organisent une version, comme celle de Monze en juillet ou de Sinazongwe en août.",
+      "categorie": "fete",
+      "communautes": [
+        "Tonga"
+      ],
+      "langues": [
+        "tonga"
+      ],
+      "regions": [
+        "Sud",
+        "Monze",
+        "Sinazongwe"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S85",
+        "S82"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Calendrier des chefferies tiré de la liste de cérémonies de Wikipédia."
+      },
+      "nom_local": "Lwiindi"
+    },
+    {
+      "id": "ZM-tradition-shimunenga",
+      "nom": "Shimunenga (Ila)",
+      "description": "Cérémonie des Ila de Maala, à Namwala, célébrée le week-end de pleine lune de septembre ou d'octobre. Elle porte le nom d'un guerrier légendaire qui aurait défendu le territoire contre son frère. Le premier jour, chants au sanctuaire et cortège de femmes ; le lendemain, bétail mené à la rivière, simulacre de chasse au lion et pêche au pélican.",
+      "categorie": "fete",
+      "communautes": [
+        "Ila"
+      ],
+      "langues": [
+        "ila"
+      ],
+      "regions": [
+        "Namwala",
+        "Maala"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S78",
+        "S82",
+        "S94"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source principale : Wikipédia (stub), qui cite un ouvrage de 2017 et un site touristique."
+      },
+      "nom_local": "Shimunenga"
+    },
+    {
+      "id": "ZM-tradition-kalindula",
+      "nom": "Musique kalindula",
+      "description": "Le kalindula désigne à la fois une basse artisanale et un style de musique populaire d'Afrique centrale et australe. On le situe à l'origine en Luapula, dans le Samfya, même si certains lui attribuent une origine congolaise sans preuve. Joué sur des instruments faits maison avec percussions, il est repris dans le sud par des groupes qui concourent au festival de musique tonga.",
+      "categorie": "musique",
+      "communautes": [
+        "Luapula",
+        "Tonga"
+      ],
+      "langues": [],
+      "regions": [
+        "Luapula",
+        "Sud"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S79"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Origine disputée selon la source ; sources uniquement Wikipédia."
+      },
+      "nom_local": "Kalindula"
+    },
+    {
+      "id": "ZM-tradition-chitenge",
+      "nom": "Chitenge",
+      "description": "Le chitenge est un tissu imprimé à la cire, porté enroulé autour de la taille ou de la poitrine, en foulard ou en porte-bébé. L'impression industrielle reprend une technique de batik venue d'Indonésie, et beaucoup de motifs ont un sens. Wikipédia précise qu'en Namibie et dans certaines régions de Zambie, le vêtement s'appelle chitenge.",
+      "categorie": "textile",
+      "communautes": [
+        "population zambienne"
+      ],
+      "langues": [],
+      "regions": [
+        "Zambie"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S80"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Article général sur le kitenge, pas spécifique à la Zambie ; source Wikipédia seule."
+      },
+      "nom_local": "Chitenge"
+    },
+    {
+      "id": "ZM-tradition-nshima",
+      "nom": "Nshima",
+      "description": "La nshima est une pâte épaisse de farine de maïs blanc et d'eau, aliment de base en Zambie. Elle est cuite en bouillie, laissée mijoter, puis malaxée avec de la farine ajoutée jusqu'à devenir ferme. Elle porte d'autres noms selon les régions, comme ubwali, et ressemble à l'ugali d'Afrique de l'Est.",
+      "categorie": "cuisine",
+      "communautes": [
+        "population zambienne"
+      ],
+      "langues": [],
+      "regions": [
+        "Zambie"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S81"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Article général sur l'ugali ; source Wikipédia seule."
+      },
+      "nom_local": "Nshima / ubwali"
+    },
+    {
+      "id": "ZM-tradition-siziba",
+      "nom": "Siziba (tenue lozi)",
+      "description": "Le siziba est la tenue masculine traditionnelle des Lozi. Le site consacré au Kuomboka raconte qu'il est né du voyage de Lewanika à Londres en 1902 : les Lozi, voulant imiter l'allure de leur roi à son retour, ont mêlé l'esthétique militaire édouardienne aux conceptions locales. Le vêtement est devenu un symbole d'identité nationale.",
+      "categorie": "textile",
+      "communautes": [
+        "Lozi"
+      ],
+      "langues": [
+        "lozi"
+      ],
+      "regions": [
+        "Ouest"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Une seule source non institutionnelle ; à recouper."
+      },
+      "nom_local": "Siziba"
+    },
+    {
+      "id": "ZM-tradition-vannerie-nsenga",
+      "nom": "Vannerie et perlage nsenga",
+      "description": "Les Nsenga de Nyimba et de Petauke sont connus pour leurs travaux de perles et leur vannerie. Wikipédia lie ces savoirs à leur culture et à leurs liens avec d'autres peuples de la région comme les Bemba, les Lala et les Lamba.",
+      "categorie": "artisanat",
+      "communautes": [
+        "Nsenga"
+      ],
+      "langues": [
+        "nsenga"
+      ],
+      "regions": [
+        "Est",
+        "Petauke",
+        "Nyimba"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S92",
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule pour la pratique."
+      },
+      "nom_local": "Vannerie et perlage"
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "ZM-personne-kaunda",
+      "nom": "Kenneth Kaunda",
+      "description": "Né à Lubwa, près de Chinsali, d'un père pasteur et d'une mère enseignante, Kenneth Kaunda est devenu instituteur avant de s'engager contre la Fédération d'Afrique centrale. Il a fondé le Zambia African National Congress en 1958, puis l'UNIP en 1960, et conduit la Rhodésie du Nord à l'indépendance le 24 octobre 1964. Président jusqu'en 1991, il a proclamé le parti unique en 1972 et accueilli à Lusaka des mouvements de libération d'Afrique australe, avant d'accepter sa défaite aux élections de 1991.",
+      "wikidata": "Q105480",
+      "sources": [
+        "S13",
+        "S14",
+        "S48"
+      ],
+      "naissance": {
+        "date": "1924-04-28",
+        "lieu": "Lubwa, près de Chinsali"
+      },
+      "deces": {
+        "date": "2021-06-17",
+        "lieu": "Lusaka"
+      },
+      "roles": [
+        "premier président de la Zambie",
+        "militant anticolonial"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Guardian : né à Lubwa près de Chinsali ; Wikidata : 1924-04-28 et 2021-06-17."
+      }
+    },
+    {
+      "id": "ZM-personne-kapwepwe",
+      "nom": "Simon Kapwepwe",
+      "description": "Simon Mwansa Kapwepwe, né à Chinsali, a compté parmi les principaux compagnons de Kaunda dans la lutte pour l'indépendance et a été vice-président. Au début des années 1970, il rompt avec Kaunda et fonde le Parti progressiste uni (UPP), ce qui lui vaut la prison avant l'instauration du parti unique en 1972. Il a ensuite rejoint l'UNIP.",
+      "wikidata": "Q2287615",
+      "sources": [
+        "S13",
+        "S106",
+        "S49"
+      ],
+      "naissance": {
+        "date": "1922-04-12",
+        "lieu": "Chinsali"
+      },
+      "deces": {
+        "date": "1980-01-26",
+        "lieu": "Chinsali"
+      },
+      "roles": [
+        "vice-président",
+        "militant anticolonial",
+        "auteur"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikidata et Wikipédia : né le 12 avril 1922 et mort le 26 janvier 1980, lieux Chinsali (Wikidata)."
+      }
+    },
+    {
+      "id": "ZM-personne-nkumbula",
+      "nom": "Harry Mwaanga Nkumbula",
+      "description": "Harry Nkumbula, né dans le district de Namwala, a dirigé le Congrès national africain de Rhodésie du Nord (ANC), fondé en 1951. Kaunda, d'abord son adjoint, s'est séparé de lui en 1958 en le jugeant trop peu ferme face aux intérêts blancs. Après les élections de 1962, au résultat indécis selon le Guardian, l'ANC de Nkumbula s'est allié à l'UNIP de Kaunda.",
+      "wikidata": "Q1586671",
+      "sources": [
+        "S13",
+        "S66",
+        "S50"
+      ],
+      "naissance": {
+        "date": "1916-01-15",
+        "lieu": "district de Namwala"
+      },
+      "deces": {
+        "date": "1983-10-08",
+        "lieu": "Lusaka"
+      },
+      "roles": [
+        "chef de parti",
+        "militant anticolonial"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : 15 janvier 1916 - 8 octobre 1983, né à Maala (district de Namwala)."
+      }
+    },
+    {
+      "id": "ZM-personne-lenshina",
+      "nom": "Alice Lenshina",
+      "description": "Née Alice Mulenga Lubusha dans le district de Chinsali, Alice Lenshina a fondé en 1953 l'Église Lumpa, qui mêle croyances chrétiennes et traditionnelles. Son mouvement a pris de l'ampleur dans le nord et jusqu'en Copperbelt, puis est entré en conflit avec l'UNIP au pouvoir. Après les affrontements de juillet 1964, l'église a été interdite et Lenshina placée en détention.",
+      "wikidata": "Q1494130",
+      "sources": [
+        "S103",
+        "S72",
+        "S51"
+      ],
+      "naissance": {
+        "date": "1920",
+        "lieu": "district de Chinsali"
+      },
+      "deces": {
+        "date": "1978"
+      },
+      "roles": [
+        "fondatrice de l'Église Lumpa",
+        "prophétesse"
+      ],
+      "domaines": [
+        "religion"
+      ],
+      "epoque": "XXe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : née en 1920 dans le district de Chinsali ; mort en 1978 (Wikidata)."
+      },
+      "sensible": true,
+      "note_sensibilite": "Mouvement religieux et conflit politique de 1964 encore débattus ; présentation neutre à valider."
+    },
+    {
+      "id": "ZM-personne-nkoloso",
+      "nom": "Edward Makuka Nkoloso",
+      "description": "Enseignant et directeur de l'Académie nationale de science, de recherche spatiale et de philosophie, Edward Makuka Nkoloso a annoncé en 1964 un programme spatial zambien visant la Lune, avec des « astronautes » entraînés à Lusaka. Le projet n'a jamais décollé et a surtout alimenté la presse internationale. Il inspire aujourd'hui des œuvres d'afrofuturisme.",
+      "wikidata": "Q5344307",
+      "sources": [
+        "S21",
+        "S52"
+      ],
+      "naissance": {
+        "date": "1919"
+      },
+      "deces": {
+        "date": "1989-03-04"
+      },
+      "roles": [
+        "enseignant",
+        "militant",
+        "promoteur du programme spatial zambien"
+      ],
+      "domaines": [
+        "sciences"
+      ],
+      "epoque": "XXe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né en 1919, mort le 4 mars 1989 (Wikidata concorde)."
+      }
+    },
+    {
+      "id": "ZM-personne-lewanika",
+      "nom": "Lewanika",
+      "description": "Lewanika est Litunga, roi des Lozi du Barotseland, de 1878 à 1884 puis de 1885 à 1916. Il a cherché la protection britannique face à des rivaux : en 1890, selon Wikipédia (fr), il place le haut Zambèze sous la protection de la British South Africa Company. En 1902, il se rend à Londres pour le couronnement d'Édouard VII, d'où provient l'uniforme d'amiral que porte le Litunga au Kuomboka.",
+      "wikidata": "Q1735746",
+      "sources": [
+        "S17",
+        "S84",
+        "S66",
+        "S53"
+      ],
+      "naissance": {
+        "date": "1842"
+      },
+      "deces": {
+        "date": "1916"
+      },
+      "roles": [
+        "roi (Litunga) des Lozi"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe–XXe siècles",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : v. 1842 - 4 février 1916 ; règne 1878-1884 et 1885-1916."
+      }
+    },
+    {
+      "id": "ZM-personne-mwanawasa",
+      "nom": "Levy Mwanawasa",
+      "description": "Né à Mufulira, juriste formé à l'université de Zambie, Levy Mwanawasa a été vice-président de 1991 à 1994 puis troisième président de la Zambie de janvier 2002 à sa mort en 2008. On lui attribue le lancement d'une campagne contre la corruption pendant son mandat.",
+      "wikidata": "Q212058",
+      "sources": [
+        "S100",
+        "S66",
+        "S54"
+      ],
+      "naissance": {
+        "date": "1948-09-03",
+        "lieu": "Mufulira"
+      },
+      "deces": {
+        "date": "2008-08-19",
+        "lieu": "Paris"
+      },
+      "roles": [
+        "président de la Zambie",
+        "juriste"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXIe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né à Mufulira le 3 septembre 1948, mort le 19 août 2008, hospitalisé dans la région de Paris (Clamart)."
+      }
+    },
+    {
+      "id": "ZM-personne-nalumango",
+      "nom": "Mutale Nalumango",
+      "description": "Enseignante de formation et née à Kaputa, Mutale Nalumango a été vice-présidente du syndicat des enseignants du secondaire avant d'être élue députée de Kaputa en 2001. Ministre sous Levy Mwanawasa, elle a été élue vice-présidente de la Zambie en août 2021, seconde femme à occuper cette fonction.",
+      "wikidata": "Q106921003",
+      "sources": [
+        "S101",
+        "S66",
+        "S55"
+      ],
+      "naissance": {
+        "date": "1955-01-01",
+        "lieu": "Kaputa"
+      },
+      "deces": null,
+      "roles": [
+        "vice-présidente de la Zambie",
+        "enseignante"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXIe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : née le 1er janvier 1955 à Kaputa."
+      }
+    },
+    {
+      "id": "ZM-personne-serpell",
+      "nom": "Namwali Serpell",
+      "description": "Née à Lusaka, Namwali Serpell enseigne la littérature aux États-Unis. En 2015, sa nouvelle « The Sack » lui a valu le prix Caine, une première pour une autrice zambienne. Son roman The Old Drift (2019), saga sur trois familles zambiennes, a reçu le prix Arthur C. Clarke et a été salué par le prix Windham-Campbell.",
+      "wikidata": "Q20645847",
+      "sources": [
+        "S18",
+        "S19",
+        "S104",
+        "S56"
+      ],
+      "naissance": {
+        "date": "1980",
+        "lieu": "Lusaka"
+      },
+      "deces": null,
+      "roles": [
+        "romancière",
+        "universitaire"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXIe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : née en 1980 à Lusaka ; prix Caine 2015 (Guardian, 7 juillet 2015)."
+      }
+    },
+    {
+      "id": "ZM-personne-moyo",
+      "nom": "Dambisa Moyo",
+      "description": "Née à Lusaka, l'économiste Dambisa Moyo a passé une partie de son enfance aux États-Unis avant de revenir en Zambie. Elle est connue pour son analyse de la macroéconomie et du développement, et pour Dead Aid (2009), qui soutient que l'aide au développement ne fonctionne pas pour l'Afrique. Elle porte le titre de baronne Moyo.",
+      "wikidata": "Q466993",
+      "sources": [
+        "S102",
+        "S57"
+      ],
+      "naissance": {
+        "date": "1969-02-02",
+        "lieu": "Lusaka"
+      },
+      "deces": null,
+      "roles": [
+        "économiste",
+        "autrice"
+      ],
+      "domaines": [
+        "économie"
+      ],
+      "epoque": "XXIe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : née le 2 février 1969 à Lusaka."
+      }
+    },
+    {
+      "id": "ZM-personne-banda",
+      "nom": "Barbra Banda",
+      "description": "Née à Lusaka, Barbra Banda est attaquante et capitaine de la sélection zambienne. Elle a été la première Zambienne à jouer en Europe, au club espagnol de Logroño, et pratique aussi la boxe à haut niveau. Elle joue aujourd'hui en NWSL à l'Orlando Pride.",
+      "wikidata": "Q60634124",
+      "sources": [
+        "S20",
+        "S66",
+        "S58"
+      ],
+      "naissance": {
+        "date": "2000-03-20",
+        "lieu": "Lusaka"
+      },
+      "deces": null,
+      "roles": [
+        "footballeuse",
+        "boxeuse"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : née le 20 mars 2000 à Lusaka ; BBC : footballeuse et boxeuse."
+      }
+    },
+    {
+      "id": "ZM-personne-kundananji",
+      "nom": "Racheal Kundananji",
+      "description": "Née à Ndola, l'attaquante Racheal Kundananji a débuté à Chililabombwe aux Konkola Queens, club d'une société minière, tout en travaillant comme soudeuse. Elle a ensuite joué au Kazakhstan et en Espagne avant la ligue professionnelle américaine NWSL, et joue pour la sélection zambienne.",
+      "wikidata": "Q59160144",
+      "sources": [
+        "S97",
+        "S59"
+      ],
+      "naissance": {
+        "date": "2000-06-03",
+        "lieu": "Ndola"
+      },
+      "deces": null,
+      "roles": [
+        "footballeuse"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : née le 3 juin 2000 ; Wikidata : lieu de naissance Ndola."
+      }
+    },
+    {
+      "id": "ZM-personne-nyoni",
+      "nom": "Rungano Nyoni",
+      "description": "Née à Lusaka et élevée à Cardiff à partir de huit ans, Rungano Nyoni a réalisé I Am Not a Witch, long métrage de 2017 qui suit une fillette zambienne accusée de sorcellerie. Premier film zambien présenté à Cannes, il lui a valu le Bafta du meilleur début britannique en 2018.",
+      "wikidata": "Q38054072",
+      "sources": [
+        "S22",
+        "S105",
+        "S60"
+      ],
+      "naissance": {
+        "date": "1982-05-17",
+        "lieu": "Lusaka"
+      },
+      "deces": null,
+      "roles": [
+        "réalisatrice",
+        "scénariste"
+      ],
+      "domaines": [
+        "cinéma"
+      ],
+      "epoque": "XXIe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : née à Lusaka ; Bafta 2018 (BBC)."
+      }
+    },
+    {
+      "id": "ZM-personne-sinyangwe",
+      "nom": "Binwell Sinyangwe",
+      "description": "Né à Ndola, Binwell Sinyangwe est un romancier zambien. Il a publié Quills of Desire chez Baobab Books en 1996, réédité par Heinemann en 2001.",
+      "wikidata": "Q2903991",
+      "sources": [
+        "S98",
+        "S61"
+      ],
+      "naissance": {
+        "date": "1956-05-10",
+        "lieu": "Ndola"
+      },
+      "deces": null,
+      "roles": [
+        "romancier"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe–XXIe siècles",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né en 1956 ; Wikidata : Ndola ; Quills of Desire 1996."
+      }
+    },
+    {
+      "id": "ZM-personne-kalusha",
+      "nom": "Kalusha Bwalya",
+      "description": "Né à Mufulira, Kalusha Bwalya est un ancien footballeur et président de la fédération zambienne. Il a été élu Footballeur africain de l'année en 1988 par France Football et nommé en 1996 pour le prix FIFA du meilleur joueur mondial.",
+      "wikidata": "Q456158",
+      "sources": [
+        "S95",
+        "S62"
+      ],
+      "naissance": {
+        "date": "1963-08-16",
+        "lieu": "Mufulira"
+      },
+      "deces": null,
+      "roles": [
+        "footballeur",
+        "dirigeant sportif"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXe–XXIe siècles",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né le 16 août 1963 à Mufulira."
+      }
+    },
+    {
+      "id": "ZM-personne-matete",
+      "nom": "Samuel Matete",
+      "description": "Né à Chingola, Samuel Matete court le 400 m haies et devient en 1991 le premier champion du monde zambien d'athlétisme, premier Africain sacré sur cette épreuve. Il a remporté l'argent aux Jeux d'Atlanta en 1996, et son record personnel de 47 s 10 (1991) reste le record d'Afrique selon Wikipédia.",
+      "wikidata": "Q528045",
+      "sources": [
+        "S96",
+        "S63"
+      ],
+      "naissance": {
+        "date": "1968-07-27",
+        "lieu": "Chingola"
+      },
+      "deces": null,
+      "roles": [
+        "athlète"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né le 27 juillet 1968 ; Chingola."
+      }
+    },
+    {
+      "id": "ZM-personne-ngozi",
+      "nom": "Paul Ngozi",
+      "description": "Né Paul Dobson Nyirongo à Lusaka, Paul Ngozi a dirigé le groupe Ngozi Family, l'un des premiers dont la musique a été rangée dans le zamrock. Observateur social aux textes proches de la vie quotidienne, il fut très populaire dans les années 1970 et 1980.",
+      "wikidata": "Q7152720",
+      "sources": [
+        "S99",
+        "S64"
+      ],
+      "naissance": {
+        "date": "1949-01-10",
+        "lieu": "Lusaka"
+      },
+      "deces": {
+        "date": "1989-11-07"
+      },
+      "roles": [
+        "musicien",
+        "chef de groupe"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe siècle",
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : né le 10 janvier 1949 à Lusaka, mort le 7 novembre 1989."
+      }
+    }
+  ],
+  "evenements": [
+    {
+      "id": "ZM-evenement-bantou-ive-siecle",
+      "titre": "Installation de populations bantoues",
+      "description": "Selon Wikipédia (fr), des peuples de langue bantoue s'installent dans le territoire actuel à partir du IVe siècle, forment des chefferies et se distinguent par l'agriculture, la poterie et les armes. Ils succèdent à des chasseurs-cueilleurs que le texte appelle San.",
+      "date": "0301-01-01",
+      "date_affichee": "à partir du IVe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S66"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule ; chronologie des peuplements à vérifier avec une synthèse archéologique."
+      }
+    },
+    {
+      "id": "ZM-evenement-ingombe-ilede",
+      "titre": "Occupation d'Ing'ombe Ilede",
+      "description": "Les datations révisées du site d'Ing'ombe Ilede placent une occupation domestique près des riches tombes aux XIVe-XVe siècles. Des croisettes de cuivre, des perles et d'autres objets y montrent un carrefour d'échanges entre l'intérieur et la côte.",
+      "date": "1301-01-01",
+      "date_affichee": "XIVe–XVe siècles",
+      "precision": "siecle",
+      "sources": [
+        "S71"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : datations révisées XIVe-XVe siècles."
+      }
+    },
+    {
+      "id": "ZM-evenement-empire-chewa",
+      "titre": "Empire chewa du XVIIe siècle",
+      "description": "La fiche UNESCO du Gule Wamkulu rattache cette danse au grand empire chewa du XVIIe siècle, dont la tradition orale décrit l'origine dans la région de Malambo, chez les Luba.",
+      "date": "1601-01-01",
+      "date_affichee": "XVIIe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S10",
+        "S87"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Origine géographique et date à confirmer par une étude historique."
+      }
+    },
+    {
+      "id": "ZM-evenement-royaume-lunda",
+      "titre": "Royaume lunda de Mwata Yamvo",
+      "description": "Les Lunda forment au XVIIe siècle un royaume sous Mwata Yamvo, capitale Musumba, dans l'actuel bassin du Congo. Leurs migrations et conquêtes ont essaimé jusqu'au nord-ouest de la Zambie et donné naissance à d'autres peuples comme les Luvale.",
+      "date": "1601-01-01",
+      "date_affichee": "XVIIe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S88"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule."
+      }
+    },
+    {
+      "id": "ZM-evenement-ngoni-zambeze",
+      "titre": "Les Ngoni franchissent le Zambèze",
+      "description": "Selon Wikipédia, la troupe de Zwangendaba, venue d'Afrique australe après les bouleversements des guerres zouloues, traverse le Zambèze en 1835. Elle bâtit ensuite un État dans une région partagée aujourd'hui entre Zambie et Malawi.",
+      "date": "1835-01-01",
+      "date_affichee": "1835",
+      "precision": "annee",
+      "sources": [
+        "S86"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule."
+      }
+    },
+    {
+      "id": "ZM-evenement-makololo",
+      "titre": "Domination makololo sur les Lozi",
+      "description": "En 1838, des Kololo, groupe sotho chassé d'Afrique australe, conquièrent les Lozi du haut Zambèze. Wikipédia (fr) date le protectorat temporaire des Makololo de 1838 à 1864.",
+      "date": "1838-01-01",
+      "date_affichee": "1838–1864",
+      "precision": "annee",
+      "sources": [
+        "S66",
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S66 (fr) : protectorat makololo de 1838 à 1864."
+      },
+      "fin": "1864-01-01"
+    },
+    {
+      "id": "ZM-evenement-livingstone-chutes",
+      "titre": "David Livingstone voit les chutes Victoria",
+      "description": "En 1855, le missionnaire écossais David Livingstone est conduit aux chutes par le chef subiya-kololo Sekeletu. Les habitants les appelaient Mosi-oa-Tunya, nom aujourd'hui repris par l'UNESCO.",
+      "date": "1855-01-01",
+      "date_affichee": "1855",
+      "precision": "annee",
+      "sources": [
+        "S77",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Formulation centrée sur la connaissance locale préexistante ; source Wikipédia pour la date."
+      }
+    },
+    {
+      "id": "ZM-evenement-lewanika-1878",
+      "titre": "Lewanika devient Litunga",
+      "description": "Lewanika prend le trône du royaume lozi en 1878, régnant jusqu'en 1884, puis de nouveau de 1885 à 1916. Il cherchera ensuite la protection britannique.",
+      "date": "1878-01-01",
+      "date_affichee": "1878",
+      "precision": "annee",
+      "sources": [
+        "S17",
+        "S84"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia et kuomboka.com : 1878."
+      },
+      "acteurs": [
+        "Lewanika"
+      ]
+    },
+    {
+      "id": "ZM-evenement-bsac-1890",
+      "titre": "Le haut Zambèze sous la protection de la BSAC",
+      "description": "En 1890, selon Wikipédia (fr), Lewanika place le haut Zambèze sous la protection de la British South Africa Company de Cecil Rhodes. Le Kuomboka.com précise qu'il comprendra plus tard que les termes ne répondaient pas à ses attentes.",
+      "date": "1890-01-01",
+      "date_affichee": "1890",
+      "precision": "annee",
+      "sources": [
+        "S66",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S66 (fr) : 1890. "
+      },
+      "acteurs": [
+        "Lewanika",
+        "British South Africa Company"
+      ]
+    },
+    {
+      "id": "ZM-evenement-lewanika-londres",
+      "titre": "Lewanika au couronnement d'Édouard VII",
+      "description": "En 1902, Lewanika se rend à Londres pour le couronnement du roi Édouard VII, qui lui offre un uniforme d'amiral en reconnaissance des traités. Ce voyage inspire aussi le siziba, tenue lozi, et l'uniforme est porté par chaque Litunga au Kuomboka.",
+      "date": "1902-01-01",
+      "date_affichee": "1902",
+      "precision": "annee",
+      "sources": [
+        "S17",
+        "S68"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "kuomboka.com et Wikipédia : 1902, couronnement d'Édouard VII, uniforme d'amiral."
+      },
+      "acteurs": [
+        "Lewanika"
+      ]
+    },
+    {
+      "id": "ZM-evenement-livingstone-fondee",
+      "titre": "Fondation de Livingstone",
+      "description": "La ville de Livingstone est fondée en 1905 près du Zambèze, et la British South Africa Company y transfère la capitale du territoire en 1907. Elle est ensuite un nœud commercial entre les deux rives du fleuve.",
+      "date": "1905-01-01",
+      "date_affichee": "1905",
+      "precision": "annee",
+      "sources": [
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : fondée en 1905."
+      }
+    },
+    {
+      "id": "ZM-evenement-rhodesie-nord-1911",
+      "titre": "Fixation des frontières de la Rhodésie du Nord",
+      "description": "Wikipédia (fr) indique qu'une constitution est définie et que les frontières de la Rhodésie du Nord, sous administration de la British South Africa Company, sont fixées en 1911 avec la fusion des deux territoires.",
+      "date": "1911-01-01",
+      "date_affichee": "1911",
+      "precision": "annee",
+      "sources": [
+        "S66",
+        "S77"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S66 (fr) : frontières fixées en 1911."
+      }
+    },
+    {
+      "id": "ZM-evenement-kabwe-1921",
+      "titre": "Découverte du crâne de Kabwe 1",
+      "description": "En 1921, un crâne presque complet d'humain archaïque, vieux d'environ 300 000 ans, est mis au jour dans la mine de Broken Hill (Kabwe). C'est le premier fossile de ce type découvert en Afrique. Il est envoyé au British Museum à Londres.",
+      "date": "1921-01-01",
+      "date_affichee": "1921",
+      "precision": "annee",
+      "sources": [
+        "S69",
+        "S66"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : crâne découvert en 1921."
+      },
+      "sensible": true,
+      "note_sensibilite": "Restes humains ; histoire coloniale de leur extraction."
+    },
+    {
+      "id": "ZM-evenement-anc-1951",
+      "titre": "Création de l'ANC de Rhodésie du Nord",
+      "description": "Le premier parti politique africain de Rhodésie du Nord naît en 1948 selon Wikipédia (fr) ; en 1951 est créé le Congrès national africain dirigé par Harry Nkumbula.",
+      "date": "1951-01-01",
+      "date_affichee": "1951",
+      "precision": "annee",
+      "sources": [
+        "S66",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La date de 1948 évoquée dans la source n'est pas retenue comme événement séparé."
+      },
+      "acteurs": [
+        "Harry Nkumbula"
+      ]
+    },
+    {
+      "id": "ZM-evenement-federation-1953",
+      "titre": "Fédération de Rhodésie et du Nyassaland",
+      "description": "En 1953, la Grande-Bretagne unit la Rhodésie du Nord, la Rhodésie du Sud et le Nyassaland dans une fédération que les nationalistes africains, dont Kaunda, combattent. Elle sera dissoute à la fin de 1963.",
+      "date": "1953-01-01",
+      "date_affichee": "1953",
+      "precision": "annee",
+      "sources": [
+        "S13",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "fin": "1963-12-31"
+    },
+    {
+      "id": "ZM-evenement-lumpa-1953",
+      "titre": "Fondation de l'Église Lumpa",
+      "description": "Alice Lenshina fonde en 1953 l'Église Lumpa, mouvement chrétien indépendant qui se développe dans le nord, la Copperbelt et Lusaka. Ses relations avec l'UNIP se dégradent à partir de 1958.",
+      "date": "1953-01-01",
+      "date_affichee": "1953",
+      "precision": "annee",
+      "sources": [
+        "S72",
+        "S103"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : église fondée en 1953."
+      },
+      "sensible": true,
+      "note_sensibilite": "Conflit politique et religieux encore débattu ; présentation neutre."
+    },
+    {
+      "id": "ZM-evenement-zanc-1958",
+      "titre": "Création du ZANC",
+      "description": "En octobre 1958, Kenneth Kaunda et de jeunes radicaux quittent l'ANC de Nkumbula et créent le Zambia African National Congress, dont il devient président.",
+      "date": "1958-10-01",
+      "date_affichee": "octobre 1958",
+      "precision": "mois",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Guardian : octobre 1958."
+      },
+      "acteurs": [
+        "Kenneth Kaunda"
+      ]
+    },
+    {
+      "id": "ZM-evenement-unip-1960",
+      "titre": "Création de l'UNIP",
+      "description": "En janvier 1960, après sa libération, Kaunda forme le United National Independence Party, qui lance une campagne de désobéissance civile pour sortir de la Fédération et obtenir l'indépendance.",
+      "date": "1960-01-01",
+      "date_affichee": "janvier 1960",
+      "precision": "mois",
+      "sources": [
+        "S13",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Guardian : janvier 1960."
+      },
+      "acteurs": [
+        "Kenneth Kaunda"
+      ]
+    },
+    {
+      "id": "ZM-evenement-lumpa-1964",
+      "titre": "Soulèvement Lumpa",
+      "description": "Le 24 juillet 1964, un échange de tirs éclate entre militants de l'UNIP et membres de l'Église Lumpa. L'état d'urgence est proclamé et les forces de l'État interviennent ; le 11 août, Alice Lenshina accepte de se rendre.",
+      "date": "1964-07-24",
+      "date_affichee": "24 juillet 1964",
+      "precision": "jour",
+      "sources": [
+        "S72",
+        "S103"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : affrontement du 24 juillet 1964."
+      },
+      "sensible": true,
+      "note_sensibilite": "Violences politico-religieuses de 1964 ; bilan et responsabilités débattus.",
+      "acteurs": [
+        "Alice Lenshina",
+        "UNIP"
+      ]
+    },
+    {
+      "id": "ZM-evenement-independance",
+      "titre": "Indépendance de la Zambie",
+      "description": "Le 24 octobre 1964, la Rhodésie du Nord devient la Zambie, avec Kenneth Kaunda pour premier président. Le nouveau pays, riche en cuivre, hérite d'une administration qui manque de cadres africains formés.",
+      "date": "1964-10-24",
+      "date_affichee": "24 octobre 1964",
+      "precision": "jour",
+      "sources": [
+        "S13",
+        "S14",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Guardian : 24 octobre 1964."
+      },
+      "acteurs": [
+        "Kenneth Kaunda"
+      ]
+    },
+    {
+      "id": "ZM-evenement-udi-1965",
+      "titre": "Déclaration unilatérale d'indépendance de la Rhodésie du Sud",
+      "description": "En novembre 1965, le gouvernement blanc de Ian Smith proclame l'indépendance unilatérale de la Rhodésie du Sud. Kaunda proclame l'état d'urgence et la Zambie, enclavée, subit des sanctions et des perturbations de ses routes d'exportation.",
+      "date": "1965-11-01",
+      "date_affichee": "novembre 1965",
+      "precision": "mois",
+      "sources": [
+        "S13",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour exact non lu dans les sources ; précision réduite au mois."
+      },
+      "acteurs": [
+        "Kenneth Kaunda",
+        "Ian Smith"
+      ]
+    },
+    {
+      "id": "ZM-evenement-mines-1969",
+      "titre": "Nationalisation des mines de cuivre",
+      "description": "En 1969, le gouvernement Kaunda reprend les mines de cuivre, qui fournissent 90 % des devises du pays. La chute des cours puis la crise pétrolière fragilisent ensuite l'économie.",
+      "date": "1969-01-01",
+      "date_affichee": "1969",
+      "precision": "annee",
+      "sources": [
+        "S14",
+        "S66"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BBC : nationalisation en 1969."
+      }
+    },
+    {
+      "id": "ZM-evenement-parti-unique-1972",
+      "titre": "Instauration du parti unique",
+      "description": "En 1972, Kaunda déclare la Zambie État à parti unique, après sa rupture avec Simon Kapwepwe. Ce régime durera jusqu'aux élections libres de 1991.",
+      "date": "1972-01-01",
+      "date_affichee": "1972",
+      "precision": "annee",
+      "sources": [
+        "S14",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BBC : parti unique déclaré en 1972."
+      },
+      "acteurs": [
+        "Kenneth Kaunda",
+        "Simon Kapwepwe"
+      ]
+    },
+    {
+      "id": "ZM-evenement-commonwealth-lusaka",
+      "titre": "Sommet du Commonwealth à Lusaka",
+      "description": "En 1979, Lusaka accueille la réunion des chefs de gouvernement du Commonwealth. La capitale zambienne est alors aussi le siège de l'ANC sud-africain et de la SWAPO.",
+      "date": "1979-01-01",
+      "date_affichee": "1979",
+      "precision": "annee",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Guardian : 1979, Lusaka."
+      }
+    },
+    {
+      "id": "ZM-evenement-victoria-unesco",
+      "titre": "Inscription des chutes Victoria à l'UNESCO",
+      "description": "Les chutes Victoria (Mosi-oa-Tunya) sont inscrites en 1989 sur la Liste du patrimoine mondial, aux critères (vii) et (viii), en tant que bien partagé entre la Zambie et le Zimbabwe.",
+      "date": "1989-01-01",
+      "date_affichee": "1989",
+      "precision": "annee",
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : inscription en 1989."
+      }
+    },
+    {
+      "id": "ZM-evenement-elections-1991",
+      "titre": "Élections de 1991 et alternance",
+      "description": "Après le rétablissement du multipartisme en décembre 1990, les élections de 1991 donnent une large victoire au MMD de Frederick Chiluba. Kenneth Kaunda reconnaît sa défaite, ce que le Guardian présente comme une première pour un président africain battu dans les urnes.",
+      "date": "1991-10-31",
+      "date_affichee": "31 octobre 1991",
+      "precision": "jour",
+      "sources": [
+        "S13",
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BBC : élections convoquées le 31 octobre 1991."
+      },
+      "acteurs": [
+        "Kenneth Kaunda",
+        "Frederick Chiluba"
+      ]
+    },
+    {
+      "id": "ZM-evenement-mwanawasa-2002",
+      "titre": "Levy Mwanawasa devient président",
+      "description": "Levy Mwanawasa succède à Frederick Chiluba en janvier 2002 après une élection contestée. Il dirigera le pays jusqu'à son décès en août 2008.",
+      "date": "2002-01-01",
+      "date_affichee": "janvier 2002",
+      "precision": "mois",
+      "sources": [
+        "S66",
+        "S100"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seule."
+      },
+      "acteurs": [
+        "Levy Mwanawasa"
+      ]
+    },
+    {
+      "id": "ZM-evenement-ich-2008",
+      "titre": "Makishi et Gule Wamkulu inscrits à l'UNESCO",
+      "description": "En 2008, la mascarade makishi et le Gule Wamkulu, proclamés chefs-d'œuvre en 2005, rejoignent la Liste représentative du patrimoine culturel immatériel. Ce sont les deux premiers éléments zambiens, le second étant partagé avec le Malawi et le Mozambique.",
+      "date": "2008-01-01",
+      "date_affichee": "2008",
+      "precision": "annee",
+      "sources": [
+        "S9",
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Pages UNESCO : inscriptions de 2008."
+      }
+    },
+    {
+      "id": "ZM-evenement-kaunda-deces",
+      "titre": "Décès de Kenneth Kaunda",
+      "description": "Kenneth Kaunda meurt le 17 juin 2021 à 97 ans. Le Guardian le décrit comme l'un des dirigeants les plus humains et idéalistes de l'ère des indépendances.",
+      "date": "2021-06-17",
+      "date_affichee": "17 juin 2021",
+      "precision": "jour",
+      "sources": [
+        "S13",
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Guardian du 17 juin 2021."
+      },
+      "acteurs": [
+        "Kenneth Kaunda"
+      ]
+    },
+    {
+      "id": "ZM-evenement-caine-2015",
+      "titre": "Namwali Serpell remporte le prix Caine",
+      "description": "En juillet 2015, Namwali Serpell reçoit le prix Caine pour la littérature africaine avec « The Sack », première autrice zambienne à l'obtenir.",
+      "date": "2015-07-07",
+      "date_affichee": "7 juillet 2015",
+      "precision": "jour",
+      "sources": [
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Guardian : 7 juillet 2015."
+      },
+      "acteurs": [
+        "Namwali Serpell"
+      ]
+    },
+    {
+      "id": "ZM-evenement-bafta-2018",
+      "titre": "I Am Not a Witch reçoit un Bafta",
+      "description": "En 2018, Rungano Nyoni et la productrice Emily Morgan reçoivent le Bafta du meilleur début pour I Am Not a Witch, premier film zambien montré à Cannes.",
+      "date": "2018-01-01",
+      "date_affichee": "2018",
+      "precision": "annee",
+      "sources": [
+        "S22",
+        "S105"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "BBC du 18 février 2018."
+      },
+      "acteurs": [
+        "Rungano Nyoni"
+      ]
+    },
+    {
+      "id": "ZM-evenement-kalambo-bois-2023",
+      "titre": "Découverte de la plus ancienne structure en bois",
+      "description": "En septembre 2023, une équipe de l'université de Liverpool annonce, dans Nature, la découverte à Kalambo Falls de deux troncs imbriqués datés d'au moins 476 000 ans, la plus ancienne structure en bois connue. Elle précède l'apparition d'Homo sapiens.",
+      "date": "2023-09-20",
+      "date_affichee": "20 septembre 2023",
+      "precision": "jour",
+      "sources": [
+        "S15",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Guardian du 20 septembre 2023 ; Nature : 476 000 ans."
+      },
+      "acteurs": [
+        "Larry Barham"
+      ]
+    },
+    {
+      "id": "ZM-evenement-mangwengwe-2024",
+      "titre": "La danse mangwengwe inscrite à l'UNESCO",
+      "description": "En 2024, le mangwengwe des Mambwe et des Namwanga rejoint la Liste représentative, après le mooba (2018), le budima (2020) et le kalela (2022).",
+      "date": "2024-01-01",
+      "date_affichee": "2024",
+      "precision": "annee",
+      "sources": [
+        "S5",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page UNESCO : 2024."
+      }
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "ZM-oeuvre-panier-lozi",
+      "titre": "Panier à couvercle lozi",
+      "description": "Ce grand panier à couvercle, d'environ 62 cm de long, est tressé en fibre de racine de makenge et décoré de pigments. Il vient du Barotseland et date d'environ 1900-1920. Le Met l'a acquis en 2021.",
+      "type": "textile",
+      "sources": [
+        "S25"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API de la collection du Met : titre, numéro d'inventaire, culture, matériaux, datation et isPublicDomain=false confirmés."
+      },
+      "institution": "The Metropolitan Museum of Art, New York",
+      "communaute": "Lozi",
+      "materiaux": [
+        "fibre de racine de makenge",
+        "pigment"
+      ],
+      "numero_inventaire": "2021.225a, b",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/853626",
+      "droits": "Notice en ligne du Met ; l'objet n'est pas marqué domaine public (isPublicDomain = false), aucune image reprise",
+      "periode": "vers 1900–1920"
+    },
+    {
+      "id": "ZM-oeuvre-masque-sachihongo",
+      "titre": "Masque sachihongo mbunda",
+      "description": "Ce masque de bois polychrome, haut d'environ 43 cm, est attribué à un artiste mbunda et daté du XIXe ou du début du XXe siècle. Il est conservé au Met depuis 2016.",
+      "type": "masque",
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API de la collection du Met : titre, numéro d'inventaire, culture, matériaux, datation et isPublicDomain=false confirmés."
+      },
+      "institution": "The Metropolitan Museum of Art, New York",
+      "communaute": "Mbunda",
+      "materiaux": [
+        "bois",
+        "pigment"
+      ],
+      "numero_inventaire": "2016.106",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/698689",
+      "droits": "Notice en ligne du Met ; l'objet n'est pas marqué domaine public (isPublicDomain = false), aucune image reprise",
+      "periode": "XIXe–début XXe siècle",
+      "sensible": true,
+      "note_sensibilite": "Type d'objet (masque) souvent associé à des rites d'initiation ; la fonction exacte de cet exemplaire n'est pas précisée dans la notice lue."
+    },
+    {
+      "id": "ZM-oeuvre-vase-lozi",
+      "titre": "Récipient à couvercles multiples lozi",
+      "description": "Ce récipient de bois d'environ 31 cm de haut, composé de plusieurs parties à couvercle, provient de l'ouest de la Zambie. Il date du début au milieu du XXe siècle et appartient à la collection Michael C. Rockefeller du Met.",
+      "type": "sculpture",
+      "sources": [
+        "S27"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API de la collection du Met : titre, numéro d'inventaire, culture, matériaux, datation et isPublicDomain=false confirmés."
+      },
+      "institution": "The Metropolitan Museum of Art, New York",
+      "communaute": "Lozi",
+      "materiaux": [
+        "bois"
+      ],
+      "numero_inventaire": "1978.412.344a-d",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/310786",
+      "droits": "Notice en ligne du Met ; l'objet n'est pas marqué domaine public (isPublicDomain = false), aucune image reprise",
+      "periode": "début–milieu du XXe siècle"
+    },
+    {
+      "id": "ZM-oeuvre-kalimba",
+      "titre": "Kalimba (Zambie ou Zimbabwe)",
+      "description": "Ce petit idiophone à lamelles pincées, en bois, acier et cuivre, mesure environ 13 cm de long. Le Met le date de la fin du XIXe ou du début du XXe siècle et ne tranche pas entre la Zambie et le Zimbabwe.",
+      "type": "instrument",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API de la collection du Met : titre, numéro d'inventaire, culture, matériaux, datation et isPublicDomain=false confirmés."
+      },
+      "institution": "The Metropolitan Museum of Art, New York",
+      "communaute": "Zambie ou Zimbabwe",
+      "materiaux": [
+        "bois",
+        "acier",
+        "cuivre"
+      ],
+      "numero_inventaire": "46.34.40",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/504296",
+      "droits": "Notice en ligne du Met ; l'objet n'est pas marqué domaine public (isPublicDomain = false), aucune image reprise",
+      "periode": "fin XIXe–début XXe siècle"
+    },
+    {
+      "id": "ZM-oeuvre-sanze",
+      "titre": "Sanze ou mbira (Zambie ou Zimbabwe)",
+      "description": "Ce sanze, lamellophone de bois et de métal d'environ 21 cm de long, date de la fin du XIXe siècle. Il fait partie de la collection d'instruments Crosby Brown du Met, acquise en 1889.",
+      "type": "instrument",
+      "sources": [
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API de la collection du Met : titre, numéro d'inventaire, culture, matériaux, datation et isPublicDomain=false confirmés."
+      },
+      "institution": "The Metropolitan Museum of Art, New York",
+      "communaute": "Zambie ou Zimbabwe",
+      "materiaux": [
+        "bois",
+        "métal"
+      ],
+      "numero_inventaire": "89.4.2823",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/505350",
+      "droits": "Notice en ligne du Met ; l'objet n'est pas marqué domaine public (isPublicDomain = false), aucune image reprise",
+      "periode": "fin XIXe siècle"
+    },
+    {
+      "id": "ZM-oeuvre-mwembo",
+      "titre": "Mwembo tonga",
+      "description": "Le mwembo est une trompe de bois et de peau d'environ 64 cm de long, attribuée aux Tonga de Zambie et datée de la fin du XIXe siècle. Elle est conservée au Met dans la collection Crosby Brown.",
+      "type": "instrument",
+      "sources": [
+        "S30"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API de la collection du Met : titre, numéro d'inventaire, culture, matériaux, datation et isPublicDomain=false confirmés."
+      },
+      "institution": "The Metropolitan Museum of Art, New York",
+      "communaute": "Tonga",
+      "materiaux": [
+        "bois",
+        "peau"
+      ],
+      "numero_inventaire": "08.254.2",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/502992",
+      "droits": "Notice en ligne du Met ; l'objet n'est pas marqué domaine public (isPublicDomain = false), aucune image reprise",
+      "periode": "fin XIXe siècle"
+    },
+    {
+      "id": "ZM-oeuvre-sifflet-lozi",
+      "titre": "Sifflet lozi",
+      "description": "Ce sifflet de bois et de fil métallique, long d'environ 8,6 cm, est attribué aux Lozi et daté de la fin du XIXe ou du début du XXe siècle. Il appartient à la collection d'instruments Crosby Brown du Met.",
+      "type": "instrument",
+      "sources": [
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API de la collection du Met : titre, numéro d'inventaire, culture, matériaux, datation et isPublicDomain=false confirmés."
+      },
+      "institution": "The Metropolitan Museum of Art, New York",
+      "communaute": "Lozi",
+      "materiaux": [
+        "bois",
+        "fil métallique"
+      ],
+      "numero_inventaire": "89.4.3459",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/504865",
+      "droits": "Notice en ligne du Met ; l'objet n'est pas marqué domaine public (isPublicDomain = false), aucune image reprise",
+      "periode": "fin XIXe–début XXe siècle"
+    },
+    {
+      "id": "ZM-oeuvre-old-drift",
+      "titre": "The Old Drift",
+      "description": "Premier roman de Namwali Serpell, publié en 2019, ce récit mêlant fiction historique et science-fiction suit trois familles sur trois générations en Rhodésie du Nord puis en Zambie. Il commence près de Victoria Falls, à Old Drift. Il a reçu le prix Anisfield-Wolf et le prix Arthur C. Clarke en 2020.",
+      "type": "livre",
+      "sources": [
+        "S104",
+        "S19"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : publié le 21 mars 2019."
+      },
+      "createur": "Namwali Serpell",
+      "periode": "2019",
+      "droits": "Œuvre protégée"
+    },
+    {
+      "id": "ZM-oeuvre-i-am-not-a-witch",
+      "titre": "I Am Not a Witch",
+      "description": "Premier long métrage de Rungano Nyoni (2017), ce film raconte l'histoire d'une fillette de huit ans accusée de sorcellerie, placée dans un camp de « sorcières ». Il a été montré à Cannes, à la Quinzaine des réalisateurs, premier film zambien présenté au festival, et a reçu un Bafta.",
+      "type": "film",
+      "sources": [
+        "S22",
+        "S105"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : film de 2017."
+      },
+      "createur": "Rungano Nyoni",
+      "periode": "2017",
+      "droits": "Œuvre protégée"
+    },
+    {
+      "id": "ZM-oeuvre-the-sack",
+      "titre": "The Sack",
+      "description": "Cette nouvelle de Namwali Serpell raconte l'affrontement de deux hommes et de la femme qui s'est placée entre eux, après l'échec d'un mouvement politique. Elle a remporté le prix Caine pour la littérature africaine en 2015.",
+      "type": "livre",
+      "sources": [
+        "S18"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Nouvelle lue via l'article du Guardian ; texte disponible en PDF sur le site du prix."
+      },
+      "createur": "Namwali Serpell",
+      "periode": "2015",
+      "droits": "Œuvre protégée"
+    },
+    {
+      "id": "ZM-oeuvre-dead-aid",
+      "titre": "Dead Aid",
+      "description": "Essai de l'économiste Dambisa Moyo, publié en 2009 sous le titre complet Dead Aid: Why Aid Is Not Working and How There Is a Better Way for Africa. Il y soutient que l'aide au développement ne fonctionne pas.",
+      "type": "livre",
+      "sources": [
+        "S102"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Thèse controversée ; éditeur non vérifié."
+      },
+      "createur": "Dambisa Moyo",
+      "periode": "2009",
+      "droits": "Œuvre protégée"
+    },
+    {
+      "id": "ZM-oeuvre-quills-of-desire",
+      "titre": "Quills of Desire",
+      "description": "Roman de Binwell Sinyangwe publié en 1996 chez Baobab Books, puis réédité chez Heinemann en 2001.",
+      "type": "livre",
+      "sources": [
+        "S98"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia : Baobab Books, 1996."
+      },
+      "createur": "Binwell Sinyangwe",
+      "periode": "1996",
+      "droits": "Œuvre protégée"
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "ZM-proverbe-ila-visiteur",
+      "texte_original": "Mwenzu talangwa ankumu, mulange mwifu",
+      "langue": "ila",
+      "traduction": "On ne regarde pas un visiteur au visage, mais au ventre.",
+      "sens": "Il faut songer à nourrir celui qui arrive : l'hospitalité se mesure à la nourriture offerte.",
+      "publication": "Edwin W. Smith et Andrew Murray Dale, The Ila-speaking peoples of Northern Rhodesia, vol. II, Londres, Macmillan, 1920, ch. XXVII « Proverbs, riddles, and conundrums », partie 1 « Proverbs », p. 312 (numérisation archive.org : https://archive.org/details/ilaspeakingpeopl02smituoft).",
+      "sources": [
+        "S23",
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans le texte numérisé de Smith et Dale (1920) ; page confirmée par les en-têtes (312-315)."
+      }
+    },
+    {
+      "id": "ZM-proverbe-ila-grenouille",
+      "texte_original": "Kabombwe balamusanana, menzhi balanwa",
+      "langue": "ila",
+      "traduction": "On méprise la grenouille, mais on boit l'eau.",
+      "sens": "Dénonce l'hypocrisie de ceux qui rejettent une personne ou une chose tout en profitant de ce qu'elle apporte.",
+      "publication": "Edwin W. Smith et Andrew Murray Dale, The Ila-speaking peoples of Northern Rhodesia, vol. II, Londres, Macmillan, 1920, ch. XXVII « Proverbs, riddles, and conundrums », partie 1 « Proverbs », p. 313 (numérisation archive.org : https://archive.org/details/ilaspeakingpeopl02smituoft).",
+      "sources": [
+        "S23",
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans le texte numérisé de Smith et Dale (1920) ; page confirmée par les en-têtes (312-315)."
+      }
+    },
+    {
+      "id": "ZM-proverbe-ila-sagesse",
+      "texte_original": "Mano takala mutwi omwi",
+      "langue": "ila",
+      "traduction": "La sagesse ne demeure pas dans une seule tête.",
+      "sens": "Personne n'a le monopole du savoir : on rappelle ainsi au présomptueux qu'il a besoin des autres.",
+      "publication": "Edwin W. Smith et Andrew Murray Dale, The Ila-speaking peoples of Northern Rhodesia, vol. II, Londres, Macmillan, 1920, ch. XXVII « Proverbs, riddles, and conundrums », partie 1 « Proverbs », p. 314 (numérisation archive.org : https://archive.org/details/ilaspeakingpeopl02smituoft).",
+      "sources": [
+        "S23",
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans le texte numérisé de Smith et Dale (1920) ; page confirmée par les en-têtes (312-315)."
+      }
+    },
+    {
+      "id": "ZM-proverbe-ila-hyene",
+      "texte_original": "Kabwenga moa ng'uongola",
+      "langue": "ila",
+      "traduction": "C'est l'hyène prudente qui vit longtemps.",
+      "sens": "La prudence vaut mieux que la témérité : les Ila ne sont pas lâches, mais ils savent que la discrétion préserve la vie.",
+      "publication": "Edwin W. Smith et Andrew Murray Dale, The Ila-speaking peoples of Northern Rhodesia, vol. II, Londres, Macmillan, 1920, ch. XXVII « Proverbs, riddles, and conundrums », partie 1 « Proverbs », p. 315 (numérisation archive.org : https://archive.org/details/ilaspeakingpeopl02smituoft).",
+      "sources": [
+        "S23",
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans le texte numérisé de Smith et Dale (1920) ; page confirmée par les en-têtes (312-315)."
+      }
+    },
+    {
+      "id": "ZM-proverbe-ila-chef",
+      "texte_original": "Kwina mwami owakadizhala",
+      "langue": "ila",
+      "traduction": "Aucun chef n'a jamais donné naissance à un chef.",
+      "sens": "Maxime citée par les auteurs : chez les Ila, le fils ne succède pas automatiquement à son père dans la fonction de chef.",
+      "publication": "Edwin W. Smith et Andrew Murray Dale, The Ila-speaking peoples of Northern Rhodesia, vol. II, Londres, Macmillan, 1920, ch. XXVII « Proverbs, riddles, and conundrums », partie 1 « Proverbs », p. 312 (numérisation archive.org : https://archive.org/details/ilaspeakingpeopl02smituoft).",
+      "sources": [
+        "S23",
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction retrouvés dans le texte numérisé de Smith et Dale (1920) ; page confirmée par les en-têtes (312-315)."
+      }
+    },
+    {
+      "id": "ZM-proverbe-lamba-nourriture",
+      "texte_original": "Akalyo kanini ka la letela umulyolyo",
+      "langue": "lamba",
+      "traduction": "Un petit morceau de nourriture donne envie de manger davantage.",
+      "sens": "Équivalent de « donnez-leur un pouce, ils prendront un mètre » : un petit avantage pousse à en demander plus.",
+      "publication": "Clement M. Doke, Lamba Folk-Lore, Memoirs of the American Folk-Lore Society, vol. XX, 1927, section II « Aphorisms », n° 22, p. 286 (numérisation archive.org : https://archive.org/details/lambafolklore20doke).",
+      "sources": [
+        "S24",
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte retrouvé dans Doke 1927, section II Aphorisms, n° 22, traduction concordante."
+      }
+    },
+    {
+      "id": "ZM-proverbe-lamba-etang",
+      "texte_original": "Aka li pesiwa kalubwe, ka lu kwiwila ndobwe",
+      "langue": "lamba",
+      "traduction": "La petite chose sur l'étang ne passe pas inaperçue : elle plonge avec un plouf.",
+      "sens": "Un talent ne reste pas caché ; il se remarque comme un canard visible sur un étang dégagé.",
+      "publication": "Clement M. Doke, Lamba Folk-Lore, Memoirs of the American Folk-Lore Society, vol. XX, 1927, section II « Aphorisms », n° 13, p. 285 (numérisation archive.org : https://archive.org/details/lambafolklore20doke).",
+      "sources": [
+        "S24",
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte retrouvé dans Doke 1927, section II Aphorisms, n° 13, traduction concordante."
+      }
+    },
+    {
+      "id": "ZM-proverbe-lamba-travail",
+      "texte_original": "Akalimo mwa ntuma na cita, mu ntume-po na kambi, ncite",
+      "langue": "lamba",
+      "traduction": "Le petit travail que tu m'as confié, je l'ai fait ; confie-m'en un autre et que je le fasse.",
+      "sens": "Formule polie prononcée en achevant une tâche.",
+      "publication": "Clement M. Doke, Lamba Folk-Lore, Memoirs of the American Folk-Lore Society, vol. XX, 1927, section II « Aphorisms », n° 12, p. 285 (numérisation archive.org : https://archive.org/details/lambafolklore20doke).",
+      "sources": [
+        "S24",
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte retrouvé dans Doke 1927, section II Aphorisms, n° 12, traduction concordante."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Zambie : patrimoine culturel immatériel (page État partie)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/state/zambia-ZM",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Mosi-oa-Tunya / Chutes Victoria (Centre du patrimoine mondial)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/fr/list/509",
+      "type": "unesco",
+      "licence": "Description CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "Mosi-oa-Tunya / Victoria Falls (World Heritage Centre, version anglaise)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/list/509",
+      "type": "unesco",
+      "licence": "Description CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Listes indicatives de la Zambie",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/tentativelists/?action=listtentative&state=zm",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Mangwengwe dance (Liste représentative, 2024)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/mangwengwe-dance-01855",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Kalela dance (Liste représentative, 2022)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/kalela-dance-01698",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "Budima dance (Liste représentative, 2020)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/budima-dance-01567",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Mooba dance of the Lenje ethnic group of Central Province of Zambia (Liste représentative, 2018)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/mooba-dance-of-the-lenje-ethnic-group-of-central-province-of-zambia-01372",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "Makishi masquerade (Liste représentative, 2008)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/makishi-masquerade-00140",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Gule Wamkulu (Liste représentative, 2008)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/gule-wamkulu-00142",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Population totale (SP.POP.TOTL), Zambie",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/ZM/indicator/SP.POP.TOTL?format=json&per_page=5",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Superficie en km² (AG.SRF.TOTL.K2), Zambie",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/ZM/indicator/AG.SRF.TOTL.K2?format=json&per_page=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Kenneth Kaunda obituary",
+      "institution": "The Guardian",
+      "url": "https://www.theguardian.com/world/2021/jun/17/kenneth-kaunda-obituary",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "auteur": "Guy Arnold",
+      "annee": 2021
+    },
+    {
+      "id": "S14",
+      "titre": "Kenneth Kaunda: Zambia's independence hero",
+      "institution": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-16039411",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Evidence for the earliest structural use of wood at least 476,000 years ago",
+      "institution": "Nature",
+      "url": "https://www.nature.com/articles/s41586-023-06557-9",
+      "type": "article_scientifique",
+      "licence": "accès libre (voir site)",
+      "consulte_le": "2026-12-05",
+      "auteur": "Barham et al.",
+      "annee": 2023
+    },
+    {
+      "id": "S16",
+      "titre": "'Oldest wooden structure' discovered on border of Zambia and Tanzania",
+      "institution": "The Guardian",
+      "url": "https://www.theguardian.com/science/2023/sep/20/oldest-wooden-structure-discovered-on-border-of-zambia-and-tanzania",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "auteur": "Ian Sample",
+      "annee": 2023
+    },
+    {
+      "id": "S17",
+      "titre": "The History of Kuomboka",
+      "institution": "Kuomboka.com (ressource sur le patrimoine culturel du Kuomboka)",
+      "url": "https://www.kuomboka.com/history.html",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Caine prize goes to Zambian Namwali Serpell",
+      "institution": "The Guardian",
+      "url": "https://www.theguardian.com/books/2015/jul/07/caine-prize-goes-to-zambian-namwali-serpell",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "auteur": "Alison Flood",
+      "annee": 2015
+    },
+    {
+      "id": "S19",
+      "titre": "Namwali Serpell (Windham-Campbell Prizes, 2020)",
+      "institution": "Université Yale, Windham-Campbell Prizes",
+      "url": "https://windhamcampbell.org/festival/2020/recipients/serpell-namwali",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Zambia's Barbra Banda: The striker who is also a boxer",
+      "institution": "BBC Sport",
+      "url": "https://www.bbc.com/sport/av/africa/46234822",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "The Zambian \"Afronaut\" Who Wanted to Join the Space Race",
+      "institution": "The New Yorker",
+      "url": "http://www.newyorker.com/culture/culture-desk/the-zambian-afronaut-who-wanted-to-join-the-space-race",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Rungano Nyoni 'outstanding debut' Bafta for I Am Not A Witch",
+      "institution": "BBC News",
+      "url": "https://www.bbc.com/news/uk-wales-south-east-wales-43108107",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "The Ila-speaking peoples of Northern Rhodesia, vol. II (1920)",
+      "institution": "Internet Archive (numérisation de l'édition Macmillan, 1920)",
+      "url": "https://archive.org/details/ilaspeakingpeopl02smituoft",
+      "type": "livre",
+      "licence": "domaine public",
+      "consulte_le": "2026-12-05",
+      "auteur": "Edwin W. Smith et Andrew Murray Dale",
+      "annee": 1920
+    },
+    {
+      "id": "S24",
+      "titre": "Lamba Folk-Lore (Memoirs of the American Folk-Lore Society, vol. XX)",
+      "institution": "Internet Archive (numérisation de l'édition de 1927)",
+      "url": "https://archive.org/details/lambafolklore20doke",
+      "type": "livre",
+      "licence": "domaine public",
+      "consulte_le": "2026-12-05",
+      "auteur": "Clement M. Doke",
+      "annee": 1927
+    },
+    {
+      "id": "S25",
+      "titre": "Lidded basket (Lozi), notice de collection",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/853626",
+      "type": "musee",
+      "licence": "notice du Met (API ouverte) ; objet non versé au domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Sachihongo mask (Mbunda), notice de collection",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/698689",
+      "type": "musee",
+      "licence": "notice du Met (API ouverte) ; objet non versé au domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Multi-Lidded Vessel (Lozi peoples), notice de collection",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/310786",
+      "type": "musee",
+      "licence": "notice du Met (API ouverte) ; objet non versé au domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Kalimba (Zambia ou Zimbabwe), notice de collection",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/504296",
+      "type": "musee",
+      "licence": "notice du Met (API ouverte) ; objet non versé au domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Sanze or mbira (Zambia ou Zimbabwe), notice de collection",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/505350",
+      "type": "musee",
+      "licence": "notice du Met (API ouverte) ; objet non versé au domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Mwembo (Tonga), notice de collection",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/502992",
+      "type": "musee",
+      "licence": "notice du Met (API ouverte) ; objet non versé au domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Wooden Whistle (Lozi), notice de collection",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/504865",
+      "type": "musee",
+      "licence": "notice du Met (API ouverte) ; objet non versé au domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Glottolog : Bemba (Zambia) (bemb1257)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/bemb1257",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Glottolog : Nyanja (nyan1308)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/nyan1308",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Glottolog : Tonga (Zambia) (tong1318)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/tong1318",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Glottolog : Lozi (lozi1239)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/lozi1239",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Glottolog : Kaonde (kaon1241)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/kaon1241",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "Glottolog : Luvale (luva1239)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/luva1239",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Glottolog : Lunda (lund1266)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/lund1266",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Glottolog : Nsenga (nsen1242)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/nsen1242",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Glottolog : Tumbuka (tumb1250)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/tumb1250",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Glottolog : Mambwe-Lungu (mamb1296)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/mamb1296",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Glottolog : Lenje (lenj1248)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/lenj1248",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Glottolog : Ila (ilaa1246)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/ilaa1246",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Glottolog : Mbunda (mbun1249)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/mbun1249",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Glottolog : Lamba (lamb1271)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/lamb1271",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Glottolog : Nkoya (nkoy1244)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/nkoy1244",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Glottolog : English (stan1293)",
+      "institution": "Glottolog (Institut Max-Planck pour la science de l'histoire humaine)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Wikidata Q105480",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q105480",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Wikidata Q2287615",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q2287615",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Wikidata Q1586671",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q1586671",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Wikidata Q1494130",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q1494130",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Wikidata Q5344307",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q5344307",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Wikidata Q1735746",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q1735746",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Wikidata Q212058",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q212058",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Wikidata Q106921003",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q106921003",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Wikidata Q20645847",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q20645847",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Wikidata Q466993",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q466993",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Wikidata Q60634124",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q60634124",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Wikidata Q59160144",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q59160144",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Wikidata Q38054072",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q38054072",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Wikidata Q2903991",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q2903991",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Wikidata Q456158",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q456158",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Wikidata Q528045",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q528045",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Wikidata Q7152720",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q7152720",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Wikidata Q953",
+      "institution": "Wikimedia Foundation (Wikidata)",
+      "url": "https://www.wikidata.org/wiki/Q953",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Zambie (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Zambie",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S67",
+      "titre": "Languages of Zambia (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Zambia",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "Kuomboka (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kuomboka",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Kabwe 1 (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kabwe_1",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Kalambo Falls (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kalambo_Falls",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "Ingombe Ilede (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Ingombe_Ilede",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Lumpa Church (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lumpa_Church",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Livingstone Museum (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Livingstone_Museum",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Lusaka National Museum (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lusaka_National_Museum",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S75",
+      "titre": "Moto Moto Museum (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Moto_Moto_Museum",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S76",
+      "titre": "Chishimba Falls (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Chishimba_Falls",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S77",
+      "titre": "Livingstone, Zambia (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Livingstone,_Zambia",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S78",
+      "titre": "Shimunenga (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Shimunenga",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S79",
+      "titre": "Kalindula (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kalindula",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S80",
+      "titre": "Kitenge (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Chitenge",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S81",
+      "titre": "Ugali (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Nshima",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S82",
+      "titre": "Zambian traditional ceremonies (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Zambian_traditional_ceremonies",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S83",
+      "titre": "Bemba people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Bemba_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S84",
+      "titre": "Lozi people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lozi_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S85",
+      "titre": "Tonga people (Zambia and Zimbabwe) (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Tonga_people_(Zambia_and_Zimbabwe)",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S86",
+      "titre": "Ngoni people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Ngoni_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S87",
+      "titre": "Chewa people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Chewa_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S88",
+      "titre": "Lunda people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lunda_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S89",
+      "titre": "Luvale people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Luvale_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S90",
+      "titre": "Mambwe people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Mambwe_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S91",
+      "titre": "Tumbuka people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Tumbuka_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S92",
+      "titre": "Nsenga people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Nsenga_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S93",
+      "titre": "Lenje people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lenje_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S94",
+      "titre": "Ila people (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Ila_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S95",
+      "titre": "Kalusha Bwalya (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kalusha_Bwalya",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S96",
+      "titre": "Samuel Matete (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Samuel_Matete",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S97",
+      "titre": "Racheal Kundananji (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Racheal_Kundananji",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S98",
+      "titre": "Binwell Sinyangwe (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Binwell_Sinyangwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S99",
+      "titre": "Paul Ngozi (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Paul_Ngozi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S100",
+      "titre": "Levy Mwanawasa (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Levy_Mwanawasa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S101",
+      "titre": "Mutale Nalumango (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Mutale_Nalumango",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S102",
+      "titre": "Dambisa Moyo (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Dambisa_Moyo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S103",
+      "titre": "Alice Lenshina (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Alice_Lenshina",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S104",
+      "titre": "The Old Drift (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/The_Old_Drift",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S105",
+      "titre": "I Am Not a Witch (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/I_Am_Not_a_Witch",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S106",
+      "titre": "Simon Kapwepwe (Wikipédia)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Simon_Kapwepwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,3597 @@
+{
+  "code": "MW",
+  "nom": "Malawi",
+  "region": "australe",
+  "wikidata": "Q1020",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République du Malawi",
+    "capitale": "Lilongwe",
+    "langues_officielles": [
+      "anglais"
+    ],
+    "langues_nationales": [
+      "chichewa (langue commune)"
+    ],
+    "note_langues": "Le site du gouvernement indique : langue officielle, l'anglais ; langue commune, le chichewa. Encyclopedia.com et Wikipédia FR parlent de deux langues officielles (anglais et chichewa), Wikipédia EN d'une seule (l'anglais) : à vérifier sur le texte constitutionnel.",
+    "population": {
+      "valeur": 22216120,
+      "annee": 2025,
+      "source": "S18"
+    },
+    "superficie_km2": 118484,
+    "monnaie": "Kwacha malawien (MWK)",
+    "resume": "Le Malawi est un pays enclavé d'Afrique australe, entre le Mozambique, la Zambie et la Tanzanie, longé sur toute sa longueur par le lac Malawi. Sa capitale est Lilongwe, et Blantyre, Mzuzu et Zomba sont ses autres villes importantes. Le royaume maravi, fondé sur des chefferies chewa, puis l'arrivée des Ngoni et des Yao au XIXe siècle ont façonné le pays avant le protectorat britannique de 1891. Il devient indépendant le 6 juillet 1964 sous le nom de Malawi, puis connaît un régime de parti unique jusqu'au passage au multipartisme en 1993-1994. Le patrimoine du pays comprend trois biens du patrimoine mondial et six éléments du patrimoine immatériel de l'humanité.",
+    "sources": [
+      "S18",
+      "S19",
+      "S20",
+      "S40",
+      "S21",
+      "S4",
+      "S22"
+    ]
+  },
+  "langues": [
+    {
+      "id": "MW-langue-chichewa",
+      "nom": "Chichewa (nyanja)",
+      "description": "Le chichewa est la langue des Chewa et la langue la plus parlée du pays, surtout dans le centre et le sud. Le site du gouvernement le range comme langue commune du Malawi, à côté de l'anglais officiel. Glottolog regroupe le chichewa sous le glottocode du nyanja, une langue non menacée ; le nom « chinyanja » était d'usage avant les années 1960.",
+      "nom_local": "Chichewa / Chinyanja",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "nyan1308",
+      "statut_linguistique": [
+        "véhiculaire",
+        "commune"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Centre",
+        "Sud"
+      ],
+      "wikidata": "Q33273",
+      "sources": [
+        "S29",
+        "S20",
+        "S22",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog citée ; QID Wikidata désigne bien la langue."
+      }
+    },
+    {
+      "id": "MW-langue-tumbuka",
+      "nom": "Tumbuka",
+      "description": "Le tumbuka (chitumbuka) est la langue véhiculaire de la région nord du pays et se parle aussi dans quelques districts du centre. Il sert à plusieurs communautés comme première ou seconde langue et figure, avec le chichewa, dans les médias et l'enseignement. Glottolog le classe parmi les langues non menacées.",
+      "nom_local": "Chitumbuka",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "tumb1250",
+      "statut_linguistique": [
+        "véhiculaire",
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Nord",
+        "Centre (Kasungu, Nkhotakota, Dowa)"
+      ],
+      "wikidata": "Q34138",
+      "sources": [
+        "S30",
+        "S41",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog citée ; QID Wikidata désigne bien la langue."
+      }
+    },
+    {
+      "id": "MW-langue-yao",
+      "nom": "Yao (chiyao)",
+      "description": "Le yao est la langue du peuple yao, installé surtout dans le sud et le centre du pays, avec des communautés au Mozambique et en Tanzanie. Encyclopedia.com le cite parmi les grandes langues propres du pays à côté du chilomwe et du chitumbuka. Glottolog en fait une langue à part entière (yaoo1241) ; l'ancien code yaop1238 est obsolète.",
+      "nom_local": "Chiyao",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "yaoo1241",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Sud",
+        "Centre"
+      ],
+      "wikidata": "Q36902",
+      "sources": [
+        "S31",
+        "S22",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog citée ; QID Wikidata désigne bien la langue."
+      }
+    },
+    {
+      "id": "MW-langue-lomwe",
+      "nom": "Lomwe du Malawi",
+      "description": "Le lomwe du Malawi est la langue des Lhomwe, nombreux dans le sud du pays autour du lac Chilwa et du massif de Mulanje. Glottolog le décrit comme une langue non menacée.",
+      "nom_local": "Chilomwe",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "mala1256",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Sud (sud du lac Chilwa, massif de Mulanje)"
+      ],
+      "wikidata": "Q10975286",
+      "sources": [
+        "S32",
+        "S22",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog citée ; QID Wikidata désigne bien la langue."
+      }
+    },
+    {
+      "id": "MW-langue-sena",
+      "nom": "Sena du Malawi",
+      "description": "Le sena (chisena) est parlé dans le sud du Malawi, près de la frontière du Mozambique, par des communautés venues du Mozambique. Il fait partie des langues minoritaires citées pour le pays. Glottolog le nomme Malawi Sena et le range parmi les langues non menacées.",
+      "nom_local": "Chisena",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "mala1475",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Sud"
+      ],
+      "wikidata": "Q11056292",
+      "sources": [
+        "S33",
+        "S41",
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Région de pratique tirée de Wikipédia (Languages of Malawi : Sena parmi les langues du sud) ; à confirmer par une source linguistique."
+      }
+    },
+    {
+      "id": "MW-langue-tonga",
+      "nom": "Tonga du Malawi (chitonga)",
+      "description": "Le tonga du Malawi se parle dans le nord du pays. Wikipédia le décrit comme proche du tumbuka, avec lequel il est souvent confondu. Glottolog distingue cette langue (Tonga du Nyasa) et la juge non menacée.",
+      "nom_local": "Chitonga",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "tong1321",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Nord"
+      ],
+      "wikidata": "Q3847648",
+      "sources": [
+        "S34",
+        "S47",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les sources lues disent seulement « nord du Malawi » ; localisation fine à confirmer."
+      }
+    },
+    {
+      "id": "MW-langue-nyakyusa-ngonde",
+      "nom": "Nyakyusa-ngonde (kyangonde)",
+      "description": "Le nyakyusa-ngonde est parlé au nord du lac Malawi, autour de Karonga, et de l'autre côté de la frontière, dans le sud de la Tanzanie. Il rassemble les parlers des Ngonde et des Nyakyusa. Glottolog le classe comme langue non menacée.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "nyak1260",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Nord (Karonga)"
+      ],
+      "wikidata": "Q3272620",
+      "sources": [
+        "S35",
+        "S46",
+        "S49",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-langue-lambya",
+      "nom": "Lambya (ichilambya)",
+      "description": "Le lambya est parlé dans l'extrême nord du Malawi, dans le district de Chitipa, et de l'autre côté de la frontière tanzanienne. Selon Wikipédia, les jeunes y emploient souvent le tumbuka, tandis que le lambya se maintient surtout chez les aînés. Glottolog le range parmi les langues non menacées.",
+      "nom_local": "Ichilambya",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "lamb1272",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Nord (Chitipa)"
+      ],
+      "wikidata": "Q6481626",
+      "sources": [
+        "S36",
+        "S48",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-langue-ndali",
+      "nom": "Ndali",
+      "description": "Le ndali est la langue d'une des trois communautés du nord du Malawi (avec les Sukwa et les Bandya) qui pratiquent la danse mwinoghe, inscrite à l'UNESCO. Il est surtout parlé en Tanzanie voisine. Glottolog le décrit comme une langue non menacée.",
+      "famille": "Niger-Congo (bantou)",
+      "glottocode": "ndal1241",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "Nord"
+      ],
+      "wikidata": "Q6983678",
+      "sources": [
+        "S37",
+        "S13",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia (Languages of Malawi) rapproche ndali, sukwa et lambya sous un même ensemble ; Glottolog traite le sukwa comme dialecte."
+      }
+    },
+    {
+      "id": "MW-langue-anglais",
+      "nom": "Anglais",
+      "description": "L'anglais est la langue officielle du pays selon le site du gouvernement ; il sert dans l'administration, l'enseignement supérieur et la presse écrite. Il a été introduit à l'époque du protectorat britannique. Peu de Malawiens l'ont comme première langue.",
+      "nom_local": "English",
+      "famille": "Indo-européen (germanique)",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "wikidata": "Q1860",
+      "sources": [
+        "S38",
+        "S20",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-langue-lsm",
+      "nom": "Langue des signes malawite",
+      "description": "La langue des signes malawite est la langue des communautés sourdes du Malawi. Glottolog la recense sous un glottocode propre. Aucune source ouverte pendant ce travail ne précise son nombre d'utilisateurs ni son statut légal.",
+      "famille": "Langue des signes",
+      "glottocode": "mala1549",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "langue des signes"
+      ],
+      "wikidata": "Q47522462",
+      "sources": [
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode confirmé sur la page Glottolog citée ; QID Wikidata désigne bien la langue."
+      }
+    }
+  ],
+  "peuples": [
+    {
+      "id": "MW-peuple-chewa",
+      "nom": "Chewa",
+      "description": "Les Chewa forment un peuple bantou du centre du Malawi, qui se retrouve aussi en Zambie et au Mozambique. Leur société est matrilinéaire : les hommes du lignage maternel veillent sur les neveux, et la terre se transmet par les femmes. L'UNESCO les associe à la société d'initiation nyau, au masque et à la danse gule wamkulu, ainsi qu'à l'art rupestre de Chongoni. Les clans Phiri et Banda sont les deux grands clans traditionnellement cités.",
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Centre (plateau central, forêt de Chongoni)"
+      ],
+      "organisation": "Société matrilinéaire ; clans Phiri et Banda ; chefs de village et chefs régionaux",
+      "activites": [
+        "agriculture",
+        "poterie",
+        "société nyau"
+      ],
+      "pays_partages": [
+        "ZM",
+        "MZ"
+      ],
+      "sources": [
+        "S16",
+        "S1",
+        "S42",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Région déduite des sources (Encyclopedia.com : centre du pays ; UNESCO : plateau central) ; l'effectif varie selon les sources et n'est pas repris."
+      }
+    },
+    {
+      "id": "MW-peuple-tumbuka",
+      "nom": "Tumbuka",
+      "description": "Les Tumbuka vivent dans le nord du Malawi et parlent le chitumbuka, langue véhiculaire de la région. Ils sont connus pour le vimbuza, danse de guérison liée aux tambours d'affliction et inscrite à l'UNESCO. Leur histoire croise, au XIXe siècle, l'arrivée des Ngoni.",
+      "langues": [
+        "tumbuka"
+      ],
+      "regions": [
+        "Nord (Rumphi, Mzimba, Karonga)"
+      ],
+      "activites": [
+        "agriculture",
+        "guérison par le vimbuza"
+      ],
+      "pays_partages": [
+        "ZM",
+        "TZ"
+      ],
+      "sources": [
+        "S17",
+        "S43",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les districts viennent de Wikipédia (Languages of Malawi) ; source institutionnelle sur les effectifs non trouvée."
+      }
+    },
+    {
+      "id": "MW-peuple-yao",
+      "nom": "Yao",
+      "description": "Les Yao ont migré depuis le nord du Mozambique vers le sud du Malawi au XIXe siècle et se sont installés dans la vallée du Shire. Ils ont pris part au commerce de longue distance, ivoire et captifs, en lien avec les marchands swahilis ; une partie d'entre eux a adopté l'islam. L'UNESCO les cite, avec les Mang'anja et les Lhomwe, comme gardiens traditionnels du massif de Mulanje.",
+      "langues": [
+        "yao"
+      ],
+      "regions": [
+        "Sud (Mangochi, Mulanje, vallée du Shire)"
+      ],
+      "activites": [
+        "agriculture",
+        "commerce à longue distance (XIXe siècle)"
+      ],
+      "pays_partages": [
+        "MZ",
+        "TZ"
+      ],
+      "sources": [
+        "S3",
+        "S40",
+        "S22",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les lieux sont ceux du dossier UNESCO de Mulanje, de la liste indicative de Fort Mangochi et de Wikipédia FR (Shire) ; effectifs non lus."
+      }
+    },
+    {
+      "id": "MW-peuple-lhomwe",
+      "nom": "Lhomwe (Alomwe)",
+      "description": "Les Lhomwe vivent surtout dans le sud du Malawi, au sud du lac Chilwa, et forment un peuple très présent au Mozambique. Ils pratiquent le tchopa, danse de récolte et d'offrandes aux ancêtres inscrite à l'UNESCO. Avec les Yao et les Mang'anja, ils entretiennent le caractère sacré du massif de Mulanje.",
+      "langues": [
+        "lomwe"
+      ],
+      "regions": [
+        "Sud (sud du lac Chilwa, massif de Mulanje)"
+      ],
+      "activites": [
+        "agriculture",
+        "danse tchopa"
+      ],
+      "pays_partages": [
+        "MZ"
+      ],
+      "sources": [
+        "S15",
+        "S3",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-peuple-manganja",
+      "nom": "Mang'anja (Nyanja du Shire)",
+      "description": "Les Mang'anja sont un peuple bantou du sud du Malawi, établi autour de la vallée du Shire. Leur parler est un dialecte du nyanja et ils sont rattachés aux Maravi. Ils entretiennent le culte de Mbona, esprit des pluies, dont le sanctuaire de Khulubvi est proposé pour l'inscription à l'UNESCO.",
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Sud (Chikwawa, Nsanje, vallée du Shire)"
+      ],
+      "activites": [
+        "agriculture",
+        "culte de la pluie de Mbona"
+      ],
+      "pays_partages": [
+        "MZ"
+      ],
+      "sources": [
+        "S5",
+        "S3",
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source institutionnelle sur les effectifs non trouvée."
+      }
+    },
+    {
+      "id": "MW-peuple-ngoni",
+      "nom": "Ngoni",
+      "description": "Les Ngoni descendent de groupes nguni venus d'Afrique australe au XIXe siècle, à la suite des bouleversements liés au Mfecane. Arrivés vers 1835, ils ont fondé plusieurs royaumes au Malawi et en Zambie et intégré des populations locales, au point que la langue ngoni a presque disparu au profit du tumbuka et du chichewa. Les peintures de Chongoni conservent le souvenir de leur arrivée.",
+      "langues": [
+        "tumbuka",
+        "chichewa"
+      ],
+      "regions": [
+        "Nord (Mzimba)",
+        "Centre (Ntcheu)"
+      ],
+      "organisation": "Royaumes dirigés par des chefs supérieurs (inkosi)",
+      "pays_partages": [
+        "ZM",
+        "ZA"
+      ],
+      "sources": [
+        "S22",
+        "S44",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Traversée du Zambèze en 1835, mort de Zwangendaba en 1848 et quasi-disparition de la langue ngoni conformes à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-peuple-ngonde",
+      "nom": "Ngonde (Nkhonde)",
+      "description": "Les Ngonde vivent dans le district de Karonga, au nord du lac Malawi, et de l'autre côté de la frontière tanzanienne. Ils parlent une langue proche de celle des Nyakyusa, et leur région a été un enjeu du commerce de longue distance au XIXe siècle. Le dossier malawien de liste indicative cite Karonga parmi les lieux de la traite.",
+      "langues": [
+        "nyakyusa-ngonde"
+      ],
+      "regions": [
+        "Nord (Karonga)"
+      ],
+      "pays_partages": [
+        "TZ"
+      ],
+      "sources": [
+        "S46",
+        "S6",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source institutionnelle uniquement sur Karonga ; description d'identité tirée de Wikipédia."
+      }
+    },
+    {
+      "id": "MW-peuple-tonga",
+      "nom": "Tonga du Malawi",
+      "description": "Les Tonga du Malawi vivent dans le nord du pays, près du lac. Encyclopedia.com les compte parmi les peuples autochtones du Malawi, avec les Chewa, les Nyanja, les Lomwe, les Tumbuka et les Ngonde. Leur parler est proche du tumbuka.",
+      "langues": [
+        "tonga",
+        "tumbuka"
+      ],
+      "regions": [
+        "Nord (rive du lac)"
+      ],
+      "sources": [
+        "S22",
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Parler proche du tumbuka (dialecte selon le recensement cité) conforme à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-peuple-sukwa-ndali-bandya",
+      "nom": "Sukwa, Ndali et Bandya",
+      "description": "Ces trois communautés vivent dans la région nord du Malawi, près de la frontière tanzanienne. Elles partagent la danse mwinoghe, dont le nom signifie « réjouissons-nous » en chisukwa, et qui figure sur la liste de l'UNESCO depuis 2018. La danse rassemble hommes et femmes lors de fêtes nationales et de rassemblements.",
+      "langues": [
+        "ndali",
+        "lambya"
+      ],
+      "regions": [
+        "Nord"
+      ],
+      "activites": [
+        "danse mwinoghe"
+      ],
+      "pays_partages": [
+        "TZ"
+      ],
+      "sources": [
+        "S13",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Langue sukwa : dialecte pour Glottolog, non repris comme langue séparée."
+      }
+    },
+    {
+      "id": "MW-peuple-lambya",
+      "nom": "Lambya",
+      "description": "Les Lambya vivent dans le district de Chitipa, dans le nord du Malawi, et en Tanzanie. Ils dépendent de la chefferie supérieure de Mwaulambya, dont le siège est à Chinunkha. Leur langue est surtout parlée par les aînés, les plus jeunes employant le tumbuka.",
+      "langues": [
+        "lambya",
+        "tumbuka"
+      ],
+      "regions": [
+        "Nord (Chitipa)"
+      ],
+      "pays_partages": [
+        "TZ",
+        "ZM"
+      ],
+      "sources": [
+        "S48",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Chitipa, chefferie Mwaulambya et usage du tumbuka chez les jeunes conformes à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-peuple-nyakyusa",
+      "nom": "Nyakyusa (Sokile)",
+      "description": "Les Nyakyusa, appelés aussi Sokile, vivent dans le sud de la région de Mbeya, en Tanzanie, et dans le nord du Malawi. Leur langue est apparentée à celle des Ngonde. Leur dieu traditionnel porte le nom de Kyala.",
+      "langues": [
+        "nyakyusa-ngonde"
+      ],
+      "regions": [
+        "Nord (frontière tanzanienne)"
+      ],
+      "pays_partages": [
+        "TZ"
+      ],
+      "sources": [
+        "S49",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Uniquement Wikipédia ; source non-Wikipédia non trouvée."
+      }
+    },
+    {
+      "id": "MW-peuple-batwa",
+      "nom": "BaTwa (chasseurs-cueilleurs anciens)",
+      "description": "L'UNESCO indique que des peintures de Chongoni sont l'œuvre de chasseurs-cueilleurs BaTwa, présents dans la région dès l'âge de pierre tardif. Ils ont précédé les agriculteurs chewa dans les collines de la plaine centrale. Les sources lues ne disent rien d'une communauté actuelle.",
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Centre (Chongoni)"
+      ],
+      "sources": [
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Description limitée à ce que dit le dossier UNESCO ; aucune donnée contemporaine lue."
+      }
+    }
+  ],
+  "sites": [
+    {
+      "id": "MW-site-chongoni",
+      "nom": "Art rupestre de Chongoni",
+      "description": "Sur le plateau central du Malawi, un groupe de collines granitiques boisées abrite 127 sites d'art rupestre, sur environ 126 km², soit la plus forte concentration d'Afrique centrale. On y trouve des peintures de chasseurs-cueilleurs BaTwa et une tradition plus rare, celle des peintures des agriculteurs chewa, pratiquée jusqu'au XXe siècle. Les motifs, très liés aux femmes, restent liés aux initiations, aux rites de pluie et aux funérailles. Le site a été inscrit en 2006 au titre des critères (iii) et (vi).",
+      "type": "patrimoine_mondial",
+      "regions": [
+        "Plateau central"
+      ],
+      "unesco_id": "476",
+      "inscription": 2006,
+      "coordonnees": {
+        "lat": -14.293333333,
+        "lng": 34.279166666
+      },
+      "wikidata": "Q832262",
+      "periode": "âge de pierre tardif au XXe siècle",
+      "sources": [
+        "S1",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2006, n° 476 : confirmés par whc.unesco.org et la page États parties ; QID Q832262 = Chongoni Rock Art Area."
+      },
+      "sensible": true,
+      "note_sensibilite": "Les peintures sont associées à des initiations féminines et à la société nyau ; l'accès et la description relèvent des gardiens coutumiers. À valider avec les communautés chewa."
+    },
+    {
+      "id": "MW-site-lac-malawi",
+      "nom": "Parc national du lac Malawi",
+      "description": "Au sud du grand lac Malawi, ce parc protège des eaux claires et des îles rocheuses sur environ 9 400 ha. Il abrite plusieurs centaines d'espèces de poissons cichlidés, presque toutes endémiques, dont les mbuna, ce qui en fait un terrain majeur pour l'étude de l'évolution. Il a été inscrit en 1984 au titre des critères (vii), (ix) et (x), et cinq villages de pêcheurs sont enclavés dans ses limites.",
+      "type": "patrimoine_mondial",
+      "regions": [
+        "Sud du lac Malawi"
+      ],
+      "unesco_id": "289",
+      "inscription": 1984,
+      "coordonnees": {
+        "lat": -14.033333333,
+        "lng": 34.883333333
+      },
+      "wikidata": "Q1077596",
+      "sources": [
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 1984, n° 289 confirmés (page UNESCO et États parties) ; QID = Lake Malawi National Park."
+      }
+    },
+    {
+      "id": "MW-site-mulanje",
+      "nom": "Paysage culturel du mont Mulanje",
+      "description": "Le massif de Mulanje, dans le sud du Malawi, est l'un des plus grands inselbergs du monde. Les Yao, les Mang'anja et les Lhomwe le considèrent comme un lieu sacré habité par des dieux, des esprits et des ancêtres, et le protègent par des règles traditionnelles. Il a été inscrit en 2025 au titre des critères (iii) et (vi), sur environ 89 549 ha. L'UNESCO relève des menaces liées aux plantations et au déboisement.",
+      "type": "patrimoine_mondial",
+      "regions": [
+        "Sud (Mulanje)"
+      ],
+      "unesco_id": "1201",
+      "inscription": 2025,
+      "coordonnees": {
+        "lat": -15.9,
+        "lng": 35.65
+      },
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Inscription 2025 et n° 1201 confirmés (UNESCO). Le QID Q1510436 désignait le massif (Mulanje Massif), pas le paysage culturel inscrit : retiré."
+      },
+      "sensible": true,
+      "note_sensibilite": "Lieu sacré avec rites et interdits parfois secrets : toute présentation des pratiques relève des gardiens coutumiers (Yao, Mang'anja, Lhomwe)."
+    },
+    {
+      "id": "MW-site-khulubvi",
+      "nom": "Paysage culturel de Khulubvi et sanctuaires de Mbona",
+      "description": "Ce paysage sacré, au cœur duquel se trouve le sanctuaire de Khulubvi dans le district de Nsanje, est lié au culte de Mbona, esprit ancestral et faiseur de pluie du peuple mang'anja. Il comprend des huttes rituelles, des forêts, des rivières et des bassins, et des sanctuaires s'étendent jusqu'au Mozambique. Il n'est pas inscrit : il figure sur la liste indicative du Malawi, soumise le 6 octobre 2025 (critères iii et vi).",
+      "type": "liste_indicative",
+      "regions": [
+        "Nsanje",
+        "Chikwawa"
+      ],
+      "unesco_id": "6908",
+      "coordonnees": {
+        "lat": -16.916667,
+        "lng": 35.0
+      },
+      "wikidata": "Q142168032",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative n° 6908 déposée le 06/10/2025, confirmée sur la page UNESCO ; QID = Khulubvi Sacred Rain Shrines."
+      },
+      "sensible": true,
+      "note_sensibilite": "Sanctuaire actif d'un culte de la pluie : rites, huttes et interdits relèvent des communautés mang'anja ; validation communautaire nécessaire."
+    },
+    {
+      "id": "MW-site-nkhotakota-route-esclaves",
+      "nom": "Route de la traite et sentier Livingstone (Nkhotakota, Karonga, Mangochi)",
+      "description": "Ce dossier de liste indicative rassemble des lieux de la traite des captifs au XIXe siècle : Nkhotakota, Karonga, Mangochi et Phalombe, d'où des captifs étaient envoyés vers la côte swahilie. À Nkhotakota, le dossier évoque un grand centre dirigé par Salim bin Abdullah (Jumbe), et la visite de David Livingstone en 1861 et 1864. Il a été soumis par le Malawi à l'UNESCO le 6 octobre 2025 (critères iii et iv).",
+      "type": "liste_indicative",
+      "regions": [
+        "Nkhotakota",
+        "Karonga",
+        "Mangochi"
+      ],
+      "unesco_id": "6904",
+      "coordonnees": {
+        "lat": -12.9317,
+        "lng": 34.2811
+      },
+      "sources": [
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative n° 6904 ; coordonnées de Nkhotakota (-12,9317 ; 34,2811) lues sur la page UNESCO."
+      },
+      "sensible": true,
+      "note_sensibilite": "Lieu de mémoire de la traite des captifs : à présenter avec les communautés descendantes et sans vocabulaire colonial."
+    },
+    {
+      "id": "MW-site-karonga-fossiles",
+      "nom": "Paysage géopatrimonial fossile de Karonga",
+      "description": "Au nord du lac Malawi, ce paysage conserve des fossiles allant du Jurassique supérieur au Quaternaire, dont le dinosaure Malawisaurus dixeyi. Des outils de pierre et des restes d'Homo sapiens et d'hominidés plus anciens y ont aussi été trouvés. Le dossier mentionne le musée de Karonga et des traditions locales liées aux affleurements. Il figure sur la liste indicative depuis le 6 octobre 2025.",
+      "type": "liste_indicative",
+      "regions": [
+        "Karonga"
+      ],
+      "unesco_id": "6905",
+      "coordonnees": {
+        "lat": -9.93333,
+        "lng": 33.93333
+      },
+      "sources": [
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Liste indicative n° 6905 ; page UNESCO ouverte et conforme au titre ; coordonnées de Karonga (-9,9333 ; 33,9333) conformes à la page de la route de la traite."
+      }
+    },
+    {
+      "id": "MW-site-lac-chilwa",
+      "nom": "Zone humide du lac Chilwa",
+      "description": "Le lac Chilwa est un lac peu profond, dans le sud du pays, partagé par les districts de Machinga, Phalombe et Zomba. Il couvre environ 2 300 km² et abrite 164 espèces d'oiseaux d'eau ; il est site Ramsar (n° 869) depuis 1997. Environ 77 000 personnes vivent de la pêche, de la riziculture et de la chasse aux oiseaux, avec des clubs de chasseurs qui gèrent la ressource. Il est sur la liste indicative depuis 2025.",
+      "type": "liste_indicative",
+      "regions": [
+        "Machinga",
+        "Phalombe",
+        "Zomba"
+      ],
+      "unesco_id": "6906",
+      "coordonnees": {
+        "lat": -15.3,
+        "lng": 35.7
+      },
+      "sources": [
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-site-fort-mangochi",
+      "nom": "Corridor historique de Fort Mangochi et Makanjira",
+      "description": "Ce corridor réunit des forts, comptoirs et lieux de sépulture du XIXe siècle sur la rive sud-est du lac Malawi. Fort Mangochi a été construit par les Yao sous le chef Mponda, puis adapté par les forces britanniques ; Fort Makanjira fut le bastion du chef Makanjira, entre commerce côtier et résistance. Il est sur la liste indicative depuis 2025 (critères iii, iv et vi).",
+      "type": "liste_indicative",
+      "regions": [
+        "Mangochi"
+      ],
+      "unesco_id": "6907",
+      "periode": "XIXe siècle",
+      "sources": [
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées indiquées par un intervalle (S14°20'–14°40' ; E35°10'–35°25') : pas de point unique retenu."
+      }
+    },
+    {
+      "id": "MW-site-malape",
+      "nom": "Piliers de Malape",
+      "description": "Dans le district de Machinga, des colonnes de grès libres, parfois hautes de plus de 20 mètres, se dressent dans une plaine ouverte. Elles résultent d'une érosion différentielle par le vent, l'eau et l'altération chimique. Les communautés voisines les intègrent à des récits et à des points de repère ; le site est sur la liste indicative depuis 2025.",
+      "type": "liste_indicative",
+      "regions": [
+        "Machinga"
+      ],
+      "unesco_id": "6909",
+      "coordonnees": {
+        "lat": -15.096111,
+        "lng": 35.362222
+      },
+      "sources": [
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-site-nyika-vwaza",
+      "nom": "Réserves de Nyika et de Vwaza",
+      "description": "Le Parc national de Nyika et la réserve de zones humides de Vwaza sont deux espaces protégés du nord du Malawi proposés ensemble sur la liste indicative. Nyika est un haut plateau de montagne à forte biodiversité, avec le lac Kaulime, ancien sanctuaire spirituel. À Vwaza, le site de Phopo Hill a donné certaines des plus anciennes dates de l'âge du fer au Malawi selon le dossier.",
+      "type": "liste_indicative",
+      "regions": [
+        "Nord"
+      ],
+      "unesco_id": "6910",
+      "sources": [
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Deux points de coordonnées donnés (S11°00' E33°28' ; S10°33' E33°50') : aucun retenu. District non lu dans le dossier : retiré."
+      }
+    },
+    {
+      "id": "MW-site-musee-malawi",
+      "nom": "Musée du Malawi (Blantyre)",
+      "description": "Fondé en 1959 à Blantyre, le Musée du Malawi présente l'archéologie, l'histoire et l'ethnographie du pays. Encyclopedia.com le cite en premier parmi les musées du pays, sa collection couvrant l'archéologie, l'histoire et l'ethnographie.",
+      "type": "musee",
+      "regions": [
+        "Blantyre"
+      ],
+      "sources": [
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Coordonnées non sourcées : omises ; statut actuel du musée non vérifié (source de 2005)."
+      }
+    },
+    {
+      "id": "MW-site-musee-karonga",
+      "nom": "Centre culturel et musée de Karonga",
+      "description": "À Karonga, au nord du lac, ce musée présente l'histoire naturelle de la région, avec des fossiles de dinosaures et d'autres vestiges préhistoriques. Il s'appuie sur le riche gisement fossile du nord du pays. Le dossier de la liste indicative de Karonga cite aussi le musée comme partenaire local.",
+      "type": "musee",
+      "regions": [
+        "Karonga"
+      ],
+      "sources": [
+        "S22",
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-site-musee-lac",
+      "nom": "Musée du lac Malawi (Mangochi)",
+      "description": "Le Musée du lac Malawi se trouve à Mangochi, au sud du lac. Encyclopedia.com le signale parmi les autres musées du pays, à côté d'un musée régional à Mzuzu. Les informations sur ses collections n'ont pas été lues.",
+      "type": "musee",
+      "regions": [
+        "Mangochi"
+      ],
+      "sources": [
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Fiche minimale : seule l'existence du musée est sourcée."
+      }
+    },
+    {
+      "id": "MW-site-archives-zomba",
+      "nom": "Archives nationales du Malawi (Zomba)",
+      "description": "Les Archives nationales sont installées à Zomba et, selon Encyclopedia.com, conservent environ 40 000 volumes. Leur contenu et leur état actuel n'ont pas été vérifiés.",
+      "type": "lieu_de_memoire",
+      "regions": [
+        "Zomba"
+      ],
+      "sources": [
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre de 40 000 volumes tiré d'une source datée de 2005."
+      }
+    }
+  ],
+  "traditions": [
+    {
+      "id": "MW-tradition-gule-wamkulu",
+      "nom": "Gule wamkulu",
+      "description": "Le gule wamkulu est une danse rituelle masquée des Chewa, jouée par les membres de la confrérie nyau, une société d'hommes initiés. Les danseurs portent des costumes de bois et de paille qui représentent animaux, esprits des morts ou figures plus récentes, et la danse accompagne les initiations, les mariages, les funérailles et l'intronisation ou la mort d'un chef. Elle a survécu à l'hostilité des missions chrétiennes, mais l'UNESCO note qu'elle perd en partie sa fonction d'origine lorsqu'elle devient spectacle. Inscrite en 2008 avec le Malawi, la Zambie et le Mozambique.",
+      "categorie": "danse",
+      "nom_local": "Gule Wamkulu",
+      "communautes": [
+        "Chewa"
+      ],
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Centre"
+      ],
+      "unesco": {
+        "liste": "Liste représentative du patrimoine culturel immatériel de l'humanité",
+        "id": "00142",
+        "annee": 2008,
+        "url": "https://ich.unesco.org/en/RL/gule-wamkulu-00142"
+      },
+      "transmission": "fragile",
+      "sources": [
+        "S16",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2008, n° 00142 confirmés sur la page ich.unesco.org citée."
+      },
+      "sensible": true,
+      "note_sensibilite": "Société secrète d'initiation : masques, rites et connaissances réservés aux initiés ; ne rien dévoiler au-delà de ce que publie l'UNESCO et valider avec les gardiens nyau."
+    },
+    {
+      "id": "MW-tradition-vimbuza",
+      "nom": "Danse de guérison vimbuza",
+      "description": "Le vimbuza est une danse de guérison des Tumbuka du nord du Malawi, liée au ng'oma, tradition de soin aux « tambours d'affliction » répandue chez les peuples bantous. Les patients, le plus souvent des femmes, sont accueillis chez un guérisseur et dansent leur trouble en transe, entourées de chants et de tambours. Né au milieu du XIXe siècle, il est resté pratiqué malgré les pressions des Églises et de la médecine moderne. Inscrit en 2008.",
+      "categorie": "danse",
+      "nom_local": "Vimbuza",
+      "communautes": [
+        "Tumbuka"
+      ],
+      "langues": [
+        "tumbuka"
+      ],
+      "regions": [
+        "Nord"
+      ],
+      "unesco": {
+        "liste": "Liste représentative du patrimoine culturel immatériel de l'humanité",
+        "id": "00158",
+        "annee": 2008,
+        "url": "https://ich.unesco.org/en/RL/vimbuza-healing-dance-00158"
+      },
+      "transmission": "fragile",
+      "sources": [
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2008, n° 00158 confirmés sur la page ich.unesco.org citée."
+      },
+      "sensible": true,
+      "note_sensibilite": "Rite de guérison et de possession : savoirs des guérisseurs et situation de patients ; validation par les communautés tumbuka et les praticiens."
+    },
+    {
+      "id": "MW-tradition-tchopa",
+      "nom": "Tchopa",
+      "description": "Le tchopa est une danse sacrificielle des Lhomwe du sud du Malawi, jouée après les bonnes récoltes, les chasses réussies ou lors d'offrandes aux esprits des ancêtres après une calamité. Vingt à trente danseurs évoluent en cercle, certains portant sur le dos des outils agricoles, des peaux ou des ustensiles, au rythme de trois tailles de tambours. Elle renforce la cohésion des communautés lhomwe, et les enfants la pratiquent de plus en plus. Inscrite en 2014.",
+      "categorie": "danse",
+      "nom_local": "Tchopa",
+      "communautes": [
+        "Lhomwe"
+      ],
+      "langues": [
+        "lomwe"
+      ],
+      "regions": [
+        "Sud"
+      ],
+      "unesco": {
+        "liste": "Liste représentative du patrimoine culturel immatériel de l'humanité",
+        "id": "00999",
+        "annee": 2014,
+        "url": "https://ich.unesco.org/en/RL/tchopa-sacrificial-dance-of-the-lhomwe-people-of-southern-malawi-00999"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S15"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2014, n° 00999 confirmés sur la page ich.unesco.org citée."
+      },
+      "sensible": true,
+      "note_sensibilite": "Danse d'offrande aux esprits des ancêtres : dimension rituelle à valider avec les communautés lhomwe."
+    },
+    {
+      "id": "MW-tradition-nsima",
+      "nom": "Nsima, cuisine du Malawi",
+      "description": "« Nsima » désigne à la fois la bouillie épaisse de farine de maïs et l'ensemble de la tradition culinaire du pays. La préparation exige un long savoir-faire, du pilage du maïs au choix de l'accompagnement, et le repas suit des règles de partage et de propreté. Les filles apprennent tôt à piler ou tamiser la farine, les garçons à chasser les accompagnements ; la transmission passe aussi par des livres scolaires et des festivals. Inscrite en 2017.",
+      "categorie": "cuisine",
+      "nom_local": "Nsima",
+      "communautes": [
+        "Population du Malawi"
+      ],
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Tout le pays"
+      ],
+      "unesco": {
+        "liste": "Liste représentative du patrimoine culturel immatériel de l'humanité",
+        "id": "01292",
+        "annee": 2017,
+        "url": "https://ich.unesco.org/en/RL/nsima-culinary-tradition-of-malawi-01292"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S14"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2017, n° 01292 confirmés sur la page ich.unesco.org citée."
+      }
+    },
+    {
+      "id": "MW-tradition-mwinoghe",
+      "nom": "Mwinoghe",
+      "description": "Le mwinoghe est une danse instrumentale des communautés sukwa, ndali et bandya du nord du Malawi ; son nom signifie « réjouissons-nous » en chisukwa. Hommes et femmes dansent sur deux lignes, avec des torsions du corps et un jeu de pieds élaboré, au son de trois tambours et d'un sifflet, sans chant. Elle accompagne les fêtes nationales et rassemble des communautés différentes. Inscrite en 2018.",
+      "categorie": "danse",
+      "nom_local": "Mwinoghe",
+      "communautes": [
+        "Sukwa",
+        "Ndali",
+        "Bandya"
+      ],
+      "langues": [
+        "ndali"
+      ],
+      "regions": [
+        "Nord"
+      ],
+      "unesco": {
+        "liste": "Liste représentative du patrimoine culturel immatériel de l'humanité",
+        "id": "01293",
+        "annee": 2018,
+        "url": "https://ich.unesco.org/en/RL/mwinoghe-joyous-dance-01293"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2018, n° 01293 confirmés sur la page ich.unesco.org citée."
+      }
+    },
+    {
+      "id": "MW-tradition-mbira-sansi",
+      "nom": "Fabrication et jeu de la mbira / sansi",
+      "description": "La mbira, appelée aussi sansi, est un instrument à lamelles pincées avec les pouces : une planche de bois portant des lames de métal, parfois montée sur une calebasse. Elle produit une musique cyclique, où chaque reprise varie légèrement, et ses chansons transmettent des messages sur les comportements et le passé. La transmission passe par l'apprentissage familial et, aujourd'hui, par l'école. Inscription transnationale (Malawi et Zimbabwe) en 2020.",
+      "categorie": "musique",
+      "nom_local": "Mbira / Sansi",
+      "communautes": [
+        "Communautés du Malawi et du Zimbabwe"
+      ],
+      "regions": [
+        "Malawi"
+      ],
+      "unesco": {
+        "liste": "Liste représentative du patrimoine culturel immatériel de l'humanité",
+        "id": "01541",
+        "annee": 2020,
+        "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2020, n° 01541 confirmés sur la page ich.unesco.org citée."
+      }
+    },
+    {
+      "id": "MW-tradition-chinamwali",
+      "nom": "Chinamwali (initiation des filles chewa)",
+      "description": "Le chinamwali est la cérémonie d'initiation des filles chez les Chewa. Selon l'UNESCO, elle continue d'être pratiquée, le plus souvent dans la discrétion. Elle est liée aux symboles de l'art rupestre de Chongoni, fortement associés aux femmes, et aux rites de pluie.",
+      "categorie": "rite",
+      "communautes": [
+        "Chewa"
+      ],
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Centre"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "sensible": true,
+      "note_sensibilite": "Rite d'initiation féminine, en grande partie secret : aucune description de son déroulement ; validation par les femmes gardiennes de ces savoirs."
+    },
+    {
+      "id": "MW-tradition-culte-mbona",
+      "nom": "Culte de Mbona et reconstruction de la hutte rituelle",
+      "description": "Le culte de Mbona, esprit ancestral et faiseur de pluie des Mang'anja, structure un ensemble de sanctuaires dans les districts de Nsanje et de Chikwawa. Le dossier malawien cite notamment la reconstruction annuelle de la hutte de Mbona et l'identification symbolique de Salima, son épouse spirituelle. Le culte reste vivant et s'étend aussi, selon le dossier, jusqu'au Mozambique.",
+      "categorie": "rite",
+      "communautes": [
+        "Mang'anja"
+      ],
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Nsanje",
+        "Chikwawa"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "sensible": true,
+      "note_sensibilite": "Culte de la pluie encore pratiqué : rituels et lieux sacrés relèvent des communautés mang'anja ; validation communautaire."
+    },
+    {
+      "id": "MW-tradition-gestion-sacree-mulanje",
+      "nom": "Gouvernance coutumière du massif de Mulanje",
+      "description": "Les Yao, les Mang'anja et les Lhomwe protègent le massif de Mulanje comme un lieu sacré peuplé de dieux, d'esprits et d'ancêtres, par un système coutumier de gardiens. Les savoirs se transmettent oralement et certains rites ou interdits ne sont pas documentés par écrit. L'UNESCO souligne que ces pratiques évoluent et que leur documentation manque.",
+      "categorie": "savoir",
+      "communautes": [
+        "Yao",
+        "Mang'anja",
+        "Lhomwe"
+      ],
+      "regions": [
+        "Mulanje"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "sensible": true,
+      "note_sensibilite": "Savoirs rituels et lieux sacrés partiellement secrets ; validation par les gardiens coutumiers."
+    },
+    {
+      "id": "MW-tradition-chasse-oiseaux-chilwa",
+      "nom": "Gestion communautaire des oiseaux du lac Chilwa",
+      "description": "Autour du lac Chilwa, des communautés qui vivent de la pêche, de la riziculture et de la chasse aux oiseaux ont organisé des clubs de chasseurs d'oiseaux et une association de chasseurs pour gérer la ressource. Le dossier malawien présente ces systèmes comme des formes traditionnelles de gestion durable de la zone humide. Des projets visent aussi à en faire une aire de conservation communautaire.",
+      "categorie": "savoir",
+      "regions": [
+        "Machinga",
+        "Phalombe",
+        "Zomba"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique (dossier de liste indicative rédigé par le Malawi) ; pratiques à documenter."
+      }
+    },
+    {
+      "id": "MW-tradition-mwambi-devinettes",
+      "nom": "Mwambi : séances de devinettes chinyanja",
+      "description": "Le mwambi est un jeu de devinettes oral : chacun lance une énigme à l'assemblée, et celui qui a posé l'énigme livre la réponse si personne ne la trouve. Rattray en note plusieurs en chinyanja, avec leurs réponses (flèche, vent, mouche, cuillère…). Le recueil les place dans le même chapitre que des proverbes.",
+      "categorie": "oralite",
+      "communautes": [
+        "Locuteurs du chinyanja (région du lac)"
+      ],
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Nyasaland (Afrique centrale britannique)"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "periode": "relevé en 1907",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pratique décrite en 1907 par un témoin européen ; vitalité actuelle non vérifiée dans une source."
+      }
+    },
+    {
+      "id": "MW-tradition-dictons-yao",
+      "nom": "Dictons yao",
+      "description": "Les Yao emploient des dictons proches des proverbes, souvent accompagnés d'un petit récit qui en donne le sens. H. S. Stannus en a recueilli une série près de Zomba ; l'un dit que « le remède est dans les oreilles » pour rappeler à quelqu'un qu'il avait été prévenu. Ces dictons sont repris dans la rubrique « Proverbes » de la fiche.",
+      "categorie": "oralite",
+      "communautes": [
+        "Yao"
+      ],
+      "langues": [
+        "yao"
+      ],
+      "regions": [
+        "Zomba (région de relevé)"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "periode": "relevé avant 1922",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Observation d'un auteur colonial (1922) ; vitalité actuelle non vérifiée."
+      }
+    },
+    {
+      "id": "MW-tradition-matrilinearite-chewa",
+      "nom": "Organisation matrilinéaire chewa",
+      "description": "Chez les Chewa, le lignage se compte par la mère : la terre et les biens passent par les femmes, et l'enfant fait partie de la famille de sa mère. Les frères aînés de la mère, les nkhoswe, veillent sur le lignage et conseillent les fils de leurs sœurs. L'UNESCO rappelle que cette société matrilinéaire donne aux hommes mariés un rôle plutôt marginal, ce que la confrérie nyau compense.",
+      "categorie": "savoir",
+      "communautes": [
+        "Chewa"
+      ],
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Centre"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S42",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Détails sur mbumba, bele et nkhoswe tirés de Wikipédia ; le caractère matrilinéaire est confirmé par l'UNESCO."
+      }
+    },
+    {
+      "id": "MW-tradition-poterie-chewa-kuchasu",
+      "nom": "Poterie chewa et bière de maïs kuchasu",
+      "description": "Les femmes chewa façonnent à la main de grandes jarres ovoïdes, cuites à basse température, et décorent la surface d'une décoction végétale versée juste après la cuisson. Elles les placent près du foyer pour y conserver la bière de maïs kuchasu, bue avant les cérémonies de gule wamkulu lors de funérailles et d'initiations. La notice vient d'une description du musée national d'Art africain, reprise sur Wikimedia Commons.",
+      "categorie": "artisanat",
+      "communautes": [
+        "Chewa"
+      ],
+      "langues": [
+        "chichewa"
+      ],
+      "regions": [
+        "Lilongwe (région)"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S67",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Notice du National Museum of African Art lue seulement via la page Commons."
+      }
+    },
+    {
+      "id": "MW-tradition-peinture-rupestre",
+      "nom": "Peinture rupestre des BaTwa et des Chewa",
+      "description": "Les peintures des collines de Chongoni montrent deux traditions : celle de chasseurs-cueilleurs BaTwa, présents depuis l'âge de pierre tardif, et celle des agriculteurs chewa, qui peignaient encore au XXe siècle. Les images racontent le passage de la cueillette à l'agriculture, l'arrivée des Ngoni et celle des Européens. Les abris servent toujours aux cérémonies, notamment d'initiation.",
+      "categorie": "artisanat",
+      "communautes": [
+        "BaTwa",
+        "Chewa"
+      ],
+      "regions": [
+        "Plateau central"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "periode": "âge de pierre tardif au XXe siècle",
+      "sources": [
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "sensible": true,
+      "note_sensibilite": "Abris et images liés à des cérémonies d'initiation toujours pratiquées ; validation avec les gardiens chewa."
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "MW-personne-chilembwe",
+      "nom": "John Chilembwe",
+      "description": "Pasteur baptiste et éducateur, John Chilembwe a fondé la Providence Industrial Mission après des études aux États-Unis, avec sept écoles. Révolté par la famine de 1913, le travail forcé sur les plantations et l'enrôlement d'Africains dans la guerre, il organise en 1915 un soulèvement contre des planteurs, vite écrasé ; il est tué peu après. Le DACB y voit la première résistance à la colonisation qui regarde vers une future nation.",
+      "wikidata": "Q644659",
+      "naissance": {
+        "date": "1871-06",
+        "lieu": "Sangano, district de Chiradzulu (selon une brochure américaine de 1914)"
+      },
+      "deces": {
+        "date": "1915-02-03",
+        "lieu": "près de Mulanje"
+      },
+      "roles": [
+        "pasteur",
+        "éducateur",
+        "chef du soulèvement de 1915"
+      ],
+      "domaines": [
+        "résistance",
+        "religion"
+      ],
+      "epoque": "XIXe-XXe siècles",
+      "sources": [
+        "S24",
+        "S51",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance juin 1871 à Sangano (Chiradzulu) d'après une brochure de 1914 citée par Wikipédia, décès 3 février 1915 près de Mulanje : conformes aux sources."
+      }
+    },
+    {
+      "id": "MW-personne-hastings-banda",
+      "nom": "Hastings Kamuzu Banda",
+      "description": "Né vers 1898 dans le district de Kasungu, Banda a étudié aux États-Unis et exercé comme médecin en Grande-Bretagne et en Gold Coast avant de revenir en 1958 prendre la tête du Nyasaland African Congress. Détenu en 1959-1960, il devient Premier ministre en 1963 puis premier président du Malawi en 1966, et président à vie en 1971. Il dirige le pays en régime de parti unique jusqu'à sa défaite aux élections de 1994.",
+      "wikidata": "Q184945",
+      "naissance": {
+        "date": "vers 1898 (ou 1906)",
+        "lieu": "district de Kasungu"
+      },
+      "deces": {
+        "date": "1997-11-25",
+        "lieu": "Johannesburg"
+      },
+      "roles": [
+        "médecin",
+        "Premier ministre",
+        "président"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S23",
+        "S22",
+        "S52",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Wikipédia EN donne c. 1898 ou 1906 ; date de naissance rendue incertaine dans le champ. Décès 25 nov. 1997 à Johannesburg confirmé."
+      }
+    },
+    {
+      "id": "MW-personne-joyce-banda",
+      "nom": "Joyce Banda",
+      "description": "Née dans le village de Malemia (district de Zomba), Joyce Banda est devenue la première femme présidente du Malawi en avril 2012, après la mort de Bingu wa Mutharika dont elle était vice-présidente. Elle a auparavant été ministre du Genre puis des Affaires étrangères et fondé la Joyce Banda Foundation. Elle est restée à la présidence jusqu'en mai 2014.",
+      "wikidata": "Q57388",
+      "naissance": {
+        "date": "1950-04-12",
+        "lieu": "Malemia, district de Zomba"
+      },
+      "roles": [
+        "présidente",
+        "ministre",
+        "militante"
+      ],
+      "domaines": [
+        "politique",
+        "droits des femmes"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S53",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia seule donne la naissance ; la BBC confirme la succession de 2012. « Première femme présidente du Malawi » : formule de l'équipe, à confirmer dans une source non-Wikipédia."
+      }
+    },
+    {
+      "id": "MW-personne-vera-chirwa",
+      "nom": "Vera Chirwa",
+      "description": "Avocate et militante des droits humains, Vera Chirwa est la première avocate du Malawi et a cofondé la Nyasaland African Women's League avec Rose Chibambo. Opposée au régime de Banda, elle est enlevée en Zambie avec son mari Orton Chirwa à la Noël 1981, jugée par un tribunal coutumier et condamnée à mort pour trahison. Elle a passé douze ans en détention.",
+      "wikidata": "Q2502692",
+      "naissance": {
+        "date": "1932-05-26",
+        "lieu": "Nyasaland (lieu précis non lu)"
+      },
+      "roles": [
+        "avocate",
+        "militante"
+      ],
+      "domaines": [
+        "droit",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 26 mai 1932 conforme à Wikipédia EN ; lieu précis non indiqué, correctement signalé."
+      }
+    },
+    {
+      "id": "MW-personne-rose-chibambo",
+      "nom": "Rose Lomathinda Chibambo",
+      "description": "Née dans le district de Mzimba dans une famille tumbuka, Rose Chibambo a organisé des femmes dans la lutte contre la Fédération de Rhodésie et du Nyassaland. Première femme à occuper un poste élevé au Nyasaland African Congress, elle a été arrêtée en 1959 et a siégé après l'indépendance comme secrétaire parlementaire. Elle est morte à Blantyre en 2016.",
+      "wikidata": "Q16090773",
+      "naissance": {
+        "date": "1928-09-08",
+        "lieu": "district de Mzimba"
+      },
+      "deces": {
+        "date": "2016-01-12",
+        "lieu": "Blantyre"
+      },
+      "roles": [
+        "militante",
+        "secrétaire parlementaire"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S55"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 8 sept. 1928 (Mzimba) et décès 12 janv. 2016 (Blantyre) conformes à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-personne-isabel-phiri",
+      "nom": "Isabel Apawo Phiri",
+      "description": "Théologienne malawienne, Isabel Apawo Phiri a longtemps enseigné la théologie africaine à l'université du KwaZulu-Natal et coordonné le Cercle des théologiennes africaines. Elle est devenue en 2012 secrétaire générale adjointe du Conseil œcuménique des Églises, à Genève. Ses travaux portent sur le genre, le VIH/sida et les Églises indépendantes africaines.",
+      "wikidata": "Q106923116",
+      "naissance": {
+        "date": "1957-11-08",
+        "lieu": "Zambie (famille revenue au Malawi quelques mois après)"
+      },
+      "roles": [
+        "théologienne",
+        "universitaire"
+      ],
+      "domaines": [
+        "savoirs",
+        "religion"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S27",
+        "S56"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 8 nov. 1957 en Zambie, retour au Malawi à six mois : conforme à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-personne-anastasia-msosa",
+      "nom": "Anastasia Msosa",
+      "description": "Juge malawienne, Anastasia Msosa a présidé la commission électorale lors des premières élections pluralistes et a été élevée à la Cour suprême d'appel en 1997. Elle a été première femme juge en chef du Malawi, de 2013 à 2015. Elle a pris sa retraite à l'âge légal.",
+      "wikidata": "Q16732940",
+      "naissance": {
+        "date": "1950",
+        "lieu": "Dedza"
+      },
+      "roles": [
+        "juge",
+        "présidente de la commission électorale",
+        "juge en chef"
+      ],
+      "domaines": [
+        "droit"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S57"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 1950 à Dedza conforme à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-personne-mwai-kumwenda",
+      "nom": "Mwai Kumwenda",
+      "description": "Joueuse de netball née à Mzimba, Mwai Kumwenda évolue en attaque pour l'équipe nationale du Malawi, avec plus de 70 sélections selon Wikipédia. Elle a joué dans des clubs d'Australie et de Nouvelle-Zélande, dont les Melbourne Vixens.",
+      "wikidata": "Q6944704",
+      "naissance": {
+        "date": "1989-09-27",
+        "lieu": "Mzimba"
+      },
+      "roles": [
+        "joueuse de netball"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S58"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 27 sept. 1989 à Mzimba conforme à Wikipédia EN ; QID = netballeuse Mwayi Kumwenda."
+      }
+    },
+    {
+      "id": "MW-personne-chihana",
+      "nom": "Chakufwa Chihana",
+      "description": "Syndicaliste et militant pour la démocratie, Chakufwa Chihana a été arrêté en mai 1992, ce qui a déclenché des manifestations durement réprimées. Libéré sous caution, il a fondé l'Alliance pour la démocratie (AFORD) qui a réclamé des élections multipartites. Il a été ensuite deuxième vice-président sous Bakili Muluzi.",
+      "wikidata": "Q5068443",
+      "naissance": {
+        "date": "1939-04-23",
+        "lieu": "village de Mhuju, Kawiluwilu (région nord)"
+      },
+      "deces": {
+        "date": "2006-06-12",
+        "lieu": "Johannesburg"
+      },
+      "roles": [
+        "syndicaliste",
+        "homme politique"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S22",
+        "S59"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 23 avril 1939 (Mhuju, Kawiluwilu) et décès 12 juin 2006 (Johannesburg) conformes à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-personne-mapanje",
+      "nom": "Jack Mapanje",
+      "description": "Poète et linguiste, Jack Mapanje a enseigné à l'université du Malawi avant d'être emprisonné sans jugement de 1987 à 1991, après son recueil « Of Chameleons and Gods » (1981). Il a écrit en prison « The Chattering Wagtails of Mikuyu Prison », puis vécu en Angleterre. Son œuvre mêle oralité malawienne et critique du pouvoir.",
+      "wikidata": "Q3805618",
+      "naissance": {
+        "date": "1944-03-25",
+        "lieu": "Kadango, district de Mangochi"
+      },
+      "deces": {
+        "date": "2026-11-04",
+        "lieu": "York"
+      },
+      "roles": [
+        "poète",
+        "universitaire"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S25",
+        "S60"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 25 mars 1944 (Kadango, Mangochi) et décès 4 novembre 2026 à York d'après Wikipédia EN ; Poetry Foundation confirme 1944, Of Chameleons and Gods (1981), Wagtails (1993)."
+      }
+    },
+    {
+      "id": "MW-personne-kamkwamba",
+      "nom": "William Kamkwamba",
+      "description": "Inventeur malawien, William Kamkwamba a construit à 14 ans, avec des pièces de récupération, une éolienne qui alimente des lampes et des radios chez sa famille, d'après un livre trouvé à la bibliothèque. Invité à TEDGlobal en 2007, il a raconté son histoire dans un livre et dans des films. Il poursuit ses projets d'eau potable, d'irrigation et d'énergie solaire.",
+      "wikidata": "Q448964",
+      "naissance": {
+        "date": "1987-08-05",
+        "lieu": "Dowa"
+      },
+      "roles": [
+        "inventeur",
+        "auteur"
+      ],
+      "domaines": [
+        "sciences",
+        "ingénierie"
+      ],
+      "epoque": "XXIe siècle",
+      "sources": [
+        "S26",
+        "S61"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 5 août 1987 à Dowa conforme à Wikipédia EN ; TED confirme l'éolienne à 14 ans."
+      }
+    },
+    {
+      "id": "MW-personne-rubadiri",
+      "nom": "David Rubadiri",
+      "description": "Poète, dramaturge et diplomate, David Rubadiri est né à Liuli, sur la rive tanzanienne du lac Nyasa, de parents malawiens, et a grandi au Nyasaland. Il a été le premier ambassadeur du Malawi aux États-Unis et à l'ONU, puis a vécu des décennies en exil après sa rupture avec Banda. Revenu en 1994, il a été de nouveau ambassadeur à l'ONU puis vice-chancelier de l'université du Malawi.",
+      "wikidata": "Q5239267",
+      "naissance": {
+        "date": "1930-07-19",
+        "lieu": "Liuli (rive tanzanienne du lac Nyasa)"
+      },
+      "deces": {
+        "date": "2018-09-15",
+        "lieu": "Mzuzu"
+      },
+      "roles": [
+        "poète",
+        "diplomate",
+        "universitaire"
+      ],
+      "domaines": [
+        "littérature",
+        "diplomatie"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S62"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 19 juillet 1930 à Liuli (Tanganyika), décès 15 sept. 2018 à Mzuzu : conformes à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-personne-chimombo",
+      "nom": "Steve Chimombo",
+      "description": "Poète, dramaturge et enseignant né à Zomba, Steve Chimombo a cofondé le Malawi Writers Group et enseigné l'anglais à l'université du Malawi. Son recueil « Napolo Poems » (1987) a reçu une mention honorable du prix Noma en 1988. Il a aussi écrit des pièces, dont « The Rainmaker » (1975).",
+      "wikidata": "Q3395631",
+      "naissance": {
+        "date": "1945-09-04",
+        "lieu": "Zomba"
+      },
+      "deces": {
+        "date": "2015-12-11",
+        "lieu": "Blantyre"
+      },
+      "roles": [
+        "poète",
+        "dramaturge",
+        "professeur"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "sources": [
+        "S63"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 4 sept. 1945 à Zomba, décès 11 déc. 2015 à Blantyre conformes à Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-personne-kayira",
+      "nom": "Legson Kayira",
+      "description": "Romancier tumbuka né dans le district de Karonga, Legson Kayira est l'auteur de « I Will Try » (1965), récit de sa marche de plus de 4 000 km vers le Soudan pour étudier. Passé par les États-Unis puis Cambridge, il est exilé par Banda en 1967 et publie ensuite quatre romans. Il meurt à Londres en 2012.",
+      "wikidata": "Q6518694",
+      "naissance": {
+        "date": "fin des années 1930 ou début des années 1940",
+        "lieu": "district de Karonga"
+      },
+      "deces": {
+        "date": "2012-10-14",
+        "lieu": "Londres"
+      },
+      "roles": [
+        "romancier",
+        "autobiographe"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe siècle",
+      "sources": [
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date de naissance inconnue ; Wikipédia seule."
+      }
+    },
+    {
+      "id": "MW-personne-gomani-ii",
+      "nom": "Gomani II (Zitonga)",
+      "description": "Né à Chipiri, dans l'actuel Mozambique, Zitonga Gomani II est devenu chef suprême des Ngoni Maseko de Ntcheu de 1896 à 1954. Baptisé en 1921, il a relancé la maison royale Maseko. Il fait partie des chefs qui se sont opposés à la création de la Fédération de Rhodésie et du Nyassaland.",
+      "wikidata": "Q18811130",
+      "naissance": {
+        "date": "1893",
+        "lieu": "Chipiri, Mozambique"
+      },
+      "deces": {
+        "date": "1954-05-12"
+      },
+      "roles": [
+        "chef suprême ngoni"
+      ],
+      "domaines": [
+        "politique",
+        "chefferie"
+      ],
+      "epoque": "XIXe-XXe siècles",
+      "sources": [
+        "S65"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 1893 à Chipiri (Mozambique), décès 12 mai 1954 conformes à Wikipédia EN."
+      }
+    }
+  ],
+  "evenements": [
+    {
+      "id": "MW-evenement-peuplement-ancien",
+      "titre": "Peuplement ancien du territoire",
+      "description": "Encyclopedia.com indique que le territoire est habité depuis au moins 12 000 ans, par des chasseurs-cueilleurs nomades. Le dossier malawien de Karonga signale aussi des outils de pierre et des restes d'Homo sapiens du Pléistocène moyen et supérieur.",
+      "date": "-009999-01-01",
+      "date_affichee": "au moins 12 000 ans avant notre époque",
+      "precision": "siecle",
+      "sources": [
+        "S22",
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date approximative déduite de « au moins 12 000 ans » ; ordre de grandeur seulement."
+      }
+    },
+    {
+      "id": "MW-evenement-arrivee-bantoue",
+      "titre": "Installation de populations bantoues",
+      "description": "Des peuples de langue bantoue s'installent progressivement dans la région. Wikipédia FR les situe à partir du début de l'ère chrétienne, Encyclopedia.com parle d'une présence acquise au XIIIe siècle ; les deux sources divergent.",
+      "date": "0100-01-01",
+      "date_affichee": "du début de l'ère chrétienne au XIIIe siècle",
+      "precision": "siecle",
+      "sources": [
+        "S40",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Datation divergente entre sources : date ISO purement indicative."
+      }
+    },
+    {
+      "id": "MW-evenement-confederation-maravi",
+      "titre": "Formation de la confédération maravi",
+      "description": "Selon la BBC, des royaumes plus petits s'unissent vers 1480 en une confédération maravi, qui s'étend à son apogée jusqu'à la Zambie et au Mozambique actuels. Encyclopedia.com note la domination des Chewa au début du XVIe siècle, sous un chef héréditaire, le karonga.",
+      "date": "1480-01-01",
+      "date_affichee": "vers 1480",
+      "precision": "annee",
+      "acteurs": [
+        "Maravi",
+        "Chewa"
+      ],
+      "sources": [
+        "S21",
+        "S22",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Confédération maravi vers 1480 confirmée par la chronologie BBC."
+      }
+    },
+    {
+      "id": "MW-evenement-contacts-portugais",
+      "titre": "Premiers contacts documentés avec les Portugais",
+      "description": "Au XVIIe siècle, des Portugais venus de la côte du Mozambique entrent en contact avec les chefferies maravi. Wikipédia cite des contacts bien documentés entre 1608 et 1667 ; la BBC place l'arrivée au XVIIe siècle.",
+      "date": "1608-01-01",
+      "date_affichee": "1608-1667",
+      "precision": "annee",
+      "fin": "1667-12-31",
+      "sources": [
+        "S21",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-ngoni-zambeze",
+      "titre": "Les Ngoni franchissent le Zambèze",
+      "description": "Après les bouleversements du Mfecane, le groupe de Zwangendaba traverse le Zambèze en 1835 et se dirige vers le nord. Les Ngoni imposent leur pouvoir aux populations locales (Chewa, Tumbuka), puis s'y mêlent progressivement.",
+      "date": "1835-01-01",
+      "date_affichee": "1835",
+      "precision": "annee",
+      "acteurs": [
+        "Ngoni",
+        "Zwangendaba"
+      ],
+      "sources": [
+        "S44",
+        "S22",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-mort-zwangendaba",
+      "titre": "Mort de Zwangendaba et division des Ngoni",
+      "description": "À la mort de Zwangendaba en 1848, des querelles de succession divisent les Ngoni. Sept royaumes ngoni importants se forment en Zambie et au Malawi.",
+      "date": "1848-01-01",
+      "date_affichee": "1848",
+      "precision": "annee",
+      "acteurs": [
+        "Ngoni"
+      ],
+      "sources": [
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Mort de Zwangendaba en 1848 confirmée par Wikipédia EN (Ngoni)."
+      }
+    },
+    {
+      "id": "MW-evenement-livingstone-nkhotakota",
+      "titre": "Livingstone à Nkhotakota",
+      "description": "David Livingstone visite Nkhotakota en 1861 puis en 1864. Le dossier malawien de liste indicative décrit un grand centre de traite dirigé par Salim bin Abdullah (Jumbe), exportant selon lui environ 20 000 captifs par an, et un traité de courte durée avec Jumbe et des chefs chewa pour mettre fin à la traite.",
+      "date": "1861-01-01",
+      "date_affichee": "1861 et 1864",
+      "precision": "annee",
+      "fin": "1864-12-31",
+      "acteurs": [
+        "David Livingstone",
+        "Salim bin Abdullah (Jumbe)"
+      ],
+      "sources": [
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre annuel tiré du seul dossier malawien de liste indicative."
+      },
+      "sensible": true,
+      "note_sensibilite": "Histoire de la traite : à présenter avec les communautés descendantes."
+    },
+    {
+      "id": "MW-evenement-yao-shire",
+      "titre": "Les Yao s'imposent dans la vallée du Shire",
+      "description": "À partir de 1863, des groupes yao venus du nord du Mozambique prennent le pouvoir dans la vallée du Shire, où ils participent au commerce de l'ivoire et des captifs avec les marchands swahilis. Une partie d'entre eux adopte l'islam. Leur puissance prend fin en 1896.",
+      "date": "1863-01-01",
+      "date_affichee": "1863",
+      "precision": "annee",
+      "acteurs": [
+        "Yao"
+      ],
+      "sources": [
+        "S40",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-african-lakes-1878",
+      "titre": "Création de l'African Lakes Company",
+      "description": "Des marchands écossais fondent en 1878 l'African Lakes Company pour approvisionner les missions du lac et proposer une alternative commerciale à la traite. Elle entre ensuite en conflit avec des chefs yao et des avant-postes de marchands arabes au nord du lac.",
+      "date": "1878-01-01",
+      "date_affichee": "1878",
+      "precision": "annee",
+      "sources": [
+        "S40",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-conflits-karonga",
+      "titre": "Conflits de Karonga",
+      "description": "Entre 1887 et 1889, la compagnie écossaise s'oppose à des chefs yao et à des avant-postes de marchands arabes vers l'extrémité nord du lac. Mlozi est cité par le dossier de liste indicative parmi les marchands de Karonga.",
+      "date": "1887-01-01",
+      "date_affichee": "1887-1889",
+      "precision": "annee",
+      "fin": "1889-12-31",
+      "acteurs": [
+        "African Lakes Company",
+        "Mlozi"
+      ],
+      "sources": [
+        "S22",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "sensible": true,
+      "note_sensibilite": "Histoire de la traite et de la guerre : rester factuel, présenter les communautés locales."
+    },
+    {
+      "id": "MW-evenement-protectorat-1891",
+      "titre": "Établissement du protectorat britannique",
+      "description": "En 1891, la Grande-Bretagne fonde le protectorat de l'Afrique centrale britannique, rebaptisé Nyassaland en 1907. Le commissaire Harry Johnston est chargé de mettre fin aux pouvoirs de traite qui subsistaient.",
+      "date": "1891-01-01",
+      "date_affichee": "1891",
+      "precision": "annee",
+      "acteurs": [
+        "Royaume-Uni",
+        "Harry Johnston"
+      ],
+      "sources": [
+        "S21",
+        "S40",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Protectorat britannique de 1891 confirmé par la chronologie BBC."
+      }
+    },
+    {
+      "id": "MW-evenement-fin-pouvoir-yao-1896",
+      "titre": "Fin du pouvoir des Yao du Shire",
+      "description": "En 1896, le commissaire britannique Harry Johnston met fin au pouvoir esclavagiste des Yao dans le Shire, après avoir mis fin à la domination des Jumbe de Nkhotakota dans les années 1890.",
+      "date": "1896-01-01",
+      "date_affichee": "1896",
+      "precision": "annee",
+      "acteurs": [
+        "Harry Johnston",
+        "Yao"
+      ],
+      "sources": [
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1896 et rôle de Harry Johnston confirmés par Wikipédia FR (section Histoire)."
+      }
+    },
+    {
+      "id": "MW-evenement-nyassaland-1907",
+      "titre": "Le protectorat devient le Nyassaland",
+      "description": "En 1907, le protectorat de l'Afrique centrale britannique prend le nom de protectorat du Nyassaland, nom qu'il conserve jusqu'à l'indépendance.",
+      "date": "1907-01-01",
+      "date_affichee": "1907",
+      "precision": "annee",
+      "sources": [
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Renommage en Nyassaland en 1907 confirmé par Wikipédia FR."
+      }
+    },
+    {
+      "id": "MW-evenement-soulevement-chilembwe",
+      "titre": "Soulèvement de John Chilembwe",
+      "description": "En 1915, le pasteur John Chilembwe lance une révolte armée contre des plantations, motivée par le travail forcé, la discrimination et les exigences de la guerre. Trois gérants de plantation sont tués ; la réponse britannique est immédiate et Chilembwe est capturé puis abattu. La BBC compte jusqu'à 90 morts ou exécutés.",
+      "date": "1915-01-01",
+      "date_affichee": "1915",
+      "precision": "annee",
+      "fin": "1915-02-03",
+      "acteurs": [
+        "John Chilembwe",
+        "Britanniques"
+      ],
+      "sources": [
+        "S21",
+        "S24"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les sources lues donnent seulement 1915 ; le 3 février comme date de la mort vient de Wikipédia."
+      }
+    },
+    {
+      "id": "MW-evenement-nac-1944",
+      "titre": "Création du Nyasaland African Congress",
+      "description": "En 1944, une élite africaine formée en Europe et aux États-Unis crée le Nyasaland African Congress (NAC), première grande organisation politique africaine du territoire.",
+      "date": "1944-01-01",
+      "date_affichee": "1944",
+      "precision": "annee",
+      "acteurs": [
+        "NAC"
+      ],
+      "sources": [
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia FR seule pour cette date."
+      }
+    },
+    {
+      "id": "MW-evenement-federation-1953",
+      "titre": "Fédération de Rhodésie et du Nyassaland",
+      "description": "En 1953, malgré l'opposition du NAC, la Grande-Bretagne unit le Nyassaland aux deux Rhodésies. Les Africains réagissent avec hostilité à cette fédération.",
+      "date": "1953-01-01",
+      "date_affichee": "1953",
+      "precision": "annee",
+      "acteurs": [
+        "Royaume-Uni",
+        "NAC"
+      ],
+      "sources": [
+        "S21",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-etat-urgence-1959",
+      "titre": "État d'urgence et arrestations",
+      "description": "Le 3 mars 1959, le gouverneur déclare l'état d'urgence : Hastings Banda et d'autres dirigeants sont arrêtés. Banda est détenu de mars 1959 à avril 1960. Le 3 mars figure par ailleurs parmi les jours fériés actuels (Journée des Martyrs).",
+      "date": "1959-03-03",
+      "date_affichee": "3 mars 1959",
+      "precision": "jour",
+      "acteurs": [
+        "Hastings Banda",
+        "Rose Chibambo"
+      ],
+      "sources": [
+        "S55",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Jour tiré de Wikipédia (Rose Chibambo) ; Encyclopedia.com confirme l'état d'urgence en 1959 et la fête du 3 mars."
+      }
+    },
+    {
+      "id": "MW-evenement-liberation-1960",
+      "titre": "Libération des dirigeants et création du MCP",
+      "description": "En avril 1960, les dirigeants emprisonnés en Rhodésie du Sud, dont Banda, sont libérés. Ils rassemblent le soutien africain au sein du Malawi Congress Party, qui obtient plus de 90 % des voix aux élections d'août 1961.",
+      "date": "1960-04-01",
+      "date_affichee": "avril 1960",
+      "precision": "mois",
+      "acteurs": [
+        "Hastings Banda",
+        "MCP"
+      ],
+      "sources": [
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-autonomie-1963",
+      "titre": "Autonomie interne",
+      "description": "Au 1er février 1963, Hastings Banda devient Premier ministre du Nyassaland autonome ; les Britanniques gardent encore la main sur la sécurité, la finance et la justice.",
+      "date": "1963-02-01",
+      "date_affichee": "1er février 1963",
+      "precision": "jour",
+      "acteurs": [
+        "Hastings Banda"
+      ],
+      "sources": [
+        "S40",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-federation-dissoute",
+      "titre": "Dissolution de la Fédération",
+      "description": "La Fédération de Rhodésie et du Nyassaland est dissoute le 31 décembre 1963, ouvrant la voie à l'indépendance du Nyassaland l'année suivante.",
+      "date": "1963-12-31",
+      "date_affichee": "31 décembre 1963",
+      "precision": "jour",
+      "sources": [
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-independance-1964",
+      "titre": "Indépendance du Malawi",
+      "description": "Le 6 juillet 1964, le Nyassaland devient un pays indépendant du Commonwealth sous le nom de Malawi. Le 6 juillet est resté la fête nationale.",
+      "date": "1964-07-06",
+      "date_affichee": "6 juillet 1964",
+      "precision": "jour",
+      "acteurs": [
+        "Hastings Banda",
+        "Royaume-Uni"
+      ],
+      "sources": [
+        "S40",
+        "S22",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-republique-1966",
+      "titre": "Proclamation de la république",
+      "description": "Le 6 juillet 1966, le Malawi devient une république et Hastings Banda en est le premier président.",
+      "date": "1966-07-06",
+      "date_affichee": "6 juillet 1966",
+      "precision": "jour",
+      "acteurs": [
+        "Hastings Banda"
+      ],
+      "sources": [
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-president-vie-1971",
+      "titre": "Banda président à vie",
+      "description": "Après une révision constitutionnelle de 1970, Banda est proclamé président à vie du Malawi en 1971. Le pays vit en régime de parti unique jusqu'en 1993.",
+      "date": "1971-01-01",
+      "date_affichee": "1970-1971",
+      "precision": "annee",
+      "acteurs": [
+        "Hastings Banda",
+        "MCP"
+      ],
+      "sources": [
+        "S22",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia FR date du MCP en 1970 et du pays en 1971 ; Encyclopedia.com : 1970 après amendement."
+      }
+    },
+    {
+      "id": "MW-evenement-enlevement-chirwa-1981",
+      "titre": "Enlèvement de Vera et Orton Chirwa",
+      "description": "Le 24 décembre 1981, Vera et Orton Chirwa, exilés, sont enlevés en Zambie par des forces de sécurité malawiennes, ramenés au Malawi et jugés pour trahison. Un tribunal coutumier les condamne ; Vera Chirwa passe douze ans en prison.",
+      "date": "1981-12-24",
+      "date_affichee": "24 décembre 1981",
+      "precision": "jour",
+      "acteurs": [
+        "Vera Chirwa",
+        "Orton Chirwa",
+        "Hastings Banda"
+      ],
+      "sources": [
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Enlèvement en Zambie la veille de Noël 1981 (Christmas Eve) confirmé par Wikipédia EN."
+      }
+    },
+    {
+      "id": "MW-evenement-contestation-1992",
+      "titre": "Contestation du régime de Banda",
+      "description": "En 1992, les évêques catholiques protestent contre les détentions sans procès et les étudiants manifestent. L'arrestation du syndicaliste Chakufwa Chihana en mai provoque des émeutes à Blantyre et à Lilongwe ; la police tue près de 40 personnes.",
+      "date": "1992-03-01",
+      "date_affichee": "mars-décembre 1992",
+      "precision": "mois",
+      "fin": "1992-12-31",
+      "acteurs": [
+        "Églises catholiques",
+        "Chakufwa Chihana"
+      ],
+      "sources": [
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-referendum-1993",
+      "titre": "Référendum sur le multipartisme",
+      "description": "Le 14 juin 1993, 63 % des votants se prononcent en faveur du multipartisme. Le Parlement supprime ensuite la présidence à vie et les clauses de parti unique.",
+      "date": "1993-06-14",
+      "date_affichee": "14 juin 1993",
+      "precision": "jour",
+      "sources": [
+        "S22",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Référendum du 14 juin 1993 confirmé par Wikipédia FR ; le chiffre de 63 % n'a pu être relu dans le texte intégral d'Encyclopedia.com."
+      }
+    },
+    {
+      "id": "MW-evenement-elections-1994",
+      "titre": "Premières élections pluralistes",
+      "description": "Le 17 mai 1994, Bakili Muluzi (UDF) bat Banda et Chihana. Il libère les prisonniers politiques. La nouvelle constitution entre en vigueur le 18 mai 1995.",
+      "date": "1994-05-17",
+      "date_affichee": "17 mai 1994",
+      "precision": "jour",
+      "acteurs": [
+        "Bakili Muluzi",
+        "Hastings Banda",
+        "Chakufwa Chihana"
+      ],
+      "sources": [
+        "S22",
+        "S40",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-lac-malawi-1984",
+      "titre": "Inscription du parc national du lac Malawi",
+      "description": "En 1984, le parc national du lac Malawi est inscrit sur la Liste du patrimoine mondial pour ses poissons cichlidés endémiques. C'est le premier site du Malawi inscrit.",
+      "date": "1984-01-01",
+      "date_affichee": "1984",
+      "precision": "annee",
+      "sources": [
+        "S2",
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 1984 confirmée par whc.unesco.org."
+      }
+    },
+    {
+      "id": "MW-evenement-chongoni-2006",
+      "titre": "Inscription de l'art rupestre de Chongoni",
+      "description": "En 2006, l'art rupestre de Chongoni est inscrit sur la Liste du patrimoine mondial. Le Malawi compte alors deux sites inscrits.",
+      "date": "2006-01-01",
+      "date_affichee": "2006",
+      "precision": "annee",
+      "sources": [
+        "S1",
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2006 confirmée."
+      }
+    },
+    {
+      "id": "MW-evenement-patrimoine-immateriel-2008",
+      "titre": "Gule wamkulu et vimbuza inscrits à l'UNESCO",
+      "description": "En 2008, le gule wamkulu et le vimbuza sont inscrits sur la Liste représentative du patrimoine culturel immatériel (ils avaient été proclamés en 2005). Suivront le tchopa (2014), la nsima (2017), le mwinoghe (2018) et la mbira/sansi (2020, avec le Zimbabwe).",
+      "date": "2008-01-01",
+      "date_affichee": "2008",
+      "precision": "annee",
+      "sources": [
+        "S16",
+        "S17",
+        "S15",
+        "S14",
+        "S13",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-kamkwamba-ted-2007",
+      "titre": "William Kamkwamba à TEDGlobal",
+      "description": "En 2007, le jeune inventeur William Kamkwamba parle de son éolienne à TEDGlobal à Arusha ; la page TED date la conférence de juillet 2007.",
+      "date": "2007-07-01",
+      "date_affichee": "juillet 2007",
+      "precision": "mois",
+      "acteurs": [
+        "William Kamkwamba"
+      ],
+      "sources": [
+        "S26",
+        "S61"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "MW-evenement-joyce-banda-2012",
+      "titre": "Joyce Banda devient présidente",
+      "description": "Après la mort en fonction du président Bingu wa Mutharika, sa vice-présidente Joyce Banda lui succède en avril 2012.",
+      "date": "2012-04-07",
+      "date_affichee": "7 avril 2012",
+      "precision": "jour",
+      "acteurs": [
+        "Joyce Banda",
+        "Bingu wa Mutharika"
+      ],
+      "sources": [
+        "S21",
+        "S53"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Succession de Bingu wa Mutharika en 2012 confirmée par la BBC."
+      }
+    },
+    {
+      "id": "MW-evenement-election-2020",
+      "titre": "Élection présidentielle rejouée",
+      "description": "En 2020, Lazarus Chakwera bat Peter Mutharika lors d'un nouveau scrutin, après l'annulation par la justice de l'élection de 2019, entachée d'irrégularités selon la BBC.",
+      "date": "2020-01-01",
+      "date_affichee": "2020",
+      "precision": "annee",
+      "acteurs": [
+        "Lazarus Chakwera",
+        "Peter Mutharika"
+      ],
+      "sources": [
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "La BBC ne donne que l'année ; investiture en juin 2020 selon la même page."
+      }
+    },
+    {
+      "id": "MW-evenement-mulanje-2025",
+      "titre": "Inscription du paysage culturel de Mulanje",
+      "description": "En 2025, le paysage culturel du mont Mulanje est inscrit sur la Liste du patrimoine mondial, ce qui porte à trois le nombre de sites du Malawi inscrits. Le Malawi soumet aussi sept propositions à la liste indicative.",
+      "date": "2025-01-01",
+      "date_affichee": "2025",
+      "precision": "annee",
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2025 confirmée par la page États parties de l'UNESCO."
+      }
+    },
+    {
+      "id": "MW-evenement-mutharika-2025",
+      "titre": "Peter Mutharika de nouveau président",
+      "description": "Peter Mutharika est investi septième président du Malawi le 4 octobre 2025 à Blantyre, après sa victoire à l'élection du 16 septembre 2025.",
+      "date": "2025-10-04",
+      "date_affichee": "4 octobre 2025",
+      "precision": "jour",
+      "acteurs": [
+        "Peter Mutharika"
+      ],
+      "sources": [
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Investiture du 4 octobre 2025 à Blantyre après l'élection du 16 septembre : confirmée par le site officiel malawi.gov.mw."
+      }
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "MW-oeuvre-masque-nyau",
+      "titre": "Masque nyau à visage humain (simoni ou mbalangwe)",
+      "description": "Ce masque en forme de visage humain, fait de bois, de peinture, de plumes, de fourrure et d'autres matériaux, sert à la mascarade nyau des Chewa. Le British Museum l'expose en salle 25. La description disponible sur Commons le date de la fin du XXe siècle.",
+      "type": "masque",
+      "communaute": "Chewa",
+      "materiaux": [
+        "bois",
+        "peinture",
+        "plumes",
+        "fourrure"
+      ],
+      "institution": "British Museum, Londres",
+      "numero_inventaire": "Af1993,09.21",
+      "url_notice": "https://commons.wikimedia.org/wiki/File:Chewa_mask_-_Malawi.jpg",
+      "droits": "Notice de l'institution non lue ; photographie CC BY-SA 4.0 (Hans Hillewaert)",
+      "periode": "fin du XXe siècle",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chewa_mask_-_Malawi.jpg",
+        "page_commons": "https://commons.wikimedia.org/wiki/File:Chewa_mask_-_Malawi.jpg",
+        "auteur": "Hans Hillewaert",
+        "licence": "CC BY-SA 4.0"
+      },
+      "sources": [
+        "S66",
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Institution British Museum et numéro Af1993,09.21 lus sur la page Commons ; masque simoni/mbalangwe, matériaux conformes."
+      },
+      "sensible": true,
+      "note_sensibilite": "Objet lié à la société secrète nyau (initiation) : la présentation publique d'un masque, et son statut dans une collection étrangère, relèvent des gardiens nyau. À valider avec la communauté chewa."
+    },
+    {
+      "id": "MW-oeuvre-jarre-chewa",
+      "titre": "Jarre ovoïde chewa (région de Lilongwe)",
+      "description": "Cette grande jarre ovoïde a été façonnée à la main par une potière chewa, cuite à basse température, avec une surface animée par une décoction végétale versée juste après la cuisson. Les taches sombres sont involontaires, issues d'une cuisson pauvre en oxygène. Ce type de récipient sert à conserver la bière de maïs kuchasu.",
+      "type": "sculpture",
+      "communaute": "Chewa",
+      "materiaux": [
+        "céramique",
+        "résine"
+      ],
+      "institution": "National Museum of African Art (Smithsonian), Washington",
+      "url_notice": "https://commons.wikimedia.org/wiki/File:Chewa_jar.jpg",
+      "droits": "Notice du musée non lue ; photographie CC BY 2.0 (cliff1066)",
+      "periode": "fin du XXe siècle",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Chewa_jar.jpg",
+        "page_commons": "https://commons.wikimedia.org/wiki/File:Chewa_jar.jpg",
+        "auteur": "cliff1066",
+        "licence": "CC BY 2.0"
+      },
+      "sources": [
+        "S67"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Jarre chewa, région de Lilongwe, céramique et résine, National Museum of African Art : conforme à la description Commons."
+      }
+    },
+    {
+      "id": "MW-oeuvre-art-rupestre-chongoni",
+      "titre": "Peintures rupestres de Chongoni",
+      "description": "Les 127 abris ornés de Chongoni conservent des peintures de chasseurs-cueilleurs BaTwa et des peintures d'agriculteurs chewa, parfois réalisées jusqu'au XXe siècle. Elles figurent des symboles liés aux initiations, aux rites de pluie et aux funérailles. L'ensemble est inscrit au patrimoine mondial depuis 2006.",
+      "type": "peinture",
+      "communaute": "BaTwa et Chewa",
+      "institution": "Réserve forestière de Chongoni (bien du patrimoine mondial)",
+      "url_notice": "https://whc.unesco.org/fr/list/476",
+      "droits": "© UNESCO ; descriptions CC BY-SA IGO 3.0",
+      "periode": "âge de pierre tardif au XXe siècle",
+      "sources": [
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le bien relève du Département des Antiquités et du Département des Forêts ; leur page n'a pas été lue."
+      },
+      "sensible": true,
+      "note_sensibilite": "Images associées à des initiations toujours vivantes : voir la fiche du site."
+    },
+    {
+      "id": "MW-oeuvre-rattray-1907",
+      "titre": "Some Folk-lore Stories and Songs in Chinyanja",
+      "description": "Recueil de contes, chansons, devinettes et proverbes en chinyanja avec traduction anglaise, publié à Londres par R. Sutherland Rattray, alors employé de l'African Lakes Corporation, avec une préface d'Alexander Hetherwick. Les devinettes et proverbes en chinyanja y figurent aux pages 71-74.",
+      "type": "livre",
+      "createur": "R. Sutherland Rattray",
+      "institution": "Société pour la promotion de la connaissance chrétienne (SPCK), Londres (éditeur)",
+      "url_notice": "https://archive.org/details/pub-domain-african-proverbs",
+      "droits": "Domaine public",
+      "periode": "1907",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte consulté via la compilation de Laura Gibbs sur archive.org (OCR) ; scan original non consulté."
+      }
+    },
+    {
+      "id": "MW-oeuvre-stannus-1922",
+      "titre": "The Wayao of Nyasaland (Harvard African Studies, vol. III)",
+      "description": "Étude ethnographique sur les Yao du Nyassaland publiée en 1922 dans les Harvard African Studies. Une section recueille des dictons yao relevés près de Zomba, avec traduction anglaise et explication.",
+      "type": "livre",
+      "createur": "H. S. Stannus",
+      "institution": "Peabody Museum of Harvard University (éditeur)",
+      "url_notice": "https://archive.org/details/pub-domain-african-proverbs",
+      "droits": "Domaine public",
+      "periode": "1922",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Texte consulté via archive.org (OCR). Regard d'un auteur colonial : à lire de façon critique."
+      }
+    },
+    {
+      "id": "MW-oeuvre-of-chameleons-and-gods",
+      "titre": "Of Chameleons and Gods (Jack Mapanje)",
+      "description": "Recueil de poèmes publié en 1981 par Jack Mapanje, interdit par le gouvernement malawien. Il a conduit à l'arrestation du poète en 1987. Il met en scène le pouvoir politique à travers des figures de la tradition orale.",
+      "type": "livre",
+      "createur": "Jack Mapanje",
+      "url_notice": "https://www.poetryfoundation.org/poets/jack-mapanje",
+      "droits": "Notice : tous droits réservés",
+      "periode": "1981",
+      "sources": [
+        "S25",
+        "S60"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Premier recueil de Mapanje publié en 1981 : confirmé par Poetry Foundation."
+      }
+    },
+    {
+      "id": "MW-oeuvre-chattering-wagtails",
+      "titre": "The Chattering Wagtails of Mikuyu Prison",
+      "description": "Recueil de poèmes de Jack Mapanje écrit pendant sa détention à la prison de Mikuyu et publié en 1993. Il témoigne de l'enfermement sous le régime de Banda.",
+      "type": "livre",
+      "createur": "Jack Mapanje",
+      "url_notice": "https://www.poetryfoundation.org/poets/jack-mapanje",
+      "droits": "Notice : tous droits réservés",
+      "periode": "1993",
+      "sources": [
+        "S25"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Écrit en prison, publié en 1993 : confirmé par Wikipédia EN (Mapanje) et Poetry Foundation."
+      }
+    },
+    {
+      "id": "MW-oeuvre-i-will-try",
+      "titre": "I Will Try (Legson Kayira)",
+      "description": "Autobiographie de Legson Kayira publiée aux États-Unis en 1965 : il y raconte sa marche de plus de 4 000 km vers le Soudan pour poursuivre ses études. Elle reste seize semaines sur la liste des meilleures ventes du New York Times.",
+      "type": "livre",
+      "createur": "Legson Kayira",
+      "url_notice": "https://en.wikipedia.org/wiki/Legson_Kayira",
+      "droits": "Notice : CC BY-SA 4.0 (Wikipédia)",
+      "periode": "1965",
+      "sources": [
+        "S64"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia seule ; aucune notice d'éditeur ou de bibliothèque ouverte."
+      }
+    },
+    {
+      "id": "MW-oeuvre-napolo-poems",
+      "titre": "Napolo Poems (Steve Chimombo)",
+      "description": "Recueil de poèmes de Steve Chimombo publié en 1987 par Manchichi Publishers, qui a obtenu une mention honorable du prix Noma pour l'édition en Afrique en 1988. Il a été suivi de « Python! Python! » (1992).",
+      "type": "livre",
+      "createur": "Steve Chimombo",
+      "url_notice": "https://en.wikipedia.org/wiki/Steve_Chimombo",
+      "droits": "Notice : CC BY-SA 4.0 (Wikipédia)",
+      "periode": "1987",
+      "sources": [
+        "S63"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia seule."
+      }
+    },
+    {
+      "id": "MW-oeuvre-boy-who-harnessed-wind",
+      "titre": "The Boy Who Harnessed the Wind (William Kamkwamba)",
+      "description": "Récit autobiographique de William Kamkwamba sur la construction de son éolienne. La page TED en cite le titre complet (« Creating Currents of Electricity and Hope ») et mentionne qu'il a donné lieu à un film.",
+      "type": "livre",
+      "createur": "William Kamkwamba",
+      "url_notice": "https://www.ted.com/speakers/william_kamkwamba",
+      "droits": "Notice : tous droits réservés",
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Mention de la famine de 2001-2002 retirée de la description : absente de la source citée (TED). Date de publication non lue."
+      }
+    },
+    {
+      "id": "MW-oeuvre-william-windmill",
+      "titre": "William and the Windmill (film documentaire)",
+      "description": "Documentaire consacré à William Kamkwamba. D'après TED, il a remporté le grand prix du jury du long-métrage documentaire au festival SXSW en 2013.",
+      "type": "film",
+      "url_notice": "https://www.ted.com/speakers/william_kamkwamba",
+      "droits": "Notice : tous droits réservés",
+      "periode": "2013",
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Documentaire primé au SXSW en 2013 (grand prix du jury, long-métrage documentaire) : conforme à la page TED."
+      }
+    },
+    {
+      "id": "MW-oeuvre-mbira-sansi-instrument",
+      "titre": "Mbira / sansi",
+      "description": "Instrument à lamelles de métal fixées sur une planche de bois, parfois montée sur une calebasse, joué avec les pouces. Les lames peuvent venir de manches de cuillère, de rayons de vélo ou de fil de ressort. L'inscription UNESCO (2020) concerne la fabrication et le jeu.",
+      "type": "instrument",
+      "communaute": "Communautés du Malawi et du Zimbabwe",
+      "materiaux": [
+        "bois",
+        "métal",
+        "calebasse"
+      ],
+      "url_notice": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541",
+      "droits": "© UNESCO, voir conditions du site",
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Objet générique (pas un exemplaire de musée)."
+      },
+      "periode": "pratique vivante"
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "MW-proverbe-eau-renversee",
+      "texte_original": "Madzi akatayika saola.",
+      "langue": "chinyanja (nyanja)",
+      "traduction": "Quand l'eau est renversée, on ne la ramasse pas.",
+      "sens": "Ce qui est perdu ne se rattrape pas.",
+      "publication": "R. Sutherland Rattray, Some Folk-lore Stories and Songs in Chinyanja, with English translation and notes, préface d'Alexander Hetherwick, Londres, Society for Promoting Christian Knowledge, 1907 ; chap. XXV « Some riddles and proverbs », texte chinyanja p. 73-74, traduction anglaise p. 156 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Rattray 1907 (p. 156 pour la traduction anglaise)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-arbre-tombe",
+      "texte_original": "Kwagwa mtengo sikuzimira.",
+      "langue": "chinyanja (nyanja)",
+      "traduction": "Là où un arbre est tombé, on ne peut cacher sa chute.",
+      "sens": "Ce qui est arrivé ne peut être dissimulé.",
+      "publication": "R. Sutherland Rattray, Some Folk-lore Stories and Songs in Chinyanja, with English translation and notes, préface d'Alexander Hetherwick, Londres, Society for Promoting Christian Knowledge, 1907 ; chap. XXV « Some riddles and proverbs », texte chinyanja p. 73-74, traduction anglaise p. 156 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Rattray 1907 (p. 156 pour la traduction anglaise)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-peu-que-tu-as",
+      "texte_original": "Kako n'komwe wadieratu, mukapanda kudia n'kamwini.",
+      "langue": "chinyanja (nyanja)",
+      "traduction": "Le peu que tu as, tu l'as déjà mangé d'avance ; si tu ne le manges pas, c'est à un autre.",
+      "sens": "Mieux vaut profiter de ce qu'on possède plutôt que de le laisser à d'autres (Rattray : « mangeons, buvons, demain nous mourrons »).",
+      "publication": "R. Sutherland Rattray, Some Folk-lore Stories and Songs in Chinyanja, with English translation and notes, préface d'Alexander Hetherwick, Londres, Society for Promoting Christian Knowledge, 1907 ; chap. XXV « Some riddles and proverbs », texte chinyanja p. 73-74, traduction anglaise p. 156 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Rattray 1907 (p. 156 pour la traduction anglaise)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-course-sable",
+      "texte_original": "Liwiro la m'mchenga, mumayambira pamodzi.",
+      "langue": "chinyanja (nyanja)",
+      "traduction": "Pour la course sur le sable, vous partez tous ensemble.",
+      "sens": "Au départ, tous sont à égalité.",
+      "publication": "R. Sutherland Rattray, Some Folk-lore Stories and Songs in Chinyanja, with English translation and notes, préface d'Alexander Hetherwick, Londres, Society for Promoting Christian Knowledge, 1907 ; chap. XXV « Some riddles and proverbs », texte chinyanja p. 73-74, traduction anglaise p. 156 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Rattray 1907 (p. 156 pour la traduction anglaise)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-ami-aujourdhui",
+      "texte_original": "Chaona mzako chapita mawa chiona iwe.",
+      "langue": "chinyanja (nyanja)",
+      "traduction": "Ce qui a vu ton compagnon aujourd'hui s'en va ; demain, cela te rendra visite.",
+      "sens": "Ne ris pas du malheur d'un compagnon : ton tour viendra (explication donnée par Rattray).",
+      "publication": "R. Sutherland Rattray, Some Folk-lore Stories and Songs in Chinyanja, with English translation and notes, préface d'Alexander Hetherwick, Londres, Society for Promoting Christian Knowledge, 1907 ; chap. XXV « Some riddles and proverbs », texte chinyanja p. 73-74, traduction anglaise p. 156 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Rattray 1907 (p. 156 pour la traduction anglaise)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-defenses",
+      "texte_original": "Mwalemera nyanga yanga, sumandidia.",
+      "langue": "chinyanja (nyanja)",
+      "traduction": "Tu t'enrichis de mes défenses, et pourtant tu ne manges pas ma chair.",
+      "sens": "Dit de celui qui profite d'une personne sans la reconnaître.",
+      "publication": "R. Sutherland Rattray, Some Folk-lore Stories and Songs in Chinyanja, with English translation and notes, préface d'Alexander Hetherwick, Londres, Society for Promoting Christian Knowledge, 1907 ; chap. XXV « Some riddles and proverbs », texte chinyanja p. 73-74, traduction anglaise p. 156 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Rattray 1907 (p. 156 pour la traduction anglaise)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-yao-cherche-ruse",
+      "texte_original": "Ulamba uli m'meso!",
+      "langue": "yao",
+      "traduction": "La ruse est dans les yeux !",
+      "sens": "Prends garde : quelqu'un nous guette (explication donnée par Stannus).",
+      "publication": "H. S. Stannus, « The Wayao of Nyasaland », Harvard African Studies, vol. III, Cambridge (Mass.), Peabody Museum of Harvard University, 1922, section « Native Sayings », p. 320-321 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Stannus 1922 (section Native Sayings, p. 320-321)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-yao-insecte",
+      "texte_original": "Changapikana wachitelechele mwiponda!",
+      "langue": "yao",
+      "traduction": "Celui qui n'a pas écouté, on l'a fait cuire dans les herbes !",
+      "sens": "Si tu ne suis pas un conseil et qu'il t'arrive malheur, c'est ta faute (explication donnée par Stannus).",
+      "publication": "H. S. Stannus, « The Wayao of Nyasaland », Harvard African Studies, vol. III, Cambridge (Mass.), Peabody Museum of Harvard University, 1922, section « Native Sayings », p. 320-321 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Stannus 1922 (section Native Sayings, p. 320-321)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-yao-remede-oreilles",
+      "texte_original": "Mtela uli m'mapikanilo!",
+      "langue": "yao",
+      "traduction": "Le remède est dans les oreilles !",
+      "sens": "Tu as été prévenu : à toi d'écouter (explication donnée par Stannus).",
+      "publication": "H. S. Stannus, « The Wayao of Nyasaland », Harvard African Studies, vol. III, Cambridge (Mass.), Peabody Museum of Harvard University, 1922, section « Native Sayings », p. 320-321 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Stannus 1922 (section Native Sayings, p. 320-321)). Traduction française par l'équipe."
+      }
+    },
+    {
+      "id": "MW-proverbe-yao-retard",
+      "texte_original": "Mkokoya wa wawile wanache njusi!",
+      "langue": "yao",
+      "traduction": "Pendant qu'ils tardaient, les enfants ont grillé le serval !",
+      "sens": "Si tu n'agis pas tout de suite, il sera peut-être trop tard (explication donnée par Stannus).",
+      "publication": "H. S. Stannus, « The Wayao of Nyasaland », Harvard African Studies, vol. III, Cambridge (Mass.), Peabody Museum of Harvard University, 1922, section « Native Sayings », p. 320-321 (texte consulté via la compilation de Laura Gibbs, https://archive.org/details/pub-domain-african-proverbs).",
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte original et traduction anglaise retrouvés dans le texte intégral de la compilation archive.org (Stannus 1922 (section Native Sayings, p. 320-321)). Traduction française par l'équipe."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Art rupestre de Chongoni (Centre du patrimoine mondial)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/fr/list/476",
+      "type": "unesco",
+      "licence": "Descriptions CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Parc national du lac Malawi (Centre du patrimoine mondial)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/fr/list/289",
+      "type": "unesco",
+      "licence": "Descriptions CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "Paysage culturel du mont Mulanje (Centre du patrimoine mondial)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/fr/list/1201",
+      "type": "unesco",
+      "licence": "Descriptions CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Malawi : État partie à la Convention du patrimoine mondial",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/statesparties/mw",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Khulubvi and Associated Mbona Rain Shrines Cultural Landscape (Liste indicative)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/tentativelists/6908",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "Malawi Slave Heritage Route and Dr. David Livingstone Trail (Liste indicative)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/tentativelists/6904",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "Karonga Fossilised Geoheritage Landscape (Liste indicative)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/tentativelists/6905",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Lake Chilwa Wetland (Liste indicative)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/tentativelists/6906",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "Fort Mangochi and Makanjira Historical Corridor (Liste indicative)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/tentativelists/6907",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Malape Pillars Geological Heritage (Liste indicative)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/tentativelists/6909",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Nyika-Vwaza Wildlife Reserve (Liste indicative)",
+      "institution": "UNESCO",
+      "url": "https://whc.unesco.org/en/tentativelists/6910",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Art of crafting and playing Mbira/Sansi (Malawi et Zimbabwe)",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Mwinoghe, joyous dance",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/mwinoghe-joyous-dance-01293",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Nsima, culinary tradition of Malawi",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/nsima-culinary-tradition-of-malawi-01292",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Tchopa, sacrificial dance of the Lhomwe people of southern Malawi",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/tchopa-sacrificial-dance-of-the-lhomwe-people-of-southern-malawi-00999",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Gule Wamkulu",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/gule-wamkulu-00142",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Vimbuza healing dance",
+      "institution": "UNESCO",
+      "url": "https://ich.unesco.org/en/RL/vimbuza-healing-dance-00158",
+      "type": "unesco",
+      "licence": "© UNESCO, voir conditions du site",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Banque mondiale, Population totale du Malawi (SP.POP.TOTL)",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/MW/indicator/SP.POP.TOTL?format=json&per_page=5",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Banque mondiale, Superficie du Malawi (AG.SRF.TOTL.K2)",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/MW/indicator/AG.SRF.TOTL.K2?format=json&per_page=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Malawi Government Information and Services (site officiel)",
+      "institution": "Gouvernement du Malawi",
+      "url": "https://www.malawi.gov.mw/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Malawi country profile (chronologie)",
+      "institution": "BBC News",
+      "url": "https://www.bbc.com/news/world-africa-13864367",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2023
+    },
+    {
+      "id": "S22",
+      "titre": "Malawi (Encyclopedia of the Nations / Gale)",
+      "institution": "Encyclopedia.com (Gale)",
+      "url": "https://www.encyclopedia.com/places/africa/malawi-political-geography/malawi",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Hastings Kamuzu Banda (Contemporary Black Biography / Gale)",
+      "institution": "Encyclopedia.com (Gale)",
+      "url": "https://www.encyclopedia.com/people/history/african-history-biographies/hastings-kamuzu-banda",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "John Chilembwe",
+      "institution": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/malawi/chilembwe-john/",
+      "type": "encyclopedie",
+      "licence": "reproduit avec permission de An African Biographical Dictionary (Brockman, 1994)",
+      "consulte_le": "2026-12-05",
+      "auteur": "Norbert C. Brockman",
+      "annee": 1994
+    },
+    {
+      "id": "S25",
+      "titre": "Jack Mapanje",
+      "institution": "Poetry Foundation",
+      "url": "https://www.poetryfoundation.org/poets/jack-mapanje",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "William Kamkwamba, Speaker",
+      "institution": "TED",
+      "url": "https://www.ted.com/speakers/william_kamkwamba",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Isabel Apawo Phiri joins WCC as new associate general secretary",
+      "institution": "Conseil œcuménique des Églises",
+      "url": "https://www.oikoumene.org/news/isabel-apawo-phiri-joins-wcc-as-new-associate-general-secretary",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2012
+    },
+    {
+      "id": "S28",
+      "titre": "African Proverbs and Riddles (textes du domaine public compilés par Laura Gibbs : Rattray 1907, Stannus 1922)",
+      "institution": "Internet Archive",
+      "url": "https://archive.org/details/pub-domain-african-proverbs",
+      "type": "livre",
+      "licence": "domaine public",
+      "consulte_le": "2026-12-05",
+      "auteur": "Laura Gibbs (compilation)",
+      "annee": 2022
+    },
+    {
+      "id": "S29",
+      "titre": "Glottolog : Nyanja",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/nyan1308",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Glottolog : Tumbuka",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/tumb1250",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Glottolog : Yao",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/yaoo1241",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Glottolog : Malawi Lomwe",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/mala1256",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Glottolog : Malawi Sena",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/mala1475",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Glottolog : Tonga (Nyasa)",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/tong1321",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Glottolog : Nyakyusa-Ngonde",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/nyak1260",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Glottolog : Lambya",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/lamb1272",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "Glottolog : Ndali",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/ndal1241",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Glottolog : English",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Glottolog : Malawian Sign Language",
+      "institution": "Glottolog (MPI-EVA / MPI-SHH)",
+      "url": "https://glottolog.org/resource/languoid/id/mala1549",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Malawi",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Malawi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Languages of Malawi",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Malawi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Chewa people",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Chewa_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Tumbuka people",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Tumbuka_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Ngoni people",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Ngoni_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Sena people",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Sena_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Ngonde people",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Ngonde_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Tonga people of Malawi",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Tonga_people_of_Malawi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Lambya people",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lambya_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Nyakyusa people",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Nyakyusa_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Mang'anja",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Mang%27anja_people",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "John Chilembwe",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/John_Chilembwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Hastings Banda",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Hastings_Banda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Joyce Banda",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Joyce_Banda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Vera Chirwa",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Vera_Chirwa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Rose Chibambo",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Rose_Chibambo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Isabel Apawo Phiri",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Isabel_Apawo_Phiri",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Anastasia Msosa",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Anastasia_Msosa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Mwai Kumwenda",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Mwai_Kumwenda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Chakufwa Chihana",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Chakufwa_Chihana",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Jack Mapanje",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Jack_Mapanje",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "William Kamkwamba",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/William_Kamkwamba",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "David Rubadiri",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/David_Rubadiri",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Steve Chimombo",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Steve_Chimombo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Legson Kayira",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Legson_Kayira",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Gomani II",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Gomani_II",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "File:Chewa mask - Malawi.jpg (Wikimedia Commons)",
+      "institution": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Chewa_mask_-_Malawi.jpg",
+      "type": "base_de_donnees",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05",
+      "auteur": "Hans Hillewaert"
+    },
+    {
+      "id": "S67",
+      "titre": "File:Chewa jar.jpg (Wikimedia Commons)",
+      "institution": "Wikimedia Commons",
+      "url": "https://commons.wikimedia.org/wiki/File:Chewa_jar.jpg",
+      "type": "base_de_donnees",
+      "licence": "CC BY 2.0",
+      "consulte_le": "2026-12-05",
+      "auteur": "cliff1066"
+    }
+  ]
+}

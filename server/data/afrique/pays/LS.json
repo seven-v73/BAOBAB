@@ -1,0 +1,2696 @@
+{
+  "code": "LS",
+  "nom": "Lesotho",
+  "region": "australe",
+  "wikidata": "Q1013",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "Royaume du Lesotho (en sotho du Sud : Muso oa Lesotho ; en anglais : Kingdom of Lesotho)",
+    "capitale": "Maseru",
+    "langues_officielles": [
+      "sotho du Sud",
+      "anglais",
+      "xhosa",
+      "phuthi"
+    ],
+    "langues_nationales": [
+      "sotho du Sud"
+    ],
+    "population": {
+      "valeur": 2363325,
+      "annee": 2025,
+      "source": "S1"
+    },
+    "superficie_km2": 30355,
+    "monnaie": "Loti (pluriel : maloti, LSL), à parité avec le rand sud-africain, également accepté",
+    "resume": "Le Lesotho est un royaume montagneux entièrement enclavé dans l'Afrique du Sud, dont tout le territoire se situe à plus de 1 400 m d'altitude. Son identité nationale s'est forgée au XIXe siècle autour du roi Moshoeshoe Ier, qui réunit depuis sa forteresse de Thaba Bosiu des groupes déplacés par les bouleversements du Mfecane (Difaqane) et sut négocier avec missionnaires, Boers et Britanniques. Placé sous protectorat britannique en 1868 sous le nom de Basutoland, le pays est devenu indépendant le 4 octobre 1966. Le sesotho, parlé par la grande majorité de la population, et l'anglais sont les langues historiques de l'État, rejointes en 2022 par le xhosa et le phuthi selon la loi citée par Wikipédia. Le patrimoine du pays réunit les peintures rupestres san du Drakensberg (bien mixte de l'UNESCO, partagé avec l'Afrique du Sud), les peintures murales litema des femmes, la couverture et le chapeau mokorotlo basotho, la musique à l'accordéon famo et une riche littérature en sesotho.",
+    "sources": [
+      "S1",
+      "S25",
+      "S26",
+      "S20",
+      "S5"
+    ]
+  },
+  "langues": [
+    {
+      "id": "LS-langue-sesotho",
+      "nom": "Sotho du Sud (sesotho)",
+      "nom_local": "Sesotho",
+      "wikidata": "Q34340",
+      "famille": "bantoue (sotho-tswana)",
+      "glottocode": "sout2807",
+      "statut_linguistique": [
+        "officielle",
+        "nationale",
+        "véhiculaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "description": "Le sesotho est la langue nationale du Lesotho et la langue maternelle de la grande majorité des habitants. Il sert au quotidien, à l'école primaire et dans les médias, tandis que l'anglais est réservé aux échanges officiels. Il est aussi parlé en Afrique du Sud et fut l'une des premières langues africaines à être écrite en caractères latins, grâce notamment au travail des missionnaires du XIXe siècle.",
+      "locuteurs": {
+        "valeur": "plus de 90 % de la population (langue maternelle)",
+        "source": "S28"
+      },
+      "sources": [
+        "S12",
+        "S19",
+        "S28",
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Glottocode sout2807 confirmé (Glottolog). « Plus de 90 % » confirmé par Wikipédia (S28) ; l'année 1998 n'était étayée par aucune source lue et a été retirée."
+      }
+    },
+    {
+      "id": "LS-langue-anglais",
+      "nom": "Anglais",
+      "nom_local": "English",
+      "wikidata": "Q1860",
+      "famille": "indo-européenne (germanique)",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "administration",
+        "enseignement"
+      ],
+      "description": "L'anglais est langue officielle, introduite avec le protectorat britannique à partir de 1868. Il est utilisé pour l'administration, le gouvernement et, à partir de la quatrième année du primaire, comme langue d'enseignement. Maîtriser l'anglais ouvre aussi l'accès à l'emploi au Lesotho et en Afrique du Sud.",
+      "sources": [
+        "S13",
+        "S28",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-langue-zoulou",
+      "nom": "Zoulou (isiZulu)",
+      "nom_local": "isiZulu",
+      "wikidata": "Q10179",
+      "famille": "bantoue (nguni)",
+      "glottocode": "zulu1248",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "communautés minoritaires"
+      ],
+      "description": "Le zoulou est parlé par une minorité de Basotho, qui le pratiquent en plus du sesotho. C'est une langue nguni, officielle en Afrique du Sud voisine. Ethnologue la classe parmi les langues indigènes du Lesotho.",
+      "locuteurs": {
+        "valeur": 248000,
+        "annee": 1993,
+        "source": "S28"
+      },
+      "sources": [
+        "S14",
+        "S28",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode zulu1248 (Glottolog) ; 248 000 locuteurs en 1993 confirmé par S28 ; QID Q10179 = Zulu."
+      }
+    },
+    {
+      "id": "LS-langue-xhosa",
+      "nom": "Xhosa (isiXhosa)",
+      "nom_local": "isiXhosa",
+      "wikidata": "Q13218",
+      "famille": "bantoue (nguni)",
+      "glottocode": "xhos1239",
+      "statut_linguistique": [
+        "minoritaire",
+        "officielle (depuis 2022, selon Wikipédia)"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "sud du pays"
+      ],
+      "description": "L'isiXhosa est une langue nguni, parlée dans le pays par un petit nombre de personnes qui parlent aussi le sesotho. Wikipédia indique qu'une loi d'août 2022 l'a ajoutée aux langues officielles, aux côtés du phuthi. Ethnologue la compte parmi les langues indigènes du Lesotho.",
+      "locuteurs": {
+        "valeur": 18000,
+        "source": "S28"
+      },
+      "sources": [
+        "S15",
+        "S28",
+        "S19"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode xhos1239 ; 18 000 locuteurs et statut officiel depuis le 12 août 2022 confirmés par S28 ; QID Q13218 = Xhosa."
+      }
+    },
+    {
+      "id": "LS-langue-phuthi",
+      "nom": "Phuthi (siPhuthi)",
+      "nom_local": "siPhuthi",
+      "famille": "bantoue (nguni, groupe tekela)",
+      "glottocode": "phut1245",
+      "statut_linguistique": [
+        "minoritaire",
+        "officielle (depuis 2022, selon Wikipédia)"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "sud du pays"
+      ],
+      "description": "Le phuthi est la langue des Baphuthi, installés dans le sud du Lesotho. Wikipédia le rattache au groupe tekela des langues nguni, proche phonologiquement du swati. Ses locuteurs parlent généralement aussi le sesotho.",
+      "locuteurs": {
+        "valeur": 43000,
+        "annee": 2002,
+        "source": "S28"
+      },
+      "sources": [
+        "S18",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode phut1245 (Glottolog) ; 43 000 locuteurs en 2002 et statut officiel 2022 confirmés par S28."
+      }
+    },
+    {
+      "id": "LS-langue-lsl",
+      "nom": "Langue des signes du Lesotho",
+      "nom_local": "Lesotho Sign Language",
+      "wikidata": "Q85776313",
+      "famille": "langue des signes",
+      "glottocode": "leso1234",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "langue signée"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "description": "La langue des signes du Lesotho est la langue des communautés sourdes du pays. Glottolog la décrit comme une langue signée distincte, avec sa propre notice de classification. Les informations sur le nombre d'usagers n'ont pas été trouvées dans les sources ouvertes ici.",
+      "sources": [
+        "S16"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode leso1234 (Glottolog, Lesotho Sign Language) ; QID Q85776313 = Lesotho Sign Language."
+      }
+    },
+    {
+      "id": "LS-langue-afrikaans",
+      "nom": "Afrikaans",
+      "nom_local": "Afrikaans",
+      "wikidata": "Q14196",
+      "famille": "indo-européenne (germanique)",
+      "glottocode": "afri1274",
+      "statut_linguistique": [
+        "langue d'immigration"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "communautés venues d'Afrique du Sud"
+      ],
+      "description": "L'afrikaans est parlé principalement en Afrique du Sud et en Namibie ; au Lesotho, Wikipédia le range parmi les langues d'immigration. Sa présence est liée aux relations étroites avec le voisin sud-africain.",
+      "sources": [
+        "S17",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    }
+  ],
+  "peuples": [
+    {
+      "id": "LS-peuple-basotho",
+      "nom": "Basotho (Sotho du Sud)",
+      "langues": [
+        "sesotho",
+        "anglais"
+      ],
+      "regions": [
+        "tout le pays",
+        "Free State (Afrique du Sud)"
+      ],
+      "pays_partages": [
+        "ZA"
+      ],
+      "description": "Les Basotho forment la population majoritaire du Lesotho et partagent langue (sesotho) et coutumes. Leur nation s'est constituée au XIXe siècle autour de Moshoeshoe Ier, qui rassembla des clans et des réfugiés du Mfecane. Beaucoup vivent aussi en Afrique du Sud, notamment dans l'État libre.",
+      "organisation": "Chefferies de clans (chefs principaux et chefs de ward) sous l'autorité d'un roi ; assemblées publiques appelées pitso.",
+      "activites": [
+        "élevage",
+        "agriculture",
+        "migration de travail",
+        "artisanat (chapeaux, couvertures)"
+      ],
+      "sources": [
+        "S8",
+        "S9",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-peuple-bakoena",
+      "nom": "Bakoena (Bamokoteli)",
+      "langues": [
+        "sesotho"
+      ],
+      "regions": [
+        "Menkhoaneng",
+        "Butha-Buthe",
+        "Thaba Bosiu"
+      ],
+      "pays_partages": [],
+      "description": "Les Bakoena, « gens du crocodile », sont le clan dont est issu Moshoeshoe Ier, par la branche des Bamokoteli. Leur histoire est liée aux sites de Menkhoaneng, de Butha-Buthe puis de Thaba Bosiu, où la maison royale s'installa. Aujourd'hui encore, la famille royale du Lesotho se rattache à cette lignée.",
+      "organisation": "Lignage chefferial dont est issue la maison royale.",
+      "activites": [
+        "gouvernement coutumier",
+        "élevage"
+      ],
+      "sources": [
+        "S6",
+        "S8",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-peuple-batlokoa",
+      "nom": "Batlokoa (Tlokwa)",
+      "langues": [
+        "sesotho"
+      ],
+      "regions": [
+        "nord du Lesotho",
+        "Free State"
+      ],
+      "pays_partages": [
+        "ZA"
+      ],
+      "description": "Les Batlokoa, menés par le chef Sekonyela, comptent parmi les groupes qui ont attaqué les Bakoena de Moshoeshoe lors des troubles du Mfecane. Ces conflits, cités par South African History Online et par le dossier de liste indicative, montrent la compétition entre chefferies au début du XIXe siècle.",
+      "organisation": "Chefferie dirigée par Sekonyela au XIXe siècle.",
+      "activites": [],
+      "sources": [
+        "S8",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Sekonyela et les Tlokwa attaquent le camp de Moshoeshoe à Butha Buthe (SAHO, S8) ; batailles contre les Batlokoa citées dans le dossier UNESCO S5."
+      }
+    },
+    {
+      "id": "LS-peuple-baphuthi",
+      "nom": "Baphuthi",
+      "langues": [
+        "phuthi",
+        "sesotho"
+      ],
+      "regions": [
+        "sud du Lesotho",
+        "Mount Moorosi"
+      ],
+      "pays_partages": [
+        "ZA"
+      ],
+      "description": "Les Baphuthi parlent le siPhuthi, langue du groupe tekela. Le dossier de liste indicative mentionne qu'ils ont trouvé refuge à Pitseng, et l'histoire du chef Moorosi les associe à la résistance de 1879 contre l'administration du Cap. Selon Wikipédia, ils seraient environ 43 000 locuteurs au début des années 2000.",
+      "organisation": "Chefferies, dont celle de Moorosi au XIXe siècle.",
+      "activites": [
+        "élevage",
+        "agriculture"
+      ],
+      "sources": [
+        "S5",
+        "S18",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-peuple-xhosa",
+      "nom": "Communautés xhosa du Lesotho",
+      "langues": [
+        "isiXhosa",
+        "sesotho"
+      ],
+      "regions": [
+        "sud du pays"
+      ],
+      "pays_partages": [
+        "ZA"
+      ],
+      "description": "Une petite communauté parle l'isiXhosa, langue nguni plus répandue en Afrique du Sud. Ces habitants parlent généralement aussi le sesotho et vivent dans les mêmes régions que les autres Basotho.",
+      "organisation": "Non documentée dans les sources ouvertes ici.",
+      "activites": [],
+      "sources": [
+        "S15",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-peuple-zoulou",
+      "nom": "Communautés zouloues du Lesotho",
+      "langues": [
+        "isiZulu",
+        "sesotho"
+      ],
+      "regions": [
+        "Lesotho"
+      ],
+      "pays_partages": [
+        "ZA"
+      ],
+      "description": "Wikipédia (d'après Ethnologue) indique qu'une minorité de Basotho parle le zoulou, ce qui reflète les échanges anciens entre la région et ses voisins nguni.",
+      "organisation": "Non documentée dans les sources ouvertes ici.",
+      "activites": [],
+      "sources": [
+        "S14",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-peuple-san",
+      "nom": "San (auteurs des peintures rupestres)",
+      "langues": [],
+      "regions": [
+        "Drakensberg",
+        "Sehlabathebe"
+      ],
+      "pays_partages": [
+        "ZA",
+        "BW",
+        "NA"
+      ],
+      "description": "Les San ont vécu pendant plus de 4 000 ans dans le massif du Drakensberg, où ils ont laissé le plus grand ensemble de peintures rupestres d'Afrique au sud du Sahara. Leur vie spirituelle est représentée dans ces abris. Les populations actuelles du Lesotho sont issues, entre autres, d'un mélange entre les Bantous arrivés plus tard et ces habitants plus anciens.",
+      "organisation": "Bandes de chasseurs-cueilleurs (période ancienne).",
+      "activites": [
+        "chasse",
+        "cueillette",
+        "art rupestre"
+      ],
+      "sources": [
+        "S2",
+        "S8",
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Terme « San » employé par l'UNESCO ; les communautés actuelles et leur éventuelle présence au Lesotho n'ont pas été documentées ici."
+      }
+    },
+    {
+      "id": "LS-peuple-makhoakhoa",
+      "nom": "Makhoakhoa",
+      "langues": [
+        "sesotho"
+      ],
+      "regions": [
+        "Botha-Bothe"
+      ],
+      "pays_partages": [],
+      "description": "Les Makhoakhoa, conduits par le chef Lethole, furent parmi les premiers alliés de Moshoeshoe sur le plateau de Botha-Bothe. Cette alliance est citée dans le dossier de liste indicative comme un exemple de diplomatie précoce.",
+      "organisation": "Chefferie sous l'autorité de Lethole.",
+      "activites": [],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Alliance de Moshoeshoe avec le chef Lethole des Makhoakhoa à Botha-Bothe confirmée par le dossier UNESCO S5."
+      }
+    }
+  ],
+  "sites": [
+    {
+      "id": "LS-site-maloti-drakensberg",
+      "nom": "Parc Maloti-Drakensberg",
+      "type": "patrimoine_mondial",
+      "unesco_id": "985",
+      "inscription": 2000,
+      "wikidata": "Q6744547",
+      "coordonnees": {
+        "lat": -29.4665,
+        "lng": 29.3939
+      },
+      "regions": [
+        "Qacha's Nek (Sehlabathebe)",
+        "Drakensberg"
+      ],
+      "description": "Ce bien transnational réunit le parc national uKhahlamba-Drakensberg, en Afrique du Sud, et le parc national de Sehlabathebe, au Lesotho. Il est inscrit pour ses paysages de falaises basaltiques et de grès, ses nombreux habitats d'espèces endémiques, et pour ses abris ornés qui forment le plus vaste ensemble de peintures rupestres d'Afrique au sud du Sahara. Ces peintures témoignent de la vie spirituelle des San, présents dans la région depuis plus de 4 000 ans.",
+      "periode": "peintures san sur plus de 4 000 ans",
+      "sensible": true,
+      "note_sensibilite": "Art rupestre à valeur spirituelle pour les San ; consulter les communautés concernées avant toute valorisation.",
+      "sources": [
+        "S2",
+        "S25"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO n° 985 ; inscription 2000 confirmée (S2 version japonaise et Wikidata P757/P1435) ; Sehlabathebe au Lesotho ; QID Q6744547 = Maloti-Drakensberg Park."
+      }
+    },
+    {
+      "id": "LS-site-liste-indicative-botho",
+      "nom": "Botho, Diplomatie et Paix : ensemble de sites de la formation de la nation basotho",
+      "type": "liste_indicative",
+      "coordonnees": {
+        "lat": -29.3558,
+        "lng": 27.6706
+      },
+      "regions": [
+        "Butha-Buthe",
+        "Leribe",
+        "Berea",
+        "Maseru"
+      ],
+      "periode": "début du XIXe siècle (Lifaqane)",
+      "description": "Cet ensemble proposé par le Lesotho à la liste indicative de l'UNESCO réunit cinq sites : Menkhoaneng, le plateau de Botha-Bothe, la grotte de Pitseng, la grotte de Malimong et Thaba Bosiu. Il raconte comment la nation basotho s'est formée durant les troubles du Lifaqane, par la diplomatie, la réconciliation et la philosophie du botho (humanité). Les critères (iv) et (v) sont avancés.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Réf. 6920, soumission le 15/12/2025, cinq sites composants confirmés par S5 ; coordonnées de Thaba Bosiu (S29 21 21 E27 40 14) concordent."
+      }
+    },
+    {
+      "id": "LS-site-thaba-bosiu",
+      "nom": "Thaba Bosiu (Montagne de la Nuit)",
+      "nom_local": "Thaba Bosiu",
+      "type": "monument",
+      "coordonnees": {
+        "lat": -29.3558,
+        "lng": 27.6706
+      },
+      "regions": [
+        "Maseru"
+      ],
+      "periode": "1824-1870",
+      "description": "Ce plateau de grès bordé de falaises fut, de 1824 à 1870, le centre politique, culturel et spirituel de la nation basotho. Moshoeshoe Ier y établit sa forteresse, qu'il défendit contre les Ndébélé, les Batlokoa et des troupes boers ; il y fut enterré. Des peintures rupestres san attestent une occupation bien plus ancienne.",
+      "sensible": true,
+      "note_sensibilite": "Lieu de sépulture des rois et lieu spirituel pour les Basotho ; respecter les règles d'accès fixées par les autorités coutumières.",
+      "sources": [
+        "S5",
+        "S7",
+        "S6",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "S5 : de 1824 à 1870, centre politique et spirituel des Basotho ; coordonnées concordantes."
+      }
+    },
+    {
+      "id": "LS-site-menkhoaneng",
+      "nom": "Site patrimonial de Menkhoaneng",
+      "type": "lieu_de_memoire",
+      "coordonnees": {
+        "lat": -28.8901,
+        "lng": 28.222
+      },
+      "regions": [
+        "Leribe"
+      ],
+      "description": "D'après la tradition orale rapportée par le dossier de liste indicative, c'est dans ces vallées que Moshoeshoe, né Lepoqo en 1786, aurait passé sa jeunesse à garder le bétail. Avant le Lifaqane, le site était aussi un carrefour d'échanges entre chefferies voisines.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Menkhoaneng, district de Leribe, coordonnées S28 53.405 E028 13.321 (S5) = -28.8901 / 28.222."
+      }
+    },
+    {
+      "id": "LS-site-botha-bothe",
+      "nom": "Plateau de Botha-Bothe",
+      "type": "lieu_de_memoire",
+      "coordonnees": {
+        "lat": -28.7701,
+        "lng": 28.2792
+      },
+      "regions": [
+        "Butha-Buthe"
+      ],
+      "periode": "début du XIXe siècle",
+      "description": "Ce plateau basaltique du nord des monts Maloti fut l'une des premières places fortes de Moshoeshoe Ier et un refuge pour des groupes déplacés. C'est là que se noua l'alliance avec le chef Lethole des Makhoakhoa. Ses grottes ont servi d'abris, de lieux de soin et de rassemblement.",
+      "sources": [
+        "S5",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-site-grotte-pitseng",
+      "nom": "Grotte de Pitseng",
+      "type": "site_archeologique",
+      "coordonnees": {
+        "lat": -28.8901,
+        "lng": 28.2221
+      },
+      "regions": [
+        "Leribe"
+      ],
+      "description": "Située près de la rivière Pitseng, cette grotte accueillit des groupes migrants, dont les Mapolane et les Baphuthi. Elle servit aussi à protéger des familles durant la guerre du Seqiti (1865-1868).",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Grotte de Pitseng, district de Leribe, S28 53.406 E028 13.327 (S5) ; refuge pendant la guerre Seqiti."
+      }
+    },
+    {
+      "id": "LS-site-grotte-malimong",
+      "nom": "Grotte de Malimong",
+      "type": "site_archeologique",
+      "coordonnees": {
+        "lat": -29.0511,
+        "lng": 28.12
+      },
+      "regions": [
+        "Berea"
+      ],
+      "description": "Cet immense abri-sous-roche d'environ 100 m de large, 19 m de profondeur et 30 m de haut, fermé par une chute d'eau, est lié dans la tradition orale à la réconciliation : Moshoeshoe y aurait pardonné aux meurtriers de son grand-père au lieu de se venger, ce qui facilita leur intégration au royaume.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Grotte de Malimong, district de Berea, S29 03.066 E028 07.200 (S5) = -29.0511 / 28.12."
+      }
+    },
+    {
+      "id": "LS-site-chutes-maletsunyane",
+      "nom": "Chutes de Maletsunyane",
+      "type": "site_naturel",
+      "coordonnees": {
+        "lat": -29.86861,
+        "lng": 28.05167
+      },
+      "regions": [
+        "Maseru (Semonkong)"
+      ],
+      "description": "Les chutes de Maletsunyane tombent de 192 m sur un rebord de basalte, près de la localité de Semonkong (« lieu de la fumée »). Une légende locale attribue l'écho du bassin aux plaintes des personnes qui s'y seraient noyées.",
+      "sources": [
+        "S33"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia (S33) : 192 m, Semonkong, légende de l'écho ; coordonnées 29°52′07″S 28°03′06″E concordantes."
+      }
+    }
+  ],
+  "traditions": [
+    {
+      "id": "LS-tradition-chapeau-basotho",
+      "nom": "Savoirs et savoir-faire de fabrication du chapeau basotho (Moliea-Nyeoe)",
+      "categorie": "artisanat",
+      "nom_local": "Moliea-Nyeoe / mokorotlo",
+      "communautes": [
+        "tisseuses et récolteurs d'herbe moseea"
+      ],
+      "regions": [
+        "Lesotho"
+      ],
+      "langues": [
+        "sesotho"
+      ],
+      "transmission": "vivante",
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "02450",
+        "annee": 2026,
+        "url": "https://ich.unesco.org/en/RL/the-knowledge-craft-techniques-and-skill-of-making-the-basotho-hat-moliea-nyeoe-02450"
+      },
+      "description": "Le chapeau conique appelé aujourd'hui mokorotlo, autrefois molia-nyeoe, est tressé en herbe moseea, avec un bord circulaire et un sommet effilé. Son premier nom rappelle le geste d'un chef ôtant son chapeau à la cour pour signaler un jugement. Récolte, tri, séchage et tressage structurent sa fabrication, les femmes tressant souvent et les hommes récoltant les matériaux.",
+      "sources": [
+        "S4",
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Fiche UNESCO 02450 : inscrit en 2026 (21.COM) sur la Liste représentative ; description (moseea, ancien nom molia-nyeoe, geste du chef) conforme."
+      }
+    },
+    {
+      "id": "LS-tradition-danse-mokorotlo",
+      "nom": "Danse et chant mokorotlo",
+      "categorie": "danse",
+      "nom_local": "Mokorotlo",
+      "communautes": [
+        "hommes et femmes basotho"
+      ],
+      "regions": [
+        "Lesotho"
+      ],
+      "langues": [
+        "sesotho"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "description": "Le mokorotlo est la danse traditionnelle des hommes basotho, associée depuis le XIXe siècle au chapeau du même nom. Wikipédia indique qu'un chant appelé Mokorotlo servait au début du XXe siècle à rallier les participants aux assemblées de village (pitso). Le chapeau est devenu un symbole national, présent sur le drapeau du pays.",
+      "sources": [
+        "S4",
+        "S31",
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Origine du chapeau et de la danse disputée entre sources ; l'inspiration du mont Qiloane est une tradition rapportée."
+      }
+    },
+    {
+      "id": "LS-tradition-litema",
+      "nom": "Litema, art mural des femmes basotho",
+      "categorie": "artisanat",
+      "nom_local": "Litema (ditema)",
+      "communautes": [
+        "femmes basotho"
+      ],
+      "regions": [
+        "Lesotho",
+        "Free State"
+      ],
+      "langues": [
+        "sesotho"
+      ],
+      "transmission": "fragile",
+      "unesco": null,
+      "description": "Les litema sont des décors géométriques que les femmes réalisent sur les murs extérieurs et intérieurs des maisons, par gravure, peinture, relief ou mosaïque de pierres. Le mot vient du verbe « cultiver », car le motif évoque des champs labourés. La thèse de Beyer (2014) parle d'un art en voie de disparition et plaide pour sa documentation et sa revitalisation.",
+      "sources": [
+        "S22",
+        "S27"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Thèse CUT (S22) : art mural des femmes au Lesotho et dans le Free State, en déclin ; mot sesotho signifiant « labourer »."
+      }
+    },
+    {
+      "id": "LS-tradition-couverture-basotho",
+      "nom": "Couverture basotho (seanamarena)",
+      "categorie": "textile",
+      "nom_local": "Couverture basotho",
+      "communautes": [
+        "Basotho"
+      ],
+      "regions": [
+        "Lesotho",
+        "Afrique du Sud"
+      ],
+      "langues": [
+        "sesotho"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "description": "La couverture basotho est un vêtement distinctif porté au Lesotho et en Afrique du Sud, qui a remplacé en grande partie le manteau de peau (kaross). Elle était à l'origine en pure laine, avant l'arrivée de mélanges de fibres. Différents modèles marquent des étapes de la vie, comme les rites de passage.",
+      "sources": [
+        "S30",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Récit d'origine contradictoire (don d'un certain « Mr Howell », 1876 selon Wikipédia en) ; à vérifier auprès d'historiens."
+      }
+    },
+    {
+      "id": "LS-tradition-famo",
+      "nom": "Famo, musique à l'accordéon",
+      "categorie": "musique",
+      "nom_local": "Famo",
+      "communautes": [
+        "bergers",
+        "travailleurs migrants",
+        "musiciennes et musiciens basotho"
+      ],
+      "regions": [
+        "Lesotho",
+        "Afrique du Sud"
+      ],
+      "langues": [
+        "sesotho"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Des rivalités liées à des gangs ont marqué ce genre, avec des morts et des interdictions décidées par l'État (NPR, 2025) ; éviter toute généralisation.",
+      "description": "Le famo est un style traditionnel à l'accordéon, jadis musique des bergers puis des travailleurs migrants. Il reste au cœur du débat sur l'identité culturelle du pays, car des rivalités entre groupes l'ont mêlé à des violences, à des interdictions gouvernementales et à des tensions entre générations.",
+      "sources": [
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "NPR (29 sept. 2025) : famo, musique d'accordéon des bergers et travailleurs migrants, liée à des rivalités mortelles et à des interdictions gouvernementales."
+      }
+    },
+    {
+      "id": "LS-tradition-festival-morija",
+      "nom": "Festival des arts et de la culture de Morija",
+      "categorie": "fete",
+      "nom_local": "Morija Arts & Cultural Festival",
+      "communautes": [
+        "artistes et habitants de Morija"
+      ],
+      "regions": [
+        "Maseru (Morija)"
+      ],
+      "langues": [
+        "sesotho",
+        "anglais"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "description": "Ce festival annuel se tient à Morija, dans le district de Maseru, et est coordonné par le Morija Museum & Archives avec le soutien de la famille royale et du gouvernement. Il rassemble musiques, danses et expressions culturelles du pays, dont une danse de bâtons masculine.",
+      "sources": [
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-tradition-fetes-nationales",
+      "nom": "Fête de Moshoeshoe et fête de l'indépendance",
+      "categorie": "fete",
+      "nom_local": "Moshoeshoe Day / Independence Day",
+      "communautes": [
+        "écoles",
+        "autorités",
+        "population"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "sesotho",
+        "anglais"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "description": "Deux fêtes civiles marquent l'année : la fête de Moshoeshoe, en mars, rend hommage au fondateur de la nation, avec chorales et compétitions scolaires. La fête nationale du 4 octobre commémore l'indépendance de 1966, avec cérémonies officielles et danses traditionnelles.",
+      "sources": [
+        "S26",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates divergentes : 11 mars (Wikipédia fr) ou 12 mars (Encyclopedia.com) pour la fête de Moshoeshoe."
+      }
+    },
+    {
+      "id": "LS-tradition-moruba",
+      "nom": "Moruba, jeu de société",
+      "categorie": "jeu_sport",
+      "nom_local": "Moruba",
+      "communautes": [
+        "Basotho de tous âges"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "langues": [
+        "sesotho"
+      ],
+      "transmission": "vivante",
+      "unesco": null,
+      "description": "Le moruba est un jeu de société très ancien, dont il existe de nombreuses variantes, et auquel on joue à tout âge. Wikipédia le range parmi les jeux emblématiques du pays.",
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia fr (article Lesotho, wikitexte) : « jeu de société millénaire dont il existe de nombreuses variantes, auquel on joue à tout âge »."
+      }
+    },
+    {
+      "id": "LS-tradition-combat-de-batons",
+      "nom": "Combat de bâtons (mulamu)",
+      "categorie": "jeu_sport",
+      "nom_local": "Stick-fighting",
+      "communautes": [
+        "hommes basotho"
+      ],
+      "regions": [
+        "zones rurales"
+      ],
+      "langues": [
+        "sesotho"
+      ],
+      "transmission": "fragile",
+      "unesco": null,
+      "sensible": true,
+      "note_sensibilite": "Pratique issue des rites d'initiation selon Wikipédia ; vérifier avec des détenteurs de savoirs ce qui peut être décrit publiquement.",
+      "description": "Le combat de bâtons est un art martial pratiqué avec un bâton court décoré, le mulamu. Selon Wikipédia, il trouve ses origines dans les rites d'initiation et dans la vie pastorale.",
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia fr : stick-fighting avec un bâton court décoré (mulamu), origines dans les rites d'initiation et la vie pastorale."
+      }
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "LS-personnalite-moshoeshoe-i",
+      "nom": "Moshoeshoe Ier",
+      "wikidata": "Q469775",
+      "naissance": {
+        "date": "vers 1786",
+        "lieu": "Menkhoaneng (nord du Lesotho actuel)"
+      },
+      "deces": {
+        "date": "1870-03-11",
+        "lieu": "inhumé à Thaba Bosiu (selon Wikipédia)"
+      },
+      "roles": [
+        "fondateur du royaume basotho",
+        "chef des Bamokoteli"
+      ],
+      "domaines": [
+        "politique",
+        "diplomatie"
+      ],
+      "epoque": "XIXe siècle",
+      "description": "Né Lepoqo, Moshoeshoe succède à son père vers 1820 et rassemble des groupes déplacés par les guerres du Mfecane. Il installe sa capitale à Thaba Bosiu en 1824 et accueille les missionnaires de la Société des missions évangéliques de Paris en 1833. Sa diplomatie face aux Boers puis aux Britanniques lui permet de préserver l'existence de son royaume, placé sous protectorat britannique en 1868.",
+      "sources": [
+        "S6",
+        "S9",
+        "S5",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance vers 1786 à Menkhoaneng (SAHO S6 ; 1786 dans S5), mort le 11 mars 1870 (SAHO) ; QID Q469775 = Moshoeshoe I."
+      }
+    },
+    {
+      "id": "LS-personnalite-moorosi",
+      "nom": "Moorosi",
+      "wikidata": "Q6908462",
+      "roles": [
+        "chef des Baphuthi"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XIXe siècle",
+      "description": "Moorosi était un chef baphuthi du sud du Basutoland. En 1879, il mena une révolte contre l'administration de la colonie du Cap pour défendre son indépendance au sud de l'Orange. Selon Wikipédia, Londres refusa d'aider le Cap, mais des chefs sotho dont Letsie, fils aîné de Moshoeshoe, intervinrent.",
+      "sources": [
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipédia (S34) : chef baphuthi, révolte de 1879 contre le Cap ; QID Q6908462 = Moorosi."
+      }
+    },
+    {
+      "id": "LS-personnalite-mantsebo",
+      "nom": "'Mantšebo",
+      "wikidata": "Q2729899",
+      "roles": [
+        "régente du Basutoland"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "description": "'Mantšebo dirigea le Basutoland de 1941 à 1960 comme régente pour son beau-fils, le futur Moshoeshoe II. Elle appartient aux femmes qui ont exercé le pouvoir suprême dans l'histoire du pays.",
+      "sources": [
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Régente de 1941 à 1960 pour son beau-fils, futur Moshoeshoe II (S45) ; QID Q2729899."
+      }
+    },
+    {
+      "id": "LS-personnalite-mamohato",
+      "nom": "'Mamohato Bereng Seeiso",
+      "wikidata": "Q459286",
+      "naissance": {
+        "date": "1941-04-28",
+        "lieu": "Tebang, district de Mafeteng"
+      },
+      "deces": {
+        "date": "2003-09-06",
+        "lieu": "mission d'Auray, Mantsonyane (retraite catholique)"
+      },
+      "roles": [
+        "régente (trois fois)",
+        "reine mère"
+      ],
+      "domaines": [
+        "politique",
+        "action sociale"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Née princesse Tabitha 'Masentle Lerotholi Mojela, elle fut régente chef de l'État en 1970, en 1990 et en 1996. Surnommée « Mère de la nation », elle a créé dans les années 1980 l'association Hlokomela Bana (« Prenez soin des enfants »), qui soutient des enfants orphelins ou handicapés.",
+      "sources": [
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Née le 28 avril 1941 à Tebang, morte le 6 sept. 2003 à la mission d'Auray, Mantsonyane ; trois régences (S43)."
+      }
+    },
+    {
+      "id": "LS-personnalite-masenate",
+      "nom": "'Masenate Mohato Seeiso",
+      "wikidata": "Q2804870",
+      "naissance": {
+        "date": "1976-06-02"
+      },
+      "roles": [
+        "reine du Lesotho"
+      ],
+      "domaines": [
+        "action sociale"
+      ],
+      "epoque": "XXIe siècle",
+      "description": "Née Anna Karabo Motšoeneng, elle est reine du Lesotho comme épouse de Letsie III. Elle fut la première personne issue du peuple à entrer par mariage dans la famille royale dans l'histoire moderne du pays. Elle soutient plusieurs associations, notamment dans la lutte contre le VIH/sida.",
+      "sources": [
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Née le 2 juin 1976 (S44) ; QID Q2804870."
+      }
+    },
+    {
+      "id": "LS-personnalite-majara",
+      "nom": "Nthomeng Majara",
+      "wikidata": "Q42732928",
+      "naissance": {
+        "date": "1963-06-08"
+      },
+      "roles": [
+        "juriste",
+        "cheffe de la justice (2014-2018)",
+        "vice-Première ministre"
+      ],
+      "domaines": [
+        "droit",
+        "politique"
+      ],
+      "epoque": "XXIe siècle",
+      "description": "Juriste, Nthomeng Majara fut Chief Justice du Lesotho de 2014 à 2018, première femme à ce poste. Elle est ensuite devenue vice-Première ministre, fonction qu'elle occupe depuis 2022 selon Wikipédia, au sein du parti Revolution for Prosperity.",
+      "sources": [
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Née le 8 juin 1963 ; cheffe de la justice 2014-2018, vice-Première ministre (S47)."
+      }
+    },
+    {
+      "id": "LS-personnalite-khaketla",
+      "nom": "Ntšeliseng 'Masechele Khaketla",
+      "wikidata": "Q39288351",
+      "naissance": {
+        "date": "1918"
+      },
+      "deces": {
+        "date": "2012"
+      },
+      "roles": [
+        "dramaturge",
+        "poétesse",
+        "enseignante",
+        "traductrice"
+      ],
+      "domaines": [
+        "littérature",
+        "éducation"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Enseignante et autrice en sesotho, elle fut dramaturge, poétesse, nouvelliste et traductrice. Elle est la première Mosotho à obtenir une licence, à l'université de Fort Hare en 1941.",
+      "sources": [
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1918-2012 (S46 : 1er janvier 1918 - 16 août 2012) ; QID Q39288351."
+      }
+    },
+    {
+      "id": "LS-personnalite-nthunya",
+      "nom": "Mpho 'M'atsepo Nthunya",
+      "wikidata": "Q51132108",
+      "naissance": {
+        "date": "1930"
+      },
+      "roles": [
+        "autrice",
+        "travailleuse domestique"
+      ],
+      "domaines": [
+        "littérature",
+        "mémoire orale"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Aînée du Lesotho, Mpho Nthunya a travaillé trente ans comme employée domestique pour faire vivre onze personnes. Avec l'écrivaine américaine K. Limakatso Kendall, elle a mis en récit sa vie dans « Singing Away the Hunger » (1996).",
+      "sources": [
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Née en 1930 (S38) ; autrice de Singing Away the Hunger ; QID Q51132108."
+      }
+    },
+    {
+      "id": "LS-personnalite-mofolo",
+      "nom": "Thomas Mofolo",
+      "wikidata": "Q1452076",
+      "naissance": {
+        "date": "1876-12-22",
+        "lieu": "Ha Khojane, district de Mafeteng"
+      },
+      "deces": {
+        "date": "1948-09-08"
+      },
+      "roles": [
+        "romancier"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Thomas Mofolo est souvent considéré comme le premier romancier africain et l'un des plus grands auteurs en langue africaine. Ses trois livres, écrits entre 1905 et 1910 d'abord en sesotho, ont été largement traduits. Parmi eux, « Chaka » est un récit mythique de l'ascension et de la chute du roi zoulou.",
+      "sources": [
+        "S36",
+        "S37"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 22 déc. 1876 à Ha Khojane (Mafeteng), mort le 8 sept. 1948 (S36) ; QID Q1452076."
+      }
+    },
+    {
+      "id": "LS-personnalite-mabathoana",
+      "nom": "Emmanuel Mabathoana",
+      "naissance": {
+        "date": "1904-12-29",
+        "lieu": "Mokhokhong, Roma"
+      },
+      "deces": {
+        "date": "1966-09-19",
+        "lieu": "en vol entre Maseru et Pretoria"
+      },
+      "roles": [
+        "prêtre",
+        "évêque de Leribe (1952)",
+        "archevêque de Maseru (1961)",
+        "linguiste"
+      ],
+      "domaines": [
+        "religion",
+        "langues"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Premier évêque basotho du nouveau diocèse de Leribe, consacré en 1953, il devint en 1961 premier archevêque de Maseru. Linguiste réputé, il traduisit la Bible en sotho et composa des hymnes pour le recueil catholique en sesotho. Il mourut lors d'un vol en 1966.",
+      "sources": [
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "DACB (S10) : né le 29 déc. 1904 à Mokhokhong, Roma ; évêque de Leribe (diocèse créé en déc. 1952), archevêque de Maseru en 1961 ; mort le 19 sept. 1966 en vol Maseru-Pretoria."
+      }
+    },
+    {
+      "id": "LS-personnalite-moshoeshoe-ii",
+      "nom": "Moshoeshoe II",
+      "wikidata": "Q544951",
+      "naissance": {
+        "date": "1938-05-02"
+      },
+      "deces": {
+        "date": "1996-01-15"
+      },
+      "roles": [
+        "chef suprême du Basutoland",
+        "roi du Lesotho"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Né Constantine Bereng Seeiso, il est chef suprême du Basutoland à partir de 1960 puis roi du Lesotho indépendant en 1966. Il fut exilé en 1990, rétabli en 1995 et mourut en 1996 dans un accident de voiture. Son règne illustre les tensions entre monarchie, armée et partis après l'indépendance.",
+      "sensible": true,
+      "note_sensibilite": "Période de coups d'État et de contestations politiques ; présentation neutre.",
+      "sources": [
+        "S39",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "2 mai 1938 - 15 janvier 1996 (S39) ; QID Q544951."
+      }
+    },
+    {
+      "id": "LS-personnalite-letsie-iii",
+      "nom": "Letsie III",
+      "wikidata": "Q57537",
+      "naissance": {
+        "date": "1963-07-17",
+        "lieu": "hôpital Scott, Morija"
+      },
+      "roles": [
+        "roi du Lesotho"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "description": "Né Mohato Bereng Seeiso, il succède à son père en 1990 puis, après la mort de celui-ci en 1996, règne à nouveau jusqu'à aujourd'hui. Monarque constitutionnel, ses fonctions sont surtout cérémonielles. Il a étudié le droit à l'université nationale du Lesotho, puis au Royaume-Uni.",
+      "sources": [
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 17 juillet 1963 à l'hôpital Scott de Morija (S40) ; QID Q57537."
+      }
+    },
+    {
+      "id": "LS-personnalite-mokhehle",
+      "nom": "Ntsu Mokhehle",
+      "wikidata": "Q278544",
+      "naissance": {
+        "date": "1918-12-26",
+        "lieu": "village de Mokhehle, près de Teyateyaneng"
+      },
+      "deces": {
+        "date": "1999-01-06"
+      },
+      "roles": [
+        "Premier ministre (1993-1998)",
+        "fondateur de partis"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Formé à l'université de Fort Hare, Mokhehle fonda un parti nationaliste qui devint le Basotho Congress Party, puis le Lesotho Congress for Democracy en 1997. Il remporta les élections de 1993 et dirigea le gouvernement jusqu'en 1998.",
+      "sensible": true,
+      "note_sensibilite": "Vie politique contestée ; présentation neutre.",
+      "sources": [
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 26 déc. 1918 au village de Mokhehle près de Teyateyaneng, mort le 6 janv. 1999 (S41) ; QID Q278544."
+      }
+    },
+    {
+      "id": "LS-personnalite-jonathan",
+      "nom": "Leabua Jonathan",
+      "wikidata": "Q1347953",
+      "naissance": {
+        "date": "1914-10-30",
+        "lieu": "Leribe"
+      },
+      "deces": {
+        "date": "1987-04-05"
+      },
+      "roles": [
+        "premier Premier ministre du Lesotho (1965-1986)"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "description": "Chef mineur et arrière-petit-fils de Moshoeshoe Ier, il fonda en 1959 le Basutoland National Party et devint Premier ministre. Après les élections de janvier 1970 qu'il annula, il garda le pouvoir jusqu'au coup d'État militaire de 1986.",
+      "sensible": true,
+      "note_sensibilite": "Annulation des élections de 1970 ; jugement historique disputé, présentation neutre.",
+      "sources": [
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 30 oct. 1914 à Leribe, mort le 5 avril 1987 (S42) ; QID Q1347953."
+      }
+    },
+    {
+      "id": "LS-personnalite-mosese",
+      "nom": "Lemohang Jeremiah Mosese",
+      "wikidata": "Q74760199",
+      "naissance": {
+        "date": "1980-01-17",
+        "lieu": "Hlotse"
+      },
+      "roles": [
+        "réalisateur",
+        "scénariste",
+        "artiste visuel"
+      ],
+      "domaines": [
+        "cinéma",
+        "arts visuels"
+      ],
+      "epoque": "XXIe siècle",
+      "description": "Cinéaste et artiste visuel mosotho, il a grandi à Hlotse où il regardait des films dans une salle communautaire abandonnée, avant d'écrire de la poésie puis de réaliser des films. Il vit à Berlin. Son film « This Is Not a Burial, It's a Resurrection » (2019) fut la première soumission du Lesotho aux Oscars.",
+      "sources": [
+        "S48",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 17 janvier 1980 à Hlotse (S49) ; QID Q74760199."
+      }
+    }
+  ],
+  "evenements": [
+    {
+      "id": "LS-evenement-art-rupestre-san",
+      "titre": "Peintures rupestres san du Drakensberg",
+      "date": "-001999-01-01",
+      "date_affichee": "sur plus de 4 000 ans",
+      "precision": "siecle",
+      "description": "Les San ont décoré pendant plus de quatre millénaires les abris du massif du Drakensberg, constituant l'ensemble de peintures rupestres le plus dense d'Afrique au sud du Sahara. Le dossier UNESCO du parc Maloti-Drakensberg les relie à leur vie spirituelle.",
+      "acteurs": [
+        "San"
+      ],
+      "sources": [
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date indicative : la source donne une durée (« plus de 4 000 ans »), pas de début précis."
+      }
+    },
+    {
+      "id": "LS-evenement-arrivee-sotho",
+      "titre": "Installation des Sotho",
+      "date": "1600-01-01",
+      "date_affichee": "XVIe siècle (vers 1600)",
+      "precision": "siecle",
+      "description": "Vers 1600, des groupes bantous fuyant des guerres arrivent dans une région peuplée de San et s'y installent. La population actuelle est née du mélange de ces groupes.",
+      "acteurs": [
+        "Sotho",
+        "San"
+      ],
+      "sources": [
+        "S26",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia fr : XVIe siècle ; Encyclopedia.com : vers 1600."
+      }
+    },
+    {
+      "id": "LS-evenement-naissance-moshoeshoe",
+      "titre": "Naissance de Moshoeshoe (Lepoqo)",
+      "date": "1786-01-01",
+      "date_affichee": "vers 1786",
+      "precision": "annee",
+      "description": "D'après la tradition orale rapportée par l'UNESCO et par South African History Online, le futur fondateur du royaume basotho naît vers 1786 à Menkhoaneng, dans le nord du Lesotho actuel.",
+      "acteurs": [
+        "Moshoeshoe Ier"
+      ],
+      "sources": [
+        "S6",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-mfecane",
+      "titre": "Mfecane (Difaqane) : bouleversements en Afrique australe",
+      "date": "1813-01-01",
+      "date_affichee": "vers 1813-1830",
+      "precision": "annee",
+      "description": "Une période de migrations et de conflits, que les sources appellent Mfecane ou Difaqane, déplace de nombreux groupes dans la région. Moshoeshoe réunit alors des réfugiés pour former la nation basotho.",
+      "fin": "1830-12-31",
+      "sources": [
+        "S6",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Mfecane/difaqane 1813-1830 (SAHO S6)."
+      }
+    },
+    {
+      "id": "LS-evenement-moshoeshoe-chef",
+      "titre": "Moshoeshoe devient chef des Bamokoteli",
+      "date": "1820-01-01",
+      "date_affichee": "1820",
+      "precision": "annee",
+      "description": "Moshoeshoe succède à son père Mokhachane à la tête des Bamokoteli et s'installe d'abord à Butha-Buthe, qu'il fortifie.",
+      "acteurs": [
+        "Moshoeshoe Ier"
+      ],
+      "sources": [
+        "S6",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Moshoeshoe succède à son père en 1820 (SAHO S6)."
+      }
+    },
+    {
+      "id": "LS-evenement-thaba-bosiu-1824",
+      "titre": "Installation à Thaba Bosiu",
+      "date": "1824-01-01",
+      "date_affichee": "1824",
+      "precision": "annee",
+      "description": "Moshoeshoe et ses partisans gravissent la montagne de Thaba Bosiu, qui devient jusqu'en 1870 le cœur politique et spirituel du royaume basotho.",
+      "acteurs": [
+        "Moshoeshoe Ier"
+      ],
+      "sources": [
+        "S5",
+        "S7",
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Thaba Bosiu centre des Basotho de 1824 à 1870 (S5)."
+      }
+    },
+    {
+      "id": "LS-evenement-attaque-ndebele",
+      "titre": "Attaque ndébélé repoussée à Thaba Bosiu",
+      "date": "1830-01-01",
+      "date_affichee": "1830 ou 1831",
+      "precision": "annee",
+      "description": "Les Ndébélé attaquent Thaba Bosiu et sont défaits. Selon South African History Online, Moshoeshoe leur envoie ensuite des vaches en geste diplomatique.",
+      "acteurs": [
+        "Ndébélé",
+        "Basotho"
+      ],
+      "sources": [
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Attaque ndebele sur Thaba Bosiu en 1830 ou 1831 (SAHO S8)."
+      }
+    },
+    {
+      "id": "LS-evenement-missionnaires-1833",
+      "titre": "Arrivée des missionnaires de Paris",
+      "date": "1833-01-01",
+      "date_affichee": "1833",
+      "precision": "annee",
+      "description": "Moshoeshoe accueille des missionnaires de la Société des missions évangéliques de Paris, dont Eugène Casalis et Thomas Arbousset. Ils deviennent des conseillers et aident à fixer l'écriture du sesotho.",
+      "acteurs": [
+        "Moshoeshoe Ier",
+        "missionnaires français"
+      ],
+      "sources": [
+        "S9",
+        "S6",
+        "S11",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Missionnaires de Paris en 1833 (SAHO S6, DACB S9)."
+      }
+    },
+    {
+      "id": "LS-evenement-guerres-britanniques",
+      "titre": "Affrontements avec les troupes britanniques",
+      "date": "1851-01-01",
+      "date_affichee": "1851-1852",
+      "precision": "annee",
+      "description": "Des différends de frontière opposent les Basotho aux forces britanniques lors de batailles en 1851 et en 1852, que South African History Online dit gagnées par les Basotho.",
+      "fin": "1852-12-31",
+      "sources": [
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Batailles de 1851 et 1852 gagnées par les Basotho (SAHO S6)."
+      }
+    },
+    {
+      "id": "LS-evenement-guerres-boers",
+      "titre": "Guerres avec les Boers de l'État libre d'Orange",
+      "date": "1858-01-01",
+      "date_affichee": "1858-1868",
+      "precision": "annee",
+      "description": "Les Boers de l'État libre d'Orange attaquent à plusieurs reprises le royaume basotho, qui perd ses terres fertiles à l'ouest de la rivière Caledon.",
+      "acteurs": [
+        "Basotho",
+        "Boers"
+      ],
+      "fin": "1868-12-31",
+      "sources": [
+        "S26",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-guerre-seqiti",
+      "titre": "Guerre du Seqiti",
+      "date": "1865-01-01",
+      "date_affichee": "1865-1868",
+      "precision": "annee",
+      "description": "Durant cette guerre, la grotte de Pitseng protège des familles, selon le dossier UNESCO de liste indicative.",
+      "fin": "1868-12-31",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-protectorat-1868",
+      "titre": "Protectorat britannique",
+      "date": "1868-03-12",
+      "date_affichee": "12 mars 1868",
+      "precision": "jour",
+      "description": "Après les défaites contre les Boers, Moshoeshoe demande la protection britannique. Le pays devient un protectorat et ses frontières actuelles sont fixées.",
+      "acteurs": [
+        "Moshoeshoe Ier",
+        "Royaume-Uni"
+      ],
+      "sources": [
+        "S8",
+        "S6",
+        "S29",
+        "S35"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Protectorat britannique, 12 mars 1868 (S35, SAHO S8)."
+      }
+    },
+    {
+      "id": "LS-evenement-aliwal-north",
+      "titre": "Convention d'Aliwal North",
+      "date": "1869-01-01",
+      "date_affichee": "1869",
+      "precision": "annee",
+      "description": "Les frontières du Basutoland sont délimitées sous parrainage britannique, laissant de nombreuses personnes sesotho hors du royaume, dans l'État libre d'Orange.",
+      "acteurs": [
+        "Royaume-Uni",
+        "État libre d'Orange",
+        "Basotho"
+      ],
+      "sources": [
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Convention d'Aliwal North, 1869 (S29)."
+      }
+    },
+    {
+      "id": "LS-evenement-mort-moshoeshoe",
+      "titre": "Mort de Moshoeshoe Ier",
+      "date": "1870-03-11",
+      "date_affichee": "11 mars 1870",
+      "precision": "jour",
+      "description": "Le fondateur du royaume meurt, selon South African History Online ; il est inhumé au sommet de Thaba Bosiu.",
+      "acteurs": [
+        "Moshoeshoe Ier"
+      ],
+      "sources": [
+        "S6",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Mort le 11 mars 1870 (SAHO)."
+      }
+    },
+    {
+      "id": "LS-evenement-annexion-cap",
+      "titre": "Rattachement à la colonie du Cap",
+      "date": "1871-01-01",
+      "date_affichee": "1871",
+      "precision": "annee",
+      "description": "Le Basutoland est annexé à la colonie du Cap, un an après la mort de Moshoeshoe.",
+      "acteurs": [
+        "colonie du Cap"
+      ],
+      "sources": [
+        "S6",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Intégration à la colonie du Cap un an après la mort de Moshoeshoe (SAHO S6)."
+      }
+    },
+    {
+      "id": "LS-evenement-revolte-moorosi",
+      "titre": "Révolte de Moorosi",
+      "date": "1879-01-01",
+      "date_affichee": "1879",
+      "precision": "annee",
+      "description": "Le chef baphuthi Moorosi se révolte contre le gouvernement du Cap pour défendre son indépendance au sud de l'Orange.",
+      "acteurs": [
+        "Moorosi",
+        "colonie du Cap"
+      ],
+      "sources": [
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-guerre-des-fusils",
+      "titre": "Guerre des fusils (Basuto Gun War)",
+      "date": "1880-09-13",
+      "date_affichee": "13 sept. 1880 - 29 avril 1881",
+      "precision": "jour",
+      "description": "Les Basotho se soulèvent contre la tentative du Cap de les désarmer et en sortent victorieux. Le territoire passe ensuite sous administration directe de Londres.",
+      "acteurs": [
+        "Basotho",
+        "colonie du Cap"
+      ],
+      "fin": "1881-04-29",
+      "sources": [
+        "S35",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "13 sept. 1880 - 29 avril 1881 (S35)."
+      }
+    },
+    {
+      "id": "LS-evenement-basutoland-1884",
+      "titre": "Retour à l'administration britannique directe",
+      "date": "1884-01-01",
+      "date_affichee": "1884",
+      "precision": "annee",
+      "description": "Basutoland devient un territoire britannique distinct, qui le restera jusqu'à l'indépendance de 1966.",
+      "acteurs": [
+        "Royaume-Uni"
+      ],
+      "sources": [
+        "S6",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "1884 : protectorat britannique séparé (SAHO S6)."
+      }
+    },
+    {
+      "id": "LS-evenement-union-1910",
+      "titre": "Le Basutoland reste à l'écart de l'Union sud-africaine",
+      "date": "1910-01-01",
+      "date_affichee": "1910",
+      "precision": "annee",
+      "description": "Lors de la création de l'Union d'Afrique du Sud, le Basutoland demeure un territoire autonome sous protectorat britannique, ce que Wikipédia attribue en partie à sa géographie montagneuse.",
+      "acteurs": [
+        "Royaume-Uni"
+      ],
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-chaka-1925",
+      "titre": "Publication de « Chaka » en sesotho",
+      "date": "1925-01-01",
+      "date_affichee": "1925",
+      "precision": "annee",
+      "description": "Le roman de Thomas Mofolo, soumis dès 1910 à l'éditeur de Morija, paraît finalement en 1925, avant sa traduction anglaise de 1931.",
+      "acteurs": [
+        "Thomas Mofolo"
+      ],
+      "sources": [
+        "S37"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-mabathoana-1961",
+      "titre": "Mabathoana, premier archevêque de Maseru",
+      "date": "1961-01-01",
+      "date_affichee": "janvier 1961",
+      "precision": "mois",
+      "description": "Emmanuel Mabathoana devient le premier archevêque de Maseru, premier Africain à ce rang au sud du Zambèze selon le DACB.",
+      "acteurs": [
+        "Emmanuel Mabathoana"
+      ],
+      "sources": [
+        "S10"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-independance",
+      "titre": "Indépendance du Lesotho",
+      "date": "1966-10-04",
+      "date_affichee": "4 octobre 1966",
+      "precision": "jour",
+      "description": "Le Basutoland devient le royaume du Lesotho dans le cadre du Commonwealth. La date est célébrée chaque année comme fête nationale.",
+      "acteurs": [
+        "Royaume-Uni",
+        "Lesotho"
+      ],
+      "sources": [
+        "S26",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-elections-1970",
+      "titre": "Annulation des élections de 1970",
+      "date": "1970-01-01",
+      "date_affichee": "janvier 1970",
+      "precision": "mois",
+      "description": "Le Premier ministre Leabua Jonathan annule les élections, déclare l'état d'urgence et suspend la constitution ; le roi Moshoeshoe II part en exil en avril.",
+      "acteurs": [
+        "Leabua Jonathan",
+        "Moshoeshoe II"
+      ],
+      "sources": [
+        "S26",
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-coup-1986",
+      "titre": "Coup d'État militaire de 1986",
+      "date": "1986-01-01",
+      "date_affichee": "1986",
+      "precision": "annee",
+      "description": "Le général Justin Lekhanya renverse Leabua Jonathan et rend ses pouvoirs au roi.",
+      "acteurs": [
+        "armée du Lesotho"
+      ],
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-exil-1990",
+      "titre": "Exil de Moshoeshoe II, Letsie III roi",
+      "date": "1990-11-12",
+      "date_affichee": "12 novembre 1990",
+      "precision": "jour",
+      "description": "Le roi Moshoeshoe II est exilé en Angleterre ; son fils Letsie III est appelé au trône le 12 novembre 1990.",
+      "acteurs": [
+        "Moshoeshoe II",
+        "Letsie III"
+      ],
+      "sources": [
+        "S26",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Letsie III appelé au trône le 12 novembre 1990 (Wikipédia fr S26)."
+      }
+    },
+    {
+      "id": "LS-evenement-elections-1993",
+      "titre": "Retour au gouvernement constitutionnel",
+      "date": "1993-04-02",
+      "date_affichee": "2 avril 1993",
+      "precision": "jour",
+      "description": "Après 23 ans de pouvoir militaire ou autoritaire, un gouvernement constitutionnel est rétabli. Ntsu Mokhehle devient Premier ministre le 2 avril 1993.",
+      "acteurs": [
+        "Ntsu Mokhehle"
+      ],
+      "sources": [
+        "S26",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-mort-moshoeshoe-ii",
+      "titre": "Mort de Moshoeshoe II",
+      "date": "1996-01-15",
+      "date_affichee": "15 janvier 1996",
+      "precision": "jour",
+      "description": "Moshoeshoe II, rétabli en 1995, meurt dans un accident de voiture ; Letsie III lui succède.",
+      "acteurs": [
+        "Moshoeshoe II",
+        "Letsie III"
+      ],
+      "sources": [
+        "S26",
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "15 janvier 1996 (S39)."
+      }
+    },
+    {
+      "id": "LS-evenement-troubles-1998",
+      "titre": "Troubles de 1998 et intervention sud-africaine",
+      "date": "1998-01-01",
+      "date_affichee": "1998",
+      "precision": "annee",
+      "description": "Des élections contestées provoquent manifestations violentes et mutinerie, suivies d'une brève mais sanglante intervention de l'Afrique du Sud. Une réforme constitutionnelle rétablit ensuite une stabilité relative.",
+      "acteurs": [
+        "Afrique du Sud"
+      ],
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier"
+      }
+    },
+    {
+      "id": "LS-evenement-inscription-2000",
+      "titre": "Inscription du parc Maloti-Drakensberg",
+      "date": "2000-01-01",
+      "date_affichee": "2000",
+      "precision": "annee",
+      "description": "Le parc Maloti-Drakensberg est inscrit au patrimoine mondial comme bien mixte transnational. Le parc de Sehlabathebe, au Lesotho, fait partie du bien.",
+      "acteurs": [
+        "UNESCO"
+      ],
+      "sources": [
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Inscription en 2000 confirmée (S2) ; la mention « extension 2013 » n'est pas dans les sources citées et a été retirée de date_affichee."
+      }
+    },
+    {
+      "id": "LS-evenement-ratification-ich",
+      "titre": "Ratification de la Convention de 2003 sur le patrimoine immatériel",
+      "date": "2008-07-29",
+      "date_affichee": "29 juillet 2008",
+      "precision": "jour",
+      "description": "Le Lesotho ratifie la Convention de l'UNESCO pour la sauvegarde du patrimoine culturel immatériel.",
+      "acteurs": [
+        "Lesotho",
+        "UNESCO"
+      ],
+      "sources": [
+        "S3"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Ratification de la Convention ICH le 29 juillet 2008 (page UNESCO S3)."
+      }
+    },
+    {
+      "id": "LS-evenement-coup-2014",
+      "titre": "Coup de force militaire de 2014",
+      "date": "2014-08-30",
+      "date_affichee": "30 août 2014",
+      "precision": "jour",
+      "description": "Le général Tlali Kamoli, limogé, dirige un coup de force ; le Premier ministre Tom Thabane quitte le pays puis revient quelques jours plus tard.",
+      "acteurs": [
+        "Tlali Kamoli",
+        "Tom Thabane"
+      ],
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "30 août 2014, général Kamoli, retour de Thabane le 2 septembre (S26)."
+      }
+    },
+    {
+      "id": "LS-evenement-langues-2022",
+      "titre": "Xhosa et phuthi ajoutés aux langues officielles",
+      "date": "2022-08-12",
+      "date_affichee": "12 août 2022",
+      "precision": "jour",
+      "description": "Selon Wikipédia (en), une loi amendée le 12 août 2022 ajoute l'isiXhosa et le siPhuthi aux langues officielles aux côtés du sesotho et de l'anglais.",
+      "acteurs": [
+        "Parlement du Lesotho"
+      ],
+      "sources": [
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Ajout du xhosa et du phuthi comme langues officielles le 12 août 2022 (S28)."
+      }
+    },
+    {
+      "id": "LS-evenement-liste-indicative-2025",
+      "titre": "Dépôt de la candidature « Botho, Diplomatie et Paix »",
+      "date": "2025-12-15",
+      "date_affichee": "15 décembre 2025",
+      "precision": "jour",
+      "description": "Le Lesotho soumet à la liste indicative de l'UNESCO un ensemble de cinq sites liés à la formation de la nation basotho.",
+      "acteurs": [
+        "Ministry of Tourism, Sport, Art and Culture"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Soumission du dossier le 15/12/2025 (S5)."
+      }
+    },
+    {
+      "id": "LS-evenement-chapeau-2026",
+      "titre": "Inscription du chapeau basotho à l'UNESCO",
+      "date": "2026-01-01",
+      "date_affichee": "2026",
+      "precision": "annee",
+      "description": "Le chapeau basotho (Moliea-Nyeoe) est inscrit sur la Liste représentative du patrimoine culturel immatériel. Date précise de la session non lue.",
+      "acteurs": [
+        "UNESCO",
+        "Lesotho"
+      ],
+      "sources": [
+        "S4"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2026 (21.COM) (UNESCO S4)."
+      }
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "LS-oeuvre-tambour-met",
+      "titre": "Tambour (Sotho, Lesotho)",
+      "type": "instrument",
+      "communaute": "Sotho (Basotho)",
+      "materiaux": [
+        "argile",
+        "peau"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "1986.467.64",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/503324",
+      "droits": "Image non libre ; notice consultable en ligne",
+      "periode": "XXe siècle",
+      "description": "Ce tambour du XXe siècle, attribué au peuple sotho du Lesotho, associe un corps en argile et une peau. Il a été donné au Metropolitan Museum par Herbert J. Harris en 1986 et conservé au département des instruments de musique.",
+      "sources": [
+        "S23"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met : inv. 1986.467.64, Drum, Sotho people, Lesotho, argile et peau, 20e siècle, don Herbert J. Harris 1986, hors domaine public."
+      }
+    },
+    {
+      "id": "LS-oeuvre-tolo-tolo-met",
+      "titre": "Tolo Tolo (instrument basotho)",
+      "type": "instrument",
+      "communaute": "Basotho (étiquette du musée : « Basuto Tribe »)",
+      "materiaux": [
+        "bambou",
+        "fil métallique",
+        "cordelette"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York)",
+      "numero_inventaire": "89.4.1917",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/502497",
+      "droits": "Domaine public (CC0, Open Access du Met)",
+      "periode": "fin du XIXe siècle",
+      "description": "Cet instrument en bambou, fil métallique et cordelette est daté de la fin du XIXe siècle. Le Metropolitan Museum le range dans sa collection d'instruments de musique et le met à disposition en accès libre.",
+      "sources": [
+        "S24"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "API du Met : inv. 89.4.1917, Tolo Tolo, culture « Basuto Tribe », bambou, fil, cordelette, fin 19e siècle, domaine public ; le Met indique pays Afrique du Sud."
+      }
+    },
+    {
+      "id": "LS-oeuvre-moeti-oa-bochabela",
+      "titre": "Moeti oa Bochabela (Le voyageur de l'Est)",
+      "type": "livre",
+      "createur": "Thomas Mofolo",
+      "institution": "(oeuvre éditée ; pas de dépôt précisé)",
+      "url_notice": "https://en.wikipedia.org/wiki/Thomas_Mofolo",
+      "droits": "Domaine public probable (auteur mort en 1948) ; à vérifier",
+      "periode": "1907",
+      "description": "Premier roman de Thomas Mofolo, écrit en sesotho et publié en 1907 selon la liste de ses œuvres sur Wikipédia. Il fait partie des trois livres composés entre 1905 et 1910 qui ont valu à son auteur d'être considéré comme un pionnier du roman africain.",
+      "sources": [
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Moeti oa bochabela, 1907 (S36)."
+      }
+    },
+    {
+      "id": "LS-oeuvre-pitseng",
+      "titre": "Pitseng",
+      "type": "livre",
+      "createur": "Thomas Mofolo",
+      "institution": "(oeuvre éditée ; pas de dépôt précisé)",
+      "url_notice": "https://en.wikipedia.org/wiki/Thomas_Mofolo",
+      "droits": "Domaine public probable ; à vérifier",
+      "periode": "1910",
+      "description": "Deuxième roman de Mofolo, publié en 1910 d'après Wikipédia. Il appartient au corpus fondateur du roman en langue africaine, écrit d'abord en sesotho.",
+      "sources": [
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Pitseng, 1910 (S36)."
+      }
+    },
+    {
+      "id": "LS-oeuvre-chaka",
+      "titre": "Chaka",
+      "type": "livre",
+      "createur": "Thomas Mofolo",
+      "institution": "(oeuvre éditée ; pas de dépôt précisé)",
+      "url_notice": "https://en.wikipedia.org/wiki/Chaka_(novel)",
+      "droits": "Domaine public probable ; à vérifier",
+      "periode": "écrit 1907-1910, publié 1925 (traduction anglaise 1931)",
+      "description": "Roman en sesotho, récit mythique de l'ascension et de la chute du roi zoulou Shaka. Mofolo fit plusieurs voyages au Natal pour se documenter, dont un en 1909 où il visita la tombe de Shaka. Le manuscrit fut remis en 1910 à l'éditeur de Morija mais ne parut qu'en 1925.",
+      "sources": [
+        "S37",
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Chaka écrit 1907-1910, publié en décembre 1925, traduction anglaise 1931 (S37)."
+      }
+    },
+    {
+      "id": "LS-oeuvre-singing-away-the-hunger",
+      "titre": "Singing Away the Hunger: The Autobiography of an African Woman",
+      "type": "livre",
+      "createur": "Mpho 'M'atsepo Nthunya (éd. K. Limakatso Kendall)",
+      "institution": "University of Natal Press (1996) ; Indiana University Press (1997)",
+      "url_notice": "https://en.wikipedia.org/wiki/Singing_Away_the_Hunger",
+      "droits": "Tous droits réservés (auteurs et éditeurs)",
+      "periode": "1996",
+      "description": "Autobiographie d'une employée domestique mosotho, enregistrée avec l'écrivaine américaine K. Limakatso Kendall après leur rencontre à l'université nationale du Lesotho. Le livre raconte une vie de pauvreté, de travail et de foi, marquée par les traditions et les croyances locales.",
+      "sources": [
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Autobiographie de 1996, University of Natal Press (1996) et Indiana University Press (1997), éd. K. Limakatso Kendall (S38)."
+      }
+    },
+    {
+      "id": "LS-oeuvre-film-resurrection",
+      "titre": "This Is Not a Burial, It's a Resurrection",
+      "type": "film",
+      "createur": "Lemohang Jeremiah Mosese (réalisation et scénario)",
+      "institution": "(film ; distribution non précisée ici)",
+      "url_notice": "https://en.wikipedia.org/wiki/This_Is_Not_a_Burial,_It%27s_a_Resurrection",
+      "droits": "Tous droits réservés",
+      "periode": "2019",
+      "description": "Drame de 2019 écrit et réalisé par Lemohang Jeremiah Mosese, avec Mary Twala Mhlongo dans le rôle principal. Il fut choisi comme film du Lesotho pour la 93e cérémonie des Oscars, première soumission du pays dans la catégorie du meilleur film international, et a été présenté dans plusieurs festivals.",
+      "sources": [
+        "S48",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Film de 2019, écrit et réalisé par Mosese, avec Mary Twala Mhlongo ; sélection du Lesotho aux 93e Oscars, première soumission du pays (S48)."
+      }
+    },
+    {
+      "id": "LS-oeuvre-hymne",
+      "titre": "Lesōthō fatše la bo ntat'a rōna (hymne national)",
+      "type": "musique",
+      "createur": "(non précisé dans la source)",
+      "institution": "Royaume du Lesotho (symbole national)",
+      "url_notice": "https://fr.wikipedia.org/wiki/Lesotho",
+      "droits": "Symbole national ; droits à vérifier",
+      "periode": "depuis l'indépendance (1966)",
+      "description": "Hymne national du Lesotho, dont le titre se traduit « Lesotho, terre de nos pères » en sotho du Sud. Il accompagne les cérémonies officielles de l'État, notamment la fête de l'indépendance du 4 octobre.",
+      "sources": [
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Compositeur et parolier non identifiés dans les sources lues ; notice institutionnelle absente."
+      }
+    }
+  ],
+  "proverbes": [],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Population, total – Lesotho (SP.POP.TOTL)",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/LS/indicator/SP.POP.TOTL?format=json&mrv=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Parc Maloti-Drakensberg",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/985",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "Lesotho – patrimoine culturel immatériel (page de l'État partie)",
+      "institution": "UNESCO, patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/lesotho-LS",
+      "type": "unesco",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "The knowledge, craft techniques and skill of making the Basotho hat / Moliea-Nyeoe (2026, Liste représentative)",
+      "institution": "UNESCO, patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/the-knowledge-craft-techniques-and-skill-of-making-the-basotho-hat-moliea-nyeoe-02450",
+      "type": "unesco",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Botho, Diplomacy and Peace – Basotho Nation-building Cluster of Sites (Liste indicative, réf. 6920)",
+      "institution": "UNESCO, Centre du patrimoine mondial (soumis par le Ministry of Tourism, Sport, Art and Culture du Lesotho)",
+      "url": "https://whc.unesco.org/fr/listesindicatives/6920/",
+      "type": "unesco",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S6",
+      "titre": "King Moshoeshoe I",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/people/king-moshoeshoe-i",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-SA 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2011
+    },
+    {
+      "id": "S7",
+      "titre": "Thaba Bosiu, Lesotho",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/place/thaba-bosiu-lesotho",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-SA 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2020
+    },
+    {
+      "id": "S8",
+      "titre": "The Basotho",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/article/basotho",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-SA 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2011
+    },
+    {
+      "id": "S9",
+      "titre": "Moshoeshoe",
+      "institution": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/lesotho/moshoeshoe/",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-ND (à confirmer)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Mabathoana, Emmanuel Gregory",
+      "institution": "Dictionary of African Christian Biography",
+      "url": "https://dacb.org/stories/lesotho/mabathoana-emmanuel/",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-ND (à confirmer)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Premières années de l'implantation du christianisme au Lesotho (1833-1847)",
+      "institution": "Persée – Cahiers d'études africaines",
+      "url": "https://www.persee.fr/doc/cea_0008-0055_1963_num_4_13_3007",
+      "type": "article_scientifique",
+      "licence": "accès libre (Persée)",
+      "consulte_le": "2026-12-05",
+      "auteur": "Claude-Hélène Perrot",
+      "annee": 1963
+    },
+    {
+      "id": "S12",
+      "titre": "Glottolog – Southern Sotho (sout2807)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/sout2807",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Glottolog – English (stan1293)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Glottolog – Zulu (zulu1248)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/zulu1248",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Glottolog – Xhosa (xhos1239)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/xhos1239",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Glottolog – Lesotho Sign Language (leso1234)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/leso1234",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Glottolog – Afrikaans (afri1274)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/afri1274",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Glottolog – Phuthi (phut1245)",
+      "institution": "Glottolog (MPI-EVA)",
+      "url": "https://glottolog.org/resource/languoid/id/phut1245",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Lesotho – Languages, Literacy, & Maps (profil pays)",
+      "institution": "Ethnologue (SIL International)",
+      "url": "https://www.ethnologue.com/country/LS/",
+      "type": "base_de_donnees",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Lesotho (notice de pays)",
+      "institution": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/lesotho",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Lesotho's Famo music: from shepherd songs to gang wars",
+      "institution": "NPR",
+      "url": "https://www.npr.org/2025/09/29/nx-s1-5518143/famo-lesotho-music-gangs",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "auteur": "Kate Bartlett",
+      "annee": 2025
+    },
+    {
+      "id": "S22",
+      "titre": "Litema: revival of a disappearing art (thèse publiée)",
+      "institution": "Central University of Technology, Free State (CUT Scholar)",
+      "url": "https://cutscholar.cut.ac.za/items/b96c848d-162a-4cbd-a4f6-5a3c7f45e3b4/full",
+      "type": "universite",
+      "licence": "voir notice du dépôt",
+      "consulte_le": "2026-12-05",
+      "auteur": "Carina Mylene Beyer",
+      "annee": 2014
+    },
+    {
+      "id": "S23",
+      "titre": "Drum (Sotho people, Lesotho), 1986.467.64",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/503324",
+      "type": "musee",
+      "licence": "notice en ligne ; objet hors domaine public",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Tolo Tolo (Basuto), 89.4.1917",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://www.metmuseum.org/art/collection/search/502497",
+      "type": "musee",
+      "licence": "CC0 (Open Access)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Lesotho (Q1013)",
+      "institution": "Wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1013",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Lesotho – Wikipédia (fr)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Lesotho",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Culture du Lesotho – Wikipédia (fr)",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Culture_du_Lesotho",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Languages of Lesotho – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Lesotho",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Sotho people – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Basotho",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Basotho blanket – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Basotho_blanket",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Mokorotlo – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Mokorotlo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "Morija Arts & Cultural Festival – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Morija_Arts_%26_Cultural_Festival",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Maletsunyane Falls – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Maletsunyane_Falls",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Moorosi – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Moorosi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Basuto Gun War – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Basuto_Gun_War",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Thomas Mofolo – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Mofolo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "Chaka (novel) – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Chaka_(novel)",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Singing Away the Hunger – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Singing_Away_the_Hunger",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Moshoeshoe II – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Moshoeshoe_II",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Letsie III – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Letsie_III",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Ntsu Mokhehle – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Ntsu_Mokhehle",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Leabua Jonathan – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Leabua_Jonathan",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "'Mamohato Bereng Seeiso – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/%27Mamohato_Bereng_Seeiso",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "'Masenate Mohato Seeiso – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/%27Masenate_Mohato_Seeiso",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "'Mantšebo – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/%27Mant%C5%A1ebo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Ntšeliseng 'Masechele Khaketla – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Nt%C5%A1eliseng_%27Masechele_Khaketla",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Nthomeng Majara – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Nthomeng_Majara",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "This Is Not a Burial, It's a Resurrection – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/This_Is_Not_a_Burial,_It%27s_a_Resurrection",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Lemohang Jeremiah Mosese – Wikipédia (en)",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Lemohang_Jeremiah_Mosese",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

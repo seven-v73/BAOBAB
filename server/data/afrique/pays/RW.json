@@ -1,0 +1,3486 @@
+{
+  "code": "RW",
+  "nom": "Rwanda",
+  "region": "est",
+  "wikidata": "Q1037",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République du Rwanda",
+    "capitale": "Kigali",
+    "langues_officielles": [
+      "kinyarwanda",
+      "anglais",
+      "français",
+      "swahili"
+    ],
+    "langues_nationales": [
+      "kinyarwanda"
+    ],
+    "population": {
+      "valeur": 14569341,
+      "annee": 2025,
+      "source": "S1"
+    },
+    "superficie_km2": 26338,
+    "monnaie": "Franc rwandais (RWF)",
+    "resume": "Le Rwanda est un pays de collines d'Afrique de l'Est, dans la région des Grands Lacs, qui touche l'Ouganda, la Tanzanie, le Burundi et la République démocratique du Congo ; sa capitale est Kigali. Presque toute la population parle le kinyarwanda, langue nationale, à côté de l'anglais, du français et du swahili, également officiels. Un royaume dirigé par un mwami s'y est étendu jusqu'à la fin du XIXe siècle, avant le passage sous tutelle allemande puis belge et l'indépendance, le 1er juillet 1962. Entre avril et juillet 1994, plus d'un million de personnes, surtout des Tutsi, ont été tuées lors du génocide, dont la mémoire structure aujourd'hui la vie publique et le patrimoine du pays. Deux biens sont inscrits au patrimoine mondial (le parc national de Nyungwe et quatre sites mémoriaux du génocide) et la danse intore figure depuis 2024 sur la liste représentative du patrimoine immatériel.",
+    "sources": [
+      "S1",
+      "S2",
+      "S7",
+      "S39",
+      "S41",
+      "S4",
+      "S3",
+      "S5"
+    ],
+    "verification": {
+      "etat": "a_verifier",
+      "note": "Superficie et monnaie d'après Wikipédia (infobox) et la graine Wikidata ; à confirmer auprès de l'institut national de la statistique."
+    }
+  },
+  "langues": [
+    {
+      "id": "RW-langue-kinyarwanda",
+      "nom": "Kinyarwanda",
+      "nom_local": "Ikinyarwanda",
+      "description": "Le kinyarwanda est la langue nationale et l'une des langues officielles du pays ; la quasi-totalité de la population le parle, y compris dans les collines et les villes. Il appartient au groupe bantou rwanda-rundi et se rapproche beaucoup du kirundi du Burundi. Il s'écrit en alphabet latin, sans signes pour noter les tons ni la longueur des voyelles dans l'usage courant. Le recensement de 2022 compte 78,3 % des personnes de 15 ans et plus alphabétisées dans cette langue.",
+      "famille": "Niger-Congo, bantou, groupe rwanda-rundi (d'après Wikipédia et Glottolog)",
+      "glottocode": "kiny1244",
+      "statut_linguistique": [
+        "nationale",
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "locuteurs": {
+        "valeur": 7914211,
+        "annee": 2002,
+        "source": "S41"
+      },
+      "wikidata": "Q33573",
+      "sources": [
+        "S8",
+        "S7",
+        "S41",
+        "S42"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffre de locuteurs : recensement de 2002 cité par Wikipédia (99,38 % de la population) ; chercher le tableau du recensement de 2022 sur le site de l'institut national de la statistique."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-langue-anglais",
+      "nom": "Anglais",
+      "nom_local": "Icyongereza",
+      "description": "L'anglais est langue officielle depuis la Constitution de 2003. Il est devenu en 2008 la langue d'enseignement à la place du français et la principale langue de travail de l'administration et des affaires. Le recensement de 2022 compte 21,2 % des personnes de 15 ans et plus alphabétisées en anglais, contre 14,7 % en 2012.",
+      "famille": "Indo-européen, germanique occidental",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le pays, surtout les villes et l'école"
+      ],
+      "wikidata": "Q1860",
+      "sources": [
+        "S10",
+        "S41",
+        "S43",
+        "S7"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-langue-francais",
+      "nom": "Français",
+      "nom_local": "Igifaransa",
+      "description": "Le français est langue officielle ; il a été la langue de l'administration et de l'école pendant la période belge et jusqu'en 2008. Il est aujourd'hui employé surtout dans la diplomatie, certains contextes culturels et par les personnes scolarisées avant 2008. Le recensement de 2022 compte 8,2 % des personnes de 15 ans et plus alphabétisées en français.",
+      "famille": "Indo-européen, roman",
+      "glottocode": "stan1290",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "tout le pays, surtout les villes"
+      ],
+      "wikidata": "Q150",
+      "sources": [
+        "S11",
+        "S41",
+        "S43",
+        "S7"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-langue-swahili",
+      "nom": "Swahili",
+      "nom_local": "Igiswahili",
+      "description": "Le swahili est devenu la quatrième langue officielle après une loi adoptée le 8 février 2017, afin de faciliter les échanges au sein de la Communauté d'Afrique de l'Est. Il sert surtout au commerce et aux voyages transfrontaliers, et de nombreux Rwandais revenus d'exil le parlent. En 2022, 4 % des personnes de 15 ans et plus sont alphabétisées en swahili.",
+      "famille": "Niger-Congo, bantou (G.40)",
+      "glottocode": "swah1253",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "villes, zones frontalières"
+      ],
+      "locuteurs": {
+        "valeur": 236624,
+        "annee": 2002,
+        "source": "S41"
+      },
+      "wikidata": "Q7838",
+      "sources": [
+        "S9",
+        "S41",
+        "S43"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Glottocode corrigé : swah1254 est la famille swahili de Glottolog, la langue est swah1253 ; Wikidata Q7838, loi du 8 février 2017 et 236 624 locuteurs (recensement 2002) confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-langue-langue-signes",
+      "nom": "Langue des signes rwandaise",
+      "nom_local": "Ururimi rw'amarenga",
+      "description": "La langue des signes rwandaise est la langue de la communauté sourde du pays. Glottolog indique qu'une seule publication la décrit et qu'elle n'a pas encore fait l'objet d'étude historique ou lexicale permettant de la situer parmi les langues des signes d'Afrique.",
+      "famille": "Langue des signes (relations non établies)",
+      "glottocode": "rwan1246",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [],
+      "regions": [
+        "tout le pays"
+      ],
+      "wikidata": "Q25041935",
+      "sources": [
+        "S12",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode rwan1246, Wikidata Q25041935 et description (une seule publication, Woolley 2009) confirmés par Glottolog."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-langue-anglais-rwandais",
+      "nom": "Anglais rwandais",
+      "nom_local": "",
+      "description": "L'anglais rwandais désigne la manière dont l'anglais est parlé au Rwanda. Wikipédia le range parmi les langues vernaculaires du pays à côté du kinyarwanda, et Glottolog lui attribue un code propre.",
+      "famille": "Indo-européen, germanique occidental (variété d'anglais)",
+      "glottocode": "rwan1247",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "villes, administration"
+      ],
+      "wikidata": "Q137482449",
+      "sources": [
+        "S13",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode rwan1247 (dialecte) et Q137482449 (Rwandan English) confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-langue-mashi",
+      "nom": "Mashi (langue de l'île de Nkombo)",
+      "nom_local": "Amashi",
+      "description": "Le mashi est parlé sur l'île de Nkombo, dans le lac Kivu, et est présenté par Wikipédia comme la langue d'une minorité du pays. Glottolog le range sous le nom de shi. C'est une langue bantoue distincte du kinyarwanda.",
+      "famille": "Niger-Congo, bantou (Glottolog : Shi)",
+      "glottocode": "shii1238",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "île de Nkombo (lac Kivu)"
+      ],
+      "sources": [
+        "S14",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode shii1238 (Shi) confirmé par Glottolog ; île de Nkombo et mashi langue bantoue distincte confirmés par Wikipédia en."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-langue-chiga",
+      "nom": "Chiga (rukiga)",
+      "nom_local": "Orukiga",
+      "description": "Le chiga ou rukiga est la langue des Chiga (Bakiga), un peuple du nord du Rwanda et du sud de l'Ouganda. Glottolog le classe parmi les langues non menacées. Le recueil de proverbes de l'université Tangaza en cite un en chiga attribué à cette zone transfrontalière.",
+      "famille": "Niger-Congo, bantou",
+      "glottocode": "chig1238",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "ecritures": [
+        "latin"
+      ],
+      "regions": [
+        "nord du Rwanda (frontière avec l'Ouganda)"
+      ],
+      "sources": [
+        "S15",
+        "S37"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode chig1238 confirmé ; Rwanda [RW] listé par Glottolog ; non menacée selon AES."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "peuples": [
+    {
+      "id": "RW-peuple-banyarwanda",
+      "nom": "Banyarwanda (ensemble de la population)",
+      "description": "Le terme Banyarwanda désigne les habitants du Rwanda qui partagent la même langue, le kinyarwanda, et vivent sur les collines comme lieu de référence de l'habitat. Wikipédia rappelle que Hutu, Tutsi et Twa parlent la même langue, partagent des coutumes et la croyance en Imana, et que l'appartenance clanique traverse ces catégories. La société précoloniale s'organisait en une vingtaine de clans selon la même encyclopédie.",
+      "langues": [
+        "kinyarwanda"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "pays_partages": [
+        "BI",
+        "CD",
+        "UG",
+        "TZ"
+      ],
+      "organisation": "Clans (ubwoko) et lignages ; royaume dirigé par un mwami jusqu'en 1961.",
+      "sensible": true,
+      "note_sensibilite": "Les catégories hutu, tutsi et twa ont été durcies à l'époque coloniale (cartes d'identité des années 1930) puis ont servi de base au génocide de 1994 ; les chiffres par groupe sont discutés. Présentation à relire par des historiens et des représentants des communautés avant publication.",
+      "sources": [
+        "S39",
+        "S62",
+        "S40",
+        "S7"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le nombre de clans (une vingtaine) et le rôle des clans viennent de Wikipédia seule ; chercher un article d'histoire (Vansina, Chrétien, OpenEdition)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-peuple-hutu",
+      "nom": "Hutu",
+      "description": "Les Hutu sont, selon Wikipédia, la grande majorité de la population du Rwanda (84 % avant 1994). Traditionnellement associés à l'agriculture, ils parlent le kinyarwanda comme les autres Rwandais. Le mot a été figé par l'administration coloniale en catégorie identitaire, puis instrumentalisé politiquement.",
+      "langues": [
+        "kinyarwanda"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "pays_partages": [
+        "BI",
+        "CD",
+        "UG",
+        "TZ"
+      ],
+      "activites": [
+        "agriculture"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Les catégories hutu, tutsi et twa ont été durcies à l'époque coloniale (cartes d'identité des années 1930) puis ont servi de base au génocide de 1994 ; les chiffres par groupe sont discutés. Présentation à relire par des historiens et des représentants des communautés avant publication.",
+      "sources": [
+        "S39",
+        "S62",
+        "S34"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Proportions 1 %, 84 %, 15 % avant 1994 confirmées dans Wikipédia fr (S39)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-peuple-tutsi",
+      "nom": "Tutsi",
+      "description": "Les Tutsi, associés à l'élevage dans la tradition, comptaient d'après Wikipédia environ 15 % de la population avant 1994. Les rois du Rwanda appartenaient à un lignage tutsi, le clan nyiginya. Les Tutsi ont été visés par le génocide de 1994 : l'UNESCO le rappelle dans la description des sites mémoriaux du génocide.",
+      "langues": [
+        "kinyarwanda"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "pays_partages": [
+        "BI",
+        "CD",
+        "UG",
+        "TZ"
+      ],
+      "activites": [
+        "élevage"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Les catégories hutu, tutsi et twa ont été durcies à l'époque coloniale (cartes d'identité des années 1930) puis ont servi de base au génocide de 1994 ; les chiffres par groupe sont discutés. Présentation à relire par des historiens et des représentants des communautés avant publication.",
+      "sources": [
+        "S39",
+        "S62",
+        "S4",
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Pourcentage de Wikipédia (avant 1994). Éviter toute présentation hiérarchique : à relire."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-peuple-twa",
+      "nom": "Twa (Batwa)",
+      "description": "Les Twa sont considérés par Wikipédia comme l'une des plus anciennes populations de la région des Grands Lacs, traditionnellement chasseurs-cueilleurs des forêts de montagne, et ils représentent environ 1 % de la population du Rwanda. L'UNESCO précise que les Twa ont aussi été victimes du génocide de 1994. Wikipédia indique que l'umuduri, arc musical, est fabriqué par les Twa.",
+      "langues": [
+        "kinyarwanda"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "pays_partages": [
+        "BI",
+        "CD",
+        "UG"
+      ],
+      "activites": [
+        "chasse et cueillette (traditionnellement)",
+        "fabrication d'instruments de musique"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Les catégories hutu, tutsi et twa ont été durcies à l'époque coloniale (cartes d'identité des années 1930) puis ont servi de base au génocide de 1994 ; les chiffres par groupe sont discutés. Présentation à relire par des historiens et des représentants des communautés avant publication.",
+      "sources": [
+        "S61",
+        "S39",
+        "S4",
+        "S69"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Environ 1 % de la population au Rwanda et Burundi confirmé par S61 ; génocide et Twa confirmé par UNESCO."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-peuple-chiga",
+      "nom": "Chiga (Bakiga)",
+      "description": "Les Chiga, ou Abachiga (« gens des montagnes »), sont présentés dans le recueil de proverbes de l'université Tangaza comme un groupe du nord du Rwanda et du sud de l'Ouganda. Ils parlent le rukiga, étaient surtout agriculteurs (sorgho, haricots, patates douces) et pratiquent une danse royale appelée ekizino selon cette source.",
+      "langues": [
+        "chiga (rukiga)"
+      ],
+      "regions": [
+        "nord du Rwanda"
+      ],
+      "pays_partages": [
+        "UG"
+      ],
+      "organisation": "Clans ; comité d'anciens chargé de la justice selon la source.",
+      "activites": [
+        "agriculture"
+      ],
+      "sources": [
+        "S37",
+        "S15"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique (commentaire d'un recueil de proverbes) ; chercher une étude d'anthropologie."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-peuple-bashi-nkombo",
+      "nom": "Habitants de l'île de Nkombo (Bashi)",
+      "description": "Les habitants de l'île de Nkombo, sur le lac Kivu, parlent le mashi, langue bantoue différente du kinyarwanda. Wikipédia les présente comme une minorité linguistique du Rwanda.",
+      "langues": [
+        "mashi",
+        "kinyarwanda"
+      ],
+      "regions": [
+        "île de Nkombo, lac Kivu"
+      ],
+      "pays_partages": [
+        "CD"
+      ],
+      "sources": [
+        "S43",
+        "S14"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Appellation « Bashi » et mode de vie à confirmer ; source principale Wikipédia."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-peuple-nyiginya",
+      "nom": "Clan nyiginya (lignage royal)",
+      "description": "Le clan nyiginya est le lignage dont sont issus les rois du Rwanda dans la tradition rapportée par Wikipédia. Le royaume dirigé par ce clan est devenu dominant au milieu du XVIIIe siècle et a atteint son apogée sous Rwabugiri, selon la même encyclopédie. Les documents de l'Académie du patrimoine culturel retracent ses rois, de Gihanga à Rwabugiri.",
+      "langues": [
+        "kinyarwanda"
+      ],
+      "regions": [
+        "Nyanza (cour royale)"
+      ],
+      "pays_partages": [],
+      "organisation": "Monarchie dirigée par un mwami ; reine mère (umugabekazi) ; abolie en 1961.",
+      "sensible": true,
+      "note_sensibilite": "Lignage royal lié à des rites et objets sacrés (tambours royaux) : présentation à valider par des spécialistes du patrimoine rwandais.",
+      "sources": [
+        "S40",
+        "S39",
+        "S45",
+        "S21",
+        "S22"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Localisation de la cour à Nyanza d'après l'article Wikipédia sur Musinga."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "sites": [
+    {
+      "id": "RW-site-nyungwe",
+      "nom": "Parc national de Nyungwe",
+      "type": "patrimoine_mondial",
+      "description": "Le parc de Nyungwe, dans le sud-ouest du pays, est la plus grande forêt pluviale de montagne qui subsiste au Rwanda. Le bien comprend trois éléments (les forêts de Cyamudongo, de Gisakura et de Nyungwe) sur environ 101 964 hectares, entre 1 480 mètres et les sommets de la forêt afromontane. Il abrite des espèces rares comme le chimpanzé de l'Est, le singe doré et une chauve-souris en danger critique, et plus de 317 espèces d'oiseaux y ont été recensées.",
+      "regions": [
+        "sud-ouest du Rwanda"
+      ],
+      "periode": "inscrit en 2023",
+      "unesco_id": "1697",
+      "inscription": "2023",
+      "coordonnees": {
+        "lat": -2.5282157,
+        "lng": 29.2758463
+      },
+      "wikidata": "Q1356828",
+      "sources": [
+        "S3",
+        "S2"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Bien 1697, 101 963,67 ha, 1 480 m, 317 espèces d'oiseaux, trois éléments constitutifs confirmés par UNESCO ; inscription 2023 confirmée par la page États parties de whc.unesco.org (non citée)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-site-memoriaux-genocide",
+      "nom": "Sites mémoriaux du génocide : Nyamata, Murambi, Bisesero et Gisozi",
+      "type": "patrimoine_mondial",
+      "description": "Ce bien en série réunit quatre lieux de mémoire du génocide perpétré contre les Tutsi entre avril et juillet 1994 : l'église de Nyamata (Est) et l'école technique de Murambi (Sud), où ont eu lieu des massacres, le Mémorial de Kigali sur la colline de Gisozi, qui abrite plus de 250 000 victimes, et le monument de Bisesero (Ouest), consacré à la résistance de ceux qui se sont défendus pendant plus de deux mois. L'UNESCO souligne la dimension éducative des sites pour la paix et la prévention des génocides. L'inscription date de 2023.",
+      "regions": [
+        "Nyamata (Est)",
+        "Murambi (Sud)",
+        "Gisozi, Kigali",
+        "Bisesero (Ouest)"
+      ],
+      "periode": "1994 ; inscrit en 2023",
+      "unesco_id": "1586",
+      "inscription": "2023",
+      "wikidata": "Q56293252",
+      "sensible": true,
+      "note_sensibilite": "Lieux de deuil comportant des restes humains : respect strict des familles de victimes et des rescapés ; toute reproduction ou description détaillée doit être validée par les institutions mémorielles rwandaises.",
+      "sources": [
+        "S4",
+        "S18",
+        "S16"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Bien 1586, constructions 1980/1990/1999/1998, plus de 250 000 victimes à Gisozi, plus de deux mois à Bisesero confirmés par UNESCO ; inscription 2023 confirmée par whc.unesco.org/en/statesparties/rw."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-site-kigali",
+      "nom": "Kigali",
+      "type": "ville_historique",
+      "description": "Kigali est la capitale, le centre économique et administratif du Rwanda ; elle s'étend sur plusieurs collines et forme aussi une province composée de trois districts (Kicukiro, Nyarugenge et Gasabo). Le recensement du 22 août 2022 y compte 1 745 555 habitants selon Wikipédia. Son nom signifie à peu près « grand mont » et renvoie au mont Kigali. Elle abrite le Mémorial de Gisozi inscrit à l'UNESCO.",
+      "regions": [
+        "Kigali"
+      ],
+      "coordonnees": {
+        "lat": -1.9667,
+        "lng": 30.1167
+      },
+      "sources": [
+        "S67",
+        "S7",
+        "S18"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Recensement du 22 août 2022 : 1 745 555 habitants, trois districts, confirmés par S67."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-site-musee-ethnographique-huye",
+      "nom": "Musée ethnographique du Rwanda (Huye / Butare)",
+      "type": "musee",
+      "description": "Installé à Butare, dans le district de Huye, le musée conserve les collections ethnographiques et archéologiques du pays. Les premières collections ont été réunies dès 1955, et le bâtiment actuel a été inauguré le 18 septembre 1989. Il a été touché par les violences de 1994 : Wikipédia rapporte que la reine Rosalie Gicanda y a été tuée, alors que le journal The New Times parle d'un lieu situé derrière le musée.",
+      "regions": [
+        "Huye (Sud)"
+      ],
+      "periode": "ouvert en 1989",
+      "coordonnees": {
+        "lat": -2.5889,
+        "lng": 29.7453
+      },
+      "sensible": true,
+      "note_sensibilite": "Le lieu est associé à un assassinat pendant le génocide : tenir compte des familles.",
+      "sources": [
+        "S63",
+        "S31",
+        "S19"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Divergence sur le lieu exact de la mort de la reine Gicanda entre Wikipédia et The New Times. Nom actuel du musée à confirmer auprès de l'Académie du patrimoine culturel."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-site-akagera",
+      "nom": "Parc national de l'Akagera",
+      "type": "site_naturel",
+      "description": "Créé en 1934 par l'administration belge dans le nord-est du pays, près de la frontière tanzanienne, le parc s'étend aujourd'hui sur 1 122 km². Il est traversé par la rivière Kagera et contient les lacs Shakani et Ihema. Une grande partie de sa savane a été aménagée à la fin des années 1990 pour accueillir des réfugiés revenus après le génocide, puis les animaux sont revenus.",
+      "regions": [
+        "Est, frontière avec la Tanzanie"
+      ],
+      "periode": "créé en 1934",
+      "coordonnees": {
+        "lat": -1.6372,
+        "lng": 30.7092
+      },
+      "sources": [
+        "S64"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Créé en 1934, 1 122 km2, lacs Shakani et Ihema confirmés par S64."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-site-volcans",
+      "nom": "Parc national des Volcans",
+      "type": "site_naturel",
+      "description": "Le parc se trouve au nord-ouest du pays, près de Ruhengeri, dans la chaîne des Virunga, et protège les gorilles de montagne. Il est issu du parc Albert, créé en 1925 avec l'accord du roi Albert Ier sur l'idée de l'Américain Carl Akeley, et étendu à la partie rwandaise en 1929. Après l'indépendance du Congo en 1960, le côté rwandais est devenu le parc national des Volcans, d'environ 160 km².",
+      "regions": [
+        "Nord-Ouest (monts Virunga)"
+      ],
+      "periode": "1925-1929",
+      "coordonnees": {
+        "lat": -1.47,
+        "lng": 29.5261
+      },
+      "sources": [
+        "S65",
+        "S71"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Parc Albert 1925, extension à la face rwandaise en 1929, 160 km2 confirmés par S65."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-site-lac-kivu",
+      "nom": "Lac Kivu",
+      "type": "site_naturel",
+      "description": "Le lac Kivu, d'une superficie de 2 700 km², marque la frontière entre le Rwanda et la République démocratique du Congo ; les villes rwandaises de Gisenyi, Kibuye et Cyangugu sont sur ses rives. Il est situé à 1 460 mètres d'altitude et contient de grandes quantités de gaz dissous. Le premier Européen à y accéder, selon Wikipédia, est l'Allemand Gustav Adolf von Götzen en 1894 ; l'académie du patrimoine rwandaise raconte aussi que le roi Rwabugiri y avait un palais pour préparer ses campagnes.",
+      "regions": [
+        "Ouest (frontière RDC)"
+      ],
+      "coordonnees": {
+        "lat": -2.0622,
+        "lng": 29.1233
+      },
+      "sources": [
+        "S66",
+        "S21"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "2 700 km2, 1 460 m, Gisenyi/Kibuye/Cyangugu, von Götzen 1894 (S66) et palais de Rwabugiri sur le Kivu (S21) confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-site-nkombo",
+      "nom": "Île de Nkombo",
+      "type": "site_naturel",
+      "description": "L'île de Nkombo, sur le lac Kivu, est habitée par une population qui parle le mashi, langue bantoue différente du kinyarwanda, selon Wikipédia. Elle illustre la diversité linguistique du pays, qui ne se limite pas au kinyarwanda.",
+      "regions": [
+        "lac Kivu"
+      ],
+      "sources": [
+        "S43",
+        "S14"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Localisation précise et coordonnées à ajouter ; île documentée seulement par Wikipédia et Glottolog (langue shi)."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "traditions": [
+    {
+      "id": "RW-tradition-intore",
+      "nom": "Intore (danse guerrière)",
+      "categorie": "danse",
+      "description": "Intore est une danse de troupe dans laquelle les danseurs, alignés comme des rangs de guerriers, miment un combat contre un adversaire invisible, avec lances, boucliers, tambours et cornes, soutenus par des chants et des poèmes de victoire. Les danseurs étaient traditionnellement choisis par leurs chefs et formés à l'institution de l'Itorero, où ils apprenaient aussi les valeurs, la parole publique et des jeux traditionnels. Aujourd'hui elle se pratique partout, avec un ballet national, des troupes locales, des écoles et des familles, lors de mariages, de réceptions d'invités et de fêtes de la récolte.",
+      "nom_local": "Intore",
+      "communautes": [
+        "troupes de danse, écoles, familles"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "periode": "ancienne ; patrimoine mondial immatériel en 2024",
+      "unesco": {
+        "liste": "Liste représentative du patrimoine culturel immatériel de l'humanité",
+        "id": "02129",
+        "annee": 2024,
+        "url": "https://ich.unesco.org/en/RL/intore-02129"
+      },
+      "transmission": "vivante",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte reformulé conforme à la page UNESCO ; inscription 2024 sur la liste représentative confirmée (S5, S6)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-ingoma-tambours",
+      "nom": "Tambours ingoma et tambours royaux",
+      "categorie": "musique",
+      "description": "Dans la région des Grands Lacs, le mot ngoma désigne un tambour chargé d'une grande valeur culturelle. Les tambours rwandais se répartissent en tambours rituels, tambours royaux (ingabe) et tambours de spectacle. Quatre tambours royaux symbolisaient le pouvoir : Karinga, Cyimumugizi, Mpatsibihugu et Kiragutse ; ils n'ont plus été retrouvés depuis 1960 selon le Musée de Tervuren. Aujourd'hui l'ensemble de 8 à 12 tambours joue lors de fêtes, d'événements culturels ou pour accueillir des dignitaires, et les femmes y participent aussi.",
+      "nom_local": "Ingoma",
+      "communautes": [
+        "tambourinaires",
+        "artisans facteurs de tambours"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "periode": "depuis au moins le XVIe siècle (tambour Karinga)",
+      "unesco": null,
+      "transmission": "vivante",
+      "sensible": true,
+      "note_sensibilite": "Les tambours royaux étaient liés au culte du roi et sont des objets sacrés ; la présentation des usages rituels doit être validée par l'Académie du patrimoine culturel.",
+      "sources": [
+        "S22",
+        "S24"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Quatre ingabe, absents depuis 1960, Karinga sous Ruganzu II Ndori (1590-1617), ensemble de huit à dix tambourinaires confirmés par le musée de Tervuren (S24)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-imigongo",
+      "nom": "Imigongo, peinture en relief à la bouse",
+      "categorie": "artisanat",
+      "description": "L'imigongo est un art traditionnel où un mélange de bouse de vache et de cendre est modelé en reliefs géométriques sur une surface plane, puis peint avec des pigments naturels : spirales, losanges, zigzags. La tradition l'attribue au prince Kakira, fils du roi Kimenyi du Gisaka, à l'est du pays. Après le génocide, des coopératives de femmes comme Kakira Imigongo, à Nyakarambi, ont relancé cet art et le vendent hors de la région.",
+      "nom_local": "Imigongo",
+      "communautes": [
+        "femmes artisanes",
+        "coopérative Kakira Imigongo"
+      ],
+      "regions": [
+        "Est (Gisaka, Nyakarambi)"
+      ],
+      "periode": "XVIIIe siècle selon la tradition ; relancé après 1994",
+      "unesco": null,
+      "transmission": "revitalisée",
+      "sources": [
+        "S25"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Prince Kakira, fils du roi Kemenyi du Gisaka, 18e siècle présenté comme croyance, coopérative de Nyakarambi confirmés par National Geographic (S25)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-agaseke",
+      "nom": "Agaseke, panier tressé à couvercle",
+      "categorie": "artisanat",
+      "description": "L'agaseke est un panier rwandais tressé, plus haut que large, fermé par un couvercle conique et orné de motifs colorés avec des teintures naturelles. On l'emploie pour porter des aliments ou des cadeaux lors d'une visite ou d'un mariage, et il est devenu un symbole de paix et de bonne entente entre familles. Le Metropolitan Museum conserve des paniers rwandais à couvercle attribués aux Tutsi.",
+      "nom_local": "Agaseke (pluriel uduseke)",
+      "communautes": [
+        "tisserandes"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S68",
+        "S38"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source principale Wikipédia ; chercher une publication d'anthropologie ou une page de l'Académie. Les paniers du Met sont listés dans les œuvres."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-umuduri-ikinimba",
+      "nom": "Umuduri (arc musical) et ikinimba",
+      "categorie": "musique",
+      "description": "L'umuduri est un arc musical à une corde, avec une calebasse en résonateur, joué avec une baguette fine et un hochet inzebe. Il est fabriqué par les Twa et utilisé par les Hutu, d'après Wikipédia, et accompagne des fêtes et cérémonies officielles, notamment l'ikinimba, danse accompagnée d'instruments qui raconte les histoires de rois et de héros du Rwanda. Il se joue seul ou en accompagnement.",
+      "nom_local": "Umuduri ; ikinimba",
+      "communautes": [
+        "Twa (facteurs)",
+        "Hutu (joueurs)"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S69"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique (Wikipédia, en anglais) ; chercher une source de musicologie (Tervuren, Gallica)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-inyambo-elevage",
+      "nom": "Culture de l'élevage et vaches inyambo",
+      "categorie": "savoir",
+      "description": "La culture rwandaise accorde une grande valeur aux vaches, considérées comme un pilier de la société ; l'armée traditionnelle comprenait aussi des bergers. La garde du troupeau revenait surtout aux hommes et aux garçons, et l'académie du patrimoine décrit des objets du quotidien : capuchon de pluie isinde, arc et flèche pour saigner la vache, pots, allume-feu. Les bergers vivaient de lait et du sang de leurs bêtes, ikiremvi.",
+      "nom_local": "Inyambo",
+      "communautes": [
+        "éleveurs"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S23",
+        "S21"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le troupeau royal des Inyambo, parfois présenté dans la presse, n'est pas traité ici faute de source institutionnelle ouverte."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-poesie-dynastique",
+      "nom": "Poésie dynastique et chants de louange",
+      "categorie": "oralite",
+      "description": "La cour du Rwanda cultivait une poésie dynastique, étudiée au XXe siècle par l'abbé Alexis Kagame dans plusieurs volumes. L'académie du patrimoine cite pour le roi Rwabugiri un poème de victoire commençant par « None Imana iduhaye Kuvuza Impundu » et une chanson de louange, « Inkotanyi cyane », composée pour célébrer sa bravoure. Les deux textes sont rattachés à l'expansion du royaume.",
+      "regions": [
+        "Nyamasheke"
+      ],
+      "periode": "époque monarchique",
+      "unesco": null,
+      "transmission": "fragile",
+      "sensible": true,
+      "note_sensibilite": "Les textes liés à la monarchie et à ses rites relèvent de la mémoire de lignages royaux ; à relire avec des spécialistes.",
+      "sources": [
+        "S21",
+        "S27"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Noms locaux des genres et état actuel de la transmission non sourcés : à compléter avec un spécialiste."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-umuganura",
+      "nom": "Umuganura, célébration nationale",
+      "categorie": "fete",
+      "description": "L'Académie du patrimoine culturel signale la célébration de l'Umuganura à l'échelle nationale : en 2026, la fête s'est tenue le 7 août dans le district de Rusizi, secteur de Rwimbogo, et une édition consacrée aux enfants a eu lieu le 28 août. L'Académie documente aussi des rites de récolte dans l'ancienne monarchie : le tambour Karinga, porté dans une litière lors des récoltes, recevait les offrandes du roi.",
+      "nom_local": "Umuganura",
+      "communautes": [
+        "communautés du pays"
+      ],
+      "regions": [
+        "Rusizi (Ouest) en 2026"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "sensible": true,
+      "note_sensibilite": "Origine rituelle de la fête à décrire avec l'Académie du patrimoine culturel.",
+      "sources": [
+        "S19",
+        "S22"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Signification et histoire de l'Umuganura non sourcées dans les pages ouvertes (seulement l'actualité 2026 en kinyarwanda) ; à compléter avant publication."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-kwita-izina",
+      "nom": "Kwita Izina, nomination des bébés gorilles",
+      "categorie": "fete",
+      "description": "Kwita Izina est une cérémonie qui donne un nom aux jeunes gorilles de montagne. Elle s'inspire de la cérémonie traditionnelle de nomination des nouveau-nés et a été lancée officiellement en 2005 pour suivre chaque gorille et sensibiliser à leur protection dans le parc national des Volcans. Depuis 2005, plus de 400 gorilles ont reçu un nom selon Wikipédia.",
+      "nom_local": "Kwita Izina",
+      "communautes": [
+        "communautés riveraines du parc",
+        "autorités de conservation"
+      ],
+      "regions": [
+        "Nord-Ouest (parc des Volcans)"
+      ],
+      "periode": "depuis 2005",
+      "unesco": null,
+      "transmission": "vivante",
+      "sources": [
+        "S71",
+        "S65"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Lancement officiel en 2005 et 438 gorilles nommés depuis 2005 confirmés par S71."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-gacaca",
+      "nom": "Gacaca, justice communautaire",
+      "categorie": "savoir",
+      "description": "Le mot gacaca désigne des tribunaux de village tenus en plein air et présidés par des anciens. Ils servaient à régler des différends familiaux ou de voisinage sur les collines, avant d'être réactivés dans les années 2000 pour juger, en un temps limité, les personnes soupçonnées d'avoir participé au génocide de 1994. Ils ont ainsi servi de justice de transition.",
+      "nom_local": "Gacaca",
+      "communautes": [
+        "anciens de village",
+        "communautés"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "periode": "précoloniale ; réactivée dans les années 2000",
+      "unesco": null,
+      "transmission": "revitalisée",
+      "sensible": true,
+      "note_sensibilite": "Pratique liée au génocide et à des procès de masse : les récits de victimes et d'accusés demandent précaution et validation.",
+      "sources": [
+        "S70",
+        "S17"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique pour le fonctionnement (Wikipédia) ; le TPIR est cité pour le contexte judiciaire international. Ajouter une source juridique et la date de clôture."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-tradition-kwibuka",
+      "nom": "Commémoration annuelle du génocide (Kwibuka)",
+      "categorie": "rite",
+      "description": "Chaque année à partir du 7 avril, le Rwanda et les Nations unies commémorent le génocide perpétré contre les Tutsi en 1994. Les Nations unies organisent des événements à leur siège et dans leurs bureaux, et l'Assemblée générale a institué le 7 avril comme Journée internationale de réflexion en 2003. Une statue intitulée « Kwibuka Flame of Hope », don du Rwanda, a été installée au siège des Nations unies en 2024. Sur place, les mémoriaux reçoivent des visiteurs et des écoles.",
+      "nom_local": "Kwibuka",
+      "communautes": [
+        "rescapés",
+        "familles",
+        "institutions"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "periode": "depuis 1994",
+      "unesco": null,
+      "transmission": "vivante",
+      "sensible": true,
+      "note_sensibilite": "Commémoration de deuil national : formulations à valider avec des institutions de mémoire.",
+      "sources": [
+        "S16",
+        "S4",
+        "S18"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Le terme « Kwibuka » n'apparaît dans les pages ouvertes que dans le nom de la statue de l'ONU ; l'appel de la commémoration nationale est décrit ici d'après la page de l'ONU."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "RW-personnalite-rwabugiri",
+      "nom": "Kigeli IV Rwabugiri",
+      "wikidata": "Q327452",
+      "description": "Roi (mwami) du Rwanda, fils de Mutara II Rwogera, connu pour de nombreuses campagnes qui ont étendu le royaume vers l'ouest et le nord. L'Académie du patrimoine culturel le présente comme le premier roi rwandais à avoir rencontré des Européens. À la fin de son règne, le royaume était organisé en provinces, districts et collines dirigés par des chefs, et il est mort en septembre 1895 lors d'une expédition dans l'actuelle RDC selon Wikipédia.",
+      "roles": [
+        "roi (mwami)"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XIXe siècle",
+      "deces": {
+        "date": "1895-09"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personne liée aux violences de 1994 ou à une mémoire politique disputée : présentation neutre à relire par des historiens rwandais.",
+      "sources": [
+        "S21",
+        "S60",
+        "S24",
+        "S40"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Dates de règne divergentes : 1853-1895 (Académie, Wikipédia fr), 1860-1896 (musée de Tervuren), 1867-1895 (Wikipédia en) ; naissance incertaine."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-kanjogera",
+      "nom": "Kanjogera",
+      "wikidata": "Q133281338",
+      "description": "Reine mère (umugabekazi) du Rwanda de 1889 à 1931, épouse de Rwabugiri depuis 1861 et mère du roi Yuhi V Musinga. Selon Wikipédia, elle a été régente puis co-dirigeante de l'État, issue du clan bega, et a conduit après la mort de Rwabugiri une faction qui a porté son fils au pouvoir.",
+      "roles": [
+        "reine mère (umugabekazi)",
+        "régente"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe-XXe siècles",
+      "naissance": {
+        "date": "1847",
+        "lieu": "Rugaragara (vers 1847)"
+      },
+      "deces": {
+        "date": "1933-10-02",
+        "lieu": "Kamembe"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personne liée aux violences de 1994 ou à une mémoire politique disputée : présentation neutre à relire par des historiens rwandais.",
+      "sources": [
+        "S44",
+        "S40"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance vers 1847 à Rugaragara, tenure 1889-1931, mariage 1861 confirmés par S44 ; QID Q133281338 désigne bien Kanjogera."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-musinga",
+      "nom": "Yuhi V Musinga",
+      "wikidata": "Q2713920",
+      "description": "Roi du Rwanda de 1896 à 1931, devenu mwami après la mort de son demi-frère Mibambwe IV. Il a favorisé les échanges avec les Allemands puis s'est heurté à l'administration belge, qui l'a déposé le 12 novembre 1931 et envoyé en exil au Congo belge. Il est mort à Moba, en exil.",
+      "roles": [
+        "roi (mwami)"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "fin XIXe - XXe siècle",
+      "naissance": {
+        "date": "1883",
+        "lieu": "royaume du Rwanda (vers 1883)"
+      },
+      "deces": {
+        "date": "1944",
+        "lieu": "Moba (Congo belge)"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personne liée aux violences de 1994 ou à une mémoire politique disputée : présentation neutre à relire par des historiens rwandais.",
+      "sources": [
+        "S45",
+        "S40"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Deux dates de décès dans l'article Wikipédia (13 janvier et 25 décembre 1944) ; naissance approximative. La notice de la Biographie coloniale belge (kaowarsom.be) est une image non lisible ; à consulter à la main."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-mutara-iii",
+      "nom": "Mutara III Rudahigwa",
+      "wikidata": "Q2203166",
+      "description": "Roi du Rwanda de 1931 à 1959, premier mwami converti au christianisme sous le nom de baptême de Charles Pierre Léon. Il est monté sur le trône après la déposition de son père Yuhi V Musinga par l'administration belge. Son règne a été marqué par des tentatives de rapprochement entre les composantes de la population et par une volonté de christianisation ; il est mort en juillet 1959 dans des conditions restées mystérieuses.",
+      "roles": [
+        "roi (mwami)"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1911",
+        "lieu": "Kamembe, près de Cyangugu"
+      },
+      "deces": {
+        "date": "1959-07-25",
+        "lieu": "Usumbura"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personne liée aux violences de 1994 ou à une mémoire politique disputée : présentation neutre à relire par des historiens rwandais.",
+      "sources": [
+        "S46",
+        "S40",
+        "S27"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né en 1911 à Kamembe près de Cyangugu, règne 1931-1959, mort le 25 juillet 1959 confirmés par S46."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-gicanda",
+      "nom": "Rosalie Gicanda",
+      "wikidata": "Q7367192",
+      "description": "Dernière reine du Rwanda, épouse de Mutara III Rudahigwa. Née à Buganza, dans l'actuel district de Rwamagana, elle s'est mariée vers 14 ans et est restée une figure appréciée à Butare après l'abolition de la monarchie. Elle a été tuée le 20 avril 1994 pendant le génocide.",
+      "roles": [
+        "reine consort"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1928",
+        "lieu": "Rwamagana (Buganza)"
+      },
+      "deces": {
+        "date": "1994-04-20",
+        "lieu": "Butare"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personne liée aux violences de 1994 ou à une mémoire politique disputée : présentation neutre à relire par des historiens rwandais. Sa mort est liée au génocide.",
+      "sources": [
+        "S31",
+        "S47",
+        "S63"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 1928 à Rwamagana et mort le 20 avril 1994 à Butare confirmées par S47 ; The New Times (S31) la situe derrière le musée ethnographique, mariage vers 14 ans confirmé."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-kayibanda",
+      "nom": "Grégoire Kayibanda",
+      "wikidata": "Q557995",
+      "description": "Premier président du Rwanda indépendant (1961-1973) et dirigeant du MDR-Parmehutu. Il a été l'une des figures de la révolution rwandaise qui a renversé la monarchie. Il a été renversé par Juvénal Habyarimana le 5 juillet 1973 et est mort en 1976.",
+      "roles": [
+        "président de la République",
+        "Premier ministre"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1924-05-01"
+      },
+      "deces": {
+        "date": "1976-12-15",
+        "lieu": "Kigali"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personne liée aux violences de 1994 ou à une mémoire politique disputée : présentation neutre à relire par des historiens rwandais.",
+      "sources": [
+        "S48",
+        "S40",
+        "S74"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique (Wikipédia) ; sa politique à l'égard des Tutsi est discutée : à compléter par des sources scientifiques."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-uwilingiyimana",
+      "nom": "Agathe Uwilingiyimana",
+      "wikidata": "Q243047",
+      "description": "Première femme Première ministre du Rwanda, en fonction à partir du 18 juillet 1993. Fille de paysans, elle a étudié la chimie et enseigné les sciences avant de devenir ministre de l'Éducation. Elle a défendu l'égalité d'accès à l'éducation. Elle a été assassinée le 7 avril 1994, le lendemain de l'attentat contre l'avion du président.",
+      "roles": [
+        "Première ministre",
+        "ministre"
+      ],
+      "domaines": [
+        "politique",
+        "éducation"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1953-05-23",
+        "lieu": "Nyaruhengeri"
+      },
+      "deces": {
+        "date": "1994-04-07",
+        "lieu": "Kigali"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personne liée aux violences de 1994 ou à une mémoire politique disputée : présentation neutre à relire par des historiens rwandais. Elle a été tuée au début du génocide.",
+      "sources": [
+        "S26",
+        "S49"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 23 mai 1953 à Nyaruhengeri, assassinée le 7 avril 1994, master de chimie (S26) confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-kagame-alexis",
+      "nom": "Alexis Kagame",
+      "wikidata": "Q2834552",
+      "description": "Prêtre, historien, linguiste, poète et philosophe, issu d'une famille d'historiens de cour. Il a publié une histoire orale du Rwanda ancien (1943), la trilogie « La divine pastorale » (1952-1955) et, à partir de sa thèse, « La philosophie bantu-rwandaise de l'Être » (1956). Il a enseigné à l'université nationale dès 1963 et participé au comité de l'UNESCO pour l'Histoire générale de l'Afrique.",
+      "roles": [
+        "prêtre",
+        "historien",
+        "philosophe",
+        "poète"
+      ],
+      "domaines": [
+        "savoirs",
+        "littérature",
+        "histoire"
+      ],
+      "epoque": "XXe siècle",
+      "naissance": {
+        "date": "1912-05-15",
+        "lieu": "Kiyanza"
+      },
+      "deces": {
+        "date": "1981-12-02",
+        "lieu": "Nairobi"
+      },
+      "sources": [
+        "S27",
+        "S50"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance 15 mai 1912 à Kiyanza, décès 2 décembre 1981 à Nairobi (S50) ; histoire orale 1943, Divine pastorale 1952-1955, thèse 1956, université nationale 1963 et comité UNESCO (S27) confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-mukasonga",
+      "nom": "Scholastique Mukasonga",
+      "wikidata": "Q3475485",
+      "description": "Écrivaine rwandaise de langue française, née près de la rivière Rukarara, dans la préfecture de Gikongoro. Sa famille a été déplacée à Nyamata en 1960 ; en 1994, son père, sa mère et trente-sept de ses proches ont été tués. Elle a reçu le prix Renaudot en 2012 pour « Notre-Dame du Nil » et publié aussi des récits autobiographiques et des nouvelles chez Gallimard. Elle vit en France.",
+      "roles": [
+        "écrivaine",
+        "assistante sociale"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1956-12-20",
+        "lieu": "près de la rivière Rukarara (Gikongoro)"
+      },
+      "sensible": true,
+      "note_sensibilite": "Récit de déplacements forcés et de massacres : rester fidèle aux textes publiés et aux souhaits de l'autrice.",
+      "sources": [
+        "S28",
+        "S51"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Naissance le 20 décembre 1956 près de la Rukarara (Gikongoro), prix Renaudot 2012 confirmés par S51."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-kayirebwa",
+      "nom": "Cécile Kayirebwa",
+      "wikidata": "Q16594393",
+      "description": "Chanteuse rwandaise née à Kigali, qui a élevé sa famille en Belgique mais a tourné et publié des albums en chantant le Rwanda. Elle a nourri sa composition de recherches sur la musique traditionnelle du pays et a poursuivi en justice en 2013 des radios rwandaises pour droits d'auteur impayés, selon Wikipédia.",
+      "roles": [
+        "chanteuse",
+        "compositrice"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1946-10-22",
+        "lieu": "Kigali"
+      },
+      "sources": [
+        "S52"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 22 octobre 1946 à Kigali, procès radios 2013 confirmés par S52."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-mihigo",
+      "nom": "Kizito Mihigo",
+      "wikidata": "Q17631505",
+      "description": "Chanteur de gospel, organiste et compositeur, rescapé du génocide, formé au Conservatoire de Paris, qui a créé en 2010 une fondation pour la paix et la réconciliation. Condamné en 2015 à dix ans de prison pour « conspiration contre le gouvernement », il a été gracié en 2018. Arrêté de nouveau le 13 février 2020, il est mort dans sa cellule le 17 février, officiellement par suicide, version contestée par certains Rwandais.",
+      "roles": [
+        "chanteur",
+        "compositeur",
+        "militant de la paix"
+      ],
+      "domaines": [
+        "musique",
+        "société"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1981-07-25",
+        "lieu": "Kibeho"
+      },
+      "deces": {
+        "date": "2020-02-17",
+        "lieu": "Kigali"
+      },
+      "sensible": true,
+      "note_sensibilite": "Sujet politique contesté : conditions de sa mort en détention. Les positions des autorités et des ONG doivent être citées avec leurs sources avant publication.",
+      "sources": [
+        "S53"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 25 juillet 1981 à Kibeho, condamné le 27 février 2015, gracié le 14 septembre 2018, mort le 17 février 2020 confirmés par S53."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-binagwaho",
+      "nom": "Agnes Binagwaho",
+      "wikidata": "Q4693015",
+      "description": "Pédiatre rwandaise, née à Nyamagabe. Formée en médecine à l'Université libre de Bruxelles puis en pédiatrie à Brest, elle est revenue au Rwanda en 1996. Entre 2002 et 2016, elle a occupé de hautes fonctions dans le secteur de la santé, dont secrétaire permanente puis ministre de la Santé. Elle a été nommée vice-chancelière de l'université de santé globale University of Global Health Equity en 2017.",
+      "roles": [
+        "pédiatre",
+        "ministre de la Santé",
+        "universitaire"
+      ],
+      "domaines": [
+        "santé",
+        "politique",
+        "éducation"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1955",
+        "lieu": "Nyamagabe"
+      },
+      "sources": [
+        "S29",
+        "S54"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Année de naissance 1955 selon Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-ilibagiza",
+      "nom": "Immaculée Ilibagiza",
+      "wikidata": "Q437786",
+      "description": "Écrivaine et conférencière rwandaise d'origine tutsi, rescapée du génocide, qui a passé 91 jours cachée dans une minuscule salle de bains avec sept autres femmes. Son livre « Left to Tell » est devenu un best-seller selon son site. Elle a reçu le prix Mahatma Gandhi pour la réconciliation et la paix en 2007.",
+      "roles": [
+        "écrivaine",
+        "conférencière"
+      ],
+      "domaines": [
+        "littérature",
+        "société"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1972"
+      },
+      "sensible": true,
+      "note_sensibilite": "Témoignage de survie au génocide ; reprendre uniquement les éléments publiés par l'autrice.",
+      "sources": [
+        "S33",
+        "S55"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-mushikiwabo",
+      "nom": "Louise Mushikiwabo",
+      "wikidata": "Q514051",
+      "description": "Femme politique et diplomate rwandaise, ministre de l'Information puis des Affaires étrangères de 2009 à 2018. Elle a été élue secrétaire générale de l'Organisation internationale de la Francophonie en octobre 2018, a pris ses fonctions en janvier 2019 et a été réélue en novembre 2022.",
+      "roles": [
+        "ministre des Affaires étrangères",
+        "secrétaire générale de l'OIF"
+      ],
+      "domaines": [
+        "politique",
+        "diplomatie"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1961-05-22",
+        "lieu": "Kigali"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personne liée aux violences de 1994 ou à une mémoire politique disputée : présentation neutre à relire par des historiens rwandais.",
+      "sources": [
+        "S56"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source unique (Wikipédia fr) ; le PDF biographique de l'OIF n'a pu être lu : à utiliser pour confirmer."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-niyonshuti",
+      "nom": "Adrien Niyonshuti",
+      "wikidata": "Q377133",
+      "description": "Cycliste rwandais, rescapé du génocide de 1994, qui a perdu six de ses frères. Il a été le premier Rwandais dans le peloton professionnel européen en 2009 et a roulé pour Dimension Data de 2009 à 2017. Il a représenté son pays aux Jeux olympiques de 2012 et de 2016 (course sur route à Rio) et est à l'origine d'une académie de cyclisme.",
+      "roles": [
+        "cycliste",
+        "directeur sportif"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1987-01-02",
+        "lieu": "Rwamagana"
+      },
+      "sensible": true,
+      "note_sensibilite": "Témoignage lié au génocide : reprendre uniquement les éléments publiés par l'intéressé.",
+      "sources": [
+        "S32",
+        "S57"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 2 janvier 1987 à Rwamagana, six frères tués, Dimension Data 2009-2017 confirmés par S57."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-kabera",
+      "nom": "Eric Kabera",
+      "wikidata": "Q5386861",
+      "description": "Cinéaste et producteur rwandais, né en 1970 dans l'ancien Zaïre. Après 1994, il a créé la société Link Media Productions, liée au premier long métrage sur le génocide (« 100 Days », réalisé par Nick Hughes). Il a fondé en 2001 le Rwanda Cinema Centre, qui a organisé le festival de film du Rwanda de 2005 à 2019, et en 2011 l'école de cinéma Kwetu Film Institute à Kigali.",
+      "roles": [
+        "cinéaste",
+        "producteur",
+        "formateur"
+      ],
+      "domaines": [
+        "cinéma"
+      ],
+      "epoque": "XXe-XXIe siècles",
+      "naissance": {
+        "date": "1970",
+        "lieu": "Zaïre (actuelle RDC)"
+      },
+      "sources": [
+        "S30",
+        "S58"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-personnalite-mukansanga",
+      "nom": "Salima Mukansanga",
+      "wikidata": "Q64027148",
+      "description": "Arbitre de football rwandaise, inscrite sur la liste internationale de la FIFA depuis 2012. Elle a d'abord pratiqué le basket-ball avant de passer à l'arbitrage. Elle a officié à la Coupe du monde féminine de 2019 et, en 2022, est devenue la première femme à arbitrer à la Coupe d'Afrique des nations.",
+      "roles": [
+        "arbitre de football"
+      ],
+      "domaines": [
+        "sport"
+      ],
+      "epoque": "XXIe siècle",
+      "naissance": {
+        "date": "1988-07-25"
+      },
+      "sources": [
+        "S59"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Né le 25 juillet 1988, arbitre FIFA depuis 2012, Coupe du monde 2019 confirmés par S59."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "evenements": [
+    {
+      "id": "RW-evenement-fer-poterie",
+      "titre": "Premières traces d'une civilisation du fer et de la poterie",
+      "date": "-000999-01-01",
+      "date_affichee": "vers 1000 av. J.-C.",
+      "precision": "siecle",
+      "description": "Selon Wikipédia, les premiers signes de présence humaine attestés sur le territoire du Rwanda remontent à environ 3 000 ans, avec des traces d'une civilisation maîtrisant le fer et la poterie, comparable à celle du site d'Urewe au Kenya.",
+      "acteurs": [
+        "populations de l'âge du fer"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S40"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia unique, à remplacer par une publication d'archéologie."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-gihanga",
+      "titre": "Fondation du royaume attribuée à Gihanga",
+      "date": "1091-01-01",
+      "date_affichee": "XIe siècle (vers 1091)",
+      "precision": "siecle",
+      "description": "La tradition rapportée par l'Académie du patrimoine culturel attribue la fondation du royaume rwandais, au XIe siècle, au roi Gihanga. Wikipédia donne la date de 1091. Il s'agit d'une chronologie issue de traditions orales.",
+      "acteurs": [
+        "Gihanga"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S22",
+        "S40",
+        "S39"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Gihanga vers 1091 confirmé par S39 et S40 (date traditionnelle, signalée comme source insuffisante)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-karinga",
+      "titre": "Le roi Ruganzu II Ndori inaugure le tambour royal Karinga",
+      "date": "1590-01-01",
+      "date_affichee": "fin du XVIe siècle (règne de Ruganzu II Ndori, 1590-1617)",
+      "precision": "siecle",
+      "description": "Selon l'Académie du patrimoine culturel et le Musée royal de l'Afrique centrale, le tambour Karinga a été inauguré par le roi Ruganzu II Ndori à la fin du XVIe siècle, en remplacement du tambour Rwoga. Il est devenu l'emblème de la nation et le siège symbolique du royaume.",
+      "acteurs": [
+        "Ruganzu II Ndori"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Objet sacré de la royauté : validation par l'Académie du patrimoine culturel.",
+      "sources": [
+        "S22",
+        "S24"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Karinga lié à Ruganzu II Ndori (1590-1617) selon la tradition orale (S24)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-rwabugiri-regne",
+      "titre": "Règne de Kigeli IV Rwabugiri",
+      "date": "1853-01-01",
+      "date_affichee": "1853-1895",
+      "precision": "annee",
+      "description": "L'Académie du patrimoine culturel décrit le règne de Rwabugiri comme un âge d'or de l'expansion, avec des campagnes militaires et des réformes de l'administration. Il a notamment attaqué l'île d'Ijwi dans le lac Kivu. Le roi est mort en 1895.",
+      "acteurs": [
+        "Kigeli IV Rwabugiri"
+      ],
+      "regions": [
+        "ouest et nord du royaume",
+        "lac Kivu"
+      ],
+      "fin": "1895-09-01",
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S21",
+        "S60",
+        "S40"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Début du règne discuté : 1853 (Académie), 1860 (Tervuren), 1867 (Wikipédia en)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-von-gotzen",
+      "titre": "Le comte von Götzen entre au Rwanda",
+      "date": "1894-01-01",
+      "date_affichee": "1894",
+      "precision": "annee",
+      "description": "À la tête d'une troupe, l'explorateur allemand Gustav Adolf von Götzen entre officiellement au Rwanda en 1894 ; il est aussi le premier Européen à atteindre le lac Kivu, selon Wikipédia. Le pays passe alors dans la sphère coloniale allemande.",
+      "acteurs": [
+        "Gustav Adolf von Götzen"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S40",
+        "S66"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Sources Wikipédia seulement : à doubler avec une publication d'histoire coloniale (Persée, OpenEdition)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-rucunshu",
+      "titre": "Coup d'État de Rucunshu",
+      "date": "1896-12-01",
+      "date_affichee": "décembre 1896",
+      "precision": "mois",
+      "description": "Après la mort de Rwabugiri, un coup d'État écarte le roi Mibambwe IV Rutarindwa et porte Yuhi V Musinga sur le trône, avec l'appui de sa mère Kanjogera. Wikipédia date la prise de pouvoir de Musinga de décembre 1896.",
+      "acteurs": [
+        "Kanjogera",
+        "Yuhi V Musinga",
+        "Mibambwe IV Rutarindwa"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S45",
+        "S44",
+        "S40"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Date précise (décembre 1896) d'après l'infobox de Wikipédia ; à confirmer."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-belges-1916",
+      "titre": "Les troupes belges occupent le Rwanda",
+      "date": "1916-01-01",
+      "date_affichee": "1916",
+      "precision": "annee",
+      "description": "Pendant la Première Guerre mondiale, les troupes belges chassent les Allemands du Rwanda et occupent le territoire. Wikipédia rappelle que la Belgique reçoit ensuite le mandat de la Société des Nations sur le Ruanda-Urundi.",
+      "acteurs": [
+        "Belgique",
+        "Allemagne"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S40",
+        "S45"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seulement ; ajouter le texte du mandat de la SDN ou une étude historique."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-musinga-depose",
+      "titre": "Déposition du roi Yuhi V Musinga",
+      "date": "1931-11-12",
+      "date_affichee": "12 novembre 1931",
+      "precision": "jour",
+      "description": "L'administration belge dépose le roi Musinga le 12 novembre 1931 et l'envoie en exil au Congo belge. Son fils Mutara III Rudahigwa est intronisé quelques jours plus tard.",
+      "acteurs": [
+        "administration belge",
+        "Yuhi V Musinga",
+        "Mutara III"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S45",
+        "S46",
+        "S40"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Déposition le 12 novembre 1931 confirmée par S45 et S46."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-manifeste-bahutu",
+      "titre": "Publication du Manifeste des Bahutu",
+      "date": "1957-03-24",
+      "date_affichee": "24 mars 1957",
+      "precision": "jour",
+      "description": "Neuf intellectuels hutu publient un texte, le Manifeste des Bahutu, qui dénonce l'exploitation dont les Hutu seraient victimes. Il précède la révolution rwandaise de la fin des années 1950.",
+      "acteurs": [
+        "intellectuels hutu"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S39",
+        "S74"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte publié le 24 mars 1957 par neuf intellectuels hutu confirmé par S39."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-mort-mutara",
+      "titre": "Mort du roi Mutara III Rudahigwa",
+      "date": "1959-07-25",
+      "date_affichee": "25 juillet 1959",
+      "precision": "jour",
+      "description": "Le roi Mutara III Rudahigwa meurt à Usumbura dans des conditions restées mystérieuses. Kigeli V Ndahindurwa est placé au pouvoir par ses conseillers, ce que refusent les Hutu soutenus par l'Église.",
+      "acteurs": [
+        "Mutara III",
+        "Kigeli V Ndahindurwa"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S46",
+        "S40"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Mort le 25 juillet 1959 à Usumbura confirmée par S46."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-revolution",
+      "titre": "Début de la révolution rwandaise",
+      "date": "1959-11-01",
+      "date_affichee": "novembre 1959",
+      "precision": "mois",
+      "description": "Une série d'incendies et d'émeutes contre des maisons tutsi, déclenchée en novembre 1959, ouvre une période de violences jusqu'en 1961 qui voit le pays passer d'une monarchie à une république dominée par les Hutu. Environ 300 000 Tutsi partent en exil selon Wikipédia.",
+      "acteurs": [
+        "Hutu",
+        "Tutsi",
+        "administration belge"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "fin": "1961-12-31",
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S74",
+        "S39",
+        "S40"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Nombre d'exilés et nature des violences : sources historiques à ajouter ; Wikipédia seule."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-republique",
+      "titre": "Proclamation de la république et présidence de Kayibanda",
+      "date": "1961-01-28",
+      "date_affichee": "28 janvier 1961",
+      "precision": "jour",
+      "description": "La Première République est proclamée le 28 janvier 1961. Un référendum en septembre 1961 confirme le choix de la république, et Grégoire Kayibanda devient président le 26 octobre 1961.",
+      "acteurs": [
+        "Grégoire Kayibanda",
+        "Parmehutu"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S39",
+        "S40",
+        "S48"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "28 janvier 1961, référendum de septembre, Kayibanda président le 26 octobre 1961 confirmés par S39, S40, S48."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-independance",
+      "titre": "Indépendance du Rwanda",
+      "date": "1962-07-01",
+      "date_affichee": "1er juillet 1962",
+      "precision": "jour",
+      "description": "Le Rwanda devient indépendant de la Belgique le 1er juillet 1962, après la pression du Conseil de tutelle des Nations unies. Le pays entre à l'ONU en 1962.",
+      "acteurs": [
+        "Rwanda",
+        "Belgique",
+        "Nations unies"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S39",
+        "S40"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-universite-1963",
+      "titre": "Création de l'université nationale du Rwanda",
+      "date": "1963-01-01",
+      "date_affichee": "1963",
+      "precision": "annee",
+      "description": "L'université nationale du Rwanda est fondée en 1963 ; l'abbé Alexis Kagame y est nommé, selon le Dictionary of African Christian Biography.",
+      "acteurs": [
+        "Alexis Kagame"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S27"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Seule l'année est donnée par le DACB ; localisation du campus à ajouter avec une source."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-coup-1973",
+      "titre": "Habyarimana renverse Kayibanda",
+      "date": "1973-07-05",
+      "date_affichee": "5 juillet 1973",
+      "precision": "jour",
+      "description": "Le président Grégoire Kayibanda est renversé le 5 juillet 1973 par Juvénal Habyarimana, qui dirigera le pays jusqu'en 1994.",
+      "acteurs": [
+        "Juvénal Habyarimana",
+        "Grégoire Kayibanda"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S48",
+        "S40"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Fin de la présidence Kayibanda le 5 juillet 1973 confirmée par S48."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-fpr-1990",
+      "titre": "Début de la guerre civile après l'attaque du FPR",
+      "date": "1990-10-01",
+      "date_affichee": "1er octobre 1990",
+      "precision": "jour",
+      "description": "Le 1er octobre 1990, le Front patriotique rwandais, formé en 1987 par des exilés tutsi en Ouganda, entre au nord du Rwanda et déclenche la guerre civile.",
+      "acteurs": [
+        "Front patriotique rwandais",
+        "armée rwandaise"
+      ],
+      "regions": [
+        "nord du Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S39",
+        "S40"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia seulement ; nuancer par une publication scientifique."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-arusha",
+      "titre": "Signature des accords d'Arusha",
+      "date": "1993-08-04",
+      "date_affichee": "4 août 1993",
+      "precision": "jour",
+      "description": "Après des négociations à Arusha (Tanzanie), l'État rwandais et le Front patriotique rwandais signent le 4 août 1993 un accord de paix prévoyant l'intégration politique et militaire des composantes de la nation.",
+      "acteurs": [
+        "État rwandais",
+        "Front patriotique rwandais"
+      ],
+      "regions": [
+        "Arusha (Tanzanie)"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S72",
+        "S26"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dernier accord signé le 4 août 1993 confirmé par S72."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-minuar",
+      "titre": "Création de la MINUAR",
+      "date": "1993-10-05",
+      "date_affichee": "5 octobre 1993",
+      "precision": "jour",
+      "description": "Le Conseil de sécurité de l'ONU crée la Mission des Nations unies pour l'assistance au Rwanda par sa résolution 872, pour soutenir les accords d'Arusha. Elle compte environ 2 400 hommes selon Encyclopedia.com.",
+      "acteurs": [
+        "Nations unies",
+        "Roméo Dallaire"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S73",
+        "S26"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Création le 5 octobre 1993 confirmée par S73."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-attentat-avion",
+      "titre": "Attentat contre l'avion du président Habyarimana",
+      "date": "1994-04-06",
+      "date_affichee": "6 avril 1994",
+      "precision": "jour",
+      "description": "Le 6 avril 1994, l'avion du président Habyarimana est abattu ; le même soir, des milices et des militaires commencent des tueries. Les responsabilités de l'attentat restent débattues.",
+      "acteurs": [
+        "Juvénal Habyarimana",
+        "Cyprien Ntaryamira"
+      ],
+      "regions": [
+        "Kigali"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S25",
+        "S26"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Les auteurs de l'attentat sont discutés ; National Geographic et Encyclopedia.com donnent des formulations différentes."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-genocide",
+      "titre": "Génocide contre les Tutsi",
+      "date": "1994-04-07",
+      "date_affichee": "7 avril - juillet 1994",
+      "precision": "mois",
+      "description": "Entre avril et juillet 1994, plus d'un million de personnes, surtout des Tutsi mais aussi des Hutu modérés et des Twa, sont tuées par des milices armées. L'ONU commémore le 7 avril. Le génocide a conduit à la création du Tribunal pénal international pour le Rwanda.",
+      "acteurs": [
+        "milices Interahamwe",
+        "victimes tutsi, hutu, twa"
+      ],
+      "regions": [
+        "tout le pays"
+      ],
+      "fin": "1994-07-31",
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S4",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Chiffres : « près d'un million » (UNESCO), « plus d'un million » (ONU) : divergence de formulation entre institutions."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-uwilingiyimana-mort",
+      "titre": "Assassinat de la Première ministre Agathe Uwilingiyimana",
+      "date": "1994-04-07",
+      "date_affichee": "7 avril 1994",
+      "precision": "jour",
+      "description": "La Première ministre est tuée par des soldats alors qu'elle s'apprêtait à lancer un appel au calme ; dix soldats belges de la MINUAR qui la protégeaient sont aussi tués.",
+      "acteurs": [
+        "Agathe Uwilingiyimana",
+        "militaires belges de la MINUAR"
+      ],
+      "regions": [
+        "Kigali"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S26",
+        "S49"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-gicanda-mort",
+      "titre": "Assassinat de la reine Rosalie Gicanda",
+      "date": "1994-04-20",
+      "date_affichee": "20 avril 1994",
+      "precision": "jour",
+      "description": "La dernière reine du Rwanda est tuée à Butare, quelques semaines après son retour de Belgique, selon The New Times. Sa mort est considérée comme l'un des premiers crimes du génocide à Butare.",
+      "acteurs": [
+        "Rosalie Gicanda"
+      ],
+      "regions": [
+        "Butare"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S31",
+        "S47"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-liberation",
+      "titre": "Prise de Kigali par le FPR",
+      "date": "1994-07-04",
+      "date_affichee": "4 juillet 1994",
+      "precision": "jour",
+      "description": "La prise de Kigali par le Front patriotique rwandais marque la fin du génocide dans la capitale ; le 4 juillet est devenu la fête nationale du Rwanda.",
+      "acteurs": [
+        "Front patriotique rwandais"
+      ],
+      "regions": [
+        "Kigali"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S39"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Source Wikipédia (infobox : fête nationale, événement commémoré) ; à confirmer par une source gouvernementale."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-tpir",
+      "titre": "Ouverture du Tribunal pénal international pour le Rwanda",
+      "date": "1995-01-01",
+      "date_affichee": "1995",
+      "precision": "annee",
+      "description": "Établi par le Conseil de sécurité pour juger les responsables du génocide, le TPIR siège à Arusha et a ouvert en 1995. Il a mis en accusation 93 personnes et a rendu les premiers jugements internationaux pour génocide.",
+      "acteurs": [
+        "Conseil de sécurité",
+        "TPIR"
+      ],
+      "regions": [
+        "Arusha (Tanzanie)"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S17"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Ouverture du tribunal en 1995 confirmée par S17."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-gisozi-1999",
+      "titre": "Construction du Mémorial de Gisozi",
+      "date": "1999-01-01",
+      "date_affichee": "1999",
+      "precision": "annee",
+      "description": "Le Mémorial du génocide de Kigali, sur la colline de Gisozi, est construit en 1999 et abrite plus de 250 000 victimes.",
+      "acteurs": [
+        "Kigali Genocide Memorial"
+      ],
+      "regions": [
+        "Gisozi, Kigali"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Génocide et violences de masse : formulation à valider par des historiens et des institutions mémorielles rwandaises.",
+      "sources": [
+        "S4",
+        "S18"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-constitution-2003",
+      "titre": "Constitution de 2003 : trois langues officielles",
+      "date": "2003-01-01",
+      "date_affichee": "2003",
+      "precision": "annee",
+      "description": "La Constitution de 2003 fait du kinyarwanda la langue nationale et du kinyarwanda, de l'anglais et du français des langues officielles. Elle sera complétée en 2017 par le swahili.",
+      "acteurs": [
+        "Rwanda"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S7",
+        "S41"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-jour-reflexion",
+      "titre": "L'ONU institue la Journée de réflexion sur le génocide",
+      "date": "2003-01-01",
+      "date_affichee": "2003",
+      "precision": "annee",
+      "description": "Selon l'UNESCO, l'Assemblée générale des Nations unies institue en 2003 le 7 avril comme Journée internationale de réflexion sur le génocide des Tutsi au Rwanda en 1994.",
+      "acteurs": [
+        "Nations unies"
+      ],
+      "regions": [
+        "monde"
+      ],
+      "sources": [
+        "S4",
+        "S16"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-kwita-2005",
+      "titre": "Lancement officiel de Kwita Izina",
+      "date": "2005-01-01",
+      "date_affichee": "2005",
+      "precision": "annee",
+      "description": "La cérémonie de nomination des gorilles de montagne est lancée officiellement en 2005 pour suivre chaque animal et sensibiliser à leur protection.",
+      "acteurs": [
+        "Rwanda"
+      ],
+      "regions": [
+        "parc national des Volcans"
+      ],
+      "sources": [
+        "S71"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Lancement officiel en 2005 confirmé par S71."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-anglais-2008",
+      "titre": "L'anglais devient langue d'enseignement",
+      "date": "2008-01-01",
+      "date_affichee": "2008",
+      "precision": "annee",
+      "description": "Le gouvernement remplace en 2008 le français par l'anglais comme langue d'enseignement et de travail de l'administration.",
+      "acteurs": [
+        "gouvernement rwandais"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S41",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Passage de l'anglais comme seule langue d'enseignement en 2008 confirmé par S41 et S43."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-commonwealth",
+      "titre": "Adhésion au Commonwealth",
+      "date": "2009-01-01",
+      "date_affichee": "2009",
+      "precision": "annee",
+      "description": "Le Rwanda rejoint le Commonwealth en 2009, devenant son 54e membre, après avoir rejoint la Communauté d'Afrique de l'Est en 2007.",
+      "acteurs": [
+        "Rwanda"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S39",
+        "S43"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Le jour (29 novembre) ne figure dans aucune source citée : seule l'année 2009 et le rang de 54e membre sont confirmés (S43, S39)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-swahili-2017",
+      "titre": "Le swahili devient langue officielle",
+      "date": "2017-02-08",
+      "date_affichee": "8 février 2017",
+      "precision": "jour",
+      "description": "L'Assemblée nationale adopte le 8 février 2017 une loi qui fait du swahili la quatrième langue officielle, afin de renforcer les liens au sein de la Communauté d'Afrique de l'Est.",
+      "acteurs": [
+        "Assemblée nationale du Rwanda"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S41",
+        "S43"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Loi du 8 février 2017 confirmée par S43."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-rcha-2020",
+      "titre": "Création de l'Académie du patrimoine culturel du Rwanda",
+      "date": "2020-08-28",
+      "date_affichee": "28 août 2020",
+      "precision": "jour",
+      "description": "Un ordre présidentiel du 28 août 2020 crée la Rwanda Cultural Heritage Academy, chargée de préserver le patrimoine, la langue kinyarwanda et la culture. Elle gère huit musées publics.",
+      "acteurs": [
+        "Rwanda Cultural Heritage Academy"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S20",
+        "S19"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Ordre présidentiel du 28 août 2020 confirmé par S20."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-unesco-2023",
+      "titre": "Inscription de Nyungwe et des mémoriaux du génocide au patrimoine mondial",
+      "date": "2023-01-01",
+      "date_affichee": "2023",
+      "precision": "annee",
+      "description": "En 2023, l'UNESCO inscrit le parc national de Nyungwe et les sites mémoriaux du génocide (Nyamata, Murambi, Gisozi, Bisesero) sur la Liste du patrimoine mondial.",
+      "acteurs": [
+        "UNESCO"
+      ],
+      "regions": [
+        "Nyungwe",
+        "Nyamata",
+        "Murambi",
+        "Gisozi",
+        "Bisesero"
+      ],
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-evenement-intore-2024",
+      "titre": "Inscription d'Intore sur la liste représentative de l'UNESCO",
+      "date": "2024-01-01",
+      "date_affichee": "2024",
+      "precision": "annee",
+      "description": "La danse Intore est inscrite en 2024 sur la Liste représentative du patrimoine culturel immatériel de l'humanité (décision 19.COM 7.b.4).",
+      "acteurs": [
+        "UNESCO",
+        "Rwanda"
+      ],
+      "regions": [
+        "Rwanda"
+      ],
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "verification": {
+        "etat": "a_verifier"
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "RW-oeuvre-panier-couvercle",
+      "titre": "Panier à couvercle",
+      "type": "textile",
+      "description": "Ce petit panier à couvercle, de 8 cm de haut environ, est conservé au Metropolitan Museum. La notice l'attribue aux peuples tutsi du Rwanda et le date du début ou du milieu du XXe siècle ; la notice indique une canne (saule ?).",
+      "communaute": "peuples tutsi (selon la notice du Met)",
+      "materiaux": [
+        "canne (saule ?, d'après le Met)"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "1978.412.327a, b",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/310769",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "début-milieu du XXe siècle",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Notice Met 310769 : 1978.412.327a,b, 8,3 cm, tutsi, début-milieu XXe confirmés ; matériau corrigé, le Met indique « Cane (willow ?) » et non du rotin."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-igiseke",
+      "titre": "Igiseke, panier de prestige",
+      "type": "textile",
+      "description": "L'igiseke est un grand panier haut de 73 cm environ, tressé en fibre végétale avec des pigments. Le Met l'attribue à un artiste tutsi et le date du début du XXe siècle ; il est entré dans la collection en 2021.",
+      "communaute": "peuples tutsi (selon la notice du Met)",
+      "materiaux": [
+        "fibre végétale",
+        "pigment"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2021.224a, b",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/852811",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "début du XXe siècle",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice Met 852811 : 2021.224a,b, 73 cm, tutsi, début XXe, Rwanda ou Burundi confirmés par l'API du Met."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-inyeqamo",
+      "titre": "Inyeqamo, écran tissé",
+      "type": "textile",
+      "description": "Cet écran en fibre, d'environ 104 cm de haut, date des années 1940 selon le Met, qui l'attribue à un artiste tutsi du Rwanda ou du Burundi. Il est classé parmi les textiles tissés de la collection.",
+      "communaute": "peuples tutsi (selon la notice du Met)",
+      "materiaux": [
+        "fibre"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2007.186",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/319903",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "vers 1940",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Attribution « peuples tutsi » et provenance « Rwanda ou Burundi » reprises de la notice du Met ; à confronter aux collections rwandaises (Académie du patrimoine culturel)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-insika-ecran",
+      "titre": "Insika, écran",
+      "type": "textile",
+      "description": "Cet écran en vannerie, d'environ 76 cm de haut, est fait de canne et de fibres de roseau avec un pigment noir. Le Met l'attribue à un artiste tutsi du Rwanda ou du Burundi et le date du début ou du milieu du XXe siècle.",
+      "communaute": "peuples tutsi (selon la notice du Met)",
+      "materiaux": [
+        "canne",
+        "fibres de roseau",
+        "pigment noir"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2010.127",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/320636",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "début-milieu du XXe siècle",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Attribution « peuples tutsi » et provenance « Rwanda ou Burundi » reprises de la notice du Met ; à confronter aux collections rwandaises (Académie du patrimoine culturel)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-insika-interieur",
+      "titre": "Insika, écran d'intérieur",
+      "type": "textile",
+      "description": "Cet écran en fibres végétales mesure environ 58 cm sur 106 cm. Il est présenté comme un écran d'intérieur attribué à un artiste tutsi et daté des années 1930 à 1959 ; le musée l'a acquis en 2023.",
+      "communaute": "peuples tutsi (selon la notice du Met)",
+      "materiaux": [
+        "fibres végétales"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2023.409",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/898884",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "1930-1959",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Attribution « peuples tutsi » et provenance « Rwanda ou Burundi » reprises de la notice du Met ; à confronter aux collections rwandaises (Académie du patrimoine culturel)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-agakoko",
+      "titre": "Agakoko, disque de présentation",
+      "type": "textile",
+      "description": "Ce disque de présentation, de 30 cm de diamètre, est réalisé en fibre végétale avec des pigments. Il est attribué par le Met à un artiste tutsi et daté vers 1930-1950 ; le musée l'a acquis en 2023.",
+      "communaute": "peuples tutsi (selon la notice du Met)",
+      "materiaux": [
+        "fibre végétale",
+        "pigment"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2023.408",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/898882",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "vers 1930-1950",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Attribution « peuples tutsi » et provenance « Rwanda ou Burundi » reprises de la notice du Met ; à confronter aux collections rwandaises (Académie du patrimoine culturel)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-panneau",
+      "titre": "Panneau tressé",
+      "type": "textile",
+      "description": "Ce panneau d'environ 160 cm de haut est fait d'herbe tressée avec des fibres de roseau noires. Le Met l'attribue à un artiste tutsi du Rwanda ou du Burundi et le date du début ou du milieu du XXe siècle.",
+      "communaute": "peuples tutsi (selon la notice du Met)",
+      "materiaux": [
+        "herbe tressée",
+        "fibres de roseau noires"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "2011.6",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/320815",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "début-milieu du XXe siècle",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Attribution « peuples tutsi » et provenance « Rwanda ou Burundi » reprises de la notice du Met ; à confronter aux collections rwandaises (Académie du patrimoine culturel)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-fouet-ceremoniel",
+      "titre": "Fouet cérémoniel (ceremonial whisk)",
+      "type": "textile",
+      "description": "Cet objet de 51 cm de long, en poils d'animaux et fil, est classé par le Met parmi les accessoires textiles. La notice l'attribue au Rwanda et le date du XIXe siècle à la moitié du XXe siècle. Sa fonction exacte n'est pas détaillée ici.",
+      "materiaux": [
+        "poils d'animaux",
+        "fil"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), The Michael C. Rockefeller Wing",
+      "numero_inventaire": "1983.142.9",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/314601",
+      "droits": "Notice du Metropolitan Museum of Art ; l'objet n'est pas indiqué comme domaine public, aucune image reproduite ici.",
+      "periode": "XIXe - milieu du XXe siècle",
+      "sensible": true,
+      "note_sensibilite": "Objet nommé « cérémoniel » par le musée : usage rituel possible, à valider avec l'Académie du patrimoine culturel.",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice Met 314601 : 1983.142.9, 51,4 cm, poils d'animaux et fil, XIXe-milieu XXe, Textiles-Implements confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-nyarubuye-peress",
+      "titre": "Nyarubuye, Rwanda (photographie de Gilles Peress)",
+      "type": "peinture",
+      "description": "Cette photographie en noir et blanc, prise en 1994 et tirée en 1997, montre le site de Nyarubuye. Elle est l'œuvre du photographe Gilles Peress, qui l'a offerte au Metropolitan Museum en 1998. L'image est un témoignage sur le génocide : nous ne la reproduisons pas.",
+      "createur": "Gilles Peress",
+      "materiaux": [
+        "tirage gélatino-argentique"
+      ],
+      "institution": "The Metropolitan Museum of Art (New York), département de la photographie",
+      "numero_inventaire": "1998.181.2",
+      "url_notice": "https://www.metmuseum.org/art/collection/search/282253",
+      "droits": "Notice du Metropolitan Museum of Art ; œuvre sous droits, aucune image reproduite.",
+      "periode": "1994 (tirage de 1997)",
+      "sensible": true,
+      "note_sensibilite": "Photographie d'un lieu de massacre du génocide : ne pas reproduire sans accord ; contexte à valider.",
+      "sources": [
+        "S38"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Notice Met 282253 : 1998.181.2, Gilles Peress, tirage 1997 d'une photo de 1994, don de l'artiste 1998 confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-notre-dame-du-nil",
+      "titre": "Notre-Dame du Nil",
+      "type": "livre",
+      "description": "Roman de Scholastique Mukasonga publié chez Gallimard en 2012, récompensé par le prix Renaudot cette année-là (et par le prix Ahmadou-Kourouma selon Wikipédia). La notice de l'université d'Australie-Occidentale le range parmi ses romans, après ses récits autobiographiques et ses nouvelles.",
+      "createur": "Scholastique Mukasonga",
+      "institution": "Éditions Gallimard (éditeur, Paris)",
+      "numero_inventaire": "ISBN 978-2-07-013342-0",
+      "url_notice": "https://aflit.arts.uwa.edu.au/MukasongaScholastiqueEng.html",
+      "droits": "Œuvre protégée ; aucune reproduction.",
+      "periode": "2012",
+      "sources": [
+        "S28",
+        "S51"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Gallimard 2012, ISBN 978-2-07-013342-0 (S28), prix Renaudot 2012 (S51) confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-divine-pastorale",
+      "titre": "La divine pastorale",
+      "type": "livre",
+      "description": "Épopée de création en plusieurs volumes de l'abbé Alexis Kagame, publiée en français entre 1952 et 1955. Elle présente un mythe de création rwandais et une histoire du monde, et en souligne les parallèles avec l'enseignement chrétien, selon le Dictionary of African Christian Biography.",
+      "createur": "Alexis Kagame",
+      "institution": "Éditeur à préciser",
+      "url_notice": "https://dacb.org/stories/rwanda/kagame-alexis/",
+      "droits": "Œuvre protégée ; aucune reproduction.",
+      "periode": "1952-1955",
+      "sources": [
+        "S27"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Éditeur et références bibliographiques complètes à ajouter (catalogue de la BnF ou de la KBR)."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-philosophie-bantu-rwandaise",
+      "titre": "La philosophie bantu-rwandaise de l'Être",
+      "type": "livre",
+      "description": "Thèse de doctorat d'Alexis Kagame devenue son ouvrage le plus connu. Il y présente la pensée africaine en termes accessibles à la philosophie occidentale et répond aux lectures des missionnaires.",
+      "createur": "Alexis Kagame",
+      "institution": "Éditeur à préciser",
+      "url_notice": "https://dacb.org/stories/rwanda/kagame-alexis/",
+      "droits": "Œuvre protégée ; aucune reproduction.",
+      "periode": "1956",
+      "sources": [
+        "S27"
+      ],
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Titre français d'après l'usage ; le DACB donne le titre anglais « The Bantu-Rwandese Philosophy of Being ». Références complètes à ajouter."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-100-days",
+      "titre": "100 Days (film)",
+      "type": "film",
+      "description": "Film sur le génocide présenté par African Film Festival (New York) comme le premier long métrage consacré au génocide rwandais, réalisé par Nick Hughes et produit par la société Link Media Productions d'Eric Kabera. Le film est sorti en 2001 selon Wikipédia.",
+      "createur": "Nick Hughes (réalisation) ; Eric Kabera (production)",
+      "institution": "Link Media Productions",
+      "url_notice": "https://africanfilmny.org/directors/eric-kabera/",
+      "droits": "Œuvre protégée ; aucune reproduction.",
+      "periode": "2001",
+      "sensible": true,
+      "note_sensibilite": "Film sur le génocide : à relire avec des rescapés ou des institutions de mémoire.",
+      "sources": [
+        "S30",
+        "S58"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Film de 2001, réalisé par Nick Hughes, produit par Eric Kabera (Link Media), premier long métrage sur le génocide confirmés par S58 et S30."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-replique-kakira",
+      "titre": "Réplique de la demeure du prince Kakira (coopérative Kakira Imigongo)",
+      "type": "architecture",
+      "description": "À Nyakarambi, dans l'est du pays, Basirice Uwamariya a fait bâtir une case ronde à toit de paille qui reproduit la demeure du prince Kakira. À l'intérieur, des cloisons en labyrinthe sont couvertes de motifs d'imigongo noirs et blancs, encadrés de bordeaux. Elle est conçue en hommage à l'art attribué à ce prince.",
+      "communaute": "coopérative Kakira Imigongo, Nyakarambi",
+      "materiaux": [
+        "toit de paille",
+        "décor en imigongo"
+      ],
+      "institution": "Coopérative Kakira Imigongo (Nyakarambi)",
+      "url_notice": "https://www.nationalgeographic.com/culture/article/imigongo-cow-dung-art-rwandan-widows-recover-genocide",
+      "droits": "Création contemporaine ; pas de licence indiquée.",
+      "periode": "années 2010",
+      "sources": [
+        "S25"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Basirice Uwanmariya, case ronde à Nyakarambi, motifs noirs et blancs encadrés de bordeaux confirmés par S25."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-oeuvre-ingoma-instrument",
+      "titre": "Ingoma, tambour du Rwanda",
+      "type": "instrument",
+      "description": "Notice sur le tambour ingoma, fût en bois creusé recouvert de peau, d'une hauteur de 40 à 130 cm, bandé par des lanières de cuir. L'ensemble actuel compte huit à dix tambourinaires jouant trois types de tambours : ishakwe, inyahura et igihumurizo. Les quatre tambours royaux (ingabe) n'ont plus été retrouvés depuis 1960.",
+      "communaute": "tambourinaires (joué par des hommes lors de fêtes)",
+      "materiaux": [
+        "bois",
+        "peau d'animal",
+        "lanières de cuir"
+      ],
+      "institution": "Musée royal de l'Afrique centrale (Tervuren)",
+      "url_notice": "https://music.africamuseum.be/instruments/english/rwanda/ingoma.html",
+      "droits": "Contenu du musée ; consulter les conditions du site.",
+      "periode": "XXe-XXIe siècles",
+      "sensible": true,
+      "note_sensibilite": "Les tambours royaux sont des objets sacrés disparus ; l'instrument documenté ici est le tambour de musique actuel.",
+      "sources": [
+        "S24",
+        "S22"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Dimensions 40 à 130 cm, trois types de tambours, huit à dix tambourinaires confirmés par la page du musée de Tervuren."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "RW-proverbe-ntagasozi",
+      "texte_original": "Ntagasozi gatahamba.",
+      "langue": "kinyarwanda",
+      "traduction": "Tout lieu est un tombeau (traduction française de la publication).",
+      "sens": "D'après le commentaire de l'éditeur, le proverbe est rattaché à l'idée que chacun est enterré auprès de ses ancêtres, sur la terre où il a vécu.",
+      "publication": "Cyprien Ntambara, A Collection of 100 Kinyarwanda Proverbs, Nairobi, African Proverb Working Group, 2014, proverbe n° 51 ; repris dans « January 2014 », African Proverbs, Sayings and Stories, Tangaza University College, https://afriprov.tangaza.ac.ke/2014-january-every-hill-is-a-burial-site-english/",
+      "note": "Le commentaire de la publication parle de « classes traditionnelles » en des termes datés ; seul le proverbe est repris ici.",
+      "sources": [
+        "S34"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte, traduction « Tout lieu est un tombeau » et proverbe n° 51 de Ntambara (2014) confirmés par la page afriprov."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-proverbe-bene-byo",
+      "texte_original": "Bene byo ni bo bene inambu.",
+      "langue": "kinyarwanda et kirundi",
+      "traduction": "Les gens qui ont assez de biens sont les mêmes qui sont gourmands (traduction française de la publication).",
+      "sens": "Le commentaire y voit une dénonciation ironique de ceux qui, riches et puissants, se montrent aussi les plus avides ; il invite à la générosité envers les moins favorisés.",
+      "publication": "Jonathan Musere (contributeur), « Mar. 2011 », African Proverb of the Month, African Proverbs, Sayings and Stories, Tangaza University College, Nairobi, https://afriprov.tangaza.ac.ke/apotmmar2011/",
+      "sources": [
+        "S35"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte, traduction, contributeur Jonathan Musere, mars 2011, Rwanda et Burundi confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-proverbe-ijambo-umukuru",
+      "texte_original": "Ijambo ry-umukuru ritorwamo igufwa.",
+      "langue": "kinyarwanda et kirundi",
+      "traduction": "De la parole d'un vieux on tire un os (traduction française de la publication).",
+      "sens": "D'après le commentaire, la parole des aînés, tenue pour précieuse, doit être écoutée et respectée par les plus jeunes.",
+      "publication": "Jonathan Musere (contributeur), « Dec. 2002 Proverb », African Proverbs, Sayings and Stories, Tangaza University College, Nairobi, https://afriprov.tangaza.ac.ke/dec2002/",
+      "sources": [
+        "S36"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte, traduction, contributeur Jonathan Musere, décembre 2002 confirmés."
+      },
+      "statut": "en_revue"
+    },
+    {
+      "id": "RW-proverbe-embwa-chiga",
+      "texte_original": "Embwa tekumoka ekaruma.",
+      "langue": "chiga (rukiga)",
+      "traduction": "Un chien ne peut pas aboyer et mordre en même temps (traduction française de la publication).",
+      "sens": "Le commentaire l'explique comme un conseil, surtout aux jeunes, de concentrer leur énergie sur une seule chose à la fois.",
+      "publication": "Kevin Namatsi Okubo (contributeur), « October 2016 », African Proverbs, Sayings and Stories, Tangaza University College, Nairobi, https://afriprov.tangaza.ac.ke/october-2016-a-dog-cannot-bark-and-bite-at-the-same-time-chiga-rwanda-and-uganda-proverb/",
+      "note": "Proverbe chiga, attribué par la publication à la zone Rwanda-Ouganda.",
+      "sources": [
+        "S37"
+      ],
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte, traduction, contributeur Kevin Namatsi Okubo, octobre 2016, Rwanda et Ouganda confirmés."
+      },
+      "statut": "en_revue"
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Banque mondiale, Population totale (SP.POP.TOTL), Rwanda",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/RW/indicator/SP.POP.TOTL?format=json&mrv=3",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2025
+    },
+    {
+      "id": "S2",
+      "titre": "Wikidata, Rwanda (Q1037)",
+      "institution": "Wikimedia Foundation",
+      "url": "https://www.wikidata.org/wiki/Q1037",
+      "type": "base_de_donnees",
+      "licence": "CC0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "Parc national de Nyungwe (bien n° 1697)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1697",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2023
+    },
+    {
+      "id": "S4",
+      "titre": "Sites mémoriaux du génocide : Nyamata, Murambi, Gisozi et Bisesero (bien n° 1586)",
+      "institution": "UNESCO, Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/1586",
+      "type": "unesco",
+      "licence": "CC BY-SA IGO 3.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2023
+    },
+    {
+      "id": "S5",
+      "titre": "Intore (liste représentative, 2024)",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/intore-02129",
+      "type": "unesco",
+      "licence": "tous droits réservés (texte consulté pour information)",
+      "consulte_le": "2026-12-05",
+      "annee": 2024
+    },
+    {
+      "id": "S6",
+      "titre": "Rwanda, Patrimoine culturel immatériel",
+      "institution": "UNESCO, Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/state/rwanda-RW",
+      "type": "unesco",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "Constitution du Rwanda de 2003, révisée en 2015 (texte en anglais)",
+      "institution": "Constitute Project",
+      "url": "https://www.constituteproject.org/constitution/Rwanda_2015",
+      "type": "base_de_donnees",
+      "licence": "CC BY-NC-SA 3.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2015
+    },
+    {
+      "id": "S8",
+      "titre": "Glottolog, Kinyarwanda (kiny1244)",
+      "institution": "Glottolog (MPI-EVA / CLLD)",
+      "url": "https://glottolog.org/resource/languoid/id/kiny1244",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S9",
+      "titre": "Glottolog, Swahili (swah1253)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/swah1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S10",
+      "titre": "Glottolog, English (stan1293)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S11",
+      "titre": "Glottolog, French (stan1290)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/stan1290",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S12",
+      "titre": "Glottolog, Rwandan Sign Language (rwan1246)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/rwan1246",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S13",
+      "titre": "Glottolog, Rwandan English (rwan1247)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/rwan1247",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S14",
+      "titre": "Glottolog, Shi (shii1238)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/shii1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S15",
+      "titre": "Glottolog, Chiga (chig1238)",
+      "institution": "Glottolog",
+      "url": "https://glottolog.org/resource/languoid/id/chig1238",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S16",
+      "titre": "Outreach Programme on the 1994 Genocide against the Tutsi in Rwanda and the United Nations",
+      "institution": "Nations unies",
+      "url": "https://www.un.org/en/preventgenocide/rwanda/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S17",
+      "titre": "The ICTR in Brief",
+      "institution": "Tribunal pénal international pour le Rwanda (Nations unies)",
+      "url": "https://unictr.irmct.org/en/tribunal",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "The Kigali Genocide Memorial",
+      "institution": "Kigali Genocide Memorial (Aegis Trust / CNLG)",
+      "url": "https://kgm.rw/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "Rwanda Cultural Heritage Academy, page d'accueil (Inteko y'Umuco)",
+      "institution": "Rwanda Cultural Heritage Academy (RCHA)",
+      "url": "https://www.rwandaheritage.gov.rw/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S20",
+      "titre": "Rwanda Cultural Heritage Academy, Kigali",
+      "institution": "Google Arts & Culture (contenus de la Rwanda Cultural Heritage Academy)",
+      "url": "https://artsandculture.google.com/partner/rwanda-cultural-heritage-academy",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Rwabugiri: The Great Warrior King",
+      "institution": "Rwanda Cultural Heritage Academy, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/dAVB_sZ_NxiDvQ",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "The Enduring Beat of Rwanda: Drums Through History and Culture",
+      "institution": "Rwanda Cultural Heritage Academy, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/ugVxukGVir29dQ",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "The Life of Rwandan Cattle Keepers",
+      "institution": "Rwanda Cultural Heritage Academy, Google Arts & Culture",
+      "url": "https://artsandculture.google.com/story/1AWRU0Wu40y9GA",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Ingoma (tambour), Musical Instruments of Rwanda",
+      "institution": "Musée royal de l'Afrique centrale (Tervuren)",
+      "url": "https://music.africamuseum.be/instruments/english/rwanda/ingoma.html",
+      "type": "musee",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Dung Art Helps Genocide Victims Recover in Rwanda",
+      "institution": "National Geographic (Justin Fornal)",
+      "url": "https://www.nationalgeographic.com/culture/article/imigongo-cow-dung-art-rwandan-widows-recover-genocide",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2017
+    },
+    {
+      "id": "S26",
+      "titre": "Uwilingiyimana, Agathe (1953-1994), Women in World History",
+      "institution": "Encyclopedia.com (Gale)",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/uwilingiyimana-agathe-1953-1994",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Kagamé, Alexis, Dictionary of African Christian Biography",
+      "institution": "Dictionary of African Christian Biography (Boston University)",
+      "url": "https://dacb.org/stories/rwanda/kagame-alexis/",
+      "type": "encyclopedie",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Scholastique Mukasonga, an author from Rwanda writing in French",
+      "institution": "Université d'Australie-Occidentale (AustLit francophone)",
+      "url": "https://aflit.arts.uwa.edu.au/MukasongaScholastiqueEng.html",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2014
+    },
+    {
+      "id": "S29",
+      "titre": "Agnes Binagwaho, profil de membre du conseil",
+      "institution": "Fondation Rockefeller",
+      "url": "https://www.rockefellerfoundation.org/profiles/agnes-binagwaho/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Eric Kabera, director profile",
+      "institution": "African Film Festival, New York",
+      "url": "https://africanfilmny.org/directors/eric-kabera/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Gicanda: The last queen of Rwanda was first Genocide victim in Butare",
+      "institution": "The New Times (Kigali)",
+      "url": "https://www.newtimes.co.rw/article/106715/National/gicanda-the-last-queen-of-rwanda-was-first-genocide-victim-in-butare/amp",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "People will never forget what I've done: meet the genocide survivor who made cycling history for Rwanda",
+      "institution": "Cycling Weekly",
+      "url": "https://www.cyclingweekly.com/news/people-will-never-forget-what-ive-done-meet-the-genocide-survivor-who-made-cycling-history-for-rwanda",
+      "type": "presse",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Immaculée Ilibagiza, site officiel",
+      "institution": "Immaculée Ilibagiza",
+      "url": "https://www.immaculee.com/",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Proverbe du mois de janvier 2014 : Ntagasozi gatahamba",
+      "institution": "African Proverbs, Sayings and Stories, Tangaza University College (Nairobi)",
+      "url": "https://afriprov.tangaza.ac.ke/2014-january-every-hill-is-a-burial-site-english/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2014
+    },
+    {
+      "id": "S35",
+      "titre": "Proverbe du mois de mars 2011 : Bene byo ni bo bene inambu",
+      "institution": "African Proverbs, Sayings and Stories, Tangaza University College (Nairobi)",
+      "url": "https://afriprov.tangaza.ac.ke/apotmmar2011/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2011
+    },
+    {
+      "id": "S36",
+      "titre": "Proverbe du mois de décembre 2002 : Ijambo ry-umukuru ritorwamo igufwa",
+      "institution": "African Proverbs, Sayings and Stories, Tangaza University College (Nairobi)",
+      "url": "https://afriprov.tangaza.ac.ke/dec2002/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2002
+    },
+    {
+      "id": "S37",
+      "titre": "Proverbe du mois d'octobre 2016 : Embwa tekumoka ekaruma (chiga)",
+      "institution": "African Proverbs, Sayings and Stories, Tangaza University College (Nairobi)",
+      "url": "https://afriprov.tangaza.ac.ke/october-2016-a-dog-cannot-bark-and-bite-at-the-same-time-chiga-rwanda-and-uganda-proverb/",
+      "type": "universite",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05",
+      "annee": 2016
+    },
+    {
+      "id": "S38",
+      "titre": "The Met, collection en ligne (API open access), objets du Rwanda",
+      "institution": "The Metropolitan Museum of Art",
+      "url": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=Rwanda&limit=40",
+      "type": "musee",
+      "licence": "notices du musée (données d'objets non domaine public : aucune image reproduite)",
+      "consulte_le": "2026-12-05",
+      "annee": 2026
+    },
+    {
+      "id": "S39",
+      "titre": "Wikipédia, « Rwanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Rwanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Wikipédia, « Histoire du Rwanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Histoire_du_Rwanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Wikipédia, « Langues au Rwanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Langues_au_Rwanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Wikipédia, « Kinyarwanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Kinyarwanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Wikipédia, « Languages of Rwanda »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Languages_of_Rwanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Wikipédia, « Kanjogera »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kanjogera",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Wikipédia, « Yuhi V Musinga »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Yuhi_V_Musinga",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Wikipédia, « Mutara III Rudahigwa »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mutara_III_Rudahigwa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Wikipédia, « Rosalie Gicanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Rosalie_Gicanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Wikipédia, « Grégoire Kayibanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Gr%C3%A9goire_Kayibanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Wikipédia, « Agathe Uwilingiyimana »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Agathe_Uwilingiyimana",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Wikipédia, « Alexis Kagame »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Alexis_Kagame",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Wikipédia, « Scholastique Mukasonga »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Scholastique_Mukasonga",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Wikipédia, « Cécile Kayirebwa »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/C%C3%A9cile_Kayirebwa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Wikipédia, « Kizito Mihigo »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Kizito_Mihigo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Wikipédia, « Agnes Binagwaho »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Agnes_Binagwaho",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Wikipédia, « Immaculée Ilibagiza »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Immacul%C3%A9e_Ilibagiza",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Wikipédia, « Louise Mushikiwabo »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Louise_Mushikiwabo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Wikipédia, « Adrien Niyonshuti »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Adrien_Niyonshuti",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S58",
+      "titre": "Wikipédia, « Eric Kabera »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Eric_Kabera",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S59",
+      "titre": "Wikipédia, « Salima Mukansanga »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Salima_Mukansanga",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S60",
+      "titre": "Wikipédia, « Kigeli IV Rwabugiri »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kigeli_IV_Rwabugiri",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S61",
+      "titre": "Wikipédia, « Great Lakes Twa »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Great_Lakes_Twa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S62",
+      "titre": "Wikipédia, « Ethnisme au Rwanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Ethnisme_au_Rwanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S63",
+      "titre": "Wikipédia, « Musée ethnographique du Rwanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mus%C3%A9e_national_du_Rwanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S64",
+      "titre": "Wikipédia, « Parc national de l'Akagera »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Parc_national_de_l%27Akagera",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S65",
+      "titre": "Wikipédia, « Parc national des Volcans »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Parc_national_des_Volcans",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S66",
+      "titre": "Wikipédia, « Lac Kivu »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Lac_Kivu",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S67",
+      "titre": "Wikipédia, « Kigali »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Kigali",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S68",
+      "titre": "Wikipédia, « Agaseke »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Agaseke",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S69",
+      "titre": "Wikipédia, « Umuduri »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Umuduri",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S70",
+      "titre": "Wikipédia, « Gacaca »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Gacaca",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S71",
+      "titre": "Wikipédia, « Kwita Izina »",
+      "institution": "Wikipédia",
+      "url": "https://en.wikipedia.org/wiki/Kwita_Izina",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S72",
+      "titre": "Wikipédia, « Accords d'Arusha (Rwanda) »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Accords_d%27Arusha_%28Rwanda%29",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S73",
+      "titre": "Wikipédia, « Mission des Nations unies pour l'assistance au Rwanda »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Mission_des_Nations_unies_pour_l%27assistance_au_Rwanda",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S74",
+      "titre": "Wikipédia, « Révolution rwandaise »",
+      "institution": "Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/R%C3%A9volution_rwandaise",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}

@@ -1,0 +1,3875 @@
+{
+  "code": "ZW",
+  "nom": "Zimbabwe",
+  "region": "australe",
+  "wikidata": "Q954",
+  "maj": "2026-12-05",
+  "pays": {
+    "nom_officiel": "République du Zimbabwe",
+    "capitale": "Harare",
+    "langues_officielles": [
+      "anglais",
+      "shona",
+      "ndébélé (sindebele)",
+      "chewa",
+      "chibarwe",
+      "kalanga",
+      "khoïsan",
+      "langue des signes zimbabwéenne",
+      "nambya",
+      "ndau",
+      "shangani (tsonga)",
+      "sotho",
+      "tonga",
+      "tswana",
+      "venda",
+      "xhosa"
+    ],
+    "langues_nationales": [],
+    "population": {
+      "valeur": 15178957,
+      "annee": 2022,
+      "source": "S3"
+    },
+    "superficie_km2": 390757,
+    "monnaie": "Or du Zimbabwe (ZiG), en usage avec d'autres monnaies",
+    "resume": "Le Zimbabwe est un pays d'Afrique australe enclavé entre le Zambèze au nord et le Limpopo au sud, qui touche la Zambie, le Botswana, l'Afrique du Sud et le Mozambique ; sa capitale est Harare. Son nom vient de dzimba dza mabwe, les « grandes maisons de pierre » du Grand Zimbabwe, cité bâtie entre le XIe et le XVe siècle par les ancêtres des Shona. La Constitution de 2013 reconnaît seize langues officielles, dont le shona, l'ndébélé, le kalanga, le tonga, le venda, le chewa et la langue des signes, ce qui reflète la pluralité du pays. Le territoire a connu les royaumes mutapa, torwa et rozvi, le royaume ndébélé de Mzilikazi, puis la colonisation de la compagnie de Cecil Rhodes, la guerre de libération (chimurenga) et l'indépendance de 1980. Sa culture est mondialement connue pour la mbira, la sculpture sur pierre, les peintures rupestres des monts Matobo et une littérature vivante.",
+    "sources": [
+      "S1",
+      "S2",
+      "S3",
+      "S4",
+      "S5",
+      "S6"
+    ],
+    "verification_note": "Population 2022 : 15 178 957 (ZIMSTAT, page d'accueil) ; la graine Wikidata donnait 15 178 979 (écart de 22). Banque mondiale : 16 634 373 en 2024 (estimation). Superficie : 390 757 km² (texte de la page Wikipédia fr ; son infobox indique 390 745)."
+  },
+  "langues": [
+    {
+      "id": "ZW-langue-shona",
+      "nom": "Shona",
+      "description": "Le shona est la langue du groupe ethnolinguistique le plus nombreux du pays, qui regroupe notamment les Karanga, les Zezuru, les Manyika, les Korekore et les Ndau ; chacun a sa variante, et le zezuru jouit d'un statut privilégié parce qu'il est parlé à Harare et à la radio. La Constitution de 2013 le range parmi les langues officielles. Glottolog le décrit comme une langue de communication élargie, utilisée dans le commerce, l'éducation et la tradition littéraire.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "shon1251",
+      "statut_linguistique": [
+        "officielle",
+        "véhiculaire"
+      ],
+      "wikidata": "Q34004",
+      "nom_local": "chiShona",
+      "locuteurs": {
+        "valeur": "environ 71 % de la population (groupe ethnolinguistique shona)",
+        "annee": 2002,
+        "source": "S5"
+      },
+      "sources": [
+        "S5",
+        "S2",
+        "S20"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode shon1251 ouvert sur Glottolog (nom concordant) ; QID Wikidata vérifié (libellé concordant). 71 % (groupe shona) confirmé dans Owomoyela 2002 ; 16 % pour Ndébélé+Kalanga idem."
+      }
+    },
+    {
+      "id": "ZW-langue-ndebele",
+      "nom": "Ndébélé (sindebele)",
+      "description": "L'ndébélé du Zimbabwe est une langue nguni issue du mouvement migratoire de Mzilikazi dans les années 1820-1830, et parlée surtout autour de Bulawayo et dans le Matabeleland. Selon Owomoyela, elle est mutuellement intelligible avec le zoulou. Elle figure parmi les seize langues reconnues par la Constitution et dispose, avec le shona, de programmes sur la radio publique.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "nort2795",
+      "statut_linguistique": [
+        "officielle",
+        "véhiculaire"
+      ],
+      "wikidata": "Q35613",
+      "nom_local": "isiNdebele",
+      "locuteurs": {
+        "valeur": "environ 16 % de la population (Ndébélé et Kalanga selon la source)",
+        "annee": 2002,
+        "source": "S5"
+      },
+      "sources": [
+        "S5",
+        "S2",
+        "S21"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode nort2795 (Zimbabwean Ndebele) et QID Q35613 concordants ; 16 % (Ndébélé avec sous-groupe kalanga) confirmé dans Owomoyela 2002."
+      }
+    },
+    {
+      "id": "ZW-langue-kalanga",
+      "nom": "Kalanga",
+      "description": "Le kalanga est la langue des Kalanga (Balonka), peuple que l'ouvrage d'Owomoyela range avec les Ndébélé dans le calcul démographique et compte parmi les « autres groupes africains ». Il est reconnu par la Constitution de 2013 et reçoit quatre-vingt-dix minutes d'antenne par semaine à Radio Four. Glottolog le classe parmi les langues en développement.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "kala1384",
+      "statut_linguistique": [
+        "officielle",
+        "régionale"
+      ],
+      "wikidata": "Q33672",
+      "nom_local": "Ikalanga",
+      "sources": [
+        "S5",
+        "S2",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode kala1384 ouvert sur Glottolog (nom concordant) ; QID Wikidata vérifié (libellé concordant)."
+      }
+    },
+    {
+      "id": "ZW-langue-nambya",
+      "nom": "Nambya",
+      "description": "Le nambya figure parmi les seize langues officiellement reconnues par la Constitution de 2013. Glottolog le classe comme menacé, à partir d'une enquête de terrain évoquée dans sa notice : les locuteurs plus jeunes paraissent glisser vers d'autres langues, dont le tswana. Cette observation vient de données recueillies côté botswanais et demande confirmation côté zimbabwéen.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "namb1291",
+      "statut_linguistique": [
+        "officielle",
+        "minoritaire",
+        "menacée"
+      ],
+      "wikidata": "Q3553981",
+      "nom_local": "Chinambya",
+      "sources": [
+        "S2",
+        "S23"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode namb1291 ouvert sur Glottolog (nom concordant) ; QID Wikidata vérifié (libellé concordant)."
+      }
+    },
+    {
+      "id": "ZW-langue-tonga",
+      "nom": "Tonga (chitonga du Zambèze)",
+      "description": "Le tonga est la langue d'un peuple de tradition matrilinéaire, selon l'ouvrage d'Owomoyela ; le nom du fleuve Zambèze est donné comme signifiant « grand fleuve » dans cette langue. Il est reconnu par la Constitution de 2013 et reçoit quatre-vingt-dix minutes d'antenne hebdomadaire sur Radio Four. Glottolog précise qu'il est aussi parlé en Zambie et en Namibie.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "tong1318",
+      "statut_linguistique": [
+        "officielle",
+        "régionale"
+      ],
+      "wikidata": "Q34101",
+      "nom_local": "ChiTonga",
+      "sources": [
+        "S5",
+        "S2",
+        "S24"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode tong1318 ouvert sur Glottolog (nom concordant) ; QID Wikidata vérifié (libellé concordant)."
+      }
+    },
+    {
+      "id": "ZW-langue-ndau",
+      "nom": "Ndau",
+      "description": "Le ndau est parlé au Zimbabwe et au Mozambique voisin, selon Glottolog ; Owomoyela range les Ndau parmi les sous-groupes shona, et la Constitution de 2013 en fait une langue officielle à part entière. Glottolog le décrit comme une langue en développement.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "ndau1241",
+      "statut_linguistique": [
+        "officielle",
+        "régionale"
+      ],
+      "wikidata": "Q13311",
+      "nom_local": "Chindau",
+      "sources": [
+        "S5",
+        "S2",
+        "S25"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 9 ; Constitution art. 6 ; Glottolog ndau1241 (pays : Mozambique, Zimbabwe ; AES 5, Developing)."
+      }
+    },
+    {
+      "id": "ZW-langue-venda",
+      "nom": "Venda",
+      "description": "Le venda est la langue des Venda, que l'on trouve de part et d'autre du Limpopo ; au Zimbabwe, c'est l'une des langues officielles reconnues en 2013 et l'une des cinq langues minoritaires qui disposent de temps d'antenne hebdomadaire à la radio. Il est aussi langue nationale statutaire en Afrique du Sud.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "vend1245",
+      "statut_linguistique": [
+        "officielle",
+        "régionale"
+      ],
+      "wikidata": "Q32704",
+      "nom_local": "Tshivenda",
+      "sources": [
+        "S5",
+        "S2",
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 11, 57 ; Constitution art. 6 ; Glottolog vend1245 (langue nationale statutaire en Afrique du Sud)."
+      }
+    },
+    {
+      "id": "ZW-langue-tsonga",
+      "nom": "Tsonga (shangani)",
+      "description": "Le shangani, rattaché au tsonga, est la langue des Shangane, présents dans le sud-est du pays et au Mozambique ; la Constitution de 2013 le reconnaît sous le nom de « Shangani ». Owomoyela cite les Shangane parmi les groupes africains minoritaires et note que la langue reçoit quatre-vingt-dix minutes d'antenne hebdomadaires sur Radio Four.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "tson1249",
+      "statut_linguistique": [
+        "officielle",
+        "régionale"
+      ],
+      "wikidata": "Q34327",
+      "nom_local": "Xitsonga",
+      "sources": [
+        "S5",
+        "S2",
+        "S27"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 11, 57, 62 ; Constitution art. 6 (« Shangani ») ; Glottolog tson1249 (langue nationale statutaire en Afrique du Sud). Assimilation shangani = tsonga à confirmer par un linguiste."
+      }
+    },
+    {
+      "id": "ZW-langue-chewa",
+      "nom": "Chewa (chichewa)",
+      "description": "Le chewa est la langue d'une communauté originaire de la région du Malawi, reconnue comme langue officielle par la Constitution de 2013 et diffusée sur Radio Four en quatre-vingt-dix minutes hebdomadaires. Selon Glottolog, la langue est répandue au Malawi, où elle sert de langue d'identité nationale de fait.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "nyan1308",
+      "statut_linguistique": [
+        "officielle",
+        "minoritaire"
+      ],
+      "wikidata": "Q33273",
+      "nom_local": "Chichewa",
+      "sources": [
+        "S2",
+        "S5",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Constitution art. 6 ; Owomoyela p. 57 ; Glottolog nyan1308 (Chichewa, Nyanja ; AES non menacée). La Constitution écrit « Chewa » ; le glottocode nyan1308 couvre Nyanja/Chichewa."
+      }
+    },
+    {
+      "id": "ZW-langue-tswana",
+      "nom": "Tswana",
+      "description": "Le tswana est reconnu comme langue officielle par la Constitution de 2013. C'est la langue nationale de fait du Botswana voisin, et Owomoyela mentionne les Tswana parmi les groupes incorporés dans l'État ndébélé de Mzilikazi au XIXe siècle.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "tswa1253",
+      "statut_linguistique": [
+        "officielle",
+        "minoritaire"
+      ],
+      "wikidata": "Q34137",
+      "nom_local": "Setswana",
+      "sources": [
+        "S2",
+        "S5",
+        "S29"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Constitution art. 6 ; Owomoyela 2002, p. 15 ; Glottolog tswa1253."
+      }
+    },
+    {
+      "id": "ZW-langue-sotho",
+      "nom": "Sotho (sesotho)",
+      "description": "Le sotho figure dans la liste des seize langues reconnues par la Constitution de 2013. Il est langue nationale statutaire du Lesotho voisin, selon Glottolog, et des Sotho faisaient partie des groupes absorbés dans l'État de Mzilikazi, d'après Owomoyela.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "sout2807",
+      "statut_linguistique": [
+        "officielle",
+        "minoritaire"
+      ],
+      "wikidata": "Q34340",
+      "nom_local": "Sesotho",
+      "sources": [
+        "S2",
+        "S5",
+        "S30"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Constitution art. 6 ; Owomoyela p. 15 ; Glottolog sout2807 (Southern Sotho)."
+      }
+    },
+    {
+      "id": "ZW-langue-xhosa",
+      "nom": "Xhosa (isiXhosa)",
+      "description": "Le xhosa est inscrit parmi les langues reconnues par la Constitution de 2013. C'est avant tout une langue d'Afrique du Sud, où elle est langue nationale statutaire ; sa présence dans la liste zimbabwéenne illustre la volonté de reconnaître toutes les communautés linguistiques du pays.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "xhos1239",
+      "statut_linguistique": [
+        "officielle",
+        "minoritaire"
+      ],
+      "wikidata": "Q13218",
+      "nom_local": "isiXhosa",
+      "sources": [
+        "S2",
+        "S31"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Constitution art. 6 ; Glottolog xhos1239. La Constitution ne détaille pas les communautés concernées : description volontairement prudente."
+      }
+    },
+    {
+      "id": "ZW-langue-anglais",
+      "nom": "Anglais",
+      "description": "L'anglais est l'une des langues officielles du Zimbabwe et celle de l'administration, de l'enseignement supérieur et d'une large partie de la littérature publiée. Il a été importé par la colonisation britannique ; Radio One lui est consacrée sur la radio publique. Beaucoup d'auteurs zimbabwéens, comme Dangarembga ou Bulawayo, écrivent dans cette langue.",
+      "famille": "Indo-européenne (germanique)",
+      "glottocode": "stan1293",
+      "statut_linguistique": [
+        "officielle",
+        "véhiculaire"
+      ],
+      "wikidata": "Q1860",
+      "nom_local": "English",
+      "sources": [
+        "S2",
+        "S5",
+        "S32"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Constitution art. 6 ; Owomoyela 2002, p. 57 ; Glottolog stan1293 (English, Modern)."
+      }
+    },
+    {
+      "id": "ZW-langue-lsz",
+      "nom": "Langue des signes zimbabwéenne",
+      "description": "La langue des signes est mentionnée dans l'article 6 de la Constitution de 2013 comme l'une des langues officielles, et l'État doit promouvoir son usage au même titre que celui des autres langues. Glottolog indique qu'elle a été reconnue en 2010 et qu'elle est en développement.",
+      "famille": "Langue des signes",
+      "glottocode": "zimb1247",
+      "statut_linguistique": [
+        "officielle"
+      ],
+      "wikidata": "Q8072097",
+      "nom_local": "Zimsign",
+      "sources": [
+        "S2",
+        "S33"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode zimb1247 ouvert sur Glottolog (nom concordant) ; QID Wikidata vérifié (libellé concordant)."
+      }
+    },
+    {
+      "id": "ZW-langue-manyika",
+      "nom": "Manyika",
+      "description": "Le manyika est la variété du shona associée aux Manyika de l'est du pays, aussi parlée au Mozambique. Owomoyela le cite parmi les six principaux groupes shona et situe chez les Manyika le type de mbira appelé nyunga nyunga. Glottolog le décrit comme vigoureux.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "many1258",
+      "statut_linguistique": [
+        "régionale"
+      ],
+      "wikidata": "Q33599",
+      "nom_local": "Chimanyika",
+      "sources": [
+        "S5",
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode many1258 ouvert sur Glottolog (nom concordant) ; QID Wikidata vérifié (libellé concordant)."
+      }
+    },
+    {
+      "id": "ZW-langue-tswa",
+      "nom": "Tswa",
+      "description": "Le tswa est une langue bantoue parlée dans le sud-est de l'Afrique, présente au Zimbabwe, au Mozambique et en Afrique du Sud selon Glottolog, qui la classe comme langue en développement. Elle ne figure pas dans la liste constitutionnelle de 2013 mais concerne des communautés frontalières.",
+      "famille": "Atlantic-Congo (bantoue)",
+      "glottocode": "tswa1255",
+      "statut_linguistique": [
+        "minoritaire"
+      ],
+      "wikidata": "Q2085051",
+      "nom_local": "Xitswa",
+      "sources": [
+        "S35"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Glottocode tswa1255 ouvert sur Glottolog (nom concordant) ; QID Wikidata vérifié (libellé concordant)."
+      }
+    }
+  ],
+  "peuples": [
+    {
+      "id": "ZW-peuple-shona",
+      "nom": "Shona",
+      "description": "Les Shona forment le groupe ethnolinguistique le plus nombreux du pays, avec des sous-ensembles comme les Karanga, les Zezuru, les Manyika, les Korekore et les Ndau. Ils sont liés à la construction du Grand Zimbabwe, entre le XIe et le XVe siècle, d'après l'UNESCO. Agriculteurs, éleveurs, forgerons, potiers et musiciens, ils placent la mbira au cœur de leur vie rituelle.",
+      "langues": [
+        "shona"
+      ],
+      "regions": [
+        "est du pays, au nord de la rivière Lundi",
+        "Mashonaland"
+      ],
+      "wikidata": "Q642613",
+      "pays_partages": [
+        "MZ"
+      ],
+      "organisation": "Lignages patrilinéaires pour la plupart, chefferies héréditaires ; communication avec les ancêtres par des médiums",
+      "activites": [
+        "agriculture (sorgho, mil, maïs)",
+        "élevage",
+        "forge",
+        "poterie",
+        "musique"
+      ],
+      "sources": [
+        "S5",
+        "S6",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Wikidata vérifié (libellé concordant) ; statistiques/rattachements cohérents avec Owomoyela 2002 et Glottolog."
+      }
+    },
+    {
+      "id": "ZW-peuple-zezuru",
+      "nom": "Zezuru",
+      "description": "Les Zezuru sont un sous-groupe shona du centre du pays ; leur variante du shona est celle de Harare et de la radio. La danse mbende/jerusarema est pratiquée par les Zezuru de l'est, notamment dans les districts de Murewa et d'Uzumba-Maramba-Pfungwe, selon l'UNESCO. Owomoyela associe aussi aux Zezuru la mbira dzavadzimu, la « mbira des ancêtres ».",
+      "langues": [
+        "shona (zezuru)"
+      ],
+      "regions": [
+        "Mashonaland oriental",
+        "Murewa",
+        "Uzumba-Maramba-Pfungwe",
+        "Harare"
+      ],
+      "activites": [
+        "agriculture",
+        "musique (mbira dzavadzimu)",
+        "danse jerusarema"
+      ],
+      "sources": [
+        "S5",
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 9, 32, 137, 146-147 ; UNESCO ICH 00169."
+      }
+    },
+    {
+      "id": "ZW-peuple-korekore",
+      "nom": "Korekore",
+      "description": "Les Korekore, ou Tonga-Korekore, sont un sous-groupe shona du nord et de l'ouest du Mashonaland. Selon Owomoyela, ils ont leur propre type de mbira (hera, munyonga, matepe ou madhebhe), à plus de touches et au jeu plus rapide, et la danse dinhe, liée à la possession, leur est attribuée. Ils reconnaissent Dzivaguru comme esprit majeur.",
+      "langues": [
+        "shona (korekore)"
+      ],
+      "regions": [
+        "nord et ouest du Mashonaland"
+      ],
+      "activites": [
+        "agriculture",
+        "musique (mbira hera)",
+        "danse dinhe"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Les croyances et rites de possession évoqués relèvent du religieux : à relire avec des praticiens ou chercheurs korekore avant publication.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 9, 32, 137, 147."
+      }
+    },
+    {
+      "id": "ZW-peuple-karanga",
+      "nom": "Karanga et Rozvi (sud-est)",
+      "description": "Les Karanga sont l'un des sous-groupes shona cités par Owomoyela. Le Grand Zimbabwe se trouve près de Masvingo, et l'auteur en attribue la construction aux ancêtres rozvi des Shona. Les Rozvi, qui ont succédé aux Torwa à la fin du XVIIe siècle, sont décrits comme un groupe shona dont le roi servait de médium de Mwari. Les sources divergent sur l'identité exacte des bâtisseurs du Grand Zimbabwe.",
+      "langues": [
+        "shona (karanga)"
+      ],
+      "regions": [
+        "Masvingo"
+      ],
+      "activites": [
+        "agriculture",
+        "élevage",
+        "commerce de l'or et de l'ivoire (historique)"
+      ],
+      "sensible": false,
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 9, 12-13, 28 ; UNESCO whc 364. Rattachement exact Karanga / Rozvi à vérifier par un archéologue ou historien zimbabwéen."
+      }
+    },
+    {
+      "id": "ZW-peuple-manyika",
+      "nom": "Manyika",
+      "description": "Les Manyika vivent à l'est du pays, près de la frontière du Mozambique. Owomoyela les cite parmi les six principaux sous-groupes shona et leur attribue la mbira nyunga nyunga ; la danse mbende y portait le nom de « souris » avant d'être appelée jerusarema.",
+      "langues": [
+        "manyika"
+      ],
+      "regions": [
+        "est du pays"
+      ],
+      "wikidata": "Q760720",
+      "pays_partages": [
+        "MZ"
+      ],
+      "activites": [
+        "agriculture",
+        "musique (nyunga nyunga)"
+      ],
+      "sources": [
+        "S5",
+        "S34"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 9, 138, 147 ; Glottolog many1258."
+      }
+    },
+    {
+      "id": "ZW-peuple-ndau",
+      "nom": "Ndau",
+      "description": "Les Ndau sont comptés parmi les groupes shona par Owomoyela et se trouvent au Zimbabwe et au Mozambique, selon Glottolog. Leur langue est l'une des seize reconnues par la Constitution de 2013.",
+      "langues": [
+        "ndau"
+      ],
+      "regions": [],
+      "wikidata": "Q760787",
+      "pays_partages": [
+        "MZ"
+      ],
+      "sources": [
+        "S5",
+        "S25",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Wikidata vérifié (libellé concordant) ; statistiques/rattachements cohérents avec Owomoyela 2002 et Glottolog."
+      }
+    },
+    {
+      "id": "ZW-peuple-ndebele",
+      "nom": "Ndébélé (Matabele)",
+      "description": "Les Ndébélé descendent du groupe nguni conduit par Mzilikazi, qui a quitté les armées de Shaka et fondé un royaume au sud-ouest du pays dans la première moitié du XIXe siècle. Owomoyela ajoute que l'État ndébélé a incorporé des Zoulou, des Nguni, des Sotho, des Tswana et des Shona. Leur capitale est Bulawayo, et leur langue est proche du zoulou.",
+      "langues": [
+        "ndébélé"
+      ],
+      "regions": [
+        "Bulawayo",
+        "Matabeleland"
+      ],
+      "wikidata": "Q1211360",
+      "pays_partages": [
+        "ZA",
+        "BW"
+      ],
+      "organisation": "Royaume fondé par Mzilikazi, chefferies héréditaires apparentées au roi et chefferies tributaires",
+      "activites": [
+        "élevage bovin",
+        "agriculture de subsistance"
+      ],
+      "sources": [
+        "S5",
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 10-11, 14-15 ; UNESCO whc 306 (monts Matobo). Le terme « Matabele » est celui de la littérature coloniale ; « Ndébélé » est préféré aujourd'hui."
+      }
+    },
+    {
+      "id": "ZW-peuple-kalanga",
+      "nom": "Kalanga",
+      "description": "Les Kalanga (Balonka) sont comptés avec les Ndébélé dans les statistiques d'Owomoyela, qui les range aussi parmi les groupes africains minoritaires du pays. Leur langue est officielle depuis 2013 et dispose de quatre-vingt-dix minutes d'antenne hebdomadaires sur Radio Four.",
+      "langues": [
+        "kalanga"
+      ],
+      "regions": [],
+      "wikidata": "Q1193813",
+      "pays_partages": [
+        "BW"
+      ],
+      "sources": [
+        "S5",
+        "S2",
+        "S22"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Wikidata vérifié (libellé concordant) ; statistiques/rattachements cohérents avec Owomoyela 2002 et Glottolog."
+      }
+    },
+    {
+      "id": "ZW-peuple-tonga",
+      "nom": "Tonga du Zambèze",
+      "description": "Les Tonga du Zambèze se distinguent par leur organisation matrilinéaire et matrilocale selon Owomoyela. Beaucoup entretiennent une maison au village et une autre, sur pilotis, dans leurs champs pendant la saison des cultures. Leur langue est reconnue par la Constitution depuis 2013 et diffusée à la radio nationale.",
+      "langues": [
+        "tonga"
+      ],
+      "regions": [],
+      "wikidata": "Q1431896",
+      "pays_partages": [
+        "ZM"
+      ],
+      "organisation": "Descendance matrilinéaire, résidence matrilocale",
+      "activites": [
+        "agriculture",
+        "maisons de champ sur pilotis"
+      ],
+      "sources": [
+        "S5",
+        "S2",
+        "S24"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Wikidata vérifié (libellé concordant) ; statistiques/rattachements cohérents avec Owomoyela 2002 et Glottolog."
+      }
+    },
+    {
+      "id": "ZW-peuple-venda",
+      "nom": "Venda",
+      "description": "Les Venda forment l'un des groupes africains minoritaires du pays. Owomoyela rapporte que leurs chefs ont bâti des zimbabwes — enceintes de pierre — jusqu'à la fin du XXe siècle, et qu'ils utilisent des portes de bois sculptées à motif de crocodile, symbole de la chefferie. Leur langue est reconnue par la Constitution de 2013.",
+      "langues": [
+        "venda"
+      ],
+      "regions": [],
+      "wikidata": "Q1785209",
+      "pays_partages": [
+        "ZA"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Mentions de rites d'initiation tenus secrets : ne pas détailler sans validation par la communauté venda.",
+      "sources": [
+        "S5",
+        "S2",
+        "S26"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "QID Wikidata vérifié (libellé concordant) ; statistiques/rattachements cohérents avec Owomoyela 2002 et Glottolog."
+      }
+    },
+    {
+      "id": "ZW-peuple-shangane",
+      "nom": "Shangane (Tsonga)",
+      "description": "Les Shangane, rattachés aux Tsonga, sont cités par Owomoyela parmi les groupes africains minoritaires, avec les Kalanga et les Venda. Il note que la sculpture sur bois figurative existe chez les Venda et les « Thonga-Shangane ». Leur langue, désignée « Shangani », a été reconnue par la Constitution de 2013.",
+      "langues": [
+        "tsonga (shangani)"
+      ],
+      "regions": [],
+      "wikidata": "Q902325",
+      "pays_partages": [
+        "MZ",
+        "ZA"
+      ],
+      "sources": [
+        "S5",
+        "S2",
+        "S27"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 11, 59 ; Constitution art. 6 ; Glottolog tson1249. Région précise à vérifier."
+      }
+    },
+    {
+      "id": "ZW-peuple-san",
+      "nom": "San (Basarwa)",
+      "description": "Les San, chasseurs-cueilleurs, sont comptés par Owomoyela parmi les premiers habitants du Zimbabwe et sont généralement considérés comme les auteurs des peintures rupestres de la région. L'UNESCO note, pour les monts Matobo, une occupation humaine depuis l'âge de pierre ancien et un ensemble remarquable de peintures. La Constitution reconnaît le « Koisan » parmi les langues officielles.",
+      "langues": [
+        "langues khoïsan"
+      ],
+      "regions": [
+        "monts Matobo",
+        "Matabeleland"
+      ],
+      "wikidata": "Q172365",
+      "pays_partages": [
+        "BW",
+        "NA",
+        "ZA"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Les populations san et leurs descendants doivent être consultés pour toute présentation de leur histoire et de leur art.",
+      "sources": [
+        "S5",
+        "S7",
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 9, 11 ; UNESCO whc 306 ; Constitution art. 6. Lien précis entre peuples San actuels et peintures à confirmer."
+      }
+    },
+    {
+      "id": "ZW-peuple-chewa",
+      "nom": "Chewa",
+      "description": "Les Chewa sont les locuteurs du chewa, langue reconnue par la Constitution de 2013 et diffusée à Radio Four. Owomoyela l'inclut dans la liste des langues minoritaires bénéficiant d'antenne hebdomadaire. Le chichewa est avant tout une langue du Malawi voisin, d'après Glottolog.",
+      "langues": [
+        "chewa"
+      ],
+      "regions": [],
+      "wikidata": "Q1071390",
+      "pays_partages": [
+        "MW",
+        "ZM",
+        "MZ"
+      ],
+      "sources": [
+        "S2",
+        "S5",
+        "S28"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Constitution art. 6 ; Owomoyela 2002, p. 57 ; Glottolog nyan1308. Éléments peu détaillés : à enrichir avec une source zimbabwéenne."
+      }
+    }
+  ],
+  "sites": [
+    {
+      "id": "ZW-site-grand-zimbabwe",
+      "nom": "Monument national du Grand Zimbabwe",
+      "type": "patrimoine_mondial",
+      "description": "Les ruines du Grand Zimbabwe, près de Masvingo, forment un témoignage de la civilisation bantoue des Shona entre le XIe et le XVe siècle ; la ville couvrait près de 80 hectares et fut un centre d'échanges renommé dès le Moyen Âge. Le site comprend le complexe de la colline, l'enceinte occidentale (ou grande enceinte) et les ruines de la vallée, bâtis en blocs de granit assemblés sans mortier. Il a donné son nom au pays.",
+      "wikidata": "Q209217",
+      "unesco_id": "364",
+      "inscription": 1986,
+      "coordonnees": {
+        "lat": -20.27,
+        "lng": 30.933
+      },
+      "regions": [
+        "Masvingo"
+      ],
+      "periode": "XIe-XVe siècle",
+      "sensible": true,
+      "note_sensibilite": "Lieu associé à un oracle et à un médium rozvi selon Owomoyela : les aspects cultuels sont à valider avec les communautés shona concernées.",
+      "sources": [
+        "S6",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 1986 confirmée via Wikidata (P1435) ; page whc 364 concordante (XIe-XVe siècle) ; QID Q209217 = Great Zimbabwe."
+      }
+    },
+    {
+      "id": "ZW-site-matobo",
+      "nom": "Monts Matobo (Matopos)",
+      "type": "patrimoine_mondial",
+      "description": "Les collines granitiques des Matobo offrent un paysage de blocs et d'abris rocheux occupés par l'humanité depuis l'âge de pierre ancien jusqu'aux temps historiques. Le site conserve un ensemble exceptionnel de peintures rupestres, et les communautés locales y utilisent encore des sanctuaires et des lieux sacrés liés à leurs activités sociales et économiques. Selon Owomoyela, les guerriers ndébélé s'y réfugièrent lors de la première chimurenga.",
+      "wikidata": "Q917429",
+      "unesco_id": "306",
+      "inscription": 2003,
+      "coordonnees": {
+        "lat": -20.583333,
+        "lng": 28.666667
+      },
+      "regions": [
+        "Matabeleland"
+      ],
+      "periode": "depuis l'âge de pierre ancien",
+      "sensible": true,
+      "note_sensibilite": "Sanctuaires et lieux sacrés encore utilisés par les communautés locales : validation communautaire nécessaire avant toute publication de détails rituels.",
+      "sources": [
+        "S7",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 2003 confirmée via Wikidata ; page whc 306 ouverte (peintures, sanctuaires encore utilisés) ; QID Q917429 = Matobo Hills."
+      }
+    },
+    {
+      "id": "ZW-site-khami",
+      "nom": "Ruines de Khami",
+      "type": "patrimoine_mondial",
+      "description": "Khami s'est développé après l'abandon de la capitale du Grand Zimbabwe, au milieu du XVIe siècle selon l'UNESCO, et fut un centre commercial majeur ; on y a retrouvé des objets venus d'Europe et de Chine. SAHO précise que c'est le deuxième plus grand monument de pierre du pays, avec le plus long mur décoré de la sous-région et des murs de soutènement apparus ici pour la première fois. Les céramiques importées qu'on y a trouvées sont exposées au musée d'histoire naturelle de Bulawayo.",
+      "wikidata": "Q938685",
+      "unesco_id": "365",
+      "inscription": 1986,
+      "coordonnees": {
+        "lat": -20.143292,
+        "lng": 28.423436
+      },
+      "periode": "XVe-XVIIe siècle",
+      "sources": [
+        "S8",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 1986 confirmée via Wikidata ; page whc 365 ouverte ; QID Q938685 = Khami."
+      }
+    },
+    {
+      "id": "ZW-site-mana-pools",
+      "nom": "Parc national de Mana Pools, aires de safari Sapi et Chewore",
+      "type": "site_naturel",
+      "description": "Sur les rives du Zambèze, de grandes falaises dominent le fleuve et ses plaines inondables. La zone accueille une concentration remarquable d'animaux sauvages, dont des éléphants, des buffles, des léopards et des guépards, ainsi qu'une importante population de crocodiles du Nil.",
+      "wikidata": "Q15728398",
+      "unesco_id": "302",
+      "inscription": 1984,
+      "coordonnees": {
+        "lat": -15.819444,
+        "lng": 29.408056
+      },
+      "regions": [
+        "vallée du Zambèze"
+      ],
+      "periode": "patrimoine naturel",
+      "sources": [
+        "S9"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Inscription 1984 confirmée par la page whc 302 (« inscription en 1984 ») ; QID Q15728398 concordant."
+      }
+    },
+    {
+      "id": "ZW-site-victoria-falls",
+      "nom": "Mosi-oa-Tunya / Chutes Victoria",
+      "type": "site_naturel",
+      "description": "Le Zambèze, large de plus de deux kilomètres à cet endroit, se jette dans une série de gorges de basalte et soulève un nuage de vapeur visible à plus de vingt kilomètres. Le site, transfrontalier, est partagé entre le Zimbabwe et la Zambie ; il comprend le parc national des Chutes Victoria et une bande du parc du Zambèze côté zimbabwéen. Le site est inscrit sous son nom local, Mosi-oa-Tunya, et sous le nom de Victoria Falls.",
+      "wikidata": "Q139989268",
+      "unesco_id": "509",
+      "regions": [
+        "Victoria Falls (frontière avec la Zambie)"
+      ],
+      "periode": "patrimoine naturel",
+      "sources": [
+        "S10",
+        "S11"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Page whc 509 ouverte (fr/en) ; QID Q139989268 = Mosi-oa-Tunya / Victoria Falls."
+      }
+    },
+    {
+      "id": "ZW-site-harare",
+      "nom": "Harare",
+      "type": "ville_historique",
+      "description": "Harare, la capitale, fut fondée sous le nom de Fort Salisbury le 12 septembre 1890 par la colonne des pionniers de la compagnie britannique d'Afrique du Sud. L'un de ses quartiers portait déjà le nom de Harare, forme du nom que les Africains donnaient au lieu, et la ville a repris ce nom à l'indépendance. Siège de l'université du Zimbabwe, des archives nationales et de la galerie nationale, elle est le centre de la vie culturelle du pays ; le quartier de Mbare y abrite un grand marché.",
+      "wikidata": "Q3921",
+      "coordonnees": {
+        "lat": -17.8333,
+        "lng": 31.05
+      },
+      "regions": [
+        "Harare"
+      ],
+      "periode": "depuis 1890",
+      "sources": [
+        "S5",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 7-8 ; Wikipédia fr (coordonnées 17°50′ S, 31°03′ E). Le nom de la colonne et les dates sont ceux de l'ouvrage, qui date aussi l'établissement du statut de capitale de 1923."
+      }
+    },
+    {
+      "id": "ZW-site-bulawayo",
+      "nom": "Bulawayo",
+      "type": "ville_historique",
+      "description": "Bulawayo, fondée selon Owomoyela par le roi Lobengula en 1871, fut la capitale du royaume ndébélé. Elle est proche des monts Matobo (collines Matopos), et son musée d'histoire naturelle conserve des objets trouvés à Khami. C'est aussi la ville où est née la romancière Yvonne Vera, et le collège de musique de Kwanongoma, qui y a introduit la marimba au début des années 1960, y est installé.",
+      "wikidata": "Q193250",
+      "regions": [
+        "Bulawayo",
+        "Matabeleland"
+      ],
+      "periode": "depuis 1871",
+      "sources": [
+        "S5",
+        "S17",
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 8, 138 ; SAHO Khami (musée d'histoire naturelle de Bulawayo) ; Wikipedia en (Vera, née à Bulawayo)."
+      }
+    },
+    {
+      "id": "ZW-site-danangombe",
+      "nom": "Danangombe (Dhlo-Dhlo)",
+      "type": "site_archeologique",
+      "description": "Danangombe est cité par Owomoyela comme siège du roi rozvi au tournant du XIXe siècle, avant les raids nguni. SAHO le range, avec Zinjanja, parmi les successeurs de Khami dans la tradition architecturale du Grand Zimbabwe. C'est donc un jalon entre les capitales de pierre des Torwa et des Rozvi.",
+      "wikidata": "Q1207663",
+      "periode": "XIXe siècle (vers 1800)",
+      "sources": [
+        "S5",
+        "S17"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 28-29 ; SAHO Khami. Wikidata Q1207663 (page « Danamombe » sur Wikipédia en) : à confirmer. Localisation précise non lue."
+      }
+    },
+    {
+      "id": "ZW-site-inyati",
+      "nom": "Inyati (Nyati)",
+      "type": "lieu_de_memoire",
+      "description": "Inyati fut la capitale de l'État ndébélé fondé par Mzilikazi, après l'installation du groupe près des collines Matopos. La Société missionnaire de Londres y ouvrit une mission en 1859 avec l'accord de Mzilikazi. Le lieu illustre la rencontre entre le royaume ndébélé et les missionnaires.",
+      "periode": "XIXe siècle",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela 2002 : capitale ndébélé à Nyati/Inyati, mission de la LMS en 1859."
+      }
+    },
+    {
+      "id": "ZW-site-galerie-nationale",
+      "nom": "Galerie nationale du Zimbabwe (Harare)",
+      "type": "musee",
+      "description": "La galerie nationale est une institution de Harare qui monte chaque année plusieurs expositions d'artistes locaux, selon Owomoyela. Elle a hébergé une école-atelier d'art (Workshop School) qui a formé des sculpteurs comme Nicholas Mukomberanwa, selon Wikipédia. Elle joue un rôle central dans la reconnaissance de la sculpture sur pierre zimbabwéenne.",
+      "wikidata": "Q4113712",
+      "regions": [
+        "Harare"
+      ],
+      "sources": [
+        "S5",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "La date « 1962 » de l'école-atelier n'est confirmée ni par Owomoyela (qui date de 1957 l'atelier de Frank McEwan à la Rhodesian Arts Gallery) ni par la source Wikipedia (Workshop School, sans date) : date retirée. Expositions annuelles confirmées (Owomoyela p. 69)."
+      }
+    },
+    {
+      "id": "ZW-site-chapungu",
+      "nom": "Chapungu Sculpture Park",
+      "type": "musee",
+      "description": "Le parc de sculptures Chapungu occupe quinze acres dans la zone industrielle de Msasa, à Harare. Il a commencé en 1970 sous le nom de Gallery Shona et propose aux sculpteurs des résidences d'un an avec outils et matériaux. Ses œuvres monumentales en pierre ont été exposées à Kew en 2000 et dans le Missouri en 2001.",
+      "wikidata": "Q507403",
+      "regions": [
+        "Harare"
+      ],
+      "periode": "depuis 1970",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela 2002 : Gallery Shona fondée en 1970 par Roy Guthrie, 15 acres à Msasa, Kew 2000, Missouri 2001 ; QID concordant."
+      }
+    },
+    {
+      "id": "ZW-site-tengenenge",
+      "nom": "Communauté de sculpteurs de Tengenenge",
+      "type": "lieu_de_memoire",
+      "description": "Tengenenge a été créée en 1966 par Tom Blomefield, fermier de tabac, pour ses travailleurs qu'il a incités à sculpter la pierre en exprimant des idées proches de leurs cultures traditionnelles. Ses sculpteurs venaient du Zimbabwe mais aussi d'Angola et du Malawi, ce qui fait de l'étiquette « sculpture shona » une simplification. La communauté reste active.",
+      "wikidata": "Q2403472",
+      "periode": "depuis 1966",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela 2002 : fondée en 1966 par Tom Blomefield, ouvriers d'Angola et du Malawi ; QID concordant (village du Mashonaland central)."
+      }
+    },
+    {
+      "id": "ZW-site-cyrene",
+      "nom": "Mission de Cyrene (monts Matobo)",
+      "type": "lieu_de_memoire",
+      "description": "La mission de Cyrene, fondée en 1939 dans les collines de Matobo, a commencé à offrir une éducation artistique aux jeunes artistes, les encourageant à peindre et à sculpter des œuvres à motifs chrétiens. Elle est citée par Owomoyela comme exemple du rôle des missions dans l'art moderne du pays.",
+      "regions": [
+        "monts Matobo"
+      ],
+      "periode": "depuis 1939",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela 2002 p. 69 : mission de Cyrene, collines de Matopo, fondée en 1939, éducation artistique."
+      }
+    },
+    {
+      "id": "ZW-site-domboshava",
+      "nom": "Domboshava et Ngomakurira (art rupestre)",
+      "type": "site_archeologique",
+      "description": "Domboshawa et Ngomakurira, au nord de Harare, sont cités par Owomoyela parmi les sites d'art rupestre du pays qui attirent les visiteurs, avec Matobo et Mutoko. Les peintures rupestres du Zimbabwe, que l'ouvrage fait remonter par suggestion à environ 5000 av. J.-C., sont généralement attribuées aux San.",
+      "wikidata": "Q5289984",
+      "regions": [
+        "nord de Harare"
+      ],
+      "periode": "préhistoire",
+      "sensible": true,
+      "note_sensibilite": "Les sites d'art rupestre peuvent être des lieux de culte actuels : à valider avec les communautés locales.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 6 et chronologie ; Wikidata Q5289984 (Domboshava). Datation de 5000 av. J.-C. : « suggested dating » de l'ouvrage, à confirmer."
+      }
+    },
+    {
+      "id": "ZW-site-kariba",
+      "nom": "Lac et barrage de Kariba",
+      "type": "monument",
+      "description": "Le barrage de Kariba, achevé en 1959 dans les gorges du Zambèze, a créé le lac Kariba, à la frontière de la Zambie, l'un des plus grands lacs artificiels du monde (plus de 5 200 km²). Il a produit de l'électricité à partir de 1960, devenant alors la plus grande centrale hydroélectrique du monde selon Owomoyela. Le lac est aussi une attraction touristique et un lieu de pêche.",
+      "wikidata": "Q1047206",
+      "regions": [
+        "vallée du Zambèze"
+      ],
+      "periode": "depuis 1959",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 3, 6, 7 (date d'achèvement 1959 et mise en service 1960 selon le même ouvrage). Wikidata Q1047206 (lac Kariba). Impact sur les populations déplacées (Tonga) non documenté ici."
+      }
+    }
+  ],
+  "traditions": [
+    {
+      "id": "ZW-tradition-mbira",
+      "nom": "Art de fabriquer et de jouer la mbira / sansi",
+      "categorie": "musique",
+      "description": "La mbira, ou sansi, est un instrument à lamelles pincées : des lames de métal fixées sur une planche de bois, parfois montée sur une calebasse ou une caisse de résonance, que l'on joue avec les pouces ou avec les pouces et les doigts. Sa musique, au caractère cyclique, superpose des mélodies entrelacées, et ses chants portent des messages moraux, comme la condamnation des comportements nuisibles ou des violences. L'art se transmet traditionnellement dans la famille, et il s'enseigne aujourd'hui aussi par des cours, y compris dans certaines écoles ; la pratique est partagée avec le Malawi.",
+      "communautes": [
+        "Shona",
+        "communautés du Zimbabwe et du Malawi"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "01541",
+        "annee": 2020,
+        "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541"
+      },
+      "transmission": "vivante",
+      "regions": [
+        "Zimbabwe"
+      ],
+      "langues": [
+        "shona"
+      ],
+      "nom_local": "Mbira / sansi",
+      "sources": [
+        "S13",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 01541 ouverte : inscription 2020 (15.COM), Malawi et Zimbabwe."
+      }
+    },
+    {
+      "id": "ZW-tradition-jerusarema",
+      "nom": "Danse Mbende Jerusarema",
+      "categorie": "danse",
+      "description": "La danse mbende jerusarema est pratiquée par les Zezuru de l'est du pays, notamment dans les districts de Murewa et d'Uzumba-Maramba-Pfungwe. Elle associe mouvements acrobatiques de femmes et d'hommes, un tambour polyrythmique et des claquoirs en bois ; les hommes s'accroupissent et frappent le sol de la jambe droite pour imiter une taupe fouisseuse, symbole de fertilité. Son nom actuel, venu de Jérusalem, résulte de l'influence des missionnaires qui désapprouvaient la danse ; elle est devenue source de fierté face à la domination coloniale. Aujourd'hui, la danse est souvent présentée aux touristes ou lors de meetings politiques, ce qui l'éloigne de ses sens d'origine.",
+      "communautes": [
+        "Zezuru (Shona)"
+      ],
+      "unesco": {
+        "liste": "Liste représentative",
+        "id": "00169",
+        "annee": 2008,
+        "url": "https://ich.unesco.org/en/RL/mbende-jerusarema-dance-00169"
+      },
+      "transmission": "fragile",
+      "regions": [
+        "Murewa",
+        "Uzumba-Maramba-Pfungwe",
+        "Mashonaland oriental"
+      ],
+      "langues": [
+        "shona"
+      ],
+      "nom_local": "Mbende / Jerusarema",
+      "sensible": true,
+      "note_sensibilite": "Danse de fertilité à connotation sexuelle explicite selon l'UNESCO, associée à des cérémonies funéraires : à valider avec les communautés zezuru.",
+      "sources": [
+        "S12",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 00169 ouverte : inscrite en 2008 (3.COM), proclamée en 2005, districts Murewa et Uzumba-Maramba-Pfungwe, taupe (mbende) ; Owomoyela : nom issu de Jérusalem."
+      }
+    },
+    {
+      "id": "ZW-tradition-bira",
+      "nom": "Bira : rassemblement de communion avec les ancêtres",
+      "categorie": "rite",
+      "description": "Le bira est la cérémonie où la mbira, souvent accompagnée de chants et de danses, sert à communiquer avec les esprits des ancêtres. Selon Owomoyela, la mbira dzavadzimu y tient une place centrale et ses ensembles peuvent compter une quinzaine d'instruments. La musique, avec la mbira en instrument principal, accompagne aussi les funérailles et les cérémonies de demande de pluie.",
+      "communautes": [
+        "Shona"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "Mashonaland"
+      ],
+      "langues": [
+        "shona"
+      ],
+      "nom_local": "Bira (mapira)",
+      "sensible": true,
+      "note_sensibilite": "Cérémonie religieuse : ne pas décrire d'aspects rituels internes ; validation par des praticiens shona avant publication.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 136-137, 141, 144."
+      }
+    },
+    {
+      "id": "ZW-tradition-mhondoro",
+      "nom": "Mhondoro : esprits protecteurs et médiums",
+      "categorie": "rite",
+      "description": "Chez les Shona, chaque clan reconnaît un esprit ancêtre fondateur, le mhondoro, qui protège la communauté en lui donnant de la pluie et qui peut sanctionner par la sécheresse ou la maladie. Owomoyela cite parmi les grands esprits nationaux Chaminuka, Nehanda et Dzivaguru. Ces esprits s'expriment par des médiums : certains, comme Nehanda et Kaguvi en 1896-1897, ont aussi joué un rôle dans la résistance anticoloniale.",
+      "communautes": [
+        "Shona"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "Mashonaland"
+      ],
+      "langues": [
+        "shona"
+      ],
+      "nom_local": "Mhondoro / svikiro",
+      "sensible": true,
+      "note_sensibilite": "Savoir religieux et pratique de médiumnité : validation par les communautés concernées nécessaire.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 16, 32-33."
+      }
+    },
+    {
+      "id": "ZW-tradition-mwari-matobo",
+      "nom": "Culte de Mwari et sanctuaires des monts Matobo",
+      "categorie": "rite",
+      "description": "Mwari est l'être suprême des traditions shona, que l'on prie pour la pluie. Owomoyela situe l'établissement du culte à Mwari dans la région des Matopos, sous les Torwa puis sous les Rozvi dont le roi servait de porte-parole du dieu. L'UNESCO note que les communautés locales continuent à utiliser des sanctuaires et lieux sacrés dans les monts Matobo.",
+      "communautes": [
+        "Shona",
+        "Ndébélé"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "monts Matobo"
+      ],
+      "langues": [
+        "shona",
+        "ndébélé"
+      ],
+      "nom_local": "Mwari",
+      "sensible": true,
+      "note_sensibilite": "Culte et lieux sacrés actuels : à documenter uniquement avec les gardiens des sanctuaires.",
+      "sources": [
+        "S5",
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 27-29 ; UNESCO whc 306."
+      }
+    },
+    {
+      "id": "ZW-tradition-muchongoyo",
+      "nom": "Muchongoyo",
+      "categorie": "danse",
+      "description": "Le muchongoyo est une danse bruyante, marquée par le martèlement des pieds, que la compagnie nationale de danse a inscrite à son répertoire. Elle vient du district de Chipinga, dans l'est du pays, et dérive d'un exercice militaire nguni analogue à l'indlamu zoulou ; les Shona l'ont adoptée après le retour de travailleurs migrants des mines sud-africaines. Le bâton et le bouclier des danseurs attestent ce passé guerrier ; l'accompagnement est limité aux tambours et au hosho, et la danse se pratique la nuit.",
+      "communautes": [
+        "communautés du district de Chipinga",
+        "Nguni"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "Chipinga",
+        "Manicaland"
+      ],
+      "langues": [
+        "shona",
+        "ndébélé"
+      ],
+      "nom_local": "Muchongoyo",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 147 : district de Chipinga (Manicaland), origine nguni, répertoire de la compagnie nationale de danse."
+      }
+    },
+    {
+      "id": "ZW-tradition-marimba",
+      "nom": "Marimba (xylophones d'ensemble)",
+      "categorie": "musique",
+      "description": "La marimba est un xylophone dont les lames de bois reposent sur des résonateurs, souvent des calebasses, joué en ensemble de huit instruments. Ce n'est pas un instrument traditionnel ancien : son introduction au Zimbabwe date du début des années 1960 au collège de musique de Kwanongoma, à Bulawayo. Elle enrichit aujourd'hui l'enseignement de la musique traditionnelle shona.",
+      "communautes": [
+        "Zimbabwe (ensembles scolaires et professionnels)"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "Bulawayo",
+        "Harare"
+      ],
+      "langues": [
+        "shona",
+        "ndébélé"
+      ],
+      "periode": "depuis les années 1960",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 138 : introduite au début des années 1960 au Kwanongoma College of Music (Bulawayo), ensemble de huit joueurs."
+      }
+    },
+    {
+      "id": "ZW-tradition-chimurenga-musique",
+      "nom": "Musique chimurenga",
+      "categorie": "musique",
+      "description": "La chimurenga est un genre né dans les années 1970 qui reprend les chants et les rythmes de la mbira dans un contexte de lutte contre le régime rhodésien, notamment par la voix de Thomas Mapfumo. Des artistes enregistraient des chansons d'opposition en shona et une radio des combattants émettait depuis le Mozambique. Après l'indépendance, le genre a élargi ses thèmes, jusqu'à la critique de la corruption.",
+      "communautes": [
+        "Shona",
+        "musiciens zimbabwéens"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "Harare",
+        "pays entier"
+      ],
+      "langues": [
+        "shona"
+      ],
+      "periode": "depuis les années 1970",
+      "sources": [
+        "S5",
+        "S51"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 141-143 ; Wikipedia en (Mapfumo)."
+      }
+    },
+    {
+      "id": "ZW-tradition-sadza",
+      "nom": "Sadza et cuisine quotidienne",
+      "categorie": "cuisine",
+      "description": "Le sadza, une bouillie épaisse de farine de maïs, est la base de l'alimentation des Shona ; on le mange avec des légumes et un accompagnement, plus rarement avec de la viande. Il existe des variantes comme le rutenho (pois et haricots) et le nhopi (courge). Le gibier, les sauterelles, les fourmis volantes, les chenilles et les fruits du baobab figurent aussi dans les repas.",
+      "communautes": [
+        "Shona"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "pays entier"
+      ],
+      "langues": [
+        "shona"
+      ],
+      "nom_local": "Sadza",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 84."
+      }
+    },
+    {
+      "id": "ZW-tradition-sculpture-pierre",
+      "nom": "Sculpture sur pierre du Zimbabwe",
+      "categorie": "artisanat",
+      "description": "La sculpture sur pierre contemporaine du Zimbabwe est née après la Première Guerre mondiale, avec les maîtres d'école des missions, puis a pris de l'ampleur grâce à l'atelier d'art fondé en 1957 par Frank McEwan et à des communautés comme Tengenenge (1966) et Chapungu. Les artistes y utilisent la serpentine, le quartz, le grès, la stéatite et d'autres roches locales pour représenter des animaux, des humains et des figures du folklore. Owomoyela précise que la tradition ancienne de sculpture en pierre, comme les oiseaux en stéatite du Grand Zimbabwe, ne s'est pas transmise ; l'art actuel est donc récent.",
+      "communautes": [
+        "sculpteurs de Tengenenge, Chapungu et Harare",
+        "communautés shona et venues d'Angola et du Malawi"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "Harare",
+        "Tengenenge"
+      ],
+      "nom_local": "Sculpture shona",
+      "periode": "depuis les années 1950",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 61-63."
+      }
+    },
+    {
+      "id": "ZW-tradition-sculpture-bois",
+      "nom": "Sculpture sur bois",
+      "categorie": "artisanat",
+      "description": "La sculpture sur bois est traditionnellement une activité masculine, souvent héréditaire, qui produit des portes, des figures, des bols, des tambours, des xylophones, des tabourets et d'autres objets. Chez les Venda, seuls les chefs utilisent des sculptures de bois, et les grandes portes décorées de crocodiles désignent la hutte du chef. Les tambours à surface demi-sphérique rappellent son rôle dans les rites de pluie.",
+      "communautes": [
+        "Venda",
+        "Shona"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "pays entier"
+      ],
+      "langues": [
+        "venda",
+        "shona"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 63-64."
+      }
+    },
+    {
+      "id": "ZW-tradition-poesie-orale",
+      "nom": "Poésie de louange et contes (nhetembo, ngano)",
+      "categorie": "oralite",
+      "description": "Les Shona ont une riche oralité faite de proverbes, de contes (ngano) et de poèmes de louange. Les louanges de clan (nhetembo) célèbrent les qualités des membres du clan ; les louanges personnelles s'adressent aux épouses, aux chefs ou aux guerriers, et les bardes (marombe) les chantaient jadis à la cour avec la mbira. Les contes sont racontés le soir, après le repas, pour divertir et instruire.",
+      "communautes": [
+        "Shona"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "regions": [
+        "pays entier"
+      ],
+      "langues": [
+        "shona"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 44-46."
+      }
+    },
+    {
+      "id": "ZW-tradition-maisons-pilotis",
+      "nom": "Maisons de champ sur pilotis des Tonga",
+      "categorie": "architecture",
+      "description": "Chez les Tonga, beaucoup de familles ont une maison au village et une autre dans leurs champs, éloignée du village. Dès que les semis germent, elles s'installent dans cet abri sur pilotis, qui peut atteindre près de trois mètres de hauteur et dont on accède par des échelles. Malgré leur aspect fragile, ces constructions sont assez solides pour loger des familles entières durant la saison de culture.",
+      "communautes": [
+        "Tonga du Zambèze"
+      ],
+      "unesco": null,
+      "transmission": "vivante",
+      "langues": [
+        "tonga"
+      ],
+      "nom_local": "Maisons de champ tonga",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 72 : chez les Tonga, abris des champs sur pilotis jusqu'à neuf pieds, accès par échelles."
+      }
+    },
+    {
+      "id": "ZW-tradition-zimbabwes-venda",
+      "nom": "Zimbabwes venda (enceintes de pierre)",
+      "categorie": "architecture",
+      "description": "Les chefs venda ont continué à bâtir des enceintes de pierre, dites zimbabwes, jusqu'à la fin du XXe siècle ; les membres de la lignée royale surmontaient les murs de monolithes à la mémoire de leurs ancêtres, qu'ils ont ensuite remplacés par des pieux de bois. Les cases, elles, restaient en poteaux et torchis, et la place de chacun dans la capitale suivait la hiérarchie, la plus haute étant réservée au chef et à ses épouses.",
+      "communautes": [
+        "Venda"
+      ],
+      "unesco": null,
+      "transmission": "fragile",
+      "langues": [
+        "venda"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 13 : les chefs venda construisent des zimbabwes jusqu'à la fin du XXe siècle (« late twentieth century »), monolithes remplacés par des pieux de bois."
+      }
+    }
+  ],
+  "personnalites": [
+    {
+      "id": "ZW-personnalite-mutota",
+      "nom": "Nyatsimba Mutota (Mwene Mutapa)",
+      "description": "Mutota Nyatsimba, appelé aussi Mutapa Mutota, est présenté par Owomoyela comme le roi (mambo) à l'origine de l'État mutapa, au nord et à l'est du pays, après le déclin du Grand Zimbabwe. Il siégeait à Zvongombe, plus près des champs aurifères et de la côte, mieux placé pour le commerce de l'or. Il formait de jeunes hommes choisis à sa cour pour en faire des ambassadeurs et des conseillers. Les dates précises de sa vie restent incertaines.",
+      "roles": [
+        "roi (mambo)",
+        "fondateur de l'État mutapa"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XVe siècle",
+      "wikidata": "Q17635890",
+      "naissance": {
+        "date": "vers 1400",
+        "lieu": "Grand Zimbabwe (selon Wikipedia)"
+      },
+      "deces": {
+        "date": "vers 1450"
+      },
+      "sources": [
+        "S5",
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : c. 1400 (Grand Zimbabwe) - c. 1450 ; légendaire, dates approximatives conservées. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-mzilikazi",
+      "nom": "Mzilikazi",
+      "description": "Mzilikazi, ancien commandant des armées de Shaka, a franchi le Limpopo avec son groupe en 1822 et fondé le royaume ndébélé près de Bulawayo, dans le Matabeleland. Son État a incorporé des Zoulou, des Nguni, des Sotho, des Tswana et des Shona. Il a autorisé l'ouverture d'une mission de la London Missionary Society à Inyati en 1859 et est mort en 1868.",
+      "roles": [
+        "roi des Ndébélé",
+        "fondateur du royaume ndébélé"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XIXe siècle",
+      "wikidata": "Q1249008",
+      "naissance": {
+        "date": "vers 1790",
+        "lieu": "Mkuze (Afrique du Sud actuelle)"
+      },
+      "deces": {
+        "date": "1868-09-09",
+        "lieu": "Matabeleland"
+      },
+      "sources": [
+        "S5",
+        "S37"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : c. 1790 près de Mkuze, mort le 9 septembre 1868. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-lobengula",
+      "nom": "Lobengula",
+      "description": "Lobengula, fils de Mzilikazi, devient roi des Ndébélé en 1868 et installe sa capitale à Bulawayo. Owomoyela raconte comment il fut amené à signer la concession Rudd de 1888 avec l'aide du missionnaire Charles Helms, ce qui ouvrit la voie à la compagnie de Cecil Rhodes. Après la guerre ndébélé de 1893, il s'enfuit et mourut en 1894.",
+      "roles": [
+        "roi des Ndébélé"
+      ],
+      "domaines": [
+        "politique",
+        "diplomatie"
+      ],
+      "epoque": "XIXe siècle",
+      "wikidata": "Q1390927",
+      "naissance": {
+        "date": "vers 1835",
+        "lieu": "Mosega (Transvaal)"
+      },
+      "deces": {
+        "date": "vers 1894"
+      },
+      "sources": [
+        "S5",
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : c. 1835 à Mosega, mort c. 1894 ; règne 1868-1894. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-nehanda",
+      "nom": "Nehanda Charwe Nyakasikana (Mbuya Nehanda)",
+      "description": "Nehanda est la médium (svikiro) de l'esprit shona Nehanda, l'une des grandes figures de la résistance lors de la première chimurenga de 1896-1897. Capturée avec Sekuru Kaguvi, elle a été pendue ; ses dernières paroles, « mes os se relèveront », sont devenues célèbres et ont inspiré le roman Bones de Chenjerai Hove. Elle reste une référence centrale de la mémoire nationale.",
+      "roles": [
+        "médium spirituel",
+        "résistante"
+      ],
+      "domaines": [
+        "résistance",
+        "spiritualité"
+      ],
+      "epoque": "XIXe siècle",
+      "wikidata": "Q6987768",
+      "naissance": {
+        "date": "vers 1840",
+        "lieu": "Chishawasha, Mashonaland"
+      },
+      "deces": {
+        "date": "1898-04-27",
+        "lieu": "Salisbury (Harare)"
+      },
+      "sensible": true,
+      "note_sensibilite": "Figure spirituelle encore vénérée : toute présentation de ses pouvoirs de médium demande une validation par des spécialistes shona.",
+      "sources": [
+        "S5",
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : c. 1840 Chishawasha, exécutée le 27 avril 1898 à Salisbury. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-nkomo",
+      "nom": "Joshua Nkomo",
+      "description": "Joshua Nkomo est l'un des fondateurs du nationalisme zimbabwéen : président de l'ANC rhodésien en 1957, puis chef du ZAPU, il a mené la lutte contre le régime blanc aux côtés de Robert Mugabe dans le Front patriotique de 1976. Après l'indépendance, son parti a été frappé par la répression de 1982 au Matabeleland ; il a conclu en 1987 un accord d'unité avec le ZANU. Il est mort à Harare en 1999.",
+      "roles": [
+        "leader nationaliste",
+        "chef du ZAPU",
+        "vice-président"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "wikidata": "Q470290",
+      "naissance": {
+        "date": "1917",
+        "lieu": "région des Matobo / Bulilima (sources divergentes)"
+      },
+      "deces": {
+        "date": "1999",
+        "lieu": "Harare"
+      },
+      "sensible": true,
+      "note_sensibilite": "Les événements de 1982-1987 au Matabeleland restent disputés : présentation neutre, validation par des historiens.",
+      "sources": [
+        "S5",
+        "S16",
+        "S40"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Année 1917 et mort en 1999 confirmées (SAHO 19 juin 1917 à Bukalanga/Bulilima ; Wikipedia 7 juin à Matopos) ; divergence signalée et jour/lieu non retenus. QID vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-mugabe",
+      "nom": "Robert Mugabe",
+      "description": "Robert Mugabe, né à la mission jésuite de Kutama et formé comme enseignant puis à l'université de Fort Hare, est devenu l'un des chefs du nationalisme africain en Rhodésie. Premier ministre en 1980, puis président à partir de 1987, il est resté au pouvoir jusqu'à sa démission en novembre 2017, après un coup d'État. Son bilan est très contesté : réconciliation initiale, répression au Matabeleland, crise économique et réforme agraire disputée.",
+      "roles": [
+        "Premier ministre (1980-1987)",
+        "président (1987-2017)"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q10707",
+      "naissance": {
+        "date": "1924-02-21",
+        "lieu": "Kutama, Rhodésie du Sud"
+      },
+      "deces": {
+        "date": "2019-09-06",
+        "lieu": "Singapour"
+      },
+      "sensible": true,
+      "note_sensibilite": "Personnage politique controversé : présentation neutre et factuelle ; relecture par des historiens avant publication.",
+      "sources": [
+        "S14",
+        "S5",
+        "S41",
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "SAHO et Wikipedia en : 21 février 1924, Kutama ; mort le 6 septembre 2019 à Singapour ; Fort Hare (SAHO). QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-chitepo",
+      "nom": "Herbert Chitepo",
+      "description": "Avocat et responsable nationaliste, Herbert Chitepo a dirigé le ZANU à partir de 1963 jusqu'à sa mort. Il a été assassiné à Lusaka en 1975 par une voiture piégée. Les circonstances exactes de sa mort ont fait l'objet de débats.",
+      "roles": [
+        "avocat",
+        "dirigeant du ZANU"
+      ],
+      "domaines": [
+        "politique",
+        "droit",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "wikidata": "Q1608145",
+      "naissance": {
+        "date": "1923-06-15",
+        "lieu": "Watsomba (district de Nyanga)"
+      },
+      "deces": {
+        "date": "1975-03-18",
+        "lieu": "Lusaka (Zambie)"
+      },
+      "sensible": true,
+      "note_sensibilite": "Meurtre politique dont les responsabilités sont disputées : neutralité requise.",
+      "sources": [
+        "S42"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 15 juin 1923, Watsomba (Nyanga) ; mort le 18 mars 1975 à Lusaka (attentat à la voiture piégée). QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-tongogara",
+      "nom": "Josiah Tongogara",
+      "description": "Josiah Tongogara a commandé l'armée de libération nationale du Zimbabwe (ZANLA) à partir de 1973 et fut l'un des négociateurs de la conférence de Lancaster House en 1979. Il est mort le 26 décembre 1979, quelques mois avant l'indépendance.",
+      "roles": [
+        "commandant de la ZANLA",
+        "négociateur"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe siècle",
+      "wikidata": "Q3186046",
+      "naissance": {
+        "date": "1938-02-04"
+      },
+      "deces": {
+        "date": "1979-12-26"
+      },
+      "sensible": true,
+      "note_sensibilite": "Circonstances de la mort parfois contestées : neutralité requise.",
+      "sources": [
+        "S43"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 4 février 1938 - 26 décembre 1979. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-sithole",
+      "nom": "Ndabaningi Sithole",
+      "description": "Pasteur et enseignant, Ndabaningi Sithole a fondé le ZANU en 1963 avec Robert Mugabe et d'autres dirigeants, après une scission du mouvement de Joshua Nkomo. Il a ensuite accepté de participer à l'« arrangement interne » proposé par Ian Smith, ce qui l'a éloigné des autres nationalistes. Il est mort aux États-Unis en 2000.",
+      "roles": [
+        "pasteur",
+        "fondateur du ZANU"
+      ],
+      "domaines": [
+        "politique"
+      ],
+      "epoque": "XXe siècle",
+      "wikidata": "Q1538373",
+      "naissance": {
+        "date": "1920-07-21",
+        "lieu": "Nyamandhlovu"
+      },
+      "deces": {
+        "date": "2000-12-12",
+        "lieu": "Philadelphie (États-Unis)"
+      },
+      "sensible": true,
+      "note_sensibilite": "Controversé : rôle dans l'accord interne de Rhodésie.",
+      "sources": [
+        "S5",
+        "S44"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 21 juillet 1920 à Nyamandhlovu ; 12 décembre 2000 à Philadelphie. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-mujuru",
+      "nom": "Joice Mujuru (Teurai Ropa Nhongo)",
+      "description": "Sous le nom de guerre de Teurai Ropa Nhongo, Joice Mujuru a rejoint la ZANLA à dix-sept ans et a commandé le détachement féminin pendant la guerre de libération. Après l'indépendance, elle a été ministre de la Jeunesse, des Sports et des Loisirs, puis du Développement communautaire et de la Condition féminine ; elle a ensuite été vice-présidente du pays de 2004 à 2014.",
+      "roles": [
+        "combattante",
+        "ministre",
+        "vice-présidente"
+      ],
+      "domaines": [
+        "politique",
+        "résistance"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q981736",
+      "naissance": {
+        "date": "1955-04-15",
+        "lieu": "Mount Darwin"
+      },
+      "sources": [
+        "S5",
+        "S45"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : née le 15 avril 1955 à Mount Darwin (nom de guerre Teurai Ropa Nhongo). QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-dangarembga",
+      "nom": "Tsitsi Dangarembga",
+      "description": "Romancière, dramaturge et cinéaste, Tsitsi Dangarembga est connue pour Nervous Conditions (1988), roman centré sur la soif d'instruction d'une jeune fille dans la Rhodésie coloniale. Owomoyela la décrit comme la première cinéaste du Zimbabwe, réalisatrice d'Everyone's Child, et collaboratrice du film Neria (1992). Elle est devenue l'une des voix majeures de la littérature d'Afrique australe.",
+      "roles": [
+        "romancière",
+        "cinéaste",
+        "dramaturge"
+      ],
+      "domaines": [
+        "littérature",
+        "cinéma"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q270837",
+      "naissance": {
+        "date": "1959-02-04",
+        "lieu": "Mutoko"
+      },
+      "sources": [
+        "S5",
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : née le 4 février 1959 à Mutoko. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-vera",
+      "nom": "Yvonne Vera",
+      "description": "Yvonne Vera est une écrivaine née à Bulawayo, auteure de recueils de nouvelles et de romans, dont Nehanda (1993) et Under the Tongue (1996). Son écriture poétique aborde la mémoire douloureuse du pays et les vies de femmes. Owomoyela la cite parmi les auteurs d'après l'indépendance et elle a dirigé l'anthologie Opening Spaces (1999).",
+      "roles": [
+        "écrivaine",
+        "anthologiste"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q450376",
+      "naissance": {
+        "date": "1964-09-19",
+        "lieu": "Bulawayo"
+      },
+      "deces": {
+        "date": "2005-04-07",
+        "lieu": "Toronto"
+      },
+      "sources": [
+        "S5",
+        "S47"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 19 septembre 1964 Bulawayo - 7 avril 2005 Toronto. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-marechera",
+      "nom": "Dambudzo Marechera",
+      "description": "Dambudzo Marechera, écrivain, poète et dramaturge, a fait paraître The House of Hunger en 1978. Renvoyé de l'université de Rhodésie en 1973, il a poursuivi ses études à Oxford, dont il fut exclu après deux ans. Mort à trente-cinq ans, il a laissé des œuvres publiées après sa mort, dont Cemetery of the Mind.",
+      "roles": [
+        "écrivain",
+        "poète",
+        "dramaturge"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe siècle",
+      "wikidata": "Q727484",
+      "naissance": {
+        "date": "1952-06-04"
+      },
+      "deces": {
+        "date": "1987-08-18",
+        "lieu": "Harare"
+      },
+      "sources": [
+        "S5",
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 4 juin 1952 - 18 août 1987 à Harare. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-hove",
+      "nom": "Chenjerai Hove",
+      "description": "Poète et romancier écrivant en anglais et en shona, Chenjerai Hove a publié Bones (1988), qui a reçu le prix Noma en 1989, et Shadows (1991). Ses romans utilisent des proverbes et des images venues de l'oralité shona pour décrire la guerre de libération et ses suites. Il est mort en exil, en Norvège, en 2015.",
+      "roles": [
+        "poète",
+        "romancier",
+        "essayiste"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q1070084",
+      "naissance": {
+        "date": "1956-02-09",
+        "lieu": "Mazvihwa (près de Zvishavane)"
+      },
+      "deces": {
+        "date": "2015-07-12",
+        "lieu": "Stavanger (Norvège)"
+      },
+      "sources": [
+        "S5",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 9 février 1956 Mazvihwa - 12 juillet 2015 Stavanger. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-mungoshi",
+      "nom": "Charles Mungoshi",
+      "description": "Charles Mungoshi est un écrivain célèbre pour son roman en shona Makunun'unu maodzamwoyo (1970) et son recueil de nouvelles en anglais Coming of the Dry Season (1972), interdit par le gouvernement de Ian Smith de 1974 à 1978. Il écrivait dans les deux langues sur l'aliénation des jeunes Noirs de la Rhodésie.",
+      "roles": [
+        "écrivain",
+        "nouvelliste"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q2959879",
+      "naissance": {
+        "date": "1947-12-02"
+      },
+      "deces": {
+        "date": "2019-02-16",
+        "lieu": "Harare"
+      },
+      "sources": [
+        "S5",
+        "S50"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 2 décembre 1947 - 16 février 2019 à Harare. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-bulawayo",
+      "nom": "NoViolet Bulawayo",
+      "description": "NoViolet Bulawayo, nom de plume d'Elizabeth Zandile Tshele, est l'auteure de We Need New Names, finaliste du Booker Prize 2013, et de Glory, finaliste en 2022.",
+      "roles": [
+        "romancière"
+      ],
+      "domaines": [
+        "littérature"
+      ],
+      "epoque": "XXIe siècle",
+      "wikidata": "Q4941176",
+      "naissance": {
+        "date": "1981-12-10"
+      },
+      "sources": [
+        "S19"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Fondation Booker : née le 10 décembre 1981 ; finaliste 2013 et 2022. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-mapfumo",
+      "nom": "Thomas Mapfumo",
+      "description": "Thomas Mapfumo est le chanteur le plus célèbre de la musique chimurenga : il a adapté à la guitare les rythmes de la mbira et chanté la lutte contre le régime rhodésien, ce qui lui a valu quatre-vingt-dix jours de détention en 1977. Après l'indépendance, il a critiqué la corruption du nouveau pouvoir, notamment dans l'album Chamunorwa (1990), interdit à la radio d'État.",
+      "roles": [
+        "chanteur",
+        "compositeur",
+        "militant"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q2270225",
+      "naissance": {
+        "date": "1945"
+      },
+      "sensible": true,
+      "note_sensibilite": "Artiste critique du pouvoir : présentation neutre.",
+      "sources": [
+        "S5",
+        "S51"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : né en 1945 (lieu divergent Marondera/Mazowe, non retenu). QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-mtukudzi",
+      "nom": "Oliver Mtukudzi (Tuku)",
+      "description": "Oliver « Tuku » Mtukudzi, né à Highfield, a enregistré son premier album en 1975 et plus de soixante au total, après avoir joué avec les Wagon Wheels et Thomas Mapfumo. Sa chanson « Neria » raconte la pauvreté d'une veuve privée d'héritage par le droit coutumier. Il s'est engagé contre la stigmatisation du sida et est mort à Harare en 2019.",
+      "roles": [
+        "chanteur",
+        "compositeur",
+        "acteur",
+        "militant"
+      ],
+      "domaines": [
+        "musique",
+        "cinéma"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q983221",
+      "naissance": {
+        "date": "1952-09-22",
+        "lieu": "Highfield (Harare)"
+      },
+      "deces": {
+        "date": "2019-01-23",
+        "lieu": "Harare"
+      },
+      "sources": [
+        "S15",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "SAHO : 22 septembre 1952 à Highfield ; mort le 23 janvier 2019 à Harare. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-chiweshe",
+      "nom": "Stella Chiweshe",
+      "description": "Stella Chiweshe est la joueuse de mbira dzavadzimu la plus célèbre du pays : elle a commencé à jouer de l'instrument en 1964, malgré la désapprobation envers les femmes musiciennes, et enregistré son premier disque en 1974. Elle a rejoint en 1981 la compagnie nationale de danse et fait des tournées à l'étranger. Elle est morte en 2023.",
+      "roles": [
+        "musicienne",
+        "chanteuse"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q276268",
+      "naissance": {
+        "date": "1946-07-08"
+      },
+      "deces": {
+        "date": "2023-01-20",
+        "lieu": "Harare"
+      },
+      "sources": [
+        "S5",
+        "S52"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 8 juillet 1946 - 20 janvier 2023 à Harare. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-mujuru-ephat",
+      "nom": "Ephat Mujuru",
+      "description": "Fils d'un médium, Ephat Mujuru a joué de la mbira dès l'enfance et fondé en 1972 le groupe Chaminuka, dont les chansons de la période chimurenga contenaient des protestations voilées. Il a contribué à créer la compagnie nationale de danse du Zimbabwe, et enseigné la mbira à l'université de Washington à Seattle.",
+      "roles": [
+        "musicien",
+        "enseignant"
+      ],
+      "domaines": [
+        "musique",
+        "éducation"
+      ],
+      "epoque": "XXe siècle",
+      "wikidata": "Q5382129",
+      "naissance": {
+        "date": "1950"
+      },
+      "deces": {
+        "date": "2001"
+      },
+      "sources": [
+        "S5",
+        "S53"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 1950-2001. QID vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-mukomberanwa",
+      "nom": "Nicholas Mukomberanwa",
+      "description": "Nicholas Mukomberanwa, ancien policier devenu sculpteur à plein temps vers 1965, est considéré par Owomoyela comme le « doyen » des sculpteurs zimbabwéens. Formé à l'école-atelier de la Galerie nationale, il fut distingué en 1986 par le président du pays et a fondé une famille de sculpteurs.",
+      "roles": [
+        "sculpteur",
+        "enseignant d'art"
+      ],
+      "domaines": [
+        "arts plastiques"
+      ],
+      "epoque": "XXe siècle",
+      "wikidata": "Q1984959",
+      "naissance": {
+        "date": "1940"
+      },
+      "deces": {
+        "date": "2002-11-12",
+        "lieu": "Harare"
+      },
+      "sources": [
+        "S5",
+        "S54"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : 1940 - 12 novembre 2002 à Harare ; élève du Workshop School de la Galerie nationale. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-coventry",
+      "nom": "Kirsty Coventry",
+      "description": "Nageuse spécialiste du dos et des quatre nages, Kirsty Coventry a participé aux Jeux olympiques d'Athènes (2004) et de Pékin (2008). Elle a ensuite été ministre de la Jeunesse, des Sports, des Arts et des Loisirs du Zimbabwe de 2018 à 2025, avant de devenir la dixième présidente du Comité international olympique le 23 juin 2025.",
+      "roles": [
+        "nageuse",
+        "ministre",
+        "dirigeante sportive"
+      ],
+      "domaines": [
+        "sport",
+        "politique"
+      ],
+      "epoque": "XXIe siècle",
+      "wikidata": "Q274009",
+      "naissance": {
+        "date": "1983-09-16",
+        "lieu": "Harare"
+      },
+      "sources": [
+        "S55"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Wikipedia en : née le 16 septembre 1983 à Harare ; présidente du CIO depuis le 23 juin 2025. QID Wikidata vérifié."
+      }
+    },
+    {
+      "id": "ZW-personnalite-masuka",
+      "nom": "Dorothy Masuka",
+      "description": "Chanteuse née à Bulawayo en 1935 d'une mère sud-africaine et d'un père zambien, Dorothy Masuka a été l'une des voix du jazz sud-africain des années 1950. Selon Wikipedia, ses chansons plus sérieuses ont attiré l'attention des autorités sud-africaines, et un chant pour Patrice Lumumba en 1961 l'a conduite à un long exil. Elle est morte à Johannesburg en 2019.",
+      "roles": [
+        "chanteuse",
+        "compositrice"
+      ],
+      "domaines": [
+        "musique"
+      ],
+      "epoque": "XXe-XXIe siècle",
+      "wikidata": "Q527741",
+      "naissance": {
+        "date": "1935",
+        "lieu": "Bulawayo"
+      },
+      "deces": {
+        "date": "2019-02-23",
+        "lieu": "Johannesburg"
+      },
+      "sources": [
+        "S18",
+        "S56"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "SAHO : née à Bulawayo en 1935 (père zambien, mère du Natal) ; Wikipedia : 3 septembre 1935, morte le 23 février 2019 à Johannesburg. QID vérifié."
+      }
+    }
+  ],
+  "evenements": [
+    {
+      "id": "ZW-evenement-peintures-rupestres",
+      "titre": "Peintures rupestres des San",
+      "date": "-004999-01-01",
+      "date_affichee": "vers 5000 av. J.-C. (datation suggérée)",
+      "precision": "siecle",
+      "description": "Les San, chasseurs-cueilleurs installés dans la région depuis très longtemps, sont considérés comme les auteurs des nombreuses peintures rupestres du pays. L'ouvrage d'Owomoyela fait remonter par suggestion ces œuvres à environ 5000 av. J.-C. ; l'UNESCO note que les monts Matobo ont été occupés depuis l'âge de pierre ancien.",
+      "regions": [
+        "Matabeleland"
+      ],
+      "acteurs": [
+        "San"
+      ],
+      "sources": [
+        "S5",
+        "S7"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 11 et chronologie (« suggested dating ») ; UNESCO whc 306. Datation à confirmer par l'archéologie : la fourchette est large."
+      }
+    },
+    {
+      "id": "ZW-evenement-bantouphones-gokomere",
+      "titre": "Arrivée des agriculteurs bantouphones",
+      "date": "0500-01-01",
+      "date_affichee": "Ve-Xe siècle",
+      "precision": "siecle",
+      "description": "Entre l'an 500 et l'an 1000, selon l'ouvrage d'Owomoyela, les agriculteurs de culture gokomere, locuteurs de langues bantoues, s'installent sur les hautes terres du pays, élèvent du bétail et commercent l'or et l'ivoire. Ils sont présentés comme les ancêtres de la population dominante actuelle.",
+      "regions": [
+        "hautes terres du plateau"
+      ],
+      "acteurs": [
+        "Gokomere"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 9, 11 (migrations avant l'an 300 et jusqu'au début du IIe millénaire selon un autre passage : écart de datation)."
+      }
+    },
+    {
+      "id": "ZW-evenement-grand-zimbabwe-construction",
+      "titre": "Édification du Grand Zimbabwe",
+      "date": "1100-01-01",
+      "date_affichee": "XIe-XVe siècle",
+      "precision": "siecle",
+      "description": "Les ancêtres des Shona s'installent à l'emplacement du Grand Zimbabwe vers 1100 et y bâtissent en pierre un ensemble royal à partir du XIIIe siècle environ. L'UNESCO situe l'apogée de cette civilisation bantoue shona entre le XIe et le XVe siècle ; la ville fut un grand centre d'échanges.",
+      "regions": [
+        "Masvingo"
+      ],
+      "acteurs": [
+        "ancêtres des Shona (Rozvi)"
+      ],
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 11-13 (début de la construction en pierre vers 1200) ; UNESCO whc 364."
+      }
+    },
+    {
+      "id": "ZW-evenement-etat-mutapa",
+      "titre": "Naissance de l'État mutapa",
+      "date": "1450-01-01",
+      "date_affichee": "vers 1450 (milieu du XVe siècle)",
+      "precision": "siecle",
+      "description": "À la suite du déclin du Grand Zimbabwe, Mutota fonde un État qui prendra le nom de Mutapa, au nord et à l'est du pays. L'État est plus proche des champs aurifères et de la côte, ce qui lui donne un avantage commercial.",
+      "regions": [
+        "nord et est du pays"
+      ],
+      "acteurs": [
+        "Mutota"
+      ],
+      "sources": [
+        "S5",
+        "S36"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 13-14 (mort de Mutota en 1450) ; Wikipedia en (règne 1420-1450). Date indicative."
+      }
+    },
+    {
+      "id": "ZW-evenement-da-gama-sofala",
+      "titre": "Les Portugais à Sofala",
+      "date": "1502-01-01",
+      "date_affichee": "1502",
+      "precision": "annee",
+      "description": "Vasco da Gama et ses hommes débarquent à Sofala en 1502 et entendent parler des richesses en or du Mutapa. Les Portugais organisent ensuite, dès 1505, un commerce direct avec les gens du Mutapa, ce qui prépare leur intervention dans les affaires de l'État.",
+      "regions": [
+        "côte du Mozambique actuel"
+      ],
+      "acteurs": [
+        "Portugais",
+        "État mutapa"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : da Gama débarque à Sofala en 1502."
+      }
+    },
+    {
+      "id": "ZW-evenement-portugais-mutapa",
+      "titre": "Domination portugaise sur le Mutapa, puis expulsion",
+      "date": "1629-01-01",
+      "date_affichee": "1629-1663",
+      "precision": "annee",
+      "description": "En 1629, les Portugais transforment l'arrangement commercial avec le Mutapa en une domination, qui dure jusqu'en 1663. À cette date, Changa, descendant de Mutota, et le Changamire des Rozvi les expulsent ; les Rozvi soumettent ensuite le Mutapa et restent la puissance dominante jusqu'au XIXe siècle.",
+      "fin": "1663-01-01",
+      "regions": [
+        "nord et est du pays"
+      ],
+      "acteurs": [
+        "Portugais",
+        "Mutapa",
+        "Rozvi"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : 1629 à 1663, expulsion par Changa et le Changamire."
+      }
+    },
+    {
+      "id": "ZW-evenement-rozvi-torwa",
+      "titre": "Les Rozvi remplacent les Torwa",
+      "date": "1680-01-01",
+      "date_affichee": "années 1680",
+      "precision": "siecle",
+      "description": "Les Torwa, issus de la désintégration du Grand Zimbabwe, avaient fondé au XVe siècle une dynastie dont le siège était à Khami. Ils sont chassés dans les années 1680 par les Rozvi, un autre groupe shona, dont le roi sert de médium de Mwari ; leur culte s'établit alors dans les Matopos.",
+      "regions": [
+        "Matabeleland"
+      ],
+      "acteurs": [
+        "Torwa",
+        "Rozvi"
+      ],
+      "sources": [
+        "S5",
+        "S8"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 28 : Torwa chassés dans les années 1680 par les Rozvi."
+      }
+    },
+    {
+      "id": "ZW-evenement-ndebele-limpopo",
+      "titre": "Les Ndébélé de Mzilikazi franchissent le Limpopo",
+      "date": "1822-01-01",
+      "date_affichee": "1822",
+      "precision": "annee",
+      "description": "Pendant le mfecane (ou difaqane), Mzilikazi, ancien commandant de Shaka, conduit un groupe nguni vers le nord et franchit le Limpopo en 1822. Il arrive en 1838 près de l'actuelle Bulawayo, au voisinage des collines Matopos, et y fonde l'État ndébélé, qui lance des raids de bétail sur les Shona.",
+      "fin": "1838-01-01",
+      "regions": [
+        "Matabeleland"
+      ],
+      "acteurs": [
+        "Mzilikazi",
+        "Ndébélé"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : 1822, Mzilikazi franchit le Limpopo."
+      }
+    },
+    {
+      "id": "ZW-evenement-mission-inyati",
+      "titre": "Mission de la London Missionary Society à Inyati",
+      "date": "1859-01-01",
+      "date_affichee": "1859",
+      "precision": "annee",
+      "description": "En 1859, avec l'accord de Mzilikazi, les missionnaires Robert Moffat et son fils John ouvrent une mission à Inyati.",
+      "regions": [
+        "Matabeleland"
+      ],
+      "acteurs": [
+        "Mzilikazi",
+        "London Missionary Society"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : mission de la LMS à Inyati en 1859."
+      }
+    },
+    {
+      "id": "ZW-evenement-lobengula-roi",
+      "titre": "Lobengula devient roi des Ndébélé",
+      "date": "1868-01-01",
+      "date_affichee": "1868",
+      "precision": "annee",
+      "description": "À la mort de Mzilikazi en 1868, son fils Lobengula devient roi des Ndébélé et déplace la capitale à Bulawayo, au moment où l'intérêt européen pour les richesses du pays s'accroît.",
+      "regions": [
+        "Bulawayo"
+      ],
+      "acteurs": [
+        "Lobengula"
+      ],
+      "sources": [
+        "S5",
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 15 ; Wikipedia en (règne à partir de septembre 1868)."
+      }
+    },
+    {
+      "id": "ZW-evenement-rudd",
+      "titre": "Concession Rudd",
+      "date": "1888-01-01",
+      "date_affichee": "1888",
+      "precision": "annee",
+      "description": "Lobengula est amené à signer la concession Rudd, qui accorde à Cecil Rhodes des droits miniers et de colonisation sur son royaume. L'ouvrage insiste sur les manœuvres et l'ambiguïté qui ont entouré cette signature ; le roi la contestera ensuite.",
+      "regions": [
+        "Bulawayo"
+      ],
+      "acteurs": [
+        "Lobengula",
+        "Cecil Rhodes",
+        "Charles Rudd"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode colonial contesté : présentation neutre fondée sur plusieurs historiens.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 15 ; la chronologie du même ouvrage place l'épisode sous la rubrique 1889 : écart à trancher."
+      }
+    },
+    {
+      "id": "ZW-evenement-pionniers",
+      "titre": "Colonne des pionniers et fondation de Fort Salisbury",
+      "date": "1890-09-12",
+      "date_affichee": "12 septembre 1890",
+      "precision": "jour",
+      "description": "La compagnie britannique d'Afrique du Sud obtient une charte royale en 1889 puis envoie en 1890 la colonne des pionniers en territoire shona. Elle hisse le drapeau à Fort Victoria (Masvingo) en juin, puis fonde Fort Salisbury, l'actuelle Harare, le 12 septembre 1890.",
+      "regions": [
+        "Masvingo",
+        "Harare"
+      ],
+      "acteurs": [
+        "British South Africa Company",
+        "Frank Johnson"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode colonial : présenter les sources africaines à côté des sources coloniales.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : Fort Salisbury le 12 septembre 1890."
+      }
+    },
+    {
+      "id": "ZW-evenement-guerre-ndebele",
+      "titre": "Guerre ndébélé et mort de Lobengula",
+      "date": "1893-01-01",
+      "date_affichee": "1893-1894",
+      "precision": "annee",
+      "description": "En 1893, un raid ndébélé contre les Shona sert de prétexte au représentant de la compagnie, Leander Starr Jameson, pour attaquer. L'armée de Lobengula est battue ; le roi fuit et meurt en 1894.",
+      "fin": "1894-01-01",
+      "regions": [
+        "Matabeleland"
+      ],
+      "acteurs": [
+        "Lobengula",
+        "Leander Starr Jameson"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit colonial : lectures divergentes des causes.",
+      "sources": [
+        "S5",
+        "S38"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 16 ; Wikipedia en (mort vers 1894)."
+      }
+    },
+    {
+      "id": "ZW-evenement-rhodesia-nom",
+      "titre": "Le territoire reçoit le nom de Rhodésie",
+      "date": "1895-01-01",
+      "date_affichee": "1895",
+      "precision": "annee",
+      "description": "Les Britanniques nomment leur nouvelle acquisition Rhodésie en 1895 ; en 1899, la partie sud devient Rhodésie du Sud pour la distinguer de la Rhodésie du Nord (future Zambie).",
+      "acteurs": [
+        "British South Africa Company"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela chronologie : territoire rebaptisé Rhodésie en 1895."
+      }
+    },
+    {
+      "id": "ZW-evenement-chimurenga-1",
+      "titre": "Première chimurenga (soulèvements ndébélé et shona)",
+      "date": "1896-01-01",
+      "date_affichee": "1896-1897",
+      "precision": "annee",
+      "description": "En 1896, Ndébélé et Shona se soulèvent ensemble contre la compagnie de Rhodes dans ce que l'on appelle la première guerre de libération (chimurenga). La révolte shona s'achève en 1897 avec la capture de ses chefs spirituels, Nehanda et Kaguvi, qui sont ensuite pendus (Nehanda le 27 avril 1898) ; les combattants ndébélé tiennent plus longtemps dans les Matopos, jusqu'à un accord de paix.",
+      "fin": "1897-01-01",
+      "regions": [
+        "Matabeleland",
+        "Mashonaland"
+      ],
+      "acteurs": [
+        "Nehanda",
+        "Kaguvi",
+        "Ndébélé"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Distinction ajoutée entre la capture (1897) et la pendaison de Nehanda (27 avril 1898, Wikipedia en) ; Owomoyela situe la fin de la révolte shona en 1897."
+      }
+    },
+    {
+      "id": "ZW-evenement-nehanda-execution",
+      "titre": "Exécution de Nehanda",
+      "date": "1898-04-27",
+      "date_affichee": "27 avril 1898",
+      "precision": "jour",
+      "description": "Nehanda Nyakasikana, médium shona, est pendue à Salisbury. Owomoyela rapporte qu'elle prononce alors les mots « mes os se relèveront » ; l'ouvrage parle de capture et d'exécution en 1897, la date du 27 avril 1898 étant celle de Wikipedia.",
+      "regions": [
+        "Harare"
+      ],
+      "acteurs": [
+        "Nehanda",
+        "Kaguvi"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Mémoire de la résistance, figure spirituelle : validation par des historiens et des communautés shona.",
+      "sources": [
+        "S5",
+        "S39"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipedia en (27 avril 1898, Salisbury) ; Owomoyela 2002, p. 16 (1897) : écart à trancher."
+      }
+    },
+    {
+      "id": "ZW-evenement-colonie-couronne",
+      "titre": "Rhodésie du Sud devient colonie de la Couronne",
+      "date": "1923-01-01",
+      "date_affichee": "1923",
+      "precision": "annee",
+      "description": "En 1923, les électeurs blancs optent par 8 774 voix contre 5 783 pour l'autonomie plutôt que le rattachement à l'Afrique du Sud, et la Couronne prend en charge l'administration de la colonie, jusque-là assurée par la compagnie. Un parlement réservé aux Blancs est mis en place.",
+      "acteurs": [
+        "colons blancs",
+        "Royaume-Uni"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Épisode colonial : insister sur l'exclusion des Africains du vote.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 17."
+      }
+    },
+    {
+      "id": "ZW-evenement-land-apportionment",
+      "titre": "Loi de répartition des terres",
+      "date": "1930-01-01",
+      "date_affichee": "1930",
+      "precision": "annee",
+      "description": "La loi de 1930 organise la ségrégation entre Européens et Africains : les meilleures terres, les « hautes terres blanches », sont réservées aux Blancs, tandis que la majorité des Africains est cantonnée dans des réserves aux sols pauvres. Elle sera remplacée en 1969 par la loi sur la tenure foncière.",
+      "acteurs": [
+        "gouvernement colonial"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet toujours lié aux débats actuels sur la terre : neutralité requise.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : Land Apportionment Act de 1930."
+      }
+    },
+    {
+      "id": "ZW-evenement-caton-thompson",
+      "titre": "Gertrude Caton-Thompson établit l'origine africaine du Grand Zimbabwe",
+      "date": "1932-01-01",
+      "date_affichee": "1932",
+      "precision": "annee",
+      "description": "En 1932, les recherches de l'archéologue britannique Gertrude Caton-Thompson établissent que le Grand Zimbabwe est l'œuvre d'un peuple africain autochtone, contre les thèses qui l'attribuaient à des non-Africains.",
+      "regions": [
+        "Masvingo"
+      ],
+      "acteurs": [
+        "Gertrude Caton-Thompson"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 7, 12 (la chronologie date les fouilles de 1929)."
+      }
+    },
+    {
+      "id": "ZW-evenement-zanu-fondation",
+      "titre": "Fondation du ZANU",
+      "date": "1963-08-08",
+      "date_affichee": "8 août 1963",
+      "precision": "jour",
+      "description": "À la suite d'une scission du ZAPU de Joshua Nkomo, Ndabaningi Sithole, Robert Mugabe, Leopold Takawira et d'autres fondent l'Union nationale africaine du Zimbabwe (ZANU). La Fédération de Rhodésie et du Nyassaland se dissout la même année.",
+      "acteurs": [
+        "Ndabaningi Sithole",
+        "Robert Mugabe",
+        "Leopold Takawira"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 18."
+      }
+    },
+    {
+      "id": "ZW-evenement-udi",
+      "titre": "Déclaration unilatérale d'indépendance de la Rhodésie",
+      "date": "1965-11-11",
+      "date_affichee": "11 novembre 1965",
+      "precision": "jour",
+      "description": "La minorité blanche dirigée par Ian Smith proclame l'indépendance de la Rhodésie sans l'accord de Londres. Le Royaume-Uni refuse d'user de la force mais impose des sanctions, auxquelles l'ONU se joint en 1968 ; le régime est soutenu par l'Afrique du Sud et le Mozambique portugais.",
+      "acteurs": [
+        "Ian Smith",
+        "Royaume-Uni",
+        "ONU"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Sujet politique : présentation neutre.",
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia fr (11 novembre 1965) ; Owomoyela 2002, p. 19 (« décembre 1965 » dans le texte) : écart à trancher."
+      }
+    },
+    {
+      "id": "ZW-evenement-chimurenga-2",
+      "titre": "Début de la seconde chimurenga",
+      "date": "1966-04-28",
+      "date_affichee": "28 avril 1966",
+      "precision": "jour",
+      "description": "Le 28 avril 1966 est considéré comme le début de la guerre de libération menée contre le régime de Ian Smith. Le ZANLA (ZANU) opère depuis le Mozambique et le ZIPRA (ZAPU) depuis la Zambie et la Tanzanie.",
+      "regions": [
+        "pays entier"
+      ],
+      "acteurs": [
+        "ZANLA",
+        "ZIPRA"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Conflit : lectures divergentes ; présenter les victimes de tous bords.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : 28 avril 1966."
+      }
+    },
+    {
+      "id": "ZW-evenement-lancaster-house",
+      "titre": "Conférence de Lancaster House",
+      "date": "1979-09-10",
+      "date_affichee": "10 septembre 1979",
+      "precision": "jour",
+      "description": "Convoquée à Londres par le gouvernement de Margaret Thatcher, la conférence rassemble le Front patriotique (Mugabe et Nkomo) et le gouvernement de Zimbabwe-Rhodésie (Smith et Muzorewa). Elle débouche sur une constitution qui garantit vingt sièges aux Blancs au Parlement et protège leurs terres.",
+      "regions": [
+        "Londres"
+      ],
+      "acteurs": [
+        "Robert Mugabe",
+        "Joshua Nkomo",
+        "Ian Smith",
+        "Abel Muzorewa"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : conférence de Lancaster House ouverte à Londres le 10 septembre."
+      }
+    },
+    {
+      "id": "ZW-evenement-independance",
+      "titre": "Indépendance du Zimbabwe",
+      "date": "1980-04-18",
+      "date_affichee": "18 avril 1980",
+      "precision": "jour",
+      "description": "Après les élections du 4 mars 1980, remportées par le ZANU, Robert Mugabe devient Premier ministre et Canaan Banana président. L'indépendance, internationalement reconnue, est proclamée sous le nom de Zimbabwe, d'après les ruines du Grand Zimbabwe ; le 18 avril est devenu la fête nationale.",
+      "acteurs": [
+        "Robert Mugabe",
+        "Canaan Banana"
+      ],
+      "sources": [
+        "S1",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia fr (indépendance le 18 avril 1980 dans l'infobox ; « 17 avril » dans le résumé) ; Owomoyela 2002, p. 21 (cérémonie de prestation de serment le 16 avril). Écart de jour à trancher."
+      }
+    },
+    {
+      "id": "ZW-evenement-matabeleland-1982",
+      "titre": "Répression au Matabeleland",
+      "date": "1982-01-01",
+      "date_affichee": "à partir de 1982",
+      "precision": "annee",
+      "description": "En 1982, après la découverte d'un dépôt d'armes sur des terres du ZAPU, le gouvernement soupçonne Joshua Nkomo de préparer un coup. Il envoie la cinquième brigade au Matabeleland, ce qui entraîne de lourdes pertes parmi la population ndébélé. Nkomo s'exile temporairement au Botswana. L'événement est connu par la suite sous le nom de Gukurahundi.",
+      "regions": [
+        "Matabeleland"
+      ],
+      "acteurs": [
+        "Cinquième brigade",
+        "ZAPU",
+        "Joshua Nkomo"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Violences de masse récentes, mémoire disputée : présentation neutre, relecture par des historiens et validation par les communautés concernées.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : cinquième brigade au Matabeleland en 1982."
+      }
+    },
+    {
+      "id": "ZW-evenement-unity-pact",
+      "titre": "Accord d'unité ZANU-ZAPU",
+      "date": "1987-01-01",
+      "date_affichee": "1987",
+      "precision": "annee",
+      "description": "Les deux grands partis nationalistes concluent en 1987 un pacte d'unité et fusionnent sous le nom de ZANU. Un geste de réconciliation est le choix d'installer la seconde université du pays à Bulawayo et de recenser aussi les morts de la guerre côté ZAPU.",
+      "acteurs": [
+        "Robert Mugabe",
+        "Joshua Nkomo"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Suites du Matabeleland : présentation neutre.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 22"
+      }
+    },
+    {
+      "id": "ZW-evenement-jit-film",
+      "titre": "Sortie du film Jit",
+      "date": "1990-01-01",
+      "date_affichee": "1990",
+      "precision": "annee",
+      "description": "Réalisé par Michael Raeburn, Jit est le premier film produit au Zimbabwe avec un financement et une équipe locaux. Il met en musique des artistes du pays et raconte l'amour d'un jeune homme confronté à la dot exigée par le père de sa fiancée.",
+      "acteurs": [
+        "Michael Raeburn"
+      ],
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : Jit (1990), premier film à financement local, réalisé par Michael Raeburn."
+      }
+    },
+    {
+      "id": "ZW-evenement-hyperinflation",
+      "titre": "Hyperinflation et abandon du dollar zimbabwéen",
+      "date": "2009-01-01",
+      "date_affichee": "vers 2009",
+      "precision": "annee",
+      "description": "Une crise d'hyperinflation conduit à l'abandon du dollar zimbabwéen en 2009, remplacé par le dollar américain et d'autres monnaies. La monnaie actuelle est l'or du Zimbabwe (ZiG), selon la page Wikipédia consultée.",
+      "fin": "2009-12-31",
+      "acteurs": [
+        "gouvernement"
+      ],
+      "sources": [
+        "S1"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia fr, introduction (le texte parle de « crise d'hyperinflation de 2009 »). À confirmer avec une source de la banque centrale ou de la Banque mondiale."
+      }
+    },
+    {
+      "id": "ZW-evenement-constitution-2013",
+      "titre": "Constitution de 2013",
+      "date": "2013-01-01",
+      "date_affichee": "2013",
+      "precision": "annee",
+      "description": "La Constitution de 2013 reconnaît seize langues officielles, parmi lesquelles le shona, l'ndébélé, le kalanga, le tonga, le venda, le chewa, le xhosa, le sotho, le tswana, le nambya, le ndau, le shangani, le chibarwe, le khoïsan, la langue des signes et l'anglais. Elle demande à l'État de promouvoir l'usage de toutes ces langues.",
+      "acteurs": [
+        "État du Zimbabwe"
+      ],
+      "sources": [
+        "S2"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Constitution de 2013, art. 6 ; la date exacte d'adoption n'est pas dans la page lue."
+      }
+    },
+    {
+      "id": "ZW-evenement-coup-2017",
+      "titre": "Coup d'État et démission de Robert Mugabe",
+      "date": "2017-11-15",
+      "date_affichee": "15 novembre 2017",
+      "precision": "jour",
+      "description": "Le 15 novembre 2017, l'armée prend le contrôle du pays et place Robert Mugabe en détention ; il démissionne six jours plus tard. Emmerson Mnangagwa lui succède à la présidence.",
+      "acteurs": [
+        "armée",
+        "Robert Mugabe",
+        "Emmerson Mnangagwa"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Événement politique récent : présentation neutre.",
+      "sources": [
+        "S1",
+        "S41"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Wikipédia fr (coup du 15 novembre 2017) ; Wikipedia en (fin du mandat le 21 novembre 2017)."
+      }
+    },
+    {
+      "id": "ZW-evenement-unesco-jerusarema",
+      "titre": "Inscription de la danse mbende jerusarema à l'UNESCO",
+      "date": "2008-01-01",
+      "date_affichee": "2008",
+      "precision": "annee",
+      "description": "La danse mbende jerusarema, d'abord proclamée chef-d'œuvre du patrimoine oral en 2005, est inscrite en 2008 sur la Liste représentative du patrimoine culturel immatériel.",
+      "acteurs": [
+        "UNESCO",
+        "communautés zezuru"
+      ],
+      "sources": [
+        "S12"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 00169 : 2008, proclamée en 2005."
+      }
+    },
+    {
+      "id": "ZW-evenement-unesco-mbira",
+      "titre": "Inscription de la mbira / sansi à l'UNESCO",
+      "date": "2020-01-01",
+      "date_affichee": "2020",
+      "precision": "annee",
+      "description": "L'art de fabriquer et de jouer la mbira/sansi est inscrit en 2020 sur la Liste représentative du patrimoine culturel immatériel, conjointement par le Malawi et le Zimbabwe.",
+      "acteurs": [
+        "UNESCO",
+        "Malawi",
+        "Zimbabwe"
+      ],
+      "sources": [
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "UNESCO 01541 : 2020."
+      }
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "ZW-oeuvre-peintures-matobo",
+      "titre": "Peintures rupestres des monts Matobo",
+      "type": "peinture",
+      "description": "Les abris rocheux des monts Matobo abritent un ensemble remarquable de peintures rupestres, associées à l'occupation humaine depuis l'âge de pierre. Elles sont généralement attribuées aux San, et les communautés locales continuent d'utiliser les sanctuaires voisins.",
+      "institution": "Site des monts Matobo (patrimoine mondial UNESCO)",
+      "url_notice": "https://whc.unesco.org/fr/list/306",
+      "droits": "Notice UNESCO (description CC BY-SA 3.0 IGO) ; aucune image reproduite.",
+      "communaute": "Chasseurs-cueilleurs de langues khoïsan (auteurs non identifiés individuellement)",
+      "sensible": true,
+      "note_sensibilite": "Lieux de culte actuels : validation communautaire nécessaire.",
+      "sources": [
+        "S7",
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "UNESCO whc 306 ; Owomoyela 2002, p. 11. Aucune image reproduite."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-oiseaux-steatite",
+      "titre": "Oiseaux en stéatite du Grand Zimbabwe",
+      "type": "sculpture",
+      "description": "Les oiseaux en pierre à savon (stéatite) trouvés au Grand Zimbabwe attestent d'une ancienne tradition sculpturale chez les Shona ; le pilier du logement royal portait l'oiseau du Zimbabwe, totem de la royauté. Owomoyela précise que des objets du site sont exposés dans des musées de Londres et du Cap. Les institutions détentrices et les numéros d'inventaire doivent être précisés avec les musées.",
+      "institution": "Site du Grand Zimbabwe et musées de Londres et du Cap (selon Owomoyela) ; numéros d'inventaire non connus",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Aucune image reproduite ; notice à établir avec les musées détenteurs.",
+      "communaute": "Shona (Rozvi)",
+      "materiaux": [
+        "stéatite (pierre à savon)"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Objets du royaume et de la spiritualité : consulter les communautés pour toute présentation.",
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 61-62, 70. Aucune notice de musée ouverte : institution et inventaire à compléter."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-mbira-dzavadzimu",
+      "titre": "Mbira dzavadzimu",
+      "type": "instrument",
+      "description": "La mbira dzavadzimu, la « mbira des ancêtres », compte vingt-deux touches ou plus, que l'on pince avec l'index droit et les deux pouces. Associée aux Zezuru, elle est l'instrument central des cérémonies de communion avec les ancêtres. Les lames, jadis forgées en fer fondu, sont aujourd'hui faites de clous ou de fils aplatis.",
+      "institution": "Patrimoine immatériel UNESCO (inscription 2020) ; pas d'exemplaire de musée cité",
+      "url_notice": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541",
+      "droits": "Notice UNESCO (texte) ; aucune image reproduite.",
+      "communaute": "Shona (Zezuru)",
+      "materiaux": [
+        "bois",
+        "fer"
+      ],
+      "sensible": true,
+      "note_sensibilite": "Instrument d'usage rituel : validation par des praticiens shona avant publication.",
+      "sources": [
+        "S5",
+        "S13"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 136-137 ; UNESCO ICH 01541."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-nervous-conditions",
+      "titre": "Nervous Conditions (Tsitsi Dangarembga)",
+      "type": "livre",
+      "description": "Roman de 1988 qui suit Tambudzai, jeune fille avide d'instruction dans la Rhodésie des années 1960, et sa cousine Nyasha. Il montre comment l'école coloniale et le patriarcat pèsent sur les femmes, selon l'analyse d'Owomoyela. Il fut le premier roman publié en anglais par une femme noire du Zimbabwe, d'après Wikipedia.",
+      "institution": "Pas de notice d'institution : œuvre publiée (voir l'ouvrage d'Owomoyela, pp. 50-51)",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Œuvre sous droits d'auteur ; aucun extrait long reproduit.",
+      "createur": "Tsitsi Dangarembga",
+      "sources": [
+        "S5",
+        "S46"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 50-51 ; Wikipedia en (« premier roman publié en anglais par une femme noire du Zimbabwe »). Édition de référence à préciser (Seal Press, Seattle, 1989 pour l'édition américaine citée par Owomoyela)."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-bones",
+      "titre": "Bones (Chenjerai Hove)",
+      "type": "livre",
+      "description": "Roman paru en 1988 qui a reçu le prix Noma de l'édition en Afrique en 1989. Il suit des femmes d'une ferme appartenant à un colon blanc pendant la guerre de libération et s'ouvre aux proverbes et à la poésie de l'oralité. Les dernières paroles attribuées à Nehanda, « mes os se relèveront », y sont célébrées, selon Owomoyela.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Œuvre sous droits d'auteur ; aucun extrait long reproduit.",
+      "createur": "Chenjerai Hove",
+      "sources": [
+        "S5",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela : Bones (1988), prix Noma 1989."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-house-of-hunger",
+      "titre": "The House of Hunger (Dambudzo Marechera)",
+      "type": "livre",
+      "description": "Publié en 1978, ce recueil de nouvelles et de poèmes en anglais est la première œuvre de Dambudzo Marechera. Il évoque la jeunesse du narrateur dans une Rhodésie marquée par la privation.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Œuvre sous droits d'auteur.",
+      "createur": "Dambudzo Marechera",
+      "sources": [
+        "S5",
+        "S48"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, p. 49 (publication 1978 ; description sommaire : « autobiographical works dealing with the plight of the common people »). Genre exact du volume non précisé par la source : à vérifier."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-feso",
+      "titre": "Feso (Solomon Mutswairo)",
+      "type": "livre",
+      "description": "Premier ouvrage publié sous les auspices du Bureau de littérature de Rhodésie, en 1956 ; ce roman en shona raconte les aventures de l'ambassadeur Feso, envoyé par un chef zezuru à la cour d'un chef voisin tyrannique pour demander la main de sa fille.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Œuvre sous droits d'auteur.",
+      "createur": "Solomon Mutswairo",
+      "langue": "shona",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 48 : Feso (1956), premier ouvrage publié sous les auspices du Literature Bureau, Mutswairo."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-on-trial",
+      "titre": "On Trial for My Country (Stanlake Samkange)",
+      "type": "livre",
+      "description": "Publié en 1966, ce récit est le premier ouvrage ouvertement politique d'après Owomoyela. Il raconte les efforts perdus de Lobengula pour déjouer Cecil Rhodes et ses collaborateurs.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Œuvre sous droits d'auteur.",
+      "createur": "Stanlake Samkange",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 48 : On Trial for My Country (1966), Samkange, premier ouvrage ouvertement politique."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-jit",
+      "titre": "Jit (film, 1990)",
+      "type": "film",
+      "description": "Film dirigé par Michael Raeburn, qui met en musique les meilleurs artistes du pays et raconte l'amour d'un homme pour la compagne d'un gangster, dont le père exige une forte dot.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Film sous droits.",
+      "createur": "Michael Raeburn",
+      "langue": "anglais",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 68 : Jit (1990), Michael Raeburn."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-neria",
+      "titre": "Neria (film, 1991)",
+      "type": "film",
+      "description": "Le film suit Neria, veuve qui refuse d'être contrainte d'épouser son beau-frère pour garder les biens du couple. Réalisé par Godwin Mawuru d'après une histoire de Tsitsi Dangarembga, il traite de l'héritage de l'épouse.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Film sous droits.",
+      "createur": "Godwin Mawuru (réalisateur), Tsitsi Dangarembga (histoire)",
+      "langue": "shona",
+      "sources": [
+        "S5",
+        "S57"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "corrige",
+        "le": "2026-12-05",
+        "note": "Corrigé d'après Wikipedia en (Neria, 1991, réalisé par Godwin Mawuru, histoire de Dangarembga) : Owomoyela p. 68 donne 1992 et la graphie « Nawuru » (coquille probable)."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-flame",
+      "titre": "Flame (film, 1996)",
+      "type": "film",
+      "description": "Le film évoque les violences subies par des combattantes pendant la seconde chimurenga et le manque de reconnaissance de leur rôle dans le pays indépendant. Il a reçu le prix de l'OUA au festival du film sud-africain en 1996. Un éditorial du Sunday Mail l'a qualifié d'œuvre de sabotage.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Film sous droits.",
+      "createur": "non précisé dans la source",
+      "sensible": true,
+      "note_sensibilite": "Sujet de violences sexuelles pendant la guerre : traitement prudent.",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "Owomoyela 2002, pp. 68, 106."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-chamunorwa",
+      "titre": "Chamunorwa (Thomas Mapfumo, 1990)",
+      "type": "musique",
+      "description": "Album de Thomas Mapfumo sorti en 1990 en critique de la corruption du pouvoir ; il a été interdit sur les médias d'État.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "droits": "Œuvre sous droits.",
+      "createur": "Thomas Mapfumo",
+      "langue": "shona",
+      "sources": [
+        "S5",
+        "S51"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Owomoyela p. 143 : album Chamunorwa (Corruption), 1990, interdit sur les médias d'État."
+      }
+    },
+    {
+      "id": "ZW-oeuvre-neria-chanson",
+      "titre": "Neria (chanson d'Oliver Mtukudzi)",
+      "type": "musique",
+      "description": "Chanson d'Oliver Mtukudzi, qui raconte la pauvreté d'une veuve à qui le droit coutumier interdisait d'hériter des biens de son époux. Elle est associée au film du même nom.",
+      "institution": "Pas de notice d'institution : œuvre publiée",
+      "url_notice": "https://sahistory.org.za/people/oliver-mtukudzi",
+      "droits": "Œuvre sous droits.",
+      "createur": "Oliver Mtukudzi",
+      "langue": "shona",
+      "sources": [
+        "S15"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "a_verifier",
+        "note": "SAHO, Oliver Mtukudzi. Lien avec le film Neria non précisé par SAHO : à vérifier."
+      }
+    }
+  ],
+  "proverbes": [
+    {
+      "id": "ZW-proverbe-riviere",
+      "traduction": "Une rivière est remplie par ses affluents.",
+      "sens": "Il ne faut pas négliger les petites choses : sans elles, on ne bâtit pas de grands biens.",
+      "publication": "Oyekan Owomoyela, Culture and Customs of Zimbabwe, Westport (Conn.), Greenwood Press, 2002, p. 44 (section « Proverbs »).",
+      "langue": "non précisée (contexte shona)",
+      "note": "Texte original non reproduit dans la publication consultée (traduction en anglais).",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte anglais retrouvé mot pour mot dans le texte intégral d'Owomoyela 2002 (archive.org) : « A river is filled by its tributaries ». Original shona non publié dans l'ouvrage."
+      }
+    },
+    {
+      "id": "ZW-proverbe-chien",
+      "traduction": "Un chien retourne là où on l'a nourri.",
+      "sens": "Un commerçant qui veut des clients fidèles doit bien agir envers eux.",
+      "publication": "Oyekan Owomoyela, Culture and Customs of Zimbabwe, Westport (Conn.), Greenwood Press, 2002, p. 44 (section « Proverbs »).",
+      "langue": "non précisée (contexte shona)",
+      "note": "Texte original non reproduit dans la publication consultée (traduction en anglais).",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte anglais retrouvé mot pour mot dans le texte intégral d'Owomoyela 2002 (archive.org) : « A dog returns to where it has been fed ». Original shona non publié dans l'ouvrage."
+      }
+    },
+    {
+      "id": "ZW-proverbe-pouce",
+      "traduction": "Un seul pouce ne tue pas un pou.",
+      "sens": "Une personne seule ne peut pas accomplir grand-chose : il faut travailler avec d'autres.",
+      "publication": "Oyekan Owomoyela, Culture and Customs of Zimbabwe, Westport (Conn.), Greenwood Press, 2002, p. 44 (section « Proverbs »).",
+      "langue": "non précisée (contexte shona)",
+      "note": "Texte original non reproduit dans la publication consultée (traduction en anglais).",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte anglais retrouvé mot pour mot dans le texte intégral d'Owomoyela 2002 (archive.org) : « One thumb will not kill a louse ». Original shona non publié dans l'ouvrage."
+      }
+    },
+    {
+      "id": "ZW-proverbe-estomac",
+      "traduction": "Son estomac est son ancêtre.",
+      "sens": "Dans un récit du roman Bones, un personnage justifie qu'il pense d'abord à sa subsistance, rappelant une querelle entre les parties du corps qui s'apaise quand tous reconnaissent leur dépendance mutuelle.",
+      "publication": "Oyekan Owomoyela, Culture and Customs of Zimbabwe, Westport (Conn.), Greenwood Press, 2002, p. 51, citant Chenjerai Hove, Bones (roman, 1988).",
+      "langue": "non précisée (récit de fiction en milieu shona)",
+      "note": "Texte original non reproduit dans la publication consultée (traduction en anglais).",
+      "sources": [
+        "S5",
+        "S49"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte anglais retrouvé mot pour mot dans le texte intégral d'Owomoyela 2002 (archive.org) : « One's stomach is one's ancestor » (citation du roman Bones). Original shona non publié dans l'ouvrage."
+      }
+    },
+    {
+      "id": "ZW-proverbe-betail",
+      "traduction": "Les enfants sont là où le bétail n'est pas.",
+      "sens": "Dans un mariage patrilinéaire shona, les enfants restent dans la famille qui a reçu le bétail de la dot.",
+      "publication": "Oyekan Owomoyela, Culture and Customs of Zimbabwe, Westport (Conn.), Greenwood Press, 2002, p. 95, section sur la dot (roora ou lobola).",
+      "langue": "shona (contexte du roora)",
+      "note": "Texte original non reproduit dans la publication consultée (traduction en anglais).",
+      "sources": [
+        "S5"
+      ],
+      "statut": "en_revue",
+      "verification": {
+        "etat": "verifie",
+        "le": "2026-12-05",
+        "note": "Texte anglais retrouvé mot pour mot dans le texte intégral d'Owomoyela 2002 (archive.org) : « The children are where the cattle are not » (roora). Original shona non publié dans l'ouvrage."
+      }
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "titre": "Zimbabwe — Wikipédia",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://fr.wikipedia.org/wiki/Zimbabwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S2",
+      "titre": "Constitution of Zimbabwe 2013",
+      "institution": "Constitute Project (texte de la Constitution du Zimbabwe)",
+      "url": "https://www.constituteproject.org/constitution/Zimbabwe_2013",
+      "type": "institution",
+      "licence": "Texte constitutionnel ; compilation Constitute Project (conditions du site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S3",
+      "titre": "ZIMSTAT — Zimbabwe National Statistics Agency (page d'accueil : recensement 2022)",
+      "institution": "ZIMSTAT",
+      "url": "https://zimstat.co.zw/",
+      "type": "institution",
+      "licence": "Données publiques de l'agence statistique nationale",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S4",
+      "titre": "Population, total — Zimbabwe (API Banque mondiale, 2022-2024)",
+      "institution": "Banque mondiale",
+      "url": "https://api.worldbank.org/v2/country/ZW/indicator/SP.POP.TOTL?format=json&date=2022:2024",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S5",
+      "titre": "Culture and Customs of Zimbabwe",
+      "institution": "Greenwood Press (Westport, Conn.), numérisation archive.org",
+      "url": "https://archive.org/details/culture-and-customs-of-zimbabwe-oyekan-owomoyela-2002",
+      "type": "livre",
+      "licence": "tous droits réservés (texte consulté sur archive.org)",
+      "consulte_le": "2026-12-05",
+      "auteur": "Oyekan Owomoyela",
+      "annee": 2002
+    },
+    {
+      "id": "S6",
+      "titre": "Monument national du Grand Zimbabwe",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/364",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S7",
+      "titre": "Monts Matobo",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/306",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S8",
+      "titre": "Ruines de Khami",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/365",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S9",
+      "titre": "Parc national de Mana Pools, aires de safari Sapi et Chewore",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/302",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S10",
+      "titre": "Mosi-oa-Tunya / Chutes Victoria",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/fr/list/509",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S11",
+      "titre": "Mosi-oa-Tunya / Victoria Falls (version anglaise, déclaration de valeur universelle exceptionnelle)",
+      "institution": "UNESCO — Centre du patrimoine mondial",
+      "url": "https://whc.unesco.org/en/list/509",
+      "type": "unesco",
+      "licence": "CC BY-SA 3.0 IGO (descriptions)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S12",
+      "titre": "Mbende Jerusarema dance",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/mbende-jerusarema-dance-00169",
+      "type": "unesco",
+      "licence": "UNESCO (texte), tous droits réservés (images)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S13",
+      "titre": "Art of crafting and playing Mbira/Sansi, the finger-plucking traditional musical instrument in Malawi and Zimbabwe",
+      "institution": "UNESCO — Patrimoine culturel immatériel",
+      "url": "https://ich.unesco.org/en/RL/art-of-crafting-and-playing-mbira-sansi-the-finger-plucking-traditional-musical-instrument-in-malawi-and-zimbabwe-01541",
+      "type": "unesco",
+      "licence": "UNESCO (texte), tous droits réservés (images)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S14",
+      "titre": "Robert Gabriel Mugabe",
+      "institution": "South African History Online",
+      "url": "https://www.sahistory.org.za/people/robert-gabriel-mugabe",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-SA 4.0 (selon le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S15",
+      "titre": "Oliver Mtukudzi",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/people/oliver-mtukudzi",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-SA 4.0 (selon le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S16",
+      "titre": "Dr Joshua Nkomo, African nationalist and guerrilla leader, is born",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/dated-event/dr-joshua-nkomo-african-nationalist-and-guerrilla-leader-born",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-SA 4.0 (selon le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S17",
+      "titre": "Khami Ruins, Zimbabwe",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/place/khami-ruins-zimbabwe",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-SA 4.0 (selon le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S18",
+      "titre": "Dorothy Masuka",
+      "institution": "South African History Online",
+      "url": "https://sahistory.org.za/people/dorothy-masuka",
+      "type": "encyclopedie",
+      "licence": "CC BY-NC-SA 4.0 (selon le site)",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S19",
+      "titre": "NoViolet Bulawayo — The Booker Library",
+      "institution": "The Booker Prize Foundation",
+      "url": "https://thebookerprizes.com/the-booker-library/authors/noviolet-bulawayo",
+      "type": "institution",
+      "licence": "tous droits réservés",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S20",
+      "titre": "Shona — Glottolog (shon1251)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/shon1251",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S21",
+      "titre": "Zimbabwean Ndebele — Glottolog (nort2795)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/nort2795",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S22",
+      "titre": "Kalanga — Glottolog (kala1384)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/kala1384",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S23",
+      "titre": "Nambya — Glottolog (namb1291)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/namb1291",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S24",
+      "titre": "Tonga (Zambia) — Glottolog (tong1318)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/tong1318",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S25",
+      "titre": "Ndau — Glottolog (ndau1241)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/ndau1241",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S26",
+      "titre": "Venda — Glottolog (vend1245)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/vend1245",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S27",
+      "titre": "Tsonga — Glottolog (tson1249)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/tson1249",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S28",
+      "titre": "Nyanja (Chewa) — Glottolog (nyan1308)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/nyan1308",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S29",
+      "titre": "Tswana — Glottolog (tswa1253)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/tswa1253",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S30",
+      "titre": "Southern Sotho — Glottolog (sout2807)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/sout2807",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S31",
+      "titre": "Xhosa — Glottolog (xhos1239)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/xhos1239",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S32",
+      "titre": "English — Glottolog (stan1293)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/stan1293",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S33",
+      "titre": "Zimbabwe Sign Language — Glottolog (zimb1247)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/zimb1247",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S34",
+      "titre": "Manyika — Glottolog (many1258)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/many1258",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S35",
+      "titre": "Tswa — Glottolog (tswa1255)",
+      "institution": "Glottolog (Max Planck Institute for Evolutionary Anthropology)",
+      "url": "https://glottolog.org/resource/languoid/id/tswa1255",
+      "type": "base_de_donnees",
+      "licence": "CC BY 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S36",
+      "titre": "Nyatsimba Mutota — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Mutota",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S37",
+      "titre": "Mzilikazi — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Mzilikazi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S38",
+      "titre": "Lobengula — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Lobengula",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S39",
+      "titre": "Nehanda Charwe Nyakasikana — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Nehanda_Nyakasikana",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S40",
+      "titre": "Joshua Nkomo — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Joshua_Nkomo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S41",
+      "titre": "Robert Mugabe — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Robert_Mugabe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S42",
+      "titre": "Herbert Chitepo — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Herbert_Chitepo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S43",
+      "titre": "Josiah Tongogara — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Josiah_Tongogara",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S44",
+      "titre": "Ndabaningi Sithole — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Ndabaningi_Sithole",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S45",
+      "titre": "Joice Mujuru — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Joice_Mujuru",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S46",
+      "titre": "Tsitsi Dangarembga — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Tsitsi_Dangarembga",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S47",
+      "titre": "Yvonne Vera — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Yvonne_Vera",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S48",
+      "titre": "Dambudzo Marechera — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Dambudzo_Marechera",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S49",
+      "titre": "Chenjerai Hove — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Chenjerai_Hove",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S50",
+      "titre": "Charles Mungoshi — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Charles_Mungoshi",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S51",
+      "titre": "Thomas Mapfumo — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Thomas_Mapfumo",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S52",
+      "titre": "Stella Chiweshe — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Stella_Chiweshe",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S53",
+      "titre": "Ephat Mujuru — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Ephat_Mujuru",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S54",
+      "titre": "Nicholas Mukomberanwa — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Nicholas_Mukomberanwa",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S55",
+      "titre": "Kirsty Coventry — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Kirsty_Coventry",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S56",
+      "titre": "Dorothy Masuka — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Dorothy_Masuka",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    },
+    {
+      "id": "S57",
+      "titre": "Neria (film) — Wikipedia (en)",
+      "institution": "Wikipédia (Wikimedia Foundation)",
+      "url": "https://en.wikipedia.org/wiki/Neria_(film)",
+      "type": "encyclopedie",
+      "licence": "CC BY-SA 4.0",
+      "consulte_le": "2026-12-05"
+    }
+  ]
+}
