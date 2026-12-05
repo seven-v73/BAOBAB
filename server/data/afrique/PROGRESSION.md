@@ -92,6 +92,6 @@ Depuis Claude Code, dans ce projet :
 
 ## Côté site : points en suspens (hors base de données)
 
-- **Paramètres.** Description, notifications et mode maintenance sont enregistrés, mais n'ont encore aucun effet sur le site.
-- **Membres.** « Supprimer » désactive le compte au lieu de l'effacer.
+- **Paramètres.** Depuis le 5 décembre 2026, le mode maintenance et la description ont un effet sur le site. Les notifications sont enregistrées mais ne déclenchent encore aucun envoi.
+- **Membres.** « Supprimer » désactive le compte au lieu de l'effacer (l'écran le dit). Un effacement conforme au RGPD (anonymisation : nom, e-mail, téléphone, adresse effacés ; sessions, favoris, notifications supprimés ; contenus gardés sans auteur) reste à décider avec l'équipe.
 - **Fiches publiées.** Elles apparaissent sur la page du pays (onglets), dans Repères (événements datés) et sur `/fiche/:id`. Aucune fiche n'a d'image pour l'instant.
