@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowRight, Share2, Volume2 } from 'lucide-react'
-import { Lecture, LectureCard, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
+import { Lecture, LectureCard, LectureEmpty, LectureSkeleton, LectureIndisponible } from '../components/Lecture/Lecture'
 import { proverbService } from '../services/api'
 import { useSeo } from '../seo/useSeo'
 import { useAdresseLisible } from '../hooks/useAdresseLisible'
@@ -51,6 +51,8 @@ export const ProverbDetail = () => {
   const [proverbe, setProverbe] = useState<Proverbe | null>(null)
   const [lies, setLies] = useState<ProverbeLie[]>([])
   const [loading, setLoading] = useState(true)
+  const [indispo, setIndispo] = useState(false)
+  const [attempt, setAttempt] = useState(0)
 
   useAdresseLisible('proverbs', proverbe)
   useSeo(
@@ -75,6 +77,7 @@ export const ProverbDetail = () => {
     if (!id) return
     let cancelled = false
     setLoading(true)
+    setIndispo(false)
     proverbService
       .getById(id)
       .then(({ data }) => {
@@ -82,14 +85,20 @@ export const ProverbDetail = () => {
         setProverbe(data?.data || null)
         setLies(Array.isArray(data?.related) ? data.related : [])
       })
-      .catch(() => !cancelled && setProverbe(null))
+      .catch((err: { response?: { status?: number } }) => {
+        if (cancelled) return
+        setProverbe(null)
+        // 404 : vraiment introuvable. Sinon (réseau, 429, 500) : on propose de réessayer
+        setIndispo(err.response?.status !== 404)
+      })
       .finally(() => !cancelled && setLoading(false))
     return () => {
       cancelled = true
     }
-  }, [id])
+  }, [id, attempt])
 
   if (loading) return <LectureSkeleton />
+  if (indispo) return <LectureIndisponible back={back} onRetry={() => setAttempt((n) => n + 1)} />
   if (!proverbe) {
     return (
       <LectureEmpty back={back}>

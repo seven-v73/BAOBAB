@@ -3,7 +3,7 @@ import { lienContenu } from '../utils/liens'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import { Lecture, LectureCard, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
+import { Lecture, LectureCard, LectureEmpty, LectureSkeleton, LectureIndisponible } from '../components/Lecture/Lecture'
 import { figureService } from '../services/api'
 import { useSeo } from '../seo/useSeo'
 import { natureOf } from '../utils/provenance'
@@ -60,6 +60,8 @@ export const HistoricalFigureDetail = () => {
   const { id } = useParams<{ id: string }>()
   const [figure, setFigure] = useState<Figure | null>(null)
   const [loading, setLoading] = useState(true)
+  const [indispo, setIndispo] = useState(false)
+  const [attempt, setAttempt] = useState(0)
 
   useAdresseLisible('figures', figure)
   useSeo(
@@ -78,17 +80,24 @@ export const HistoricalFigureDetail = () => {
     if (!id) return
     let cancelled = false
     setLoading(true)
+    setIndispo(false)
     figureService
       .getById(id)
       .then((response) => !cancelled && setFigure(response.data))
-      .catch(() => !cancelled && setFigure(null))
+      .catch((err: { response?: { status?: number } }) => {
+        if (cancelled) return
+        setFigure(null)
+        // 404 : vraiment introuvable. Sinon (réseau, 429, 500) : on propose de réessayer
+        setIndispo(err.response?.status !== 404)
+      })
       .finally(() => !cancelled && setLoading(false))
     return () => {
       cancelled = true
     }
-  }, [id])
+  }, [id, attempt])
 
   if (loading) return <LectureSkeleton />
+  if (indispo) return <LectureIndisponible back={back} onRetry={() => setAttempt((n) => n + 1)} />
   if (!figure) {
     return (
       <LectureEmpty back={back}>

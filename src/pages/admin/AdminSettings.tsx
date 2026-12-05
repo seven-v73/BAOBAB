@@ -106,7 +106,7 @@ export const AdminSettings = () => {
   const groupesRef = useRef<Partial<Record<GroupeId, HTMLElement | null>>>({})
 
   useEffect(() => {
-    fetchSettings()
+    fetchSettings(true)
   }, [fetchSettings])
 
   const base = settings ?? DEFAUTS
@@ -215,7 +215,7 @@ export const AdminSettings = () => {
       setRetour(null)
       await updateStoreSettings(updates)
       // Recharger les paramètres pour s'assurer que tout est synchronisé
-      await fetchSettings()
+      await fetchSettings(true)
       const liste = groupesModifies.map((g) => g.label).join(', ')
       setDraft(null)
       setTentative(false)

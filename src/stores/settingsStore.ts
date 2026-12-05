@@ -36,7 +36,7 @@ interface SettingsState {
   settings: PlatformSettings | null
   loading: boolean
   error: string | null
-  fetchSettings: () => Promise<void>
+  fetchSettings: (force?: boolean) => Promise<void>
   updateSettings: (updates: Partial<PlatformSettings>) => Promise<void>
 }
 
@@ -91,12 +91,10 @@ const defaultSettings: PlatformSettings = {
   ],
 }
 
-export const useSettingsStore = create<SettingsState>((set, get) => ({
-  settings: null,
-  loading: false,
-  error: null,
+let inflight: Promise<void> | null = null
 
-  fetchSettings: async () => {
+export const useSettingsStore = create<SettingsState>((set, get) => {
+  const loadSettings = async () => {
     set({ loading: true, error: null })
     try {
       const response = await settingsService.getSettings()
@@ -144,7 +142,26 @@ export const useSettingsStore = create<SettingsState>((set, get) => ({
       // En cas d'erreur, utiliser les valeurs par défaut
       set({ settings: defaultSettings, loading: false, error: error.message })
     }
+  }
+
+  return {
+  settings: null,
+  loading: false,
+  error: null,
+
+  fetchSettings: async (force = false) => {
+    // Une seule requête par visite : l'en-tête est remonté à chaque page, il ne doit pas relancer l'appel.
+    // L'admin force le rechargement après une modification.
+    if (!force && get().settings) return
+    if (!force && inflight) return inflight
+    inflight = loadSettings()
+    try {
+      await inflight
+    } finally {
+      inflight = null
+    }
   },
+
 
   updateSettings: async (updates: Partial<PlatformSettings>) => {
     const currentSettings = get().settings || defaultSettings
@@ -159,4 +176,5 @@ export const useSettingsStore = create<SettingsState>((set, get) => ({
       throw error
     }
   },
-}))
+}
+})

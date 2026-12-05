@@ -3,7 +3,7 @@ import { lienContenu } from '../utils/liens'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowRight, Check } from 'lucide-react'
-import { Lecture, LectureCard, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
+import { Lecture, LectureCard, LectureEmpty, LectureSkeleton, LectureIndisponible } from '../components/Lecture/Lecture'
 import { collectionService } from '../services/api'
 import { useAuthStore } from '../stores/authStore'
 import { useNotifications } from '../hooks/useNotifications'
@@ -81,6 +81,8 @@ export const CollectionDetail = () => {
   const { success, error: showError } = useNotifications()
   const [collection, setCollection] = useState<Collection | null>(null)
   const [loading, setLoading] = useState(true)
+  const [indispo, setIndispo] = useState(false)
+  const [attempt, setAttempt] = useState(0)
   const [done, setDone] = useState(false)
 
   useAdresseLisible('collections', collection)
@@ -90,17 +92,24 @@ export const CollectionDetail = () => {
     if (!id) return
     let cancelled = false
     setLoading(true)
+    setIndispo(false)
     collectionService
       .getById(id)
       .then((response) => !cancelled && setCollection(response.data))
-      .catch(() => !cancelled && setCollection(null))
+      .catch((err: { response?: { status?: number } }) => {
+        if (cancelled) return
+        setCollection(null)
+        // 404 : vraiment introuvable. Sinon (réseau, 429, 500) : on propose de réessayer
+        setIndispo(err.response?.status !== 404)
+      })
       .finally(() => !cancelled && setLoading(false))
     return () => {
       cancelled = true
     }
-  }, [id])
+  }, [id, attempt])
 
   if (loading) return <LectureSkeleton />
+  if (indispo) return <LectureIndisponible back={back} onRetry={() => setAttempt((n) => n + 1)} />
   if (!collection) {
     return (
       <LectureEmpty back={back}>

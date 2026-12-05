@@ -3,7 +3,7 @@ import { lienContenu } from '../utils/liens'
 import { useEffect, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { ArrowRight } from 'lucide-react'
-import { Lecture, LectureCard, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
+import { Lecture, LectureCard, LectureEmpty, LectureSkeleton, LectureIndisponible } from '../components/Lecture/Lecture'
 import { progressService, timelineService } from '../services/api'
 import { useAuthStore } from '../stores/authStore'
 import { useSeo } from '../seo/useSeo'
@@ -43,6 +43,8 @@ export const TimelineDetail = () => {
   const { isAuthenticated } = useAuthStore()
   const [event, setEvent] = useState<TimelineEvent | null>(null)
   const [loading, setLoading] = useState(true)
+  const [indispo, setIndispo] = useState(false)
+  const [attempt, setAttempt] = useState(0)
 
   useAdresseLisible('timeline', event)
   useSeo(event ? { path: lienContenu('timeline', event), title: `${event.title} (${formatHistoricalDate(event.date)})`, description: event.shortDescription || event.description, image: event.images?.[0] } : null)
@@ -51,15 +53,21 @@ export const TimelineDetail = () => {
     if (!id) return
     let cancelled = false
     setLoading(true)
+    setIndispo(false)
     timelineService
       .getById(id)
       .then((response) => !cancelled && setEvent(response.data))
-      .catch(() => !cancelled && setEvent(null))
+      .catch((err: { response?: { status?: number } }) => {
+        if (cancelled) return
+        setEvent(null)
+        // 404 : vraiment introuvable. Sinon (réseau, 429, 500) : on propose de réessayer
+        setIndispo(err.response?.status !== 404)
+      })
       .finally(() => !cancelled && setLoading(false))
     return () => {
       cancelled = true
     }
-  }, [id])
+  }, [id, attempt])
 
   // « Pendant ce temps, ailleurs en Afrique » : dates du même siècle, dans d'autres régions
   const [contemporains, setContemporains] = useState<Array<TimelineEvent & { ecart: number; regionLabel: string }>>([])
@@ -100,6 +108,7 @@ export const TimelineDetail = () => {
   }, [event, isAuthenticated, id])
 
   if (loading) return <LectureSkeleton />
+  if (indispo) return <LectureIndisponible back={back} onRetry={() => setAttempt((n) => n + 1)} />
   if (!event) {
     return (
       <LectureEmpty back={back}>

@@ -339,10 +339,19 @@ ${(p.etapes || []).map((e, i) => `<h2>${i + 1}. ${esc(e.titre)}</h2><p><em>${esc
   pages.push({
     path: '/jeu',
     title: 'Devine le pays : le jeu de MonBaobab',
-    description: 'Silhouettes, proverbes et villes : dix questions pour (re)découvrir les 55 pays d’Afrique.',
+    description: 'Un défi par jour et des parties libres : silhouettes, proverbes et villes pour (re)découvrir les 55 pays d’Afrique.',
     breadcrumbs: [home, { name: 'Devine le pays', path: '/jeu' }],
     priority: '0.5',
-    body: '<p>Dix questions : reconnaître un pays à sa silhouette, situer un proverbe, retrouver le pays d’une ville. Après chaque réponse, le pays se présente en une phrase.</p>',
+    body: '<p>Un défi chaque jour et des parties libres, sur tout le continent ou une région : reconnaître un pays à sa silhouette, situer un proverbe, retrouver le pays d’une ville. Après chaque réponse, le pays se montre sur la carte.</p>',
+  })
+  // Carnet : propre à chaque visiteur (stocké dans son navigateur), donc hors index ; la page doit
+  // quand même répondre 200 et non 404
+  pages.push({
+    path: '/carnet',
+    title: 'Mon carnet de découvertes',
+    description: 'Les pays, villes et contenus que vous avez déjà découverts sur MonBaobab.',
+    noindex: true,
+    body: '<p>Votre carnet garde, dans ce navigateur, les pays, villes et contenus déjà découverts.</p>',
   })
 
   /* Pays */

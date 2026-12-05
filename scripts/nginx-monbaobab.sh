@@ -177,12 +177,12 @@ server {
 
     # Pages de l'application : la page pré-générée si elle existe, sinon la coquille du site
     # (contenu publié depuis la dernière génération, connexion, recherche, espace membre, admin…)
-    location ~ ^/(?:country|fiche|recit|blog|stories|collections|timeline|figures|quizzes|orders|communities)/[^/]+/?$ {
+    location ~ ^/(?:country|fiche|recit|blog|stories|collections|timeline|figures|quizzes|orders|communities|parcours)/[^/]+/?$ {
         include /www/server/nginx/conf/monbaobab-entetes.conf;
         add_header Cache-Control "no-cache" always;
         try_files $uri $uri.html /_shell.html;
     }
-    location ~ ^/(?:map|recits|reperes|sources|contribute|search|login|register|mot-de-passe-oublie|dashboard|admin|blog|stories|collections|timeline|figures|proverbs|quizzes|shop|cart|checkout|community|communities|auth/login|auth/register|blog/admin|blog/ecrire(?:/[^/]+)?|communities/create)(?:/.*)?$ {
+    location ~ ^/(?:map|recits|reperes|sources|contribute|jeu|frise|parcours|carnet|search|login|register|mot-de-passe-oublie|dashboard|admin|blog|stories|collections|timeline|figures|proverbs|quizzes|shop|cart|checkout|community|communities|auth/login|auth/register|blog/admin|blog/ecrire(?:/[^/]+)?|communities/create)(?:/.*)?$ {
         include /www/server/nginx/conf/monbaobab-entetes.conf;
         add_header Cache-Control "no-cache" always;
         try_files $uri $uri.html /_shell.html;

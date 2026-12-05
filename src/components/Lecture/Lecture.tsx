@@ -81,6 +81,17 @@ export const LectureEmpty = ({ back, children }: { back: { to: string; label: st
   </Layout>
 )
 
+/** L'API n'a pas répondu (réseau, surcharge, limite de requêtes) : ce n'est pas « introuvable », on propose de réessayer */
+export const LectureIndisponible = ({ back, onRetry }: { back: { to: string; label: string }; onRetry: () => void }) => (
+  <LectureEmpty back={back}>
+    <h1>Chargement impossible pour le moment</h1>
+    <p>Le contenu existe peut-être bien, mais le serveur n’a pas répondu. Vérifiez votre connexion, puis réessayez.</p>
+    <button type="button" className="mbr-button" onClick={onRetry}>
+      Réessayer
+    </button>
+  </LectureEmpty>
+)
+
 export const LectureSkeleton = () => (
   <Layout fullWidth>
     <div className="mrd" role="status" aria-live="polite">

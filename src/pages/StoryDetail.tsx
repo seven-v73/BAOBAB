@@ -2,7 +2,7 @@ import { useAdresseLisible } from '../hooks/useAdresseLisible'
 import { useEffect, useState } from 'react'
 import { useParams } from 'react-router-dom'
 import { Check } from 'lucide-react'
-import { Lecture, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
+import { Lecture, LectureEmpty, LectureSkeleton, LectureIndisponible } from '../components/Lecture/Lecture'
 import { storyService } from '../services/api'
 import { useAuthStore } from '../stores/authStore'
 import { useNotifications } from '../hooks/useNotifications'
@@ -50,6 +50,8 @@ export const StoryDetail = () => {
   const { success, error: showError } = useNotifications()
   const [story, setStory] = useState<Story | null>(null)
   const [loading, setLoading] = useState(true)
+  const [indispo, setIndispo] = useState(false)
+  const [attempt, setAttempt] = useState(0)
   const [done, setDone] = useState(false)
 
   useAdresseLisible('stories', story)
@@ -63,17 +65,24 @@ export const StoryDetail = () => {
     if (!id) return
     let cancelled = false
     setLoading(true)
+    setIndispo(false)
     storyService
       .getById(id)
       .then((response) => !cancelled && setStory(response.data))
-      .catch(() => !cancelled && setStory(null))
+      .catch((err: { response?: { status?: number } }) => {
+        if (cancelled) return
+        setStory(null)
+        // 404 : vraiment introuvable. Sinon (réseau, 429, 500) : on propose de réessayer
+        setIndispo(err.response?.status !== 404)
+      })
       .finally(() => !cancelled && setLoading(false))
     return () => {
       cancelled = true
     }
-  }, [id])
+  }, [id, attempt])
 
   if (loading) return <LectureSkeleton />
+  if (indispo) return <LectureIndisponible back={back} onRetry={() => setAttempt((n) => n + 1)} />
   if (!story) {
     return (
       <LectureEmpty back={back}>

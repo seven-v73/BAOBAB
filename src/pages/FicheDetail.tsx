@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useParams } from 'react-router-dom'
-import { Lecture, LectureCard, LectureEmpty, LectureSkeleton } from '../components/Lecture/Lecture'
+import { Lecture, LectureCard, LectureEmpty, LectureSkeleton, LectureIndisponible } from '../components/Lecture/Lecture'
 import { FICHE_TYPE_LABELS } from '../components/Fiches/FichesPubliees'
 import { ficheService } from '../services/api'
 import { useSeo } from '../seo/useSeo'
@@ -70,23 +70,32 @@ export const FicheDetail = () => {
   const { ficheId = '' } = useParams<{ ficheId: string }>()
   const [fiche, setFiche] = useState<Fiche | null>(null)
   const [loading, setLoading] = useState(true)
+  const [indispo, setIndispo] = useState(false)
+  const [attempt, setAttempt] = useState(0)
 
   useSeo(fiche ? { title: fiche.titre, description: fiche.description } : null)
 
   useEffect(() => {
     let cancelled = false
     setLoading(true)
+    setIndispo(false)
     ficheService
       .getById(ficheId)
       .then((response) => !cancelled && setFiche(response.data))
-      .catch(() => !cancelled && setFiche(null))
+      .catch((err: { response?: { status?: number } }) => {
+        if (cancelled) return
+        setFiche(null)
+        // 404 : vraiment introuvable. Sinon (réseau, 429, 500) : on propose de réessayer
+        setIndispo(err.response?.status !== 404)
+      })
       .finally(() => !cancelled && setLoading(false))
     return () => {
       cancelled = true
     }
-  }, [ficheId])
+  }, [ficheId, attempt])
 
   if (loading) return <LectureSkeleton />
+  if (indispo) return <LectureIndisponible back={back} onRetry={() => setAttempt((n) => n + 1)} />
   if (!fiche) {
     return (
       <LectureEmpty back={back}>
