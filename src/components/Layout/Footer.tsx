@@ -59,6 +59,7 @@ export const Footer = () => {
           <div className="mbf-brand">
             <img src="/Logo/Fichier%207.svg" alt={platformName} width="144" height="48" />
             <p>L’Afrique à découvrir autrement.</p>
+            {settings?.description && <p className="mbf-description">{settings.description}</p>}
           </div>
           <nav className="mbf-columns" aria-label="Pied de page">
             {COLUMNS.map((column) => (

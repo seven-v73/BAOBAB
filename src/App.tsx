@@ -4,6 +4,7 @@ import { Home } from './pages/Home'
 // En pause (voir clean.md) : boutique, panier, paiement, commandes, cercles, fil social et quiz.
 // Les pages restent dans src/pages, mais elles ne sont plus routées.
 import { useAuthStore } from './stores/authStore'
+import { MaintenanceBanner, MaintenancePage } from './components/UX/Maintenance'
 import { useSettingsStore } from './stores/settingsStore'
 import { useNotifications } from './hooks/useNotifications'
 import { NotificationContainer } from './components/Notification/NotificationContainer'
@@ -78,6 +79,8 @@ function App() {
   const location = useLocation()
   const previousPathRef = useRef(location.pathname)
   const fetchSettings = useSettingsStore((state) => state.fetchSettings)
+  const settings = useSettingsStore((state) => state.settings)
+  const isAdmin = useAuthStore((state) => state.user?.role === 'admin')
 
   // Seul le chemin rejoue la transition : un filtre ou un onglet (?type=, ?onglet=) ne remonte pas la page.
   const routeKey = location.pathname
@@ -150,8 +153,16 @@ function App() {
     }
   }, [location.pathname, location.search, location.hash])
 
+  // Mode maintenance : les visiteurs voient le message ; l'équipe garde la connexion et l'admin
+  const maintenance = Boolean(settings?.maintenance.enabled)
+  const accesEquipe = /^\/(?:login|admin|auth|mot-de-passe-oublie)(?:\/|$)/.test(location.pathname)
+  if (maintenance && !isAdmin && !accesEquipe) {
+    return <MaintenancePage message={settings!.maintenance.message} platformName={settings!.platformName || 'MonBaobab'} />
+  }
+
   return (
     <>
+      {maintenance && isAdmin && <MaintenanceBanner />}
       {/* Placé avant les pages : ses effets s'exécutent avant ceux des pages, qui peuvent ensuite préciser */}
       <RouteSeo />
       <div className="page-transition-shell" key={routeKey}>

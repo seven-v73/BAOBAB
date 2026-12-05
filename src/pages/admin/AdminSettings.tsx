@@ -375,7 +375,7 @@ export const AdminSettings = () => {
                   aria-describedby="mpa-description-aide"
                 />
                 <p id="mpa-description-aide" className="mpa-aide">
-                  Une phrase qui présente la plateforme. Elle est enregistrée mais n’est pas encore affichée sur le site public.
+                  Une phrase qui présente la plateforme, affichée dans le pied de page du site, sous le logo.
                 </p>
               </div>
             </div>
@@ -403,7 +403,6 @@ export const AdminSettings = () => {
               <div className="mpa-apercu-description">
                 <span className="mpa-apercu-label">Description</span>
                 <p>{valeurs.description.trim() || 'Aucune description.'}</p>
-                <span className="mpa-etiquette">Pas encore affichée sur le site</span>
               </div>
             </aside>
           </section>
@@ -663,7 +662,7 @@ export const AdminSettings = () => {
               </p>
             </div>
             <p className="mpa-note mpa-note--attention">
-              <AlertTriangle size={16} aria-hidden="true" /> Le site public ne lit pas encore ce réglage : l’activer ne ferme pas le site.
+              <AlertTriangle size={16} aria-hidden="true" /> Activé, le site public affiche ce message à la place des pages. Les administrateurs connectés gardent le site, avec un bandeau de rappel ; la connexion et l’admin restent accessibles.
             </p>
           </section>
         </div>

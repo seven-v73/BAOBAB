@@ -1,0 +1,68 @@
+.mmt {
+  display: grid;
+  min-height: 100vh;
+  place-items: center;
+  padding: 24px;
+  background: var(--brand-creme);
+  color: var(--brand-foret);
+}
+
+.mmt-card {
+  display: flex;
+  max-width: 520px;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: clamp(32px, 6vw, 56px);
+  border-radius: 32px;
+  background: var(--brand-blanc);
+  text-align: center;
+}
+
+.mmt-icon {
+  display: grid;
+  width: 56px;
+  height: 56px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--brand-vert-pale);
+}
+
+.mmt h1 {
+  margin: 0;
+  font: 700 clamp(1.75rem, 4vw, 2.25rem) / 1.15 var(--font-titre);
+}
+
+.mmt p {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.mmt-login {
+  color: var(--brand-texte-doux);
+  font-size: 0.875rem;
+  text-underline-offset: 4px;
+}
+
+.mmt-banner {
+  position: sticky;
+  z-index: 1000;
+  top: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: var(--brand-ambre);
+  color: var(--brand-foret);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.mmt-banner a {
+  color: inherit;
+  text-decoration: underline;
+}

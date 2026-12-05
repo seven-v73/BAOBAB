@@ -58,6 +58,15 @@
   letter-spacing: -0.015em;
 }
 
+/* Description réglée dans Admin > Paramètres */
+.mbf .mbf-brand p.mbf-description {
+  margin-top: -12px;
+  max-width: 36ch;
+  color: rgb(255 255 255 / 0.72);
+  font: 400 0.9375rem / 1.55 var(--font-texte);
+  letter-spacing: 0;
+}
+
 .mbf-columns {
   display: flex;
   flex-wrap: wrap;
