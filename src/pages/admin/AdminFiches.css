@@ -407,3 +407,148 @@
   text-decoration: underline;
   text-underline-offset: 0.2em;
 }
+
+/* Actions groupées : tout valider / publier, ou pays par pays */
+.maf-groupe {
+  border-radius: 20px;
+  background: var(--brand-blanc);
+}
+
+.maf-groupe summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 16px 20px;
+  font-weight: 600;
+  color: var(--brand-foret);
+  cursor: pointer;
+  list-style: none;
+}
+
+.maf-groupe summary::-webkit-details-marker {
+  display: none;
+}
+
+.maf-groupe summary::after {
+  content: '';
+  width: 8px;
+  height: 8px;
+  margin-left: auto;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+
+.maf-groupe[open] summary::after {
+  transform: rotate(-135deg);
+}
+
+.maf-groupe summary:focus-visible {
+  outline: 2px solid var(--brand-foret);
+  outline-offset: 2px;
+  border-radius: 20px;
+}
+
+.maf-groupe-corps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 20px 20px;
+}
+
+.maf-groupe-aide {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--brand-texte-doux);
+}
+
+.maf-case.maf-case--plate {
+  align-self: flex-start;
+  height: auto;
+  padding: 0;
+  background: none;
+  font-weight: 400;
+}
+
+.maf-groupe-table {
+  max-height: 420px;
+  overflow: auto;
+  border: 1px solid var(--brand-trait);
+  border-radius: 14px;
+}
+
+.maf-groupe-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+}
+
+.maf-groupe-table th,
+.maf-groupe-table td {
+  padding: 8px 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--brand-trait);
+  white-space: nowrap;
+}
+
+.maf-groupe-table td {
+  font-variant-numeric: tabular-nums;
+}
+
+.maf-groupe-table thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--brand-blanc);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--brand-texte-doux);
+}
+
+.maf-groupe-table tbody th {
+  font-weight: 500;
+}
+
+.maf-groupe-total {
+  background: var(--brand-vert-pale);
+}
+
+.maf-groupe-total th {
+  font-weight: 700 !important;
+}
+
+.maf-groupe-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 6px;
+}
+
+.maf-confirmer {
+  width: min(520px, 100%);
+}
+
+.maf-confirmer h3,
+.maf-confirmer p {
+  margin: 0;
+}
+
+/* Colonne étroite (page Paramètres, mobile) : boutons empilés, cellules resserrées */
+.maf-groupe {
+  container-type: inline-size;
+}
+
+@container (max-width: 640px) {
+  .maf-groupe-table th,
+  .maf-groupe-table td {
+    padding: 8px;
+  }
+
+  .maf-groupe-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .maf-groupe-actions .btn {
+    justify-content: center;
+  }
+}

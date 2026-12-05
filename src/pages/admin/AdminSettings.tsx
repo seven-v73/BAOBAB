@@ -1,9 +1,10 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { LucideIcon } from 'lucide-react'
-import { AlertTriangle, Bell, CheckCircle2, Eye, Globe, Info, Plus, RotateCcw, Save, Trash2, Users, Wrench } from 'lucide-react'
+import { AlertTriangle, Bell, CheckCircle2, Eye, Globe, Info, Library, Plus, RotateCcw, Save, Trash2, Users, Wrench } from 'lucide-react'
 import { useSettingsStore } from '../../stores/settingsStore'
 import { useNotifications } from '../../hooks/useNotifications'
 import { MediaUpload } from '../../components/Community/MediaUpload'
+import { FichesGroupeesParametres } from './FichesGroupees'
 import './AdminSettings.css'
 
 // Paramètres de la plateforme : un document unique côté serveur (GET/PUT /api/settings).
@@ -11,7 +12,7 @@ import './AdminSettings.css'
 
 type Reglages = NonNullable<ReturnType<typeof useSettingsStore.getState>['settings']>
 type Membre = Reglages['team'][number]
-type GroupeId = 'identite' | 'equipe' | 'notifications' | 'maintenance'
+type GroupeId = 'identite' | 'equipe' | 'notifications' | 'maintenance' | 'fiches'
 
 const DEFAUTS: Reglages = {
   platformName: 'MonBaobab',
@@ -69,6 +70,7 @@ const GROUPES: Array<{ id: GroupeId; label: string; icon: LucideIcon }> = [
   { id: 'equipe', label: 'Équipe', icon: Users },
   { id: 'notifications', label: 'Notifications', icon: Bell },
   { id: 'maintenance', label: 'Maintenance', icon: Wrench },
+  { id: 'fiches', label: 'Base de connaissances', icon: Library },
 ]
 
 const NOTIFICATIONS: Array<{ cle: keyof Reglages['notifications']; label: string; aide: string }> = [
@@ -122,7 +124,7 @@ export const AdminSettings = () => {
 
   // Groupes modifiés par rapport à la version enregistrée
   const modifies = useMemo(() => {
-    const result: Record<GroupeId, boolean> = { identite: false, equipe: false, notifications: false, maintenance: false }
+    const result: Record<GroupeId, boolean> = { identite: false, equipe: false, notifications: false, maintenance: false, fiches: false }
     if (!draft) return result
     result.identite =
       draft.platformName !== base.platformName || draft.contactEmail !== base.contactEmail || draft.description !== base.description
@@ -664,6 +666,30 @@ export const AdminSettings = () => {
             <p className="mpa-note mpa-note--attention">
               <AlertTriangle size={16} aria-hidden="true" /> Activé, le site public affiche ce message à la place des pages. Les administrateurs connectés gardent le site, avec un bandeau de rappel ; la connexion et l’admin restent accessibles.
             </p>
+          </section>
+
+          {/* ---------- Base de connaissances : décisions groupées ---------- */}
+          <section
+            id={sectionId('fiches')}
+            data-groupe="fiches"
+            ref={(el) => {
+              groupesRef.current.fiches = el
+            }}
+            className="mpa-groupe"
+            aria-labelledby="mpa-t-fiches"
+          >
+            <header className="mpa-groupe-tete">
+              <span className="mpa-picto" aria-hidden="true">
+                <Library size={20} strokeWidth={1.8} />
+              </span>
+              <div>
+                <h3 id="mpa-t-fiches" tabIndex={-1}>
+                  Base de connaissances
+                </h3>
+                <p>Valider ou publier les fiches pays en une fois : tout le continent, ou pays par pays. Effet immédiat, sans passer par « Enregistrer ».</p>
+              </div>
+            </header>
+            <FichesGroupeesParametres />
           </section>
         </div>
       </div>

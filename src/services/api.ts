@@ -331,6 +331,8 @@ export const ficheService = {
   getStats: () => api.get('/fiches/admin/stats'),
   setStatut: (ficheId: string, statut: string, note?: string) => api.patch(`/fiches/${ficheId}/statut`, { statut, note }),
   publierValidees: (filtre: { pays?: string; type?: string; note?: string }) => api.post('/fiches/admin/publier-validees', filtre),
+  decisionGroupee: (body: { cible: 'valide_expert' | 'publie'; pays?: string; type?: string; inclureSensibles?: boolean; simulation?: boolean; note?: string }) =>
+    api.post('/fiches/admin/decision-groupee', body),
 }
 
 export const sourceService = {

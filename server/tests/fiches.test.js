@@ -119,4 +119,40 @@ describe('API', () => {
     expect(await Fiche.countDocuments({ pays: 'SN', type: 'tradition', sensible: true, statut: 'publie' })).toBe(0)
     expect((await request(app).get('/api/fiches?pays=SN&type=tradition')).body.pagination.total).toBe(res.body.publiees)
   })
+
+  describe('Décision groupée', () => {
+    const groupee = (body) => request(app).post('/api/fiches/admin/decision-groupee').set(auth(admin)).send(body)
+
+    it('simule sans rien modifier, puis valide un pays entier (sensibles exclus par défaut)', async () => {
+      await importer({ codes: ['SN'] })
+      const enRevue = await Fiche.countDocuments({ pays: 'SN', statut: 'en_revue' })
+      const sensibles = await Fiche.countDocuments({ pays: 'SN', sensible: true })
+      expect(sensibles).toBeGreaterThan(0)
+      const sim = await groupee({ cible: 'valide_expert', pays: 'SN', simulation: true })
+      expect(sim.body).toMatchObject({ simulation: true, concernees: enRevue - sensibles, sensiblesExclues: sensibles })
+      expect(await Fiche.countDocuments({ statut: 'valide_expert' })).toBe(0)
+      const res = await groupee({ cible: 'valide_expert', pays: 'SN', note: 'Relu par le comité' })
+      expect(res.body.modifiees).toBe(enRevue - sensibles)
+      const une = await Fiche.findOne({ pays: 'SN', statut: 'valide_expert' }).lean()
+      expect(une.historique.at(-1)).toMatchObject({ statut: 'valide_expert', note: 'Relu par le comité' })
+      expect(await Fiche.countDocuments({ sensible: true, statut: 'en_revue' })).toBe(sensibles)
+    })
+
+    it('valide aussi les sensibles sur demande, mais ne les publie jamais en lot', async () => {
+      await importer({ codes: ['SN'] })
+      const total = await Fiche.countDocuments({ pays: 'SN' })
+      const sensibles = await Fiche.countDocuments({ pays: 'SN', sensible: true })
+      expect((await groupee({ cible: 'valide_expert', inclureSensibles: true })).body.modifiees).toBe(total)
+      const pub = await groupee({ cible: 'publie' })
+      expect(pub.body).toEqual({ modifiees: total - sensibles, sensiblesExclues: sensibles })
+      expect(await Fiche.countDocuments({ sensible: true, statut: 'publie' })).toBe(0)
+    })
+
+    it('refuse une action inconnue et un membre non admin', async () => {
+      expect((await groupee({ cible: 'retire' })).status).toBe(400)
+      const { insertedId } = await User.collection.insertOne({ name: 'Membre', email: 'membre@example.com', password: 'x', role: 'user', isActive: true })
+      const res = await request(app).post('/api/fiches/admin/decision-groupee').set(auth({ _id: insertedId })).send({ cible: 'publie' })
+      expect(res.status).toBe(403)
+    })
+  })
 })

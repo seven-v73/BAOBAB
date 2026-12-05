@@ -110,3 +110,31 @@ export const publierValidees = catchAsync(async (req, res) => {
   const sensiblesEnAttente = await Fiche.countDocuments({ ...filtre, sensible: true })
   res.json({ publiees: resultat.modifiedCount, sensiblesEnAttente })
 })
+
+// POST /api/fiches/admin/decision-groupee — valide ou publie d'un coup (tout, ou un pays / un type).
+// { cible: 'valide_expert' | 'publie', pays?, type?, inclureSensibles?, simulation?, note? }
+// - valider : fiches « en revue » → validées (restent privées) ; les sensibles seulement si inclureSensibles.
+// - publier : fiches « en revue » et validées → publiées ; les sensibles jamais (une par une, avec note).
+// simulation: true renvoie les nombres sans rien modifier (écran de confirmation).
+export const decisionGroupee = catchAsync(async (req, res) => {
+  const { cible, simulation } = req.body
+  if (!['valide_expert', 'publie'].includes(cible)) throw new AppError('Action inconnue (valide_expert ou publie)', 400)
+  const base = {}
+  if (req.body.pays) base.pays = String(req.body.pays).toUpperCase().slice(0, 2)
+  if (req.body.type && FICHE_TYPES.includes(req.body.type)) base.type = req.body.type
+  const depuis = cible === 'publie' ? { $in: ['en_revue', 'valide_expert'] } : 'en_revue'
+  const filtre = { ...base, statut: depuis }
+  if (cible === 'publie' || !req.body.inclureSensibles) filtre.sensible = { $ne: true }
+  const [concernees, sensiblesExclues] = await Promise.all([
+    Fiche.countDocuments(filtre),
+    filtre.sensible ? Fiche.countDocuments({ ...base, statut: depuis, sensible: true }) : 0,
+  ])
+  if (simulation) return res.json({ simulation: true, concernees, sensiblesExclues })
+  const note = String(req.body.note || (cible === 'publie' ? 'Publication groupée' : 'Validation groupée')).slice(0, 1000)
+  const resultat = await Fiche.updateMany(filtre, {
+    $set: { statut: cible, miseAJourDisponible: false },
+    $push: { historique: { statut: cible, par: req.user._id, le: new Date(), note } },
+  })
+  if (cible === 'publie' && resultat.modifiedCount) demanderRegenerationSeo()
+  res.json({ modifiees: resultat.modifiedCount, sensiblesExclues })
+})

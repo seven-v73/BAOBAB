@@ -5,6 +5,7 @@ import { useNotifications } from '../../hooks/useNotifications'
 import { Dropdown } from '../../components/UX/Dropdown'
 import { TypeChips } from '../../components/UX/TypeChips'
 import { countryNameOf } from '../../utils/afrique'
+import { FichesGroupees } from './FichesGroupees'
 import '../Rubriques.css'
 import './AdminFiches.css'
 
@@ -277,6 +278,16 @@ export const AdminFiches = () => {
         <p className="maf-alerte">
           <AlertTriangle size={18} aria-hidden="true" /> {stats.miseAJourDisponible} fiche(s) validée(s) ont une nouvelle version collectée à relire.
         </p>
+      )}
+
+      {stats && Object.keys(stats.pays).length > 0 && (
+        <FichesGroupees
+          parPays={stats.pays}
+          onFait={() => {
+            charger()
+            rafraichirStats()
+          }}
+        />
       )}
 
       <div className="maf-filtres">
