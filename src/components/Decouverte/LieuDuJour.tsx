@@ -123,7 +123,7 @@ export const FaconsDeVoyager = () => (
         <Link to="/jeu" className="mdc-facon mdc-facon--jeu">
           <span className="mdc-kicker">Jouer</span>
           <strong>Devine le pays</strong>
-          <span>Une silhouette, un proverbe, une ville : saurez-vous les situer ?</span>
+          <span>Un défi chaque jour : une silhouette, un proverbe, une ville. Saurez-vous les situer ?</span>
           <ArrowRight size={18} aria-hidden="true" />
         </Link>
       </li>

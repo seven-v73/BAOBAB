@@ -15,12 +15,13 @@ gsap.registerPlugin(useGSAP)
 // et le cadre « Mobile 390 / Menu ouvert ».
 type NavItem = { to: string; label: string; also?: string[] }
 
-// Les 5 entrées de clean.md. `also` : anciennes adresses ou pages de détail rattachées à l'entrée.
+// Les 5 entrées de clean.md, plus « Jouer » : le jeu doit se trouver depuis n'importe quelle page. `also` : anciennes adresses ou pages de détail rattachées à l'entrée.
 const NAV_ITEMS: NavItem[] = [
   { to: '/', label: 'Accueil' },
   { to: '/map', label: 'Explorer', also: ['/country'] },
   { to: '/recits', label: 'Récits', also: ['/blog', '/stories', '/collections'] },
   { to: '/reperes', label: 'Repères', also: ['/timeline', '/figures', '/proverbs'] },
+  { to: '/jeu', label: 'Jouer' },
   { to: '/contribute', label: 'Contribuer', also: ['/sources'] },
 ]
 
@@ -308,7 +309,6 @@ export const Header = ({ overlay = false }: HeaderProps) => {
           {[
             ['/parcours', 'Parcours'],
             ['/frise', 'Frise'],
-            ['/jeu', 'Jouer'],
             ['/carnet', 'Mon carnet'],
           ].map(([to, label]) => (
             <Link key={to} to={to} onClick={() => setMenuPhase((phase) => (phase === 'closed' ? phase : 'closing'))}>

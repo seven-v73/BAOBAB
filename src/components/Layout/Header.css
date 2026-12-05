@@ -506,3 +506,10 @@
     margin-left: 12px;
   }
 }
+
+/* Six entrées depuis l'ajout de « Jouer » : sous 1060 px, « Accueil » laisse sa place (le logo y mène déjà) */
+@media (min-width: 901px) and (max-width: 1060px) {
+  .mbn-links .mbn-link[href='/'] {
+    display: none;
+  }
+}

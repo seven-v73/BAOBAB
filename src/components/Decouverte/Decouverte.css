@@ -209,6 +209,254 @@
   color: rgb(23 65 35 / 0.7);
 }
 
+.mdc-jeu-head h1:focus,
+.mdc-jeu-card h2:focus {
+  outline: none;
+}
+
+/* Accueil du jeu : deux façons de jouer */
+.mdc-jeu-modes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.mdc-jeu-mode {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: clamp(22px, 3.5vw, 32px);
+  border: 1px solid var(--brand-trait);
+  border-radius: 28px;
+  background: var(--brand-blanc);
+}
+
+.mdc-jeu-mode--defi {
+  border-color: transparent;
+  background: var(--brand-foret);
+  color: var(--brand-blanc);
+}
+
+.mdc-jeu-mode--defi .mdc-kicker {
+  color: var(--brand-vert-pale);
+}
+
+.mdc-jeu-mode--defi .mdc-btn {
+  background: var(--brand-ambre) !important;
+  color: var(--brand-foret) !important;
+}
+
+.mdc-jeu-mode h2 {
+  margin: 0;
+  color: inherit;
+  font: 700 1.375rem / 1.25 var(--font-titre);
+}
+
+.mdc-jeu-mode p:not(.mdc-kicker) {
+  margin: 0;
+  line-height: 1.55;
+}
+
+.mdc-jeu-mode .mdc-actions {
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.mdc-jeu-mode-icon {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  place-items: center;
+  border-radius: 50%;
+  background: var(--brand-vert-pale);
+  color: var(--brand-foret);
+}
+
+.mdc-jeu-mode--defi .mdc-jeu-mode-icon {
+  background: rgb(255 255 255 / 0.12);
+  color: var(--brand-blanc);
+}
+
+.mdc-jeu-defi-score {
+  font: 700 3rem / 1 var(--font-titre);
+}
+
+.mdc-jeu-defi-score span,
+.mdc-jeu-fin h2 span {
+  font-size: 0.5em;
+  opacity: 0.6;
+}
+
+/* Pastilles de résultat (défi, fin de partie) */
+.mdc-jeu-dots {
+  display: flex;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mdc-jeu-dots li {
+  width: 28px;
+  height: 10px;
+  border-radius: 999px;
+  background: var(--brand-trait-fort);
+}
+
+.mdc-jeu-dots li[data-state='ok'] {
+  background: var(--brand-sauge);
+}
+
+.mdc-jeu-dots li[data-state='ko'] {
+  background: var(--brand-terre);
+}
+
+/* Choix de la région : pastilles radio */
+.mdc-jeu-regions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.mdc-jeu-regions legend {
+  margin-bottom: 8px;
+  padding: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.mdc-jeu-regions label {
+  cursor: pointer;
+}
+
+.mdc-jeu-regions input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mdc-jeu-regions label span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 0 14px;
+  border: 1.5px solid var(--brand-trait-fort);
+  border-radius: var(--radius-pill);
+  font-size: 0.875rem;
+  font-weight: 600;
+  transition: background-color 0.2s, border-color 0.2s;
+}
+
+.mdc-jeu-regions label span i {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--mdc-region);
+}
+
+.mdc-jeu-regions label:hover span {
+  border-color: var(--brand-foret);
+}
+
+.mdc-jeu-regions input:checked + span {
+  border-color: var(--brand-foret);
+  background: var(--brand-foret);
+  color: var(--brand-blanc);
+}
+
+.mdc-jeu-regions input:focus-visible + span {
+  outline: 3px solid var(--brand-ambre);
+  outline-offset: 2px;
+}
+
+/* Statistiques */
+.mdc-jeu-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mdc-jeu-stats li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 18px 20px;
+  border-radius: 20px;
+  background: var(--brand-vert-pale);
+}
+
+.mdc-jeu-stats strong {
+  font: 700 1.75rem / 1 var(--font-titre);
+}
+
+.mdc-jeu-stats span {
+  color: var(--brand-texte-doux);
+  font-size: 0.875rem;
+}
+
+.mdc-jeu-stats a {
+  color: var(--brand-foret);
+  font-weight: 600;
+}
+
+/* Comment ça marche */
+.mdc-jeu-how h2 {
+  margin: 0 0 14px;
+  font: 700 1.25rem / 1.2 var(--font-titre);
+}
+
+.mdc-jeu-how ul {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mdc-jeu-how li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 18px;
+  border: 1px solid var(--brand-trait);
+  border-radius: 20px;
+}
+
+.mdc-jeu-how li span {
+  color: var(--brand-texte-doux);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.mdc-jeu-keys {
+  margin: 14px 0 0;
+  color: var(--brand-texte-doux);
+  font-size: 0.875rem;
+}
+
+.mdc-jeu kbd {
+  display: inline-grid;
+  min-width: 24px;
+  height: 24px;
+  place-items: center;
+  padding: 0 6px;
+  border: 1px solid var(--brand-trait-fort);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  background: var(--brand-blanc);
+  color: var(--brand-foret);
+  font: 600 0.75rem / 1 var(--font-texte);
+}
+
+/* Partie en cours */
 .mdc-jeu-card {
   display: flex;
   flex-direction: column;
@@ -219,24 +467,91 @@
   background: var(--brand-blanc);
 }
 
-.mdc-jeu-progress {
+.mdc-jeu-top {
   display: flex;
-  justify-content: space-between;
-  color: rgb(23 65 35 / 0.7);
+  align-items: center;
+  gap: 12px;
   font-size: 0.875rem;
   font-weight: 600;
 }
 
+.mdc-jeu-quit,
+.mdc-jeu-linkbtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: none !important;
+  color: var(--brand-foret) !important;
+  font: inherit;
+  cursor: pointer;
+}
+
+.mdc-jeu-quit {
+  min-height: 36px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  background: var(--brand-vert-pale) !important;
+}
+
+.mdc-jeu-badge {
+  margin-right: auto;
+  color: var(--brand-texte-doux);
+}
+
+.mdc-jeu-score {
+  color: var(--brand-foret);
+}
+
+.mdc-jeu-steps {
+  display: flex;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mdc-jeu-steps li {
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--brand-trait);
+  transition: background-color 0.3s;
+}
+
+.mdc-jeu-steps li[data-state='current'] {
+  background: var(--brand-foret);
+}
+
+.mdc-jeu-steps li[data-state='ok'] {
+  background: var(--brand-sauge);
+}
+
+.mdc-jeu-steps li[data-state='ko'] {
+  background: var(--brand-terre);
+}
+
 .mdc-jeu-card h2 {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
   margin: 0;
   font: 700 1.625rem / 1.2 var(--font-titre);
 }
 
+.mdc-jeu-count {
+  color: var(--brand-texte-doux);
+  font: 600 0.8125rem / 1.2 var(--font-texte);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
 .mdc-jeu-prompt {
   display: grid;
-  min-height: 200px;
+  min-height: 220px;
   place-items: center;
-  padding: 18px;
+  padding: 22px;
   border-radius: 20px;
   background: #eef4ea;
 }
@@ -255,6 +570,7 @@
 }
 
 .mdc-jeu-proverbe {
+  max-width: 34ch;
   margin: 0;
   font: 700 clamp(1.25rem, 3vw, 1.625rem) / 1.4 var(--font-titre);
   text-align: center;
@@ -263,6 +579,7 @@
 .mdc-jeu-ville {
   margin: 0;
   font: 700 clamp(2rem, 5vw, 3rem) / 1.1 var(--font-titre);
+  text-align: center;
 }
 
 .mdc-jeu-choices {
@@ -277,11 +594,10 @@
 .mdc-jeu-choices button {
   display: flex;
   width: 100%;
-  min-height: 56px;
+  min-height: 58px;
   align-items: center;
-  justify-content: space-between;
-  gap: 8px;
-  padding: 0 20px;
+  gap: 12px;
+  padding: 0 18px 0 14px;
   border: 1.5px solid var(--brand-trait-fort);
   border-radius: 16px !important;
   background: var(--brand-blanc) !important;
@@ -289,11 +605,21 @@
   font: 600 1rem / 1.2 var(--font-texte);
   text-align: left;
   cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s, transform 0.2s;
+}
+
+.mdc-jeu-choices button span {
+  flex: 1;
 }
 
 .mdc-jeu-choices button:hover:not(:disabled) {
   border-color: var(--brand-foret);
   background: #eef4ea !important;
+}
+
+.mdc-jeu-choices button:focus-visible {
+  outline: 3px solid var(--brand-ambre);
+  outline-offset: 2px;
 }
 
 .mdc-jeu-choices button[data-state='juste'] {
@@ -302,48 +628,263 @@
   color: var(--brand-blanc) !important;
 }
 
+.mdc-jeu-choices button[data-state='juste'] kbd {
+  border-color: transparent;
+  background: rgb(255 255 255 / 0.16);
+  color: var(--brand-blanc);
+}
+
 .mdc-jeu-choices button[data-state='faux'] {
   border-color: var(--brand-terre);
   background: rgb(217 74 58 / 0.1) !important;
 }
 
 .mdc-jeu-choices button[data-state='neutre'] {
-  opacity: 0.55;
+  opacity: 0.5;
 }
 
 .mdc-jeu-choices button:disabled {
   cursor: default;
 }
 
+/* Après la réponse : la carte situe le pays */
 .mdc-jeu-reveal {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  padding-top: 14px;
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 22px;
+  align-items: start;
+  padding-top: 18px;
   border-top: 1px solid var(--brand-trait);
 }
 
-.mdc-jeu-reveal p:not(.mdc-kicker) {
+.mdc-jeu-situer {
+  padding: 10px;
+  border-radius: 20px;
+  background: #eef4ea;
+}
+
+.mdc-jeu-situer svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.mdc-jeu-reveal-text {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  grid-column: 2;
+}
+
+.mdc-jeu-reveal-actions {
+  grid-column: 2;
+}
+
+/* Sans carte (pays sans repère) : le texte prend toute la largeur */
+.mdc-jeu-reveal:not(:has(.mdc-jeu-situer)) > * {
+  grid-column: 1 / -1;
+}
+
+.mdc-jeu-reveal p {
   margin: 0;
   line-height: 1.6;
 }
 
-.mdc-jeu-reveal .mdc-jeu-detail {
-  font-style: italic;
-  color: var(--brand-texte-doux, inherit);
+.mdc-jeu-verdict {
+  color: var(--brand-terre);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
 }
 
-.mdc-jeu-card h2:focus {
-  outline: none;
+.mdc-jeu-verdict[data-ok] {
+  color: var(--brand-sauge);
+}
+
+.mdc-jeu-reveal h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin: 0;
+  font: 700 1.5rem / 1.2 var(--font-titre);
+}
+
+.mdc-jeu-reveal h3 span {
+  color: var(--mdc-region);
+  font: 600 0.875rem / 1.2 var(--font-texte);
+}
+
+.mdc-jeu-detail {
+  color: var(--brand-texte-doux);
+  font-style: italic;
+}
+
+/* Fin de partie */
+.mdc-jeu-fin {
+  align-items: flex-start;
 }
 
 .mdc-jeu-fin h2 {
+  display: block;
   font-size: clamp(3rem, 8vw, 4.5rem);
+  line-height: 1;
 }
 
-.mdc-jeu-fin p {
+.mdc-jeu-fin > p:not(.mdc-kicker) {
   margin: 0;
   font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.mdc-jeu-fin .mdc-jeu-fin-meta {
+  color: var(--brand-texte-doux);
+  font-size: 0.9375rem;
+}
+
+.mdc-jeu-linkbtn {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.mdc-jeu-recap {
+  width: 100%;
+  padding-top: 18px;
+  border-top: 1px solid var(--brand-trait);
+}
+
+.mdc-jeu-recap h3 {
+  margin: 0 0 12px;
+  font: 700 1.125rem / 1.2 var(--font-titre);
+}
+
+.mdc-jeu-recap ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.mdc-jeu-recap li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 14px;
+  border-left: 4px solid var(--mdc-region);
+  border-radius: 12px;
+  background: #f4f7f1;
+}
+
+.mdc-jeu-recap li svg:nth-of-type(2) {
+  color: var(--brand-texte-doux);
+}
+
+.mdc-jeu-recap a {
+  color: var(--brand-foret);
+  font-weight: 600;
+}
+
+.mdc-jeu-recap-mark {
+  display: grid;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border-radius: 50%;
+  background: rgb(217 74 58 / 0.14);
+  color: var(--brand-terre);
+}
+
+.mdc-jeu-recap li[data-ok] .mdc-jeu-recap-mark {
+  background: var(--brand-foret);
+  color: var(--brand-blanc);
+}
+
+/* Retour visuel discret, seulement si le visiteur accepte les animations */
+@media (prefers-reduced-motion: no-preference) {
+  .mdc-jeu-choices button[data-state='juste'] {
+    animation: mdc-jeu-pop 0.35s var(--ease-out, ease);
+  }
+
+  .mdc-jeu-choices button[data-state='faux'] {
+    animation: mdc-jeu-shake 0.35s ease;
+  }
+
+  .mdc-jeu-reveal {
+    animation: mdc-jeu-in 0.35s var(--ease-out, ease);
+  }
+}
+
+@keyframes mdc-jeu-pop {
+  50% {
+    transform: scale(1.03);
+  }
+}
+
+@keyframes mdc-jeu-shake {
+  25% {
+    transform: translateX(-4px);
+  }
+  75% {
+    transform: translateX(4px);
+  }
+}
+
+@keyframes mdc-jeu-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+
+@media (max-width: 900px) {
+  .mdc-jeu-modes,
+  .mdc-jeu-how ul,
+  .mdc-jeu-recap ol {
+    grid-template-columns: 1fr;
+  }
+
+  .mdc-jeu-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .mdc-jeu-stats li {
+    flex-direction: row;
+    align-items: baseline;
+    gap: 12px;
+  }
+
+  .mdc-jeu-keys,
+  .mdc-jeu kbd[aria-hidden] {
+    display: none;
+  }
+
+  .mdc-jeu-reveal {
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 14px;
+  }
+
+  .mdc-jeu-reveal-actions {
+    grid-column: 1 / -1;
+  }
+
+  .mdc-jeu-reveal-actions .mdc-btn {
+    flex: 1 1 100%;
+    justify-content: center;
+    white-space: nowrap;
+  }
+
+  .mdc-jeu-prompt {
+    min-height: 180px;
+  }
+
+  .mdc-jeu-prompt svg {
+    height: 200px;
+  }
 }
 
 /* Carnet */

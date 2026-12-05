@@ -716,6 +716,15 @@ export const CountryDetail = () => {
                 ))}
               </div>
             )}
+            {view.region && (
+              <div className="mbp-parcours">
+                <p className="mbp-kicker">Jouer</p>
+                <Link to={`/jeu?region=${view.region}`} className="mbp-parcours-link">
+                  <strong>Devine le pays : {REGION_LABELS[view.region]}</strong>
+                  <span>Dix questions sur {country.nameFr} et ses voisins : silhouettes, proverbes, villes.</span>
+                </Link>
+              </div>
+            )}
             {proverbs[0] && (
               <div className="mbp-proverb">
                 <p className="mbp-kicker">Proverbe</p>
